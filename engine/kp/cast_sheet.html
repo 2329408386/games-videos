@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:WK;src:url(../fonts/LXGWWenKai-Regular.ttf)}
+body{margin:0;background:#eaf6fb;font-family:WK}svg{display:block}</style></head>
+<body><svg id="s" width="1800" height="1300" viewBox="0 0 1800 1300"><defs/></svg>
+<script src="../lib/cast.js"></script>
+<script>
+const s=document.getElementById('s'), NS='http://www.w3.org/2000/svg';
+function label(x,y,t){const e=document.createElementNS(NS,'text');e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('text-anchor','middle');e.setAttribute('font-size',34);e.setAttribute('font-family','WK');e.setAttribute('fill','#334');e.textContent=t;s.appendChild(e);}
+const P=CAST.POSES;
+const yy=[['idle',{},'站立'],['point',{mouth:.7,look:.4},'指黑板·说话'],['thumbs',{happy:1},'点赞'],['think',{brow:-1,look:.5},'思考'],['shrug',{brow:-1,head:-6,mouth:.4},'摊手'],['cheer',{happy:1,mouth:1,jump:20},'欢呼']];
+yy.forEach(([p,o,n],i)=>{const c=CAST.youyou(s);c.set(Object.assign({x:160+i*295,y:600,s:1.05},P[p],o));label(160+i*295,650,'小柚·'+n);});
+const md=[['happy',{},'开心'],['happy',{mouth:.8,armR:60},'说话'],['oops',{bubbles:1,sq:.85,t:.3},'写错了'],['proud',{armL:40,armR:40},'得意'],['surprised',{},'吃惊'],['think',{look:-.5,tilt:-8},'想一想']];
+md.forEach(([m,o,n],i)=>{const c=CAST.modian(s);c.set(Object.assign({x:160+i*295,y:1180,s:1.05,mood:m,float:10},o));label(160+i*295,1250,'墨点儿·'+n);});
+window.READY=true;
+</script></body></html>

@@ -1,0 +1,37 @@
+f="shots_u2.py"; s=open(f).read()
+R={
+'"enemy": "invading soldiers in 1940s khaki uniforms and helmets, seen from afar"': '"enemy": "a distant line of figures in khaki on the far slopes, tiny, seen from afar"',
+'"Cinematic historical war film still, 1941 autumn': '"Cinematic historical film still, 1941 autumn',
+'"A long column of {enemy} advancing across autumn hills", "The column moves on"': '"Dark smoke rising over distant villages in autumn hills, {enemy}", "Smoke drifts"',
+'"{five} firing from behind rocks on a steep mountain slope", "Rifles kick, dust flies"': '"{five} crouching behind rocks on a steep mountain slope, alert, looking down", "Dust drifts, they watch"',
+'soldiers in position behind boulders, enemies far below': 'soldiers in position behind boulders, a valley far below',
+'"A Chinese soldier in grey 1940s uniform firing a rifle and roaring with anger", "He fires and shouts"': '"A Chinese soldier in grey 1940s uniform shouting fiercely with burning eyes behind a rock", "He shouts"',
+'swinging his arm in a big circle to throw a grenade", "He swings and throws"': 'swinging his arm in a big circle to throw, on a mountain slope", "He swings his arm"',
+'"Two young Chinese soldiers with tense faces aiming rifles intently", "They aim carefully"': '"Two young Chinese soldiers with tense, determined faces looking down the slope intently", "They stare"',
+'held by soldiers above, the enemy unable to advance': 'below steep rocks, no one on it',
+'littered with fallen helmets and rifles': 'with scattered stones and dust',
+'"{five} climbing while firing back from behind trees and rocks", "They fire and climb"': '"{five} climbing among trees and rocks, looking back down the slope", "They climb"',
+'"{five} on the summit firing down at enemies on the slope below", "They fire downwards"': '"{five} on the summit looking down the steep slope", "Wind blows"',
+'"{ma} wounded, a bandage on his arm, out of ammunition, a young soldier holding the last grenade"': '"{ma} with a cloth bandage on his arm, beside a young soldier, both determined"',
+'"More {enemy} climbing up the slope", "They clamber upward"': '"Dust rising on the lower slopes of the mountain", "Dust rises"',
+'"{ma} pulling the cap off a grenade and hurling it with all his strength", "He throws"': '"{ma} swinging his arm to throw with all his strength on the summit", "He throws"',
+'"A grenade exploding on a mountain slope among enemies far away, dust and smoke"': '"A burst of dust and smoke far down a mountain slope"',
+'"{ma} smashing a rifle against a rock, then walking toward the cliff edge", "He smashes it and walks"': '"{ma} walking resolutely toward the cliff edge on the summit", "He walks"',
+'"Cinematic historical war film still, autumn 1952': '"Cinematic historical film still, autumn 1952',
+'"Enemy positions on a hill just ahead, seen through the grass"': '"A hill just ahead seen through dry grass"',
+'"Barbed wire and earthworks just tens of metres away"': '"Barbed wire fences and earthworks on a hillside just ahead"',
+'"Bunkers and gun positions on a hilltop"': '"Earthen bunkers on a hilltop"',
+'"Enemy hilltop looming': '"A hilltop looming',
+'"Artillery shells bursting on a distant hilltop, puffs of grey smoke"': '"Puffs of grey smoke and dust rising on a distant hilltop"',
+'"Bunkers on a hilltop blown apart by shells, dust rising"': '"Earthworks on a distant hilltop collapsing in dust"',
+'"A smoke shell bursting near the gully"': '"White smoke spreading near a gully"',
+'"Shells bursting across a grassy slope, smoke drifting"': '"Smoke drifting across a grassy slope"',
+'"Flames sweeping over the dry grass where a camouflaged soldier lies, seen through smoke from a distance"': '"A grass fire on a hillside seen from a distance through smoke"',
+"\"A soldier's hand gripping the earth": '"A hand gripping the earth tightly',
+'"Soldiers on the hilltop raising their rifles and shouting"': '"Soldiers on a hilltop at dusk raising their arms and shouting"',
+'"A gap blasted in a village wall at night, soldiers charging through"': '"A gap in an old earthen village wall at night, dust settling"',
+'"A small flame falling in the dark night"': '"A small flame flickering out in the dark night"',
+}
+for a,b in R.items():
+    assert a in s, a[:60]; s=s.replace(a,b)
+open(f,"w").write(s)

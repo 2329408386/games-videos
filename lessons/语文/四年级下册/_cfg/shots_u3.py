@@ -1,0 +1,153 @@
+LESSONS = {}
+
+LESSONS[9] = dict(  # 短诗三首（冰心《繁星》）
+    style="Cinematic film still, poetic and gentle, soft natural light, a Chinese family garden in the 1920s",
+    cast={"mom": "a gentle Chinese mother in her thirties in a 1920s long cotton gown",
+          "girl": "a Chinese girl of about seven in a 1920s cotton jacket and long trousers"},
+    shots=[
+        ("01_title", 0.0, "A starry night sky over a quiet garden", "Stars twinkle"),
+        ("02_garden", 1, "A moonlit garden with a wisteria trellis", "Leaves stir"),
+        ("03_lap", (1, "母亲的膝上"), "Under a wisteria trellis on a moonlit night, {girl} resting her head on the lap of {mom}", "The mother strokes her hair"),
+        ("04_sea", 2, "A vast calm sea under the night sky", "Waves roll gently", {"image_style": "Cinematic film still of the open sea and a rocky coast, poetic, no buildings, no garden, natural light, photorealistic, vertical 9:16 composition, no text, no letters, no captions, no watermark"}),
+        ("05_star", 4, "Countless stars shining over the dark open sea at night", "Stars twinkle", {"image_style": "Cinematic film still of the open sea and a rocky coast, poetic, no buildings, no garden, natural light, photorealistic, vertical 9:16 composition, no text, no letters, no captions, no watermark"}),
+        ("06_flower", 5, "A single small wild flower growing among the rocks on the seashore, the sea behind", "It sways", {"image_style": "Cinematic film still of the open sea and a rocky coast, poetic, no buildings, no garden, natural light, photorealistic, vertical 9:16 composition, no text, no letters, no captions, no watermark"}),
+        ("07_waves", 6, "Waves washing onto a rocky shore with a clear sound", "Waves wash in", {"image_style": "Cinematic film still of the open sea and a rocky coast, poetic, no buildings, no garden, natural light, photorealistic, vertical 9:16 composition, no text, no letters, no captions, no watermark"}),
+        ("08_mother", 7, "{mom} sitting by a window", "She smiles"),
+        ("09_storm", 9, "Heavy wind and rain lashing a tree, a little bird huddling in its nest among the leaves", "Rain falls"),
+        ("10_arms", 10, "{girl} snuggling into the arms of {mom} indoors while rain falls outside the window", "The mother hugs her"),
+    ])
+
+LESSONS[10] = dict(  # 绿（艾青）
+    style="Cinematic nature film still, a world full of every shade of green, lush and vivid, natural light",
+    shots=[
+        ("01_title", 0.0, "Lush green leaves glowing in sunlight", "Slow push in"),
+        ("02_ink", 0, "A lush valley where everything is green, as if green ink had been spilled", "Slow aerial glide"),
+        ("03_shades", 1, "Close-up of leaves in many different greens: dark green, light green, tender green, emerald", "Slow pan"),
+        ("04_deep", 2, "Very dark green forest canopy and strikingly bright green moss", "Leaves sway"),
+        ("06_rain", 3, "Green grass bending in the wind and rain falling through green leaves", "Drops fall"),
+        ("07_water", (3, "流的水"), "A stream flowing through green moss and ferns, the water reflecting green", "Water flows"),
+        ("08_sun", (3, "阳光"), "Sunlight filtering through green leaves", "Light flickers"),
+        ("09_crowd", 4, "Dense layers of overlapping green leaves", "Very still"),
+        ("10_dance", 5, "A gust of wind making a whole field of green plants sway together in rhythm", "Everything sways in rhythm"),
+        ("11_end", -6.0, "A sea of green leaves swaying gently in sunlight", "Leaves sway"),
+    ])
+
+LESSONS[11] = dict(  # 白桦
+    style="Cinematic film still, a Russian village in winter, a white birch tree covered in snow and frost, soft light",
+    shots=[
+        ("01_title", 0.0, "A white birch tree covered in snow outside a wooden window", "Snow falls"),
+        ("02_window", 0, "A white birch in front of a log house window, covered in silver frost and snow", "Snow falls gently"),
+        ("03_branch", 1, "Close-up of snowy fluffy birch branches with lace-like frost and hanging catkins", "Branches sway"),
+        ("04_quiet", (2, "在朦胧"), "The birch standing in a quiet misty snowy morning", "Mist drifts"),
+        ("05_glow", (2, "在灿灿"), "The birch with snow glittering in golden sunlight", "Light sparkles"),
+        ("06_dawn", 3, "Pink dawn light spreading over the snowy birch", "Light spreads"),
+        ("07_end", -6.0, "A snowy birch glowing in the morning light", "Slow pull back"),
+    ])
+
+LESSONS[12] = dict(  # 在天晴了的时候
+    style="Cinematic film still, a countryside path just after rain, fresh and clear, soft sunshine",
+    cast={"kids": "two Chinese children holding hands, barefoot, in light summer clothes and knee-length shorts"},
+    shots=[
+        ("01_title", 0.0, "A country path after rain, sunlight breaking through", "Slow push in"),
+        ("02_path", 0, "A muddy country path wet from rain, cool and soft", "Slow push along the path"),
+        ("03_grass", 1, "Fresh green grass washed clean by rain, glistening", "Drops glisten"),
+        ("04_daisy", 2, "Little white daisies slowly lifting their heads after rain", "Flowers rise slowly"),
+        ("05_bloom", 3, "Close-up of a white daisy opening petal by petal", "It opens"),
+        ("06_butterfly", 4, "A swallowtail butterfly shaking off water drops among leaves", "It flutters"),
+        ("07_wings", (4, "把它的"), "A butterfly on a leaf in the sun, slowly opening and closing its patterned wings", "Wings open and close"),
+        ("08_walk", 5, "{kids} walking barefoot hand in hand on a muddy path", "They walk"),
+        ("09_stream", (5, "踏着"), "{kids} wading across a small clear stream", "They splash across"),
+        ("10_sun", 6, "Sun breaking through clouds after rain", "Light spreads"),
+        ("11_ripple", (6, "溪水"), "A stream rippling in a warm breeze", "Water ripples"),
+        ("12_shadow", (6, "看山间"), "Cloud shadows drifting over green mountains", "Shadows move"),
+    ])
+
+LESSONS[13] = dict(  # 猫（老舍）
+    style="Cinematic film still, a traditional Beijing courtyard home in the 1950s, warm natural light, realistic cats",
+    cast={"cat": "a grey-striped tabby cat", "writer": "an elderly Chinese writer in a 1950s cotton jacket at his desk"},
+    shots=[
+        ("01_title", 0.0, "{cat} sitting on a windowsill of a Beijing courtyard home", "It looks around"),
+        ("02_odd", 0, "{cat} looking at the camera with a strange expression", "Its tail flicks"),
+        ("03_sleep", 2, "{cat} sleeping curled up in a warm sunny spot", "It sleeps"),
+        ("04_out", 3, "{cat} walking away along a courtyard roof", "It walks off"),
+        ("05_play", 4, "{cat} playing outdoors in the courtyard", "It plays"),
+        ("06_mouse", 5, "{cat} ears pricked up, alert to a sound", "Its ears twitch"),
+        ("07_wait", 6, "{cat} crouched motionless staring at a mouse hole for a long time", "Completely still"),
+        ("08_rub", 7, "{cat} rubbing against the leg of {writer}", "It rubs"),
+        ("09_paw", (7, "或是在"), "{cat} jumping onto a desk and stepping on blank writing paper, leaving paw prints like little plum blossoms", "It steps on the paper"),
+        ("10_meow", 8, "{cat} meowing", "It meows"),
+        ("11_purr", 9, "{cat} lying purring with eyes half closed", "It purrs"),
+        ("12_sulk", 11, "{cat} ignoring {writer}, turning away", "It turns away"),
+        ("13_hide", 12, "{cat} hiding under a cabinet", "It peeks out"),
+        ("14_snake", 13, "{cat} bravely facing a snake in a garden", "It arches its back"),
+        ("15_lovely", 14, "{cat} looking cute", "It blinks"),
+        ("16_kittens", 15, "Tiny month-old kittens tottering on unsteady legs", "They wobble"),
+        ("17_tail", 16, "Kittens playing with their mother's tail and a chicken feather", "They bat at them"),
+        ("18_tumble", 17, "Kittens tumbling over, then getting up and running again", "They tumble"),
+        ("19_bump", 18, "Kittens bumping their heads into a door and each other", "They bump"),
+        ("20_yard", 20, "Kittens venturing out into a courtyard full of flowers", "They explore"),
+        ("21_mess", 22, "Kittens wrestling in a flowerpot, swinging on flower branches, petals falling", "They wrestle"),
+        ("22_end", 23, "Kittens full of life playing happily in the courtyard", "They play"),
+    ])
+
+LESSONS[14] = dict(  # 母鸡（老舍）
+    style="Cinematic film still, a Chinese farmhouse courtyard in the 1940s, natural light, realistic chickens",
+    cast={"hen": "a brown mother hen"},
+    shots=[
+        ("01_title", 0.0, "{hen} standing in a farmhouse courtyard", "It looks around"),
+        ("02_hate", 0, "{hen} clucking loudly", "It clucks"),
+        ("03_noisy", 1, "{hen} running from the front yard to the back yard clucking", "It runs"),
+        ("04_moan", 2, "{hen} walking slowly along a wall, clucking softly and mournfully", "It walks"),
+        ("04b_wall", (2, "顺着墙根"), "{hen} walking slowly along the foot of a mud wall with drooping head", "It walks slowly"),
+        ("05_rooster", 3, "{hen} pecking at a duck", "It pecks"),
+        ("06_bite", 4, "{hen} attacking another hen and pulling out a tuft of feathers", "Feathers fly"),
+        ("07_egg", 5, "{hen} clucking loudly after laying an egg", "It clucks loudly"),
+        ("08_change", 7, "{hen} with a brood of fluffy yellow chicks", "Chicks gather around"),
+        ("09_proud", 8, "{hen} standing tall with neck stretched", "It stands tall"),
+        ("10_alert", 9, "{hen} turning its head alertly as a bird flies overhead", "It listens"),
+        ("11_call", 11, "{hen} calling the chicks to gather around her", "Chicks run to her"),
+        ("12_feed", 12, "{hen} pecking at food and leaving it for the chicks", "Chicks eat"),
+        ("13_thin", 13, "Plump chicks with round bellies beside a thin mother hen", "They peck"),
+        ("14_fight", 14, "{hen} chasing away a big rooster", "It chases"),
+        ("15_teach", 15, "{hen} teaching chicks to scratch the ground and dust bathe", "They scratch"),
+        ("16_warm", 16, "Chicks huddling under the wings of {hen}", "They snuggle"),
+        ("17_back", 17, "Chicks climbing on the back of {hen} lying on the ground", "They climb"),
+        ("18_night", 18, "{hen} crying out at night in a dark courtyard", "It cries out"),
+        ("19_brave", 19, "{hen} spreading her wings protectively over chicks", "She shields them"),
+        ("20_hero", 21, "{hen} and her chicks in golden light", "Slow push in"),
+        ("21_end", 22, "{hen} and her chicks walking across the yard", "They walk"),
+    ])
+
+LESSONS[15] = dict(  # 白鹅（丰子恺）
+    style="Cinematic film still, a Chinese country house with a bamboo fence in the 1940s, natural light, realistic animals",
+    cast={"goose": "a big white goose with an orange beak", "writer": "a Chinese man in his forties in a 1940s long robe"},
+    shots=[
+        ("01_title", 0.0, "{goose} standing proudly in a courtyard", "It raises its head"),
+        ("02_gift", 0, "{writer} holding {goose} in his arms", "He walks"),
+        ("03_proud", 2, "{goose} stretching its neck, looking left and right", "It looks around"),
+        ("04_ways", 3, "{goose} standing in a courtyard", "It honks"),
+        ("05_honk", 4, "{goose} honking loudly", "It honks"),
+        ("06_guard", 6, "{goose} honking at a stranger entering the gate", "It honks"),
+        ("07_fence", 7, "{goose} honking at someone walking outside the bamboo fence", "It honks"),
+        ("08_walk", 8, "{goose} strutting slowly with dignity", "It walks"),
+        ("09_duck", 9, "A duck hurrying along beside a slow dignified goose", "They walk"),
+        ("10_stand", 11, "{goose} standing its ground as a person walks toward it", "It stands"),
+        ("11_bite", 12, "{goose} stretching its neck to bite at someone", "It lunges"),
+        ("12_meal", 13, "{goose} with a bowl of cold rice", "It eats"),
+        ("13_three", 15, "A bowl of rice, a basin of water, mud and grass in a courtyard", "Slow pan"),
+        ("14_order", 16, "{goose} eating rice, then drinking water", "It eats and drinks"),
+        ("14b_strict", 18, "{goose} eating very methodically, one bite at a time", "It eats"),
+        ("15_walkfar", 19, "{goose} walking leisurely to a distant water basin", "It walks"),
+        ("15b_far2", (19, "饮一口水"), "{goose} drinking from a water basin, then striding back to eat grass", "It drinks and strides off"),
+        ("15b_waiter", 21, "{writer} standing beside {goose} waiting on it like a waiter", "He waits"),
+        ("16_dog", 22, "A dog hiding by a bamboo fence watching a goose eat", "It watches"),
+        ("17_steal", 23, "A dog dashing in to eat the goose's rice", "It eats quickly"),
+        ("18_chase", 24, "{goose} biting at a dog, the dog running away", "They run"),
+        ("19_finish", 25, "A dog finishing the goose's rice and trotting away", "It trots away"),
+        ("20_empty", 26, "An empty rice bowl", "Slow push in"),
+        ("21_angry", 27, "{goose} raising its head and honking angrily", "It honks"),
+        ("22_serve", 28, "{writer} adding rice and standing guard", "He stands"),
+        ("23_together", 30, "Close-up of a rice bowl and a water basin placed side by side on the dirt ground beside a bamboo fence, plain walls, no couplets, no writing", "Slow push in"),
+        ("23b_far", 31, "{goose} wandering far off looking for mud and grass", "It walks"),
+        ("24_end", 33, "{goose} looking proud and dignified", "It struts"),
+    ])

@@ -1,0 +1,56 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html, body { margin: 0; }
+body { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: #f3d9a4;
+  font-family: "Noto Sans CJK SC", sans-serif; font-weight: 900; }
+#bg0 { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(28px) brightness(.9); }
+/* 场景整体下移，让人物头部离开标题区；上方空出来的部分用模糊的同图补齐 */
+#bg { position: absolute; left: 0; top: 140px; width: 100%; height: 1920px; object-fit: cover;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 160px); mask-image: linear-gradient(180deg, transparent 0, #000 160px); }
+/* 顶部压暗一点，保证标题清楚；人物在下半部分不受影响 */
+#shade { position: absolute; left: 0; right: 0; top: 0; height: 1000px;
+  background: linear-gradient(180deg, rgba(40,20,5,.55) 0%, rgba(40,20,5,.30) 55%, rgba(40,20,5,0) 100%); }
+/* 标题放在 3:4 安全区内（信息流封面会裁掉上下各约 240px） */
+#t { position: absolute; left: 40px; right: 40px; top: 270px; text-align: center; }
+.vol { display: inline-block; font-size: 52px; color: #fff8e1; background: #8a4b17; border-radius: 40px;
+  padding: 8px 40px; box-shadow: 0 6px 0 #5a2d08; letter-spacing: 2px; }
+.name { white-space: nowrap; }
+.vol { margin-bottom: 22px; }
+.name .fit { font-size: 132px; line-height: 1.1; color: #ffd43b; letter-spacing: 4px;
+  -webkit-text-stroke: 18px #6b3a12; paint-order: stroke fill; text-shadow: 0 12px 0 #6b3a12, 0 22px 30px rgba(0,0,0,.35); }
+.ep { display: inline-block; margin-top: 22px; font-size: 72px; color: #fff; background: linear-gradient(180deg, #ff8a3d, #e8590c);
+  border-radius: 28px; padding: 10px 46px 16px; box-shadow: 0 8px 0 #a33d06, 0 16px 24px rgba(0,0,0,.3); white-space: nowrap; }
+.keys { margin-top: 26px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.k { font-size: 48px; color: #5a2d08; background: #fffaf0; border-radius: 22px; padding: 6px 26px 10px;
+  box-shadow: inset 0 0 0 5px #f0c97a, 0 6px 0 rgba(90,45,8,.55); white-space: nowrap; }
+.badge { position: absolute; right: 50px; bottom: 300px; font-size: 44px; color: #fff; background: rgba(32,169,154,.92);
+  border-radius: 30px; padding: 8px 28px; box-shadow: 0 6px 0 #137266; }
+</style></head>
+<body><img id="bg0"><img id="bg"><div id="shade"></div><div id="t"></div>
+<script>
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+window.draw = async d => {
+  const bg = document.getElementById('bg');
+  document.getElementById('bg0').src = d.bg;
+  await new Promise(r => { bg.onload = r; bg.onerror = r; bg.src = d.bg; });
+  const t = document.getElementById('t');
+  t.innerHTML = `<div class="vol">${esc(d.vol)}</div>
+    ${d.name.map(n => `<div class="name"><span class="fit">${esc(n)}</span></div>`).join('')}
+    <div><span class="ep fit">${esc(d.ep)}</span></div>
+    ${d.keys && d.keys.length && d.name.length < 2 ? `<div class="keys">${d.keys.map(k => `<span class="k">${esc(k)}</span>`).join('')}</div>` : ''}`;
+  // 太宽就缩小字号（不换行）
+  for (const el of t.querySelectorAll('.fit')) {
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    while (el.getBoundingClientRect().width > 990 && fs > 40) { fs -= 4; el.style.fontSize = fs + 'px'; }
+  }
+  if (d.name.length > 1) t.querySelectorAll('.name .fit').forEach(e => e.style.fontSize = Math.min(parseFloat(e.style.fontSize || 132), 112) + 'px');
+  // 要点词只留一行
+  const ks = t.querySelector('.keys');
+  if (ks) { const top0 = ks.firstElementChild.offsetTop;
+    while (ks.lastElementChild && ks.lastElementChild.offsetTop > top0 + 5) ks.lastElementChild.remove(); }
+  await document.fonts.ready;
+  return true;
+};
+document.fonts.ready.then(() => { window.READY = true; });
+</script></body></html>

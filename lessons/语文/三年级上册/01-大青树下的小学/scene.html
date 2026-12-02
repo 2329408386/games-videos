@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>大青树下的小学</title>
+<link rel="stylesheet" href="../../../../engine/lib/core.css">
+</head>
+<body>
+<div id="stage"></div>
+<script src="../../../../engine/lib/core.js"></script>
+<script src="../../../../engine/lib/art.js"></script>
+<script>
+/* 统编版语文三年级上册 第1课《大青树下的小学》（吴然）
+ * 镜头与原文句子（s0..s14）对应；动作关键帧对齐到具体词语的朗读时刻（K.at）。 */
+const { S, at, after, prog, pulse, keys, clamp, lerp, ease, wave, rng, camera, P, shot, el, g, add, lg, rg, tf, op, PORTRAIT, W, H, def, uid } = K;
+const R = v => +(+v).toFixed(2);
+const mid = i => (S(i - 1).end + S(i).start) / 2;
+const titleEnd = (K.authorItem || K.titleItem).end;
+const B0 = (titleEnd + S(0).start) / 2;
+const SK = A.SKINS;
+const KIDS = [ // 汉、傣、景颇、阿昌、德昂
+  { outfit: 'han', skin: SK[0], name: '汉族', color: '#e8574a' },
+  { outfit: 'dai', skin: SK[3], name: '傣族', color: '#e45b8c' },
+  { outfit: 'jingpo', skin: SK[1], name: '景颇族', color: '#c8283c' },
+  { outfit: 'achang', skin: SK[2], name: '阿昌族', color: '#3c78a8' },
+  { outfit: 'deang', skin: SK[4], name: '德昂族', color: '#22305a' },
+];
+const mkKid = (parent, i, s = 1, extra = {}) => { const k = A.kid(parent, Object.assign({ outfit: KIDS[i].outfit, skin: KIDS[i].skin, scale: s }, extra)); k.i = i; return k; };
+const idle = (k, t, seed) => ({ blink: A.blink(t, seed), bob: Math.max(0, wave(t, 0.5, seed * 0.13)) * 1.5 });
+
+/* ---------------- 公共背景 ---------------- */
+function skyRect(p, stops, x0 = -4000, x1 = 14000, y0 = -2400, y1 = 1600) {
+  return A.rect(p, x0, y0, x1 - x0, y1 - y0, lg(stops));
+}
+function hills(p, base, seedBase, x0 = -3000, x1 = 6000, cols = ['#a9c8d6', '#8fb6b6', '#79a98c', '#5f9566']) {
+  const layers = cols.map((c, i) => A.ridge(p, { seed: seedBase + i, base: base + i * 70, amp: 150 - i * 25, fill: c, x0, x1, step: 60 }));
+  return layers;
+}
+/** 校园：远山 + 校舍 + 大青树 + 国旗 + 凤尾竹 + 地面花草 */
+function campus(p, o = {}) {
+  const r = {};
+  const bg = g(p);
+  skyRect(bg, o.sky || [[0, '#7fb8e6'], [0.55, '#bfe0f0'], [0.8, '#fff1d0']]);
+  r.sun = o.sun !== false ? A.sun(bg, o.sunX ?? 1500, o.sunY ?? 120, 70) : null;
+  r.clouds = [[200, 80, 1], [900, 160, 0.8], [1700, 60, 1.1], [2600, 120, 0.9], [-600, 140, 0.9]].map(([x, y, s]) => A.cloud(bg, x, y, s, 0.9));
+  r.far = hills(bg, 560, 31, -3000, 6000, ['#b3d0dc', '#9cc3bf', '#86b597']);
+  A.mist(bg, 900, 640, 1800, 90, 0.5);
+  // 地面
+  A.rect(bg, -3000, 860, 9000, 2000, lg([[0, '#9cc56a'], [0.08, '#86b558'], [1, '#6e9a48']]));
+  A.rect(bg, -3000, 905, 9000, 2000, lg([[0, '#e2cfa6'], [1, '#cdb184']]));
+  // 院墙后的绿植
+  for (let x = -600; x < 2600; x += 130) el('ellipse', { cx: x, cy: 880, rx: 90, ry: 46, fill: x % 260 ? '#5f9a4a' : '#6eaa52' }, bg);
+  r.school = A.school(bg, o.schoolX ?? 1180, 905, 1, { w: 860, h: 250, nw: 5 });
+  r.bamboo = A.bamboo(bg, o.bambooX ?? 1640, 905, 0.75, { seed: 4 });
+  r.flag = A.flag(bg, o.flagX ?? 1820, 905, 560, 210);
+  r.treeLayer = g(p);
+  r.tree = A.banyan(r.treeLayer, o.treeX ?? 420, 935, o.treeS ?? 0.9, { seed: 3 });
+  const tb = r.tree.anchor.bell, ts = o.treeS ?? 0.9, tx = o.treeX ?? 420;
+  r.bellPos = [tx + tb[0] * ts, 935 + tb[1] * ts];
+  r.bell = A.bell(r.treeLayer, r.bellPos[0], r.bellPos[1], 0.5 * ts / 0.9);
+  r.perches = r.tree.anchor.perches.map(([x, y]) => [tx + x * ts, 935 + y * ts]);
+  r.front = g(p);
+  A.flowerBed(r.front, -800, 300, 960, 7);
+  A.flowerBed(r.front, 1900, 2800, 960, 8);
+  r.actors = g(p);
+  r.fore = g(p);
+  r.update = (t, sway = 1) => {
+    if (r.sun) r.sun.update(t);
+    r.clouds.forEach((c, i) => c.set({ x: [200, 900, 1700, 2600, -600][i] + t * (8 + i * 2) }));
+    r.tree.update(t, sway); r.bamboo.update(t, sway); r.flag.update(t, 1);
+  };
+  return r;
+}
+/** 一群小学生（站位相对 cx） */
+function kidRow(p, s, spacing, ids = [0, 1, 2, 3, 4]) {
+  return ids.map((i, j) => { const k = mkKid(p, i, s); k.off = (j - (ids.length - 1) / 2) * spacing; return k; });
+}
+/** 飞出的粒子（音符/闪光/爱心） */
+function burst(p, n, factory, seed) {
+  const r = rng(seed);
+  return Array.from({ length: n }, (_, i) => ({ e: factory(p, i), a: r() * Math.PI * 2, sp: 0.6 + r() * 0.8, ph: r(), rot: r() * 60 - 30, k: i }));
+}
+
+/* =====================================================================
+ * 镜头 1：片头 —— 晨雾中的山寨，太阳升起
+ * ===================================================================== */
+shot({
+  name: 'title', start: 0, end: B0, fadeIn: 0,
+  build(cam) {
+    skyRect(cam, [[0, '#6aa6d8'], [0.45, '#f7c9a0'], [0.62, '#ffe7b8'], [0.8, '#ffeccf']]);
+    const sun = A.sun(cam, 960, 600, 90, '#fff0b0');
+    const far = hills(cam, 640, 11, -1500, 3500, ['#c9b8d6', '#a9b8d0', '#8fb0b8']);
+    const m1 = A.mist(cam, 960, 720, 1500, 100, 0.85);
+    const near = hills(cam, 820, 15, -1500, 3500, ['#6f9e6e', '#548a58']);
+    // 远处小寨子（竹楼剪影）
+    const village = g(cam);
+    [[300, 860], [420, 880], [1500, 870], [1640, 890]].forEach(([x, y], i) => add(village, `<g transform="translate(${x} ${y}) scale(${0.6 + i * 0.05})"><rect x="-40" y="-40" width="80" height="40" fill="#5a4a3a"/><path d="M -70 -36 L 0 -90 L 70 -36 Z" fill="#4a3c30"/><rect x="-30" y="0" width="6" height="24" fill="#4a3c30"/><rect x="24" y="0" width="6" height="24" fill="#4a3c30"/></g>`));
+    const tree = A.banyan(cam, 960, 1010, 0.42, { seed: 2, leaves: ['#2b5e3a', '#3a7a46', '#4f9450', '#73b464'] });
+    const m2 = A.mist(cam, 600, 900, 1100, 90, 0.7), m3 = A.mist(cam, 1500, 940, 900, 80, 0.6);
+    const motes = A.motes(cam, 30, [-200, 100, 2400, 1000], 3);
+    const birds = [0, 1, 2].map(i => A.bird(cam, { color: '#3a3a4a', belly: '#5a5a6a', s: 0.5 }));
+    return (t) => {
+      const e = prog(t, 0, B0, 'sine');
+      camera(cam, 960, 560 - e * 40, P(1.05, 1.0) + e * 0.08);
+      tf(sun, `translate(960 ${R(700 - e * 260)})`); sun.update(t);
+      tf(m1, `translate(${R(Math.sin(t * 0.2) * 60)} 0)`);
+      tf(m2, `translate(${R(t * 18)} 0)`); tf(m3, `translate(${R(-t * 14)} 0)`);
+      tree.update(t, 0.6); motes.update(t);
+      birds.forEach((b, i) => b.set({ x: -200 + (t - 1.2 - i * 0.4) * 260, y: 380 + i * 40 + Math.sin(t * 3 + i) * 12, flap: (Math.sin(t * 16 + i) + 1) / 2, rot: -4 }));
+    };
+  },
+});
+K.setTitleWindow(0.2, B0 + 0.2);
+
+/* =====================================================================
+ * 镜头 2：s0 —— 从山坡上、从坪坝里、从开着绒球花和太阳花的小路上，走来了许多小学生
+ * ===================================================================== */
+shot({
+  name: 'journey', start: B0, end: mid(1),
+  build(cam) {
+    const s = 0;
+    const tA = at(s, '早晨'), tB = at(s, '从山坡'), tC = at(s, '从坪坝'), tD = at(s, '从一条条'), tE = at(s, '走来');
+    const ZA = 960, ZB = 2900, ZC = 4800, ZD = 6700, ZE = 8700;
+    const sky = skyRect(cam, [[0, '#76b2e2'], [0.5, '#cfe6f2'], [0.72, '#fff0cf']], -3000, 12000);
+    const sun = A.sun(cam, 700, 520, 80, '#fff2b8');
+    const par1 = g(cam), par2 = g(cam);
+    hills(par1, 600, 41, -3000, 13000, ['#b9d3e0', '#a3c6cc']);
+    hills(par2, 700, 47, -3000, 13000, ['#8fbca0', '#79ad84']);
+    const clouds = [[300, 150], [1500, 90], [2600, 170], [3900, 110], [5200, 160], [6400, 90], [7600, 150], [8800, 100]].map(([x, y], i) => A.cloud(par1, x, y, 0.7 + (i % 3) * 0.2, 0.92));
+    A.mist(par2, 4000, 760, 6000, 90, 0.55);
+    // ---- A 日出：梯田与晨雾 ----
+    const zA = g(cam);
+    A.rect(zA, -1500, 860, 3600, 900, lg([[0, '#8dbf62'], [1, '#5f9447']]));
+    for (let i = 0; i < 6; i++) add(zA, `<path d="M -1500 ${880 + i * 40} Q 960 ${850 + i * 46} 2100 ${880 + i * 40}" stroke="#a9d47a" stroke-width="6" fill="none" opacity=".6"/>`);
+    // ---- B 山坡 ----
+    const zB = g(cam);
+    add(zB, `<path d="M 1700 1200 C 2200 1000 2450 560 2900 520 C 3350 490 3600 880 4100 1000 L 4100 1600 L 1700 1600 Z" fill="${lg([[0, '#9ccf6a'], [1, '#5f9a48']])}"/>`);
+    for (let i = 0; i < 7; i++) add(zB, `<path d="M ${2350 + i * 25} ${700 + i * 60} Q 2900 ${640 + i * 62} ${3450 - i * 20} ${700 + i * 60}" stroke="#78b050" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>`);
+    const trail = [[2780, 560], [3050, 640], [2760, 740], [3100, 850], [2900, 960], [3000, 1100]];
+    add(zB, `<path d="M ${trail.map(p => p.join(' ')).join(' L ')}" stroke="#e6cf9c" stroke-width="34" fill="none" stroke-linejoin="round" stroke-linecap="round"/>`);
+    [[2400, 900], [3500, 920], [2600, 650]].forEach(([x, y]) => add(zB, `<g transform="translate(${x} ${y})"><rect x="-8" y="-60" width="16" height="60" fill="#7a5a3e"/><circle cx="0" cy="-90" r="50" fill="#4f8f3e"/><circle cx="-14" cy="-104" r="30" fill="#6aaa4e"/></g>`));
+    // ---- C 坪坝：水田和竹楼 ----
+    const zC = g(cam);
+    A.rect(zC, 3900, 820, 1900, 800, '#8cc062');
+    for (let row = 0; row < 4; row++) for (let c = 0; c < 6; c++) {
+      const x = 3950 + c * 310 + (row % 2) * 60, y = 840 + row * 70;
+      add(zC, `<path d="M ${x} ${y} L ${x + 280} ${y} L ${x + 300} ${y + 56} L ${x + 10} ${y + 56} Z" fill="${lg([[0, '#bfe3ef'], [1, '#8fc9d8']])}" opacity=".9"/>`);
+      for (let k = 0; k < 7; k++) add(zC, `<path d="M ${x + 20 + k * 38} ${y + 48} l -4 -16 m 4 16 l 4 -18 m -4 18 l 0 -20" stroke="#5aa23e" stroke-width="3"/>`);
+    }
+    [[4200, 800], [5400, 790]].forEach(([x, y]) => add(zC, `<g transform="translate(${x} ${y}) scale(1.1)"><rect x="-70" y="-90" width="140" height="70" fill="#c9a46a"/><path d="M -110 -84 L 0 -170 L 110 -84 Z" fill="#7a5a3a"/><path d="M -60 -126 L 0 -186 L 60 -126 Z" fill="#8a6a46"/>${[-60, -20, 20, 60].map(xx => `<rect x="${xx - 4}" y="-20" width="8" height="40" fill="#7a5a3a"/>`).join('')}<rect x="-20" y="-76" width="40" height="40" fill="#5a4030"/></g>`));
+    A.rect(zC, 3900, 1110, 1900, 40, '#d9c08e'); // 田埂
+    // ---- D 花开的小路 ----
+    const zD = g(cam);
+    A.rect(zD, 5800, 820, 1900, 800, '#86bb5c');
+    add(zD, `<path d="M 5800 1140 Q 6700 1050 7700 1130 L 7700 1200 Q 6700 1120 5800 1210 Z" fill="#e8d4a8"/>`);
+    A.flowerBed(zD, 5800, 7700, 1050, 12);
+    const zDfront = g(cam);
+    // ---- E 校门 ----
+    const zE = g(cam);
+    A.rect(zE, 7700, 820, 2400, 800, '#86bb5c');
+    A.rect(zE, 7700, 1090, 2400, 600, '#e2cfa6');
+    const sch = A.school(zE, 8700, 920, 0.62, { w: 900, h: 260, nw: 5 });
+    const bt = A.banyan(zE, 8150, 930, 0.62, { seed: 5 });
+    add(zE, `<g><rect x="8330" y="760" width="50" height="330" fill="#f2ece0"/><rect x="9020" y="760" width="50" height="330" fill="#f2ece0"/>
+      <rect x="8320" y="740" width="70" height="30" fill="#c9533e"/><rect x="9010" y="740" width="70" height="30" fill="#c9533e"/>
+      <path d="M 8300 1090 L 8330 1090 L 8330 1000 L 7800 1000 L 7800 1090 Z M 9070 1090 L 9600 1090 L 9600 1000 L 9070 1000 Z" fill="#f2ece0"/>
+      <path d="M 7800 1000 L 8330 1000 M 9070 1000 L 9600 1000" stroke="#c9533e" stroke-width="12"/></g>`);
+    A.flowerBed(zE, 7700, 8300, 1000, 13, { pompom: false });
+    A.flowerBed(zE, 9100, 9800, 1000, 14, { pompom: false });
+    // 远处陆续走来的小学生（剪影大小）
+    const farKids = Array.from({ length: 8 }, (_, i) => mkKid(zE, i % 5, 0.32));
+    // ---- 角色 ----
+    const actors = g(cam);
+    const kB = [mkKid(actors, 2, 0.75), mkKid(actors, 4, 0.75)];
+    const kC = [mkKid(actors, 0, 0.8), mkKid(actors, 3, 0.8)];
+    const kD = [mkKid(actors, 1, 0.85)];
+    const bfs = [0, 1, 2].map(i => A.butterfly(actors, { c1: ['#ff8fc8', '#8fd3ff', '#ffd36b'][i], c2: ['#ffd36b', '#c6a8ff', '#ff9a6b'][i], s: 0.7 }));
+    A.flowerBed(zDfront, 5800, 7700, 1260, 15);
+    const gate = kidRow(actors, 0.95, P(250, 200));
+    const tags = gate.map((k, i) => A.tag(actors, KIDS[i].name, KIDS[i].color));
+    const tagT = KIDS.map(k => at(s, k.name));
+    const fore = g(cam);
+    A.flowerBed(fore, 7700, 9800, 1300, 16, { pompom: false });
+    const trailPos = u => { // 沿山间小路走
+      const n = trail.length - 1, f = clamp(u) * n, i = Math.min(Math.floor(f), n - 1), k = f - i;
+      return [lerp(trail[i][0], trail[i + 1][0], k), lerp(trail[i][1], trail[i + 1][1], k)];
+    };
+    return (t) => {
+      const cx = keys(t, [[B0, ZA], [tB - 0.5, ZA + 150], [tB + 0.6, ZB], [tC - 0.3, ZB + 120], [tC + 0.6, ZC], [tD - 0.2, ZC + 120], [tD + 0.7, ZD], [tE - 0.4, ZD + 160], [tE + 0.8, ZE]]);
+      const z = keys(t, [[B0, P(1.0, 1.0)], [tB, P(1.1, 1.05)], [tE - 0.2, P(1.1, 1.05)], [tE + 0.8, P(1.05, 1.0)], [tagT[4] + 1.5, P(1.1, 1.04)]]);
+      camera(cam, cx, keys(t, [[B0, P(720, 800)], [tB - 0.5, P(760, 820)], [tE - 0.4, P(800, 840)], [tE + 0.8, P(860, 900)]]), z);
+      tf(par1, `translate(${R((cx - ZA) * 0.7)} 0)`); tf(par2, `translate(${R((cx - ZA) * 0.45)} 0)`);
+      tf(sun, `translate(${R(700 + (cx - ZA) * 0.92)} ${R(keys(t, [[B0, 640], [tB, 360]]))})`); sun.update(t);
+      clouds.forEach((c, i) => c.set({ x: [300, 1500, 2600, 3900, 5200, 6400, 7600, 8800][i] + t * 10 }));
+      bt.update(t, 0.6);
+      // B 山坡：景颇族、德昂族姐妹顺着小路走下山坡
+      kB.forEach((k, j) => {
+        const u = prog(t, tB - 1.5 - j * 0.6, tC + 1.2 - j * 0.6, 'lin');
+        const [x, y] = trailPos(u);
+        k.set(Object.assign(idle(k, t, j), { x: x + (j ? -40 : 0), y, walk: t * 1.7 + j * 0.3, flip: 1, armL: 15, armR: 15, s: 0.62 + u * 0.18 }));
+      });
+      // C 坪坝：汉族、阿昌族男孩走在田埂上
+      kC.forEach((k, j) => {
+        const x = lerp(4450, 5250, prog(t, tC - 1.5, tD + 1.5, 'lin')) - j * 170;
+        k.set(Object.assign(idle(k, t, j + 2), { x, y: 1120, walk: t * 1.8 + j * 0.5, armL: 12, armR: 12, head: Math.sin(t * 2 + j) * 3 }));
+      });
+      // D 小路：傣族女孩走过花丛，蝴蝶围着她飞
+      const xd = lerp(6350, 7050, prog(t, tD - 1.5, tE + 1.0, 'lin'));
+      kD[0].set(Object.assign(idle(kD[0], t, 7), { x: xd, y: 1165, walk: t * 1.6, armL: 20 + Math.sin(t * 3) * 6, armR: 20 }));
+      bfs.forEach((b, i) => b.set({ x: xd + Math.sin(t * 1.3 + i * 2) * 160 + (i - 1) * 60, y: 900 + Math.cos(t * 1.7 + i) * 50 - i * 30, flap: (Math.sin(t * 18 + i * 2) + 1) / 2, rot: Math.sin(t * 2 + i) * 15 }));
+      // E 校门：远处许多小学生陆续走来
+      farKids.forEach((k, j) => {
+        const u = ((t - B0) * 0.05 + j * 0.13) % 1;
+        k.set({ x: 7900 + j * 230 + u * 120 * (j % 2 ? -1 : 1), y: 960 - u * 10, walk: t * 2 + j, s: 0.3 + u * 0.06, blink: A.blink(t, j) });
+      });
+      // 五个小朋友从两边走到校门口排成一排，念到哪个民族，哪个小朋友就跳起来
+      gate.forEach((k, i) => {
+        const fromX = ZE + (i < 2 ? -900 - (1 - i) * 200 : 900 + (i - 2) * 200);
+        const arrive = prog(t, tE - 1.2 + i * 0.15, tE + 1.0 + i * 0.15, 'out');
+        const x = lerp(fromX, ZE + k.off, arrive);
+        const jump = Math.sin(clamp((t - tagT[i]) / 0.5) * Math.PI) * 50;
+        const walking = arrive > 0 && arrive < 1;
+        k.set(Object.assign(idle(k, t, i), {
+          x, y: 1210 + (i % 2) * 14, walk: walking ? t * 2 : null, jump,
+          armL: 12 + (jump > 5 ? 130 : 0), armR: 12 + (jump > 5 ? 130 : 0) + (t > tagT[i] + 0.5 ? Math.max(0, Math.sin((t - tagT[i]) * 5)) * 0 : 0),
+          sq: 1 + (jump > 0 ? 0.04 : 0), s: 0.95,
+        }));
+        const tp = prog(t, tagT[i] - 0.05, tagT[i] + 0.4, 'back');
+        const tagY = 1210 + (i % 2) * 14 - 400 - jump * 0.95;
+        A.place(tags[i], x, tagY, tp * P(0.85, 0.7), clamp(tp * 3));
+      });
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 3：s1 —— 大家穿戴不同，来到学校，都成了好朋友
+ * ===================================================================== */
+shot({
+  name: 'friends', start: mid(1), end: mid(2),
+  build(cam) {
+    const s = 1;
+    const c = campus(cam, { treeX: 300, schoolX: 1180 });
+    const t1 = at(s, '穿戴'), t2 = at(s, '来到'), t3 = at(s, '都成了'), t4 = at(s, '好朋友');
+    const kids = kidRow(c.actors, 1.0, 205);
+    const hearts = burst(c.actors, 14, (p, i) => i % 3 ? A.heart(p, ['#ff6b8a', '#ff9f43', '#ffd45c', '#ff7aa8'][i % 4]) : A.sparkle(p), 21);
+    const sparks = kids.map(() => A.sparkle(c.actors, '#fff1b0'));
+    const CX = 1150;
+    return (t) => {
+      c.update(t, 0.8);
+      // 镜头：先沿着一排小朋友扫过服饰（特写），再拉开
+      const scan = prog(t, t1 - 0.2, t2, 'inOut');
+      const cx = keys(t, [[mid(1), CX - 410], [t1, CX - 410], [t2 - 0.2, CX + 410], [t2 + 0.8, CX]]);
+      const z = keys(t, [[mid(1), P(1.9, 1.7)], [t2 - 0.2, P(1.9, 1.7)], [t2 + 0.9, P(0.95, 0.9)]]);
+      camera(cam, cx, keys(t, [[mid(1), 900], [t2 + 0.8, 760]]), z);
+      const hold = prog(t, t4 - 0.3, t4 + 0.3, 'out');
+      kids.forEach((k, i) => {
+        // “穿戴不同”：被镜头扫到时转个圈亮相
+        const tx = lerp(t1, t2 - 0.3, i / 4);
+        const tw = pulse(t, tx - 0.1, tx + 0.5, 0.2, 0.25);
+        const fwd = prog(t, t2 + i * 0.06, t2 + 0.9 + i * 0.06, 'out');
+        const jump = t > t4 ? Math.abs(Math.sin((t - t4) * 6 + i * 0.4)) * 34 * (1 - prog(t, t4 + 1.6, t4 + 2.4)) : 0;
+        const reach = 52 * hold;
+        k.set(Object.assign(idle(k, t, i), {
+          x: CX + k.off * lerp(1.15, 1, fwd), y: 1080 + fwd * 30, s: 1 + fwd * 0.05,
+          walk: fwd > 0.05 && fwd < 0.95 ? t * 2.2 : null, jump,
+          flip: (c2 => Math.sign(c2 || 1) * Math.max(Math.abs(c2), 0.12))(Math.cos(tw * Math.PI * 2)),
+          armL: i === 0 ? 12 : 12 + reach, armR: i === 4 ? 12 : 12 + reach,
+          mouth: t > t4 ? 0.6 : 0,
+        }));
+        A.place(sparks[i], CX + k.off + 60, 760 + Math.sin(t * 4 + i) * 10, tw * 1.2, tw, t * 90);
+      });
+      hearts.forEach((h, j) => {
+        const tt = t - t4 - j * 0.06;
+        const k = clamp(tt / 1.8);
+        A.place(h.e, CX + Math.cos(h.a) * 420 * ease.out(k), 720 - 260 * ease.out(k) + Math.sin(h.a) * 80, k > 0 ? 0.8 + h.sp * 0.4 : 0, k > 0 ? 1 - k * k : 0, h.rot);
+      });
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 4：s2 —— 那鲜艳的服装，把学校打扮得绚丽多彩
+ *   开场校园是淡淡的晨雾色，小朋友身上的颜色像水彩一样晕开，染遍整个校园
+ * ===================================================================== */
+shot({
+  name: 'color', start: mid(2), end: mid(3),
+  build(cam) {
+    const s = 2;
+    const c = campus(cam, { treeX: 380 });
+    const t1 = at(s, '鲜艳'), t2 = at(s, '把学校'), t3 = at(s, '绚丽多彩');
+    // 彩旗串
+    const bunting = g(c.treeLayer);
+    const cols = ['#e8574a', '#57c4bb', '#ffd23f', '#e45b8c', '#3c78a8', '#4cc9a0', '#ff9f43'];
+    const flags = [];
+    const line = (x0, y0, x1, y1, sag, n) => {
+      add(bunting, `<path d="M ${x0} ${y0} Q ${(x0 + x1) / 2} ${(y0 + y1) / 2 + sag * 2} ${x1} ${y1}" stroke="#8a6a4a" stroke-width="3" fill="none"/>`);
+      for (let i = 1; i < n; i++) {
+        const u = i / n, x = lerp(x0, x1, u), y = lerp(y0, y1, u) + 4 * sag * u * (1 - u) * 2 * 0.5 * 2;
+        const f = add(bunting, `<path d="M -16 0 L 16 0 L 0 34 Z" fill="${cols[(i + flags.length) % cols.length]}"/>`);
+        f.base = [x, y]; f.k = flags.length; flags.push(f);
+      }
+    };
+    line(560, 560, 1000, 640, 40, 9); line(1000, 640, 1360, 640, 40, 8); line(1360, 640, 1810, 420, 40, 9);
+    // 淡雾罩子：用遮罩挖出越来越大的“染色圈”
+    const mid_ = uid('mk');
+    const holeFill = rg([[0, '#000', 1], [0.7, '#000', 1], [1, '#000', 0]]);
+    def(`<mask id="${mid_}" maskUnits="userSpaceOnUse" x="-4000" y="-3000" width="12000" height="8000"><rect x="-4000" y="-3000" width="12000" height="8000" fill="#fff"/><g class="holes"></g></mask>`);
+    const holes = document.querySelector(`#${mid_} .holes`);
+    const kids = kidRow(c.actors, 0.85, 175);
+    const KX = 1100;
+    const holeEls = kids.map(() => el('circle', { r: 0, fill: holeFill }, holes));
+    const veil = A.rect(cam, -4000, -3000, 12000, 8000, '#f1ece2', { mask: `url(#${mid_})`, opacity: 0.86 });
+    cam.appendChild(c.actors); // 小朋友始终在罩子上面，保持鲜艳
+    // 彩色花瓣
+    const petals = burst(c.actors, 40, (p, i) => add(p, `<ellipse rx="12" ry="7" fill="${cols[i % cols.length]}"/>`), 33);
+    return (t) => {
+      c.update(t, 0.8);
+      camera(cam, keys(t, [[mid(2), KX], [t3 + 1, KX - 120]]), keys(t, [[mid(2), 840], [t3, 620]]), keys(t, [[mid(2), P(1.25, 1.1)], [t2 + 0.4, P(0.82, 0.75)]]));
+      kids.forEach((k, i) => {
+        const spin = pulse(t, t1 + i * 0.12, t1 + 0.9 + i * 0.12, 0.3, 0.4);
+        const dance = t > t2 ? Math.sin((t - t2) * 5 + i) : 0;
+        k.set(Object.assign(idle(k, t, i), {
+          x: KX + k.off, y: 1060 + (i % 2) * 18, jump: Math.max(0, dance) * 18,
+          flip: Math.cos(spin * Math.PI * 2 * (spin > 0 ? 1 : 0)),
+          armL: 20 + (t > t2 ? 120 + dance * 30 : spin * 100), armR: 20 + (t > t2 ? 120 - dance * 30 : spin * 100), mouth: t > t2 ? 0.5 : 0,
+        }));
+        const grow = ease.inOut(clamp((t - t1 - i * 0.15) / (t3 + 1.2 - t1)));
+        holeEls[i].setAttribute('cx', KX + k.off); holeEls[i].setAttribute('cy', 900);
+        holeEls[i].setAttribute('r', R(grow * 1500));
+      });
+      op(veil, 0.86 * (1 - prog(t, t3, t3 + 1.6)));
+      petals.forEach((p, j) => {
+        const st = t1 + (j % 10) * 0.25;
+        const k = clamp((t - st) / 3);
+        const kid = kids[j % 5];
+        const x = KX + kid.off + Math.cos(p.a) * 700 * ease.out(k), y = 820 - Math.sin(p.a) * 380 * ease.out(k) + k * k * 200;
+        A.place(p.e, x, y, k > 0 ? 1.2 : 0, k > 0 ? 1 - k : 0, t * 200 * p.sp + p.rot);
+      });
+      flags.forEach(f => {
+        const pp = prog(t, t2 + f.k * 0.06, t2 + 0.5 + f.k * 0.06, 'back');
+        tf(f, `translate(${f.base[0]} ${f.base[1]}) rotate(${R(Math.sin(t * 3 + f.k) * 8)}) scale(${R(Math.max(pp, 0.001))})`);
+      });
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 5：s3 —— 向小鸟打招呼，向老师问好，向国旗敬礼
+ * ===================================================================== */
+shot({
+  name: 'greet', start: mid(3), end: mid(4),
+  build(cam) {
+    const s = 3;
+    const c = campus(cam, { treeX: 420 });
+    const tBird = at(s, '欢唱'), tHi = at(s, '打招呼'), tT = at(s, '向敬爱'), tHello = at(s, '问好'), tF = at(s, '向高高'), tSalute = at(s, '敬礼');
+    const birds = [0, 1, 2, 3].map(i => A.bird(c.treeLayer, { color: ['#ffcf3f', '#ff8a5c', '#6ec6ff', '#9be15d'][i], belly: '#fff6d8', s: 0.8, crest: i === 2 ? '#3a8ad0' : null }));
+    const perch = [c.perches[0], c.perches[1], c.perches[4], c.perches[2]];
+    const notes = burst(c.treeLayer, 12, (p, i) => A.note(p, ['#ffd45c', '#ff8fc8', '#8fd3ff'][i % 3], i), 5);
+    const teacher = A.kid(c.actors, { outfit: 'teacher', adult: true, skin: '#f0c7a0', scale: 0.82, book: '#3a7ac0' });
+    const kids = kidRow(c.actors, 0.72, 112);
+    return (t) => {
+      c.update(t, 0.8);
+      // 镜头：大青树（小鸟）→ 教室门口（老师）→ 旗杆（国旗）
+      const cx = keys(t, [[mid(3), 520], [tT - 0.5, 600], [tT + 0.5, 1180], [tF - 0.4, 1240], [tF + 0.6, 1720]]);
+      const cy = keys(t, [[mid(3), P(760, 700)], [tT - 0.5, P(770, 720)], [tT + 0.5, P(820, 800)], [tF - 0.4, P(820, 800)], [tF + 0.6, P(720, 700)], [tSalute, P(720, 700)]]);
+      const z = keys(t, [[mid(3), P(1.25, 1.15)], [tT, P(1.15, 1.1)], [tF, P(1.15, 1.1)], [tSalute + 0.6, P(1.0, 0.95)]]);
+      camera(cam, cx, cy, z);
+      // 小鸟在枝头歌唱
+      birds.forEach((b, i) => {
+        const sing = Math.max(0, Math.sin(t * 9 + i * 1.7));
+        const [px, py] = perch[i];
+        b.set({ x: px, y: py, beak: sing, hop: Math.max(0, Math.sin(t * 4 + i)) * 6, flip: i % 2 ? -1 : 1, head: Math.sin(t * 2 + i) * 8, flap: t > tHi && t < tHi + 1.2 ? (Math.sin(t * 20) + 1) / 2 : 0 });
+      });
+      notes.forEach((n, j) => {
+        const per = 2.2, ph = ((t - mid(3)) / per + j / notes.length) % 1;
+        const b = perch[j % 4];
+        A.place(n.e, b[0] + 20 + ph * 120 * (j % 2 ? 1 : -1) + Math.sin(ph * 8) * 14, b[1] - 40 - ph * 180, 0.7, Math.sin(ph * Math.PI) * (1 - prog(t, tT, tT + 1)), Math.sin(ph * 6) * 15);
+      });
+      // 老师站在教室门口
+      const tw = t > tHello ? Math.sin((t - tHello) * 8) : 0;
+      teacher.set({ x: 1180, y: 912, blink: A.blink(t, 9), armR: t > tHello ? 140 + tw * 20 : 18, armL: 18, mouth: t > tHello && t < tHello + 0.8 ? 0.6 : 0, head: t > tHello ? 4 : 0 });
+      // 一群小朋友边走边打招呼
+      const gx = keys(t, [[mid(3), 560], [tT - 0.6, 600], [tT + 0.6, 1180], [tF - 0.5, 1240], [tF + 0.8, 1700]]);
+      const moving = (t > tT - 0.6 && t < tT + 0.6) || (t > tF - 0.5 && t < tF + 0.8);
+      kids.forEach((k, i) => {
+        const wv = Math.sin(t * 9 + i);
+        let armL = 12, armR = 12, bow = 0, head = 0, look = 0;
+        if (t > tHi - 0.4 && t < tT - 0.4) { armR = 150 + wv * 22; armL = 12; head = -6; }
+        if (t > tHello - 0.2 && t < tF - 0.4) { bow = pulse(t, tHello - 0.2, tHello + 1.2, 0.3, 0.4); head = bow * 10; }
+        if (t > tSalute - 0.3) { armR = 162; head = -4; }
+        k.set(Object.assign(idle(k, t, i), {
+          x: gx + k.off, y: 1055 + (i % 2) * 22, walk: moving ? t * 2.2 + i * 0.2 : null,
+          armL, armR, bow, head, blink: bow > 0.5 ? 1 : A.blink(t, i), mouth: (t > tHello && t < tHello + 0.7) ? 0.7 : 0,
+        }));
+      });
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 6：s4 + s5 —— “当，当当！当，当当！” 大青树上的铜钟敲响了
+ * ===================================================================== */
+shot({
+  name: 'bell', start: mid(4), end: mid(6),
+  build(cam) {
+    const c = campus(cam, { treeX: 620, treeS: 1.0 });
+    const strikes = [0, 1, 2, 3, 4, 5].map(n => at(4, '当', n));
+    const tRing = at(5, '敲响');
+    const [bx, by] = c.bellPos;
+    // 绳子 + 拉绳的小朋友（阿昌族男孩）
+    const rope = el('path', { stroke: '#c8a46a', 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, c.actors);
+    const ringer = mkKid(c.actors, 3, 0.9);
+    const rings = Array.from({ length: 6 }, () => el('circle', { r: 10, fill: 'none', stroke: '#ffe08a', 'stroke-width': 8 }, c.treeLayer));
+    const rings2 = Array.from({ length: 6 }, () => el('circle', { r: 10, fill: 'none', stroke: '#fff', 'stroke-width': 3 }, c.treeLayer));
+    const birds = [0, 1, 2].map(i => A.bird(c.treeLayer, { color: ['#ffcf3f', '#ff8a5c', '#6ec6ff'][i], s: 0.6 }));
+    const leaves = burst(c.fore, 16, (p, i) => add(p, `<path d="M 0 0 Q 10 -8 22 0 Q 10 8 0 0 Z" fill="${['#58a84c', '#86c75a', '#3f8a44'][i % 3]}"/>`), 8);
+    const kids = kidRow(c.actors, 0.7, 120, [0, 1, 2, 4]);
+    return (t) => {
+      // 每一声“当”：钟摆动、发光、声波一圈圈荡开
+      let last = -1;
+      strikes.forEach((st, i) => { if (t >= st) last = i; });
+      const since = last >= 0 ? t - strikes[last] : 9;
+      const swing = last >= 0 ? Math.sin(since * 9) * Math.exp(-since * 2.5) * 10 : 0;
+      c.update(t, 0.8 + (since < 0.4 ? 2 : 0));
+      c.bell.update(swing, last >= 0 ? Math.exp(-since * 3) * 0.9 : 0);
+      const pull = last >= 0 ? Math.exp(-since * 6) : 0;
+      ringer.set(Object.assign(idle(ringer, t, 3), { x: bx + 40, y: 1000, armR: 150 - pull * 50, armL: 12, head: -10, look: -0.5, mouth: pull > 0.3 ? 0.6 : 0, blink: pull > 0.5 ? 1 : A.blink(t, 3) }));
+      const [hx, hy] = ringer.hand(1);
+      rope.setAttribute('d', `M ${R(bx)} ${R(by + 118)} Q ${R((bx + hx) / 2 + 6)} ${R((by + 118 + hy) / 2 + 12)} ${R(hx)} ${R(hy)}`);
+      strikes.forEach((st, i) => {
+        const k = clamp((t - st) / 1.4);
+        const r = 40 + ease.out(k) * 700;
+        [rings, rings2].forEach(arr => { arr[i].setAttribute('cx', bx); arr[i].setAttribute('cy', by + 80); arr[i].setAttribute('r', R(r)); op(arr[i], t >= st ? (1 - k) * 0.85 : 0); });
+      });
+      // 镜头：先是铜钟特写，再拉开看见整棵大青树
+      const tOut = S(5).start - 0.3;
+      camera(cam, keys(t, [[mid(4), bx + 120], [tOut, bx + 100], [tRing + 0.8, P(900, 760)]]), keys(t, [[mid(4), 780], [tOut, 770], [tRing + 0.8, P(700, 680)]]),
+        keys(t, [[mid(4), P(1.45, 1.3)], [strikes[5] + 0.3, P(1.6, 1.4)], [tRing + 1.0, P(0.85, 0.82)]]) + (since < 0.25 ? (0.25 - since) * 0.08 : 0));
+      // 小鸟被钟声惊起，飞走
+      birds.forEach((b, i) => {
+        const tf_ = clamp((t - strikes[0] - i * 0.1) / 2.5);
+        b.set({ x: bx - 140 + i * 110 + tf_ * 900 * (i % 2 ? 1 : 0.6), y: by - 120 - i * 20 - tf_ * 600, flap: tf_ > 0 ? (Math.sin(t * 22 + i) + 1) / 2 : 0, flip: 1, rot: -tf_ * 20 });
+      });
+      leaves.forEach((l, j) => {
+        const st = strikes[j % 6] + 0.05, k = clamp((t - st) / 2.4);
+        A.place(l.e, bx - 300 + (j * 53) % 600 + Math.sin(k * 6 + j) * 40, by - 200 + k * 700, k > 0 && k < 1 ? 1 : 0, 1 - k, k * 300 + l.rot);
+      });
+      // 听见钟声，小朋友跑向教室
+      const run = prog(t, tRing - 0.2, mid(6), 'in');
+      kids.forEach((k, i) => k.set(Object.assign(idle(k, t, i), { x: 1250 + k.off + run * 260, y: 1040 + (i % 2) * 20 - run * 80, s: 0.7 - run * 0.15, walk: t > tRing - 0.2 ? t * 3 : null, armL: 20, armR: 20, head: t < tRing ? -8 : 0 })));
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 7：s6 + s7 —— 上课了，同一间教室里学习；大家一起朗读课文，那声音真好听！
+ * ===================================================================== */
+shot({
+  name: 'class', start: mid(6), end: mid(8),
+  build(cam) {
+    const tUp = at(6, '上课了'), tDiff = at(6, '不同民族'), tSame = at(6, '同一间'), tRead = at(7, '朗读'), tNice = at(7, '真好听');
+    // 教室：后墙、窗户、黑板报、木地板
+    A.rect(cam, -2000, -1800, 6000, 4000, '#f6efdf');
+    A.rect(cam, -2000, 560, 6000, 70, '#7fae8a');
+    A.rect(cam, -2000, 630, 6000, 2000, lg([[0, '#c99a66'], [1, '#a87a4c']]));
+    for (let x = -2000; x < 4000; x += 120) el('path', { d: `M ${x} 630 L ${x - 300} 2000`, stroke: '#946a40', 'stroke-width': 2, opacity: 0.5 }, cam);
+    const win = (x) => add(cam, `<g transform="translate(${x} 120)"><rect x="-10" y="-10" width="320" height="360" rx="10" fill="#e3d6bc"/>
+      <rect width="300" height="340" fill="${lg([[0, '#9fd6f2'], [0.7, '#cfeede'], [1, '#9ccd78']])}"/>
+      <circle cx="80" cy="230" r="90" fill="#5f9e4a"/><circle cx="200" cy="250" r="110" fill="#4f8e3e"/><circle cx="140" cy="200" r="70" fill="#7ab85a"/>
+      <path d="M 150 0 L 150 340 M 0 170 L 300 170" stroke="#c9b48e" stroke-width="10"/></g>`);
+    const winL = win(-200), winR = win(1840);
+    // 黑板（只画画，不写字）
+    add(cam, `<g transform="translate(560 90)"><rect x="-16" y="-16" width="832" height="392" rx="10" fill="#8a6a46"/><rect width="800" height="360" fill="#2f5a46"/>
+      <g stroke="#f4f1e6" stroke-width="4" fill="none" stroke-linecap="round" opacity=".85">
+        <path d="M 300 320 C 310 260 300 220 290 200 M 340 320 C 330 260 340 220 350 200"/>
+        <path d="M 230 200 C 180 200 170 140 220 130 C 220 80 290 70 310 100 C 340 60 410 80 400 130 C 450 140 440 200 390 200 Z"/>
+        <circle cx="620" cy="90" r="40"/><path d="M 620 30 L 620 10 M 680 90 L 700 90 M 560 90 L 540 90 M 662 48 L 676 34 M 578 48 L 564 34"/>
+        <path d="M 520 300 q 30 -40 60 0 q 30 -40 60 0" />
+      </g><rect x="0" y="360" width="800" height="14" fill="#7a5a3a"/></g>`);
+    // 墙上的小红花评比栏 & 盆栽
+    add(cam, `<g transform="translate(1500 160)"><rect width="230" height="160" rx="8" fill="#ffe9c4" stroke="#e0a65a" stroke-width="5"/>
+      ${[0, 1, 2, 3, 4, 5].map(i => `<g transform="translate(${40 + (i % 3) * 75} ${50 + Math.floor(i / 3) * 60})">${[0, 72, 144, 216, 288].map(a => `<ellipse cy="-10" rx="7" ry="11" fill="#ff5c7a" transform="rotate(${a})"/>`).join('')}<circle r="5" fill="#ffd23f"/></g>`).join('')}</g>`);
+    // 两排小朋友 + 课桌
+    const back = g(cam), front = g(cam);
+    const deskSvg = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-120" y="-10" width="240" height="22" rx="4" fill="#d9a466"/><rect x="-112" y="12" width="224" height="86" fill="#b98448"/><rect x="-112" y="12" width="224" height="10" fill="#000" opacity=".12"/></g>`;
+    const rowB = [[2, 560], [4, 880], [3, 1200]].map(([i, x]) => { const k = mkKid(back, i, 0.78, { book: '#7bd389' }); k.bx = x; return k; });
+    add(back, rowB.map(k => deskSvg(k.bx, 640, 0.8)).join(''));
+    const rowF = [[0, 420], [1, 800], [5, 1180], [6, 1540]].map(([i, x]) => {
+      const k = i < 5 ? mkKid(front, i, 1.0, { book: '#e8574a' }) : A.kid(front, { outfit: i === 5 ? 'plain' : 'han', skin: SK[i - 4], scale: 1.0, book: '#3a7ac0', colors: i === 5 ? { top: '#ffb347', bottom: '#4a6fa5' } : { top: '#fff', bottom: '#2f5a8a' } });
+      k.bx = x; k.i = i; return k;
+    });
+    add(front, rowF.map(k => deskSvg(k.bx, 900, 1.1)).join(''));
+    const notes = burst(cam, 26, (p, i) => i % 4 === 3 ? A.sparkle(p, '#fff3b0') : A.note(p, ['#ffb84d', '#ff7aa8', '#6ec6ff', '#7bd389'][i % 4], i), 77);
+    const glow = el('ellipse', { cx: 960, cy: 600, rx: 1000, ry: 500, fill: rg([[0, '#fff6d0', 0.6], [1, '#fff6d0', 0]]), opacity: 0 }, cam);
+    const all = rowB.concat(rowF);
+    return (t) => {
+      const cx = keys(t, [[mid(6), 960], [tDiff - 0.1, 600], [tSame - 0.3, 1320], [tSame + 0.8, 960]]);
+      const z = keys(t, [[mid(6), P(0.9, 0.86)], [tDiff, P(1.5, 1.25)], [tSame - 0.3, P(1.5, 1.25)], [tSame + 0.9, P(0.92, 0.86)], [tNice, P(0.98, 0.9)]]);
+      camera(cam, cx, keys(t, [[mid(6), 560], [tDiff, 640], [tSame + 0.8, 560]]), z);
+      // “上课了”：小朋友们一下子坐好
+      const sit = prog(t, tUp - 0.2, tUp + 0.5, 'back');
+      all.forEach((k, j) => {
+        const isF = rowF.includes(k);
+        const baseY = isF ? 905 : 652;
+        const reading = t > tRead - 0.2 && t < S(7).end + 0.3;
+        k.set({
+          x: k.bx, y: baseY + (isF ? 50 : 40) * sit, blink: A.blink(t, j + 2),
+          armL: reading ? 40 : 14, armR: reading ? 40 : 14, bookUp: reading ? 26 : 0,
+          mouth: reading ? A.talk(t, K.speaking(t), j) : 0, head: reading ? Math.sin(t * 2 + j) * 3 : Math.sin(t * 0.7 + j) * 4,
+          look: !reading ? Math.sin(t * 0.8 + j * 2) : 0,
+        });
+      });
+      // 读书声化成音符飞向窗外
+      notes.forEach((n, j) => {
+        const per = 2.6, st = tRead + (j % 13) * 0.18;
+        if (t < st) { op(n.e, 0); return; }
+        const ph = ((t - st) / per + Math.floor(j / 13) * 0.5) % 1;
+        const src = all[j % all.length];
+        const tx = j % 2 ? 2000 : -100, ty = 280;
+        const x = lerp(src.bx, tx, ease.inOut(ph)) + Math.sin(ph * 9 + j) * 40, y = lerp(src.st.y - 300, ty, ease.out(ph)) - Math.sin(ph * Math.PI) * 120;
+        const gold = prog(t, tNice - 0.2, tNice + 0.6);
+        A.place(n.e, x, y, 0.9 + gold * 0.4, Math.sin(ph * Math.PI) * 1, Math.sin(ph * 7) * 20);
+      });
+      op(glow, prog(t, tNice - 0.2, tNice + 0.8) * 0.7 * (1 - prog(t, mid(8) - 0.3, mid(8))));
+    };
+  },
+});
+
+/* =====================================================================
+ * 窗外场景（镜头 8、9 共用）
+ * ===================================================================== */
+function windowScene(cam, opt = {}) {
+  const r = {};
+  skyRect(cam, [[0, '#8cc8ec'], [0.6, '#d8f0f4'], [1, '#f6f2d8']]);
+  r.clouds = [[300, 100], [1300, 60], [2300, 130]].map(([x, y]) => A.cloud(cam, x, y, 0.9, 0.9));
+  hills(cam, 520, 61, -2000, 5000, ['#a9cfd8', '#8fc0a8']);
+  // 森林边缘（右侧）
+  const forest = g(cam);
+  for (let i = 0; i < 14; i++) { const x = 1900 + i * 110, y = 860 - (i % 3) * 30; add(forest, `<g transform="translate(${x} ${y})"><rect x="-12" y="-120" width="24" height="140" fill="#6a4a30"/><circle cx="0" cy="-200" r="${110 + (i % 4) * 14}" fill="${['#3f7a3a', '#4f8f42', '#356e34'][i % 3]}"/><circle cx="-30" cy="-240" r="60" fill="#6aaa52"/></g>`); }
+  A.rect(cam, -2000, 860, 7000, 2000, lg([[0, '#8fc160'], [1, '#6a9a48']]));
+  r.bushes = [0, 1, 2].map(i => add(cam, `<g><ellipse cx="0" cy="0" rx="130" ry="80" fill="#3f7a36"/><ellipse cx="-50" cy="-30" rx="80" ry="60" fill="#4f8f3e"/><ellipse cx="60" cy="-26" rx="70" ry="50" fill="#5aa046"/></g>`));
+  r.bushes.forEach((b, i) => { b.base = [1880 + i * 230, 900 + (i % 2) * 20]; tf(b, `translate(${b.base[0]} ${b.base[1]})`); });
+  // 教室外墙与窗户
+  const wall = g(cam);
+  add(wall, `<rect x="-900" y="-200" width="2500" height="1120" fill="#fbf6ea"/><rect x="-900" y="860" width="2500" height="60" fill="#d9cbb0"/>
+    <path d="M -1000 -170 L 1700 -170 L 1600 -320 L -900 -320 Z" fill="#6a5a52"/><rect x="-1000" y="-180" width="2700" height="16" fill="#4e423c"/>`);
+  const WX = 220, WY = 170, WW = 760, WH = 460;
+  const clipId = uid('wc');
+  def(`<clipPath id="${clipId}"><rect x="${WX}" y="${WY}" width="${WW}" height="${WH}"/></clipPath>`);
+  add(wall, `<rect x="${WX - 30}" y="${WY - 30}" width="${WW + 60}" height="${WH + 60}" rx="12" fill="#c49a64"/>`);
+  const inside = g(wall, { 'clip-path': `url(#${clipId})` });
+  A.rect(inside, WX, WY, WW, WH, '#f2e6cc');
+  add(inside, `<rect x="${WX + 420}" y="${WY + 40}" width="300" height="160" fill="#2f5a46"/>`);
+  r.inKids = [0, 1, 2, 3, 4].map((i, j) => { const k = mkKid(inside, i, 0.62, { book: ['#e8574a', '#3a7ac0', '#7bd389', '#ffb84d', '#ff7aa8'][j] }); k.bx = WX + 90 + j * 145; return k; });
+  add(inside, `<rect x="${WX}" y="${WY + 380}" width="${WW}" height="80" fill="#b98448"/>`);
+  add(wall, `<path d="M ${WX + WW / 2} ${WY} L ${WX + WW / 2} ${WY + WH}" stroke="#c49a64" stroke-width="14"/>
+    <rect x="${WX - 50}" y="${WY + WH + 20}" width="${WW + 100}" height="34" rx="6" fill="#d8b47e"/>`);
+  [[WX - 210, 1], [WX + WW + 30, -1]].forEach(([x, sd]) => add(wall, `<g><rect x="${x}" y="${WY - 20}" width="180" height="${WH + 40}" rx="8" fill="#5f9cc4"/>
+      <rect x="${x + 14}" y="${WY - 6}" width="152" height="${WH + 12}" rx="4" fill="#78b4d8"/>
+      ${Array.from({ length: 14 }, (_, i) => `<rect x="${x + 22}" y="${WY + 6 + i * 33}" width="136" height="12" rx="3" fill="#5f9cc4"/>`).join('')}
+      <circle cx="${sd > 0 ? x + 170 : x + 10}" cy="${WY + WH / 2}" r="7" fill="#f3c13a"/></g>`));
+  el('ellipse', { cx: 900, cy: 300, rx: 1200, ry: 700, fill: rg([[0, '#fff3cf', 0.55], [1, '#fff3cf', 0]]) }, wall);
+  add(wall, `<path d="M -120 860 C -100 600 -160 400 -60 120 C -20 20 -80 -80 -40 -160" stroke="#4f8a3a" stroke-width="7" fill="none"/>
+    ${Array.from({ length: 16 }, (_, i) => { const y = 840 - i * 62, x = -100 + Math.sin(i * 1.3) * 40; return `<ellipse cx="${R(x + (i % 2 ? 22 : -22))}" cy="${y}" rx="22" ry="12" fill="${['#5aa046', '#4f8f3e', '#6aaa52'][i % 3]}" transform="rotate(${i % 2 ? 30 : -30} ${R(x)} ${y})"/>${i % 4 === 1 ? `<circle cx="${R(x + 26)}" cy="${y - 14}" r="9" fill="#ff7aa8"/>` : ''}`; }).join('')}`);
+  r.sill = [WX - 50, WY + WH + 20, WW + 100];
+  r.win = [WX, WY, WW, WH];
+  // 花丛（右下）+ 前景树枝（左上）
+  r.flowers = g(cam);
+  add(r.flowers, `<ellipse cx="1350" cy="900" rx="200" ry="90" fill="#3f7a36"/><ellipse cx="1280" cy="860" rx="110" ry="70" fill="#4f8f3e"/>`);
+  r.pomFlower = [1270, 770];
+  tf(r.flowers, 'translate(-150 -20)');
+  [[1240, 820, '#ff3d6e'], [1330, 790, '#ff5c8a'], [1420, 790, '#e8264f'], [1500, 840, '#ff3d6e']].forEach(([x, y, c2]) => A.pompom(r.flowers, x, y, 1.3, c2));
+  A.flowerBed(r.flowers, -900, 1700, 960, 41, { pompom: false });
+  r.branch = g(cam);
+  add(r.branch, `<path d="M -700 -40 C -400 -10 -100 40 160 120 C 200 132 230 150 240 160" stroke="#6a4a2e" stroke-width="34" fill="none" stroke-linecap="round"/>
+    <path d="M -200 20 C -150 -40 -100 -60 -40 -70" stroke="#6a4a2e" stroke-width="16" fill="none" stroke-linecap="round"/>
+    ${Array.from({ length: 22 }, (_, i) => { const x = -650 + i * 42, y = -40 + i * 7 + (i % 2 ? -30 : 30); return `<ellipse cx="${x}" cy="${y}" rx="40" ry="18" fill="${['#4f8f3e', '#6aaa52', '#3f7a36'][i % 3]}" transform="rotate(${(i % 2 ? -30 : 25)} ${x} ${y})"/>`; }).join('')}`);
+  r.branchPerches = [[-260, -10], [-60, 52]];
+  r.branchBirds = [0, 1].map(i => A.bird(r.branch, { color: ['#ffcf3f', '#6ec6ff'][i], s: 0.95, crest: i ? '#3a8ad0' : null }));
+  r.actors = g(cam);
+  r.notes = burst(cam, 12, (p, i) => A.note(p, ['#ffb84d', '#ff7aa8', '#6ec6ff'][i % 3], i), 91);
+  r.update = (t, sway, readOn = true) => {
+    r.clouds.forEach((c, i) => c.set({ x: [300, 1300, 2300][i] + t * 6 }));
+    tf(r.branch, `translate(300 110) rotate(${R(Math.sin(t * 1.4) * 2.2 * sway)} -700 -40)`);
+    r.inKids.forEach((k, j) => k.set({ x: k.bx, y: WY + 470, blink: A.blink(t, j), armL: 40, armR: 40, bookUp: 20, mouth: readOn ? A.talk(t, K.speaking(t), j) : 0, head: Math.sin(t * 1.6 + j) * 3 }));
+    r.notes.forEach((n, j) => {
+      const ph = ((t * 0.35) + j / r.notes.length) % 1;
+      A.place(n.e, WX + 100 + (j % 6) * 110 + Math.sin(ph * 6 + j) * 30 + ph * (j % 2 ? 300 : -300), WY + 200 - ph * 420, 0.75, Math.sin(ph * Math.PI) * 0.9, Math.sin(ph * 5) * 20);
+    });
+  };
+  return r;
+}
+
+/* =====================================================================
+ * 镜头 8：s8 —— 窗外十分安静，树枝不摇了，鸟儿不叫了，蝴蝶停在花朵上，好像都在听
+ * ===================================================================== */
+shot({
+  name: 'window', start: mid(8), end: mid(9),
+  build(cam) {
+    const s = 8;
+    const w = windowScene(cam);
+    const tQuiet = at(s, '十分安静'), tBranch = at(s, '不摇了'), tBird = at(s, '不叫了'), tBf = at(s, '蝴蝶'), tLand = at(s, '停在'), tListen = at(s, '好像');
+    const bf = A.butterfly(w.actors, { s: 1.1 });
+    const birdNotes = burst(w.branch, 6, (p, i) => A.note(p, '#ff9f43', i), 3);
+    const halo = el('rect', { x: w.win[0] - 60, y: w.win[1] - 60, width: w.win[2] + 120, height: w.win[3] + 120, rx: 60, fill: 'none', stroke: '#fff3c0', 'stroke-width': 30, opacity: 0 }, cam);
+    const lines = Array.from({ length: 3 }, (_, i) => add(w.actors, `<path d="M 0 0 q 14 -14 0 -28" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>`));
+    return (t) => {
+      const sway = 1 - prog(t, tBranch - 0.1, tBranch + 0.7);
+      w.update(t, sway * 1.5 + 0.02);
+      camera(cam, keys(t, [[mid(8), P(560, 520)], [tBranch, P(520, 420)], [tBf - 0.2, P(700, 640)], [tLand + 0.6, P(1000, 1050)], [tListen, P(800, 760)], [mid(9), P(640, 600)]]),
+        keys(t, [[mid(8), 430], [tBranch, 380], [tBf - 0.2, 500], [tLand + 0.6, 640], [tListen + 0.5, 470]]),
+        keys(t, [[mid(8), P(1.0, 1.0)], [tBranch, P(1.12, 1.15)], [tBf, P(1.05, 1.05)], [tLand + 0.6, P(1.35, 1.35)], [tListen + 1, P(1.0, 1.0)]]));
+      // 小鸟：先唱，后来闭上嘴，转头望向窗户
+      const quiet = prog(t, tBird - 0.1, tBird + 0.4);
+      w.branchBirds.forEach((b, i) => {
+        const [px, py] = w.branchPerches[i];
+        b.set({ x: px, y: py - 20, beak: (1 - quiet) * Math.max(0, Math.sin(t * 10 + i * 2)), flip: quiet > 0.5 ? 1 : (i ? -1 : 1), head: quiet * 14, hop: (1 - quiet) * Math.max(0, Math.sin(t * 5 + i)) * 6 });
+      });
+      birdNotes.forEach((n, j) => {
+        const ph = ((t * 0.8) + j / 6) % 1;
+        const [px, py] = w.branchPerches[j % 2];
+        A.place(n.e, px + 30 + ph * 80, py - 60 - ph * 120, 0.6, Math.sin(ph * Math.PI) * (1 - quiet), 10);
+      });
+      // 蝴蝶飞过来，停在绒球花上
+      const [fx, fy] = w.pomFlower;
+      const fly = prog(t, tBf - 1.0, tLand + 0.5, 'inOut');
+      const bx = lerp(1700, fx, fly) + (1 - fly) * Math.sin(t * 3) * 80, by = lerp(380, fy - 30, fly) + (1 - fly) * Math.cos(t * 4) * 50;
+      const landed = fly >= 1;
+      bf.set({ x: bx, y: by, flap: landed ? 0.5 + 0.5 * Math.sin(t * 2.2) : (Math.sin(t * 20) + 1) / 2, rot: landed ? -10 : Math.sin(t * 3) * 20 });
+      // “好像都在听”：大家微微倾身，窗边泛起光晕
+      const L = prog(t, tListen - 0.2, tListen + 1.0);
+      op(halo, L * (0.35 + 0.15 * Math.sin(t * 3)));
+      const srcs = [[w.branchPerches[0][0] + 30, w.branchPerches[0][1] - 80], [w.branchPerches[1][0] + 30, w.branchPerches[1][1] - 80], [bx + 10, by - 50]];
+      lines.forEach((l, i) => A.place(l, srcs[i][0], srcs[i][1], L, L * (0.5 + 0.5 * Math.sin(t * 6 + i)), 0));
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 9：s9 + s10 —— 最有趣的是，跑来了两只猴子。这些山林里的朋友，是那样好奇地听着
+ * ===================================================================== */
+shot({
+  name: 'monkeys', start: mid(9), end: mid(11),
+  build(cam) {
+    const w = windowScene(cam);
+    const tFun = at(9, '最有趣'), tRun = at(9, '跑来'), tTwo = at(9, '两只猴子'), tFriends = at(10, '山林'), tCur = at(10, '好奇'), tListen = at(10, '听着');
+    const m1 = A.monkey(w.actors, { s: 0.9 });
+    const hangG = g(w.branch);
+    const m2 = A.monkey(hangG, { s: 0.85, fur: '#a8703e' });
+    const bf = A.butterfly(w.actors, { s: 1.1 });
+    const qs = [0, 1].map(() => add(w.actors, `<text class="tag" x="0" y="0" text-anchor="middle" fill="#ff9f43" font-size="70" stroke="#fff" stroke-width="6" paint-order="stroke">?</text>`));
+    const dust = Array.from({ length: 8 }, (_, i) => el('circle', { r: 20, fill: '#e8d6b0', opacity: 0 }, w.actors));
+    const [sx, sy, sw] = w.sill;
+    return (t) => {
+      w.update(t, 0.15);
+      w.branchBirds.forEach((b, i) => { const [px, py] = w.branchPerches[i]; b.set({ x: px, y: py - 20, head: 14, beak: 0, blink: 0 }); });
+      const [fx, fy] = w.pomFlower; bf.set({ x: fx, y: fy - 30, flap: 0.5 + 0.5 * Math.sin(t * 2.2), rot: -10 });
+      // 灌木丛抖动
+      w.bushes.forEach((b, i) => { const sh = pulse(t, tFun - 0.2, tRun + 0.3, 0.2, 0.2) * Math.sin(t * 40 + i) * 6; tf(b, `translate(${R(b.base[0] + sh)} ${b.base[1]}) rotate(${R(sh * 0.5)})`); });
+      // 镜头
+      camera(cam, keys(t, [[mid(9), P(640, 600)], [tFun, P(1300, 1400)], [tRun + 0.6, P(1300, 1300)], [tTwo + 1.2, P(800, 900)], [tCur, P(640, 600)], [tListen + 1, P(620, 600)]]),
+        keys(t, [[mid(9), 470], [tFun, 600], [tTwo + 1, 520], [tCur, 440], [tListen + 1, 420]]),
+        keys(t, [[mid(9), P(1.0, 1.0)], [tFun, P(1.05, 1.0)], [tTwo + 1.2, P(1.0, 0.95)], [tCur, P(1.15, 1.1)], [tListen + 1.2, P(1.25, 1.2)]]));
+      // 猴子 1：从森林跑出来，一个急刹，跳上窗台
+      const runK = prog(t, tRun - 0.1, tTwo + 0.9, 'out');
+      const hop = prog(t, tTwo + 0.9, tFriends + 0.3, 'inOut');
+      const mx = lerp(lerp(2200, 1100, runK), sx + sw - 90, hop), my = lerp(960, sy, hop) - Math.sin(hop * Math.PI) * 180;
+      const curious = prog(t, tCur - 0.3, tCur + 0.4);
+      m1.set({ x: mx, y: my, flip: -1, run: runK > 0 && runK < 0.98 ? t * 3.2 : null, lean: runK > 0.9 && hop === 0 ? -8 : 0, head: curious * (12 + Math.sin(t * 2) * 6), armL: 20 + curious * 140, armR: 20, tail: Math.sin(t * 3), blink: A.blink(t, 4), mouth: pulse(t, tTwo - 0.2, tTwo + 0.6) * 0.8, look: 1, jump: 0, sq: 1 + (hop > 0.98 ? Math.exp(-(t - tFriends) * 6) * 0.08 : 0) });
+      // 扬起的尘土
+      dust.forEach((d, i) => { const k = clamp((t - (tTwo + 0.6) - i * 0.04) / 0.8); d.setAttribute('cx', R(1160 + i * 22 + k * 60)); d.setAttribute('cy', R(950 - k * 40 - (i % 3) * 10)); d.setAttribute('r', R(10 + k * 26)); op(d, k > 0 ? (1 - k) * 0.7 : 0); });
+      // 猴子 2：跑来后荡上树枝，倒挂着往窗里瞧
+      const run2 = prog(t, tRun + 0.2, tTwo + 1.3, 'out');
+      const swing = prog(t, tTwo + 1.3, tFriends + 0.6, 'inOut');
+      if (swing <= 0) {
+        m2.set({ x: 0, y: 0, flip: -1, run: run2 > 0 && run2 < 0.98 ? t * 3.4 : null, head: 0, tail: Math.sin(t * 3) });
+        tf(hangG, `translate(${R(lerp(2100, 1000, run2))} ${R(850)})`);
+      } else {
+        const hx = lerp(1000, 100, swing), hy = lerp(850, 120, swing) - Math.sin(swing * Math.PI) * 240;
+        const flipK = clamp(swing * 1.5);
+        tf(hangG, `translate(${R(hx)} ${R(hy)}) rotate(${R(180 * flipK)})`);
+        const sw2 = swing >= 1 ? Math.sin((t - tFriends - 0.6) * 2.2) * 8 : 0;
+        m2.set({ x: 0, y: 0, flip: 1, run: null, head: curious * (-16 + Math.sin(t * 2.4) * 6) + sw2, armL: 30 + curious * 20, armR: 160 * curious, tail: 0.5 + Math.sin(t * 2) * 0.3, blink: A.blink(t, 8), look: -1, lean: sw2 });
+      }
+      // 好奇的问号
+      qs.forEach((q, i) => { const k = prog(t, tCur + i * 0.25, tCur + 0.6 + i * 0.25, 'back'); A.place(q, i ? 330 : mx - 30, i ? 430 : my - 250, k, k * (0.8 + 0.2 * Math.sin(t * 5 + i)), Math.sin(t * 3 + i) * 12); });
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 10：s11 —— 下课了，大青树下跳孔雀舞、摔跤、做游戏，招引来小鸟、松鼠、山狸
+ * ===================================================================== */
+shot({
+  name: 'recess', start: mid(11), end: mid(12),
+  build(cam) {
+    const s = 11;
+    const c = campus(cam, { treeX: 960, treeS: 1.25, schoolX: 2300, flagX: 2900, bambooX: -300, sun: false });
+    const tOut = at(s, '下课了'), tPea = at(s, '孔雀舞'), tWr = at(s, '摔跤'), tGame = at(s, '做游戏'), tBirds = at(s, '招引来'), tSq = at(s, '松鼠'), tCat = at(s, '山狸'), tWatch = at(s, '看热闹');
+    // 孔雀舞：傣族女孩身后展开孔雀尾屏
+    const peaG = g(c.actors);
+    const fan = g(peaG);
+    const feathers = Array.from({ length: 13 }, (_, i) => add(fan, `<g><path d="M 0 0 L -10 -180 Q 0 -200 10 -180 Z" fill="#2f8a6a"/><ellipse cx="0" cy="-185" rx="24" ry="30" fill="#2aa198"/><ellipse cx="0" cy="-185" rx="15" ry="20" fill="#ffd23f"/><ellipse cx="0" cy="-182" rx="9" ry="12" fill="#1f4fa8"/><ellipse cx="0" cy="-180" rx="4" ry="6" fill="#0d2350"/></g>`));
+    const dai = mkKid(peaG, 1, 0.95);
+    // 摔跤：汉族、阿昌族男孩
+    const w1 = mkKid(c.actors, 0, 0.9), w2 = mkKid(c.actors, 3, 0.9);
+    // 做游戏：景颇族女孩踢毽子，德昂族女孩跳绳
+    const jp = mkKid(c.actors, 2, 0.9), da = mkKid(c.actors, 4, 0.9);
+    const jianzi = add(c.actors, `<g><path d="M 0 0 L -10 -36 M 0 0 L 0 -40 M 0 0 L 10 -36" stroke="#ff4d6d" stroke-width="6" stroke-linecap="round"/><path d="M 0 0 L -4 -32 M 0 0 L 4 -32" stroke="#ffd23f" stroke-width="5"/><ellipse cx="0" cy="4" rx="10" ry="5" fill="#c9a14a"/></g>`);
+    const ropeBack = el('path', { stroke: '#ff7aa8', 'stroke-width': 5, fill: 'none' }, c.actors);
+    c.actors.insertBefore(ropeBack, da.g);
+    const ropeFront = el('path', { stroke: '#ff7aa8', 'stroke-width': 5, fill: 'none' }, c.actors);
+    // 小鸟、松鼠、山狸
+    const birds = Array.from({ length: 7 }, (_, i) => A.bird(c.treeLayer, { color: ['#ffcf3f', '#ff8a5c', '#6ec6ff', '#9be15d', '#ff7aa8', '#c6a8ff', '#ffd36b'][i], s: 0.75, crest: i % 3 === 1 ? '#e8574a' : null }));
+    const TX = 960, TY = 935, TS = 1.25;
+    const perches = [[-330, -440], [-180, -420], [190, -470], [320, -400], [60, -380], [-80, -470], [420, -330]].map(([x, y]) => [TX + x * TS, TY + y * TS]);
+    const sq = A.squirrel(c.treeLayer, { s: 0.9 });
+    const cat = A.leopardCat(c.actors, { s: 0.85 });
+    const catBush = add(c.fore, `<g transform="translate(1720 1010)"><ellipse cx="0" cy="0" rx="150" ry="70" fill="#3f7a36"/><ellipse cx="-40" cy="-30" rx="80" ry="50" fill="#4f8f3e"/><ellipse cx="60" cy="-20" rx="70" ry="40" fill="#5aa046"/>
+      ${[[-60, -50], [10, -60], [70, -40]].map(([x, y]) => `<g transform="translate(${x} ${y})">${Array.from({ length: 16 }, (_, k) => `<path d="M 0 0 L ${R(Math.cos(k / 16 * 6.28) * 18)} ${R(Math.sin(k / 16 * 6.28) * 18)}" stroke="#ff3d6e" stroke-width="2"/>`).join('')}</g>`).join('')}</g>`);
+    const motes = A.motes(c.fore, 20, [0, 200, 1920, 800], 9);
+    return (t) => {
+      c.update(t, 0.9); motes.update(t);
+      // 镜头：全景 → 孔雀舞 → 摔跤 → 游戏 → 树上小鸟 → 松鼠 → 山狸 → 全景
+      const cx = keys(t, [[mid(11), 960], [tPea - 0.3, 960], [tPea + 0.3, 700], [tWr - 0.1, 700], [tWr + 0.4, 1240], [tGame, 1240], [tGame + 0.5, 520], [tBirds - 0.1, 600], [tBirds + 0.6, 960], [tSq - 0.2, 940], [tSq + 0.4, P(900, 840)], [tCat - 0.2, 1100], [tCat + 0.5, P(1500, 1640)], [tWatch + 0.3, 1400], [mid(12), 960]]);
+      const cy = keys(t, [[mid(11), 640], [tPea + 0.3, 900], [tGame + 0.5, 900], [tBirds + 0.6, 440], [tSq + 0.4, 820], [tCat + 0.5, 930], [mid(12), 660]]);
+      const z = keys(t, [[mid(11), P(0.82, 0.7)], [tPea + 0.3, P(1.6, 1.35)], [tGame + 0.5, P(1.6, 1.35)], [tBirds + 0.6, P(1.05, 0.95)], [tSq + 0.4, P(1.6, 1.4)], [tCat + 0.5, P(1.6, 1.4)], [mid(12), P(0.85, 0.75)]]);
+      camera(cam, cx, cy, z);
+      const out = prog(t, tOut - 0.3, tOut + 1.2, 'out');
+      // 孔雀舞
+      const pk = prog(t, tPea - 0.4, tPea + 0.6, 'back');
+      const dsw = Math.sin(t * 3.2);
+      const px = lerp(1400, 640, out);
+      tf(peaG, `translate(${R(px)} 1050)`);
+      dai.set(Object.assign(idle(dai, t, 1), { x: 0, y: 0, walk: out < 1 ? t * 2.5 : null, armL: 30 + pk * (100 + dsw * 40), armR: 30 + pk * (100 - dsw * 40), head: pk * dsw * 10, lean: pk * dsw * 6, mouth: 0, blink: pk > 0.5 ? 0 : A.blink(t, 1) }));
+      tf(fan, `translate(0 -120) scale(${R(Math.max(pk, 0.001))})`);
+      feathers.forEach((f, i) => tf(f, `rotate(${R((i - 6) * 13 * pk + Math.sin(t * 4 + i) * 2)})`));
+      // 摔跤（你推我、我推你，笑嘻嘻）
+      const wk = prog(t, tWr - 0.4, tWr + 0.2);
+      const rock = Math.sin(t * 4) * 18 * wk;
+      const wx = lerp(1800, 1240, out);
+      w1.set(Object.assign(idle(w1, t, 0), { x: wx - 70 + rock - (1 - wk) * 40, y: 1080, walk: out < 1 ? t * 2.6 : null, lean: wk * (14 + rock * 0.3), armL: 20, armR: 20 + wk * 70, flip: 1, mouth: wk * 0.5 }));
+      w2.set(Object.assign(idle(w2, t, 3), { x: wx + 70 + rock + (1 - wk) * 40, y: 1080, walk: out < 1 ? t * 2.6 + 0.5 : null, lean: wk * (-14 + rock * 0.3), armL: 20 + wk * 70, armR: 20, flip: 1, mouth: wk * 0.5 }));
+      // 踢毽子
+      const gk = prog(t, tGame - 0.6, tGame);
+      const jx = lerp(-200, 380, out), kickPh = (t * 1.6) % 1;
+      jp.set(Object.assign(idle(jp, t, 2), { x: jx, y: 1060, walk: out < 1 ? t * 2.5 : null, armL: 40 * gk, armR: 40 * gk, jump: gk * Math.max(0, Math.sin(kickPh * Math.PI * 2)) * 10, head: -gk * 10 }));
+      A.place(jianzi, jx + 30, 1060 - 60 - gk * Math.sin(kickPh * Math.PI) * 280 * 0.9 - (1 - gk) * 2000, 1.2, gk, Math.sin(kickPh * 6.28) * 20);
+      // 跳绳
+      const dx = lerp(-400, 160, out), rp = (t * 1.5) % 1, ang = rp * Math.PI * 2;
+      const jy = gk * Math.max(0, Math.sin(ang - 0.6)) * 34;
+      da.set(Object.assign(idle(da, t, 4), { x: dx, y: 1080, walk: out < 1 ? t * 2.5 : null, armL: 30 + gk * 30, armR: 30 + gk * 30, jump: jy }));
+      const ry = 1080 - 160 - jy + Math.cos(ang) * 150 * 0.9;
+      const ropeD = `M ${R(dx - 70)} ${R(1080 - 120 - jy)} Q ${R(dx)} ${R(ry + Math.cos(ang) * 150)} ${R(dx + 70)} ${R(1080 - 120 - jy)}`;
+      const front = Math.cos(ang) > 0;
+      ropeFront.setAttribute('d', gk > 0 && front ? ropeD : ''); ropeBack.setAttribute('d', gk > 0 && !front ? ropeD : '');
+      // 小鸟飞来落在枝头
+      birds.forEach((b, i) => {
+        const k = prog(t, tBirds - 0.3 + i * 0.18, tBirds + 1.4 + i * 0.18, 'out');
+        const [px, py] = perches[i];
+        const sx2 = 2600 - i * 100, sy2 = -300 - i * 40;
+        b.set({ x: lerp(sx2, px, k), y: lerp(sy2, py, k) - Math.sin(k * Math.PI) * 100, flap: k < 1 ? (Math.sin(t * 22 + i) + 1) / 2 : 0, flip: -1, beak: k >= 1 ? Math.max(0, Math.sin(t * 8 + i)) * 0.6 : 0, head: k >= 1 ? 12 : 0, hop: k >= 1 ? Math.max(0, Math.sin(t * 5 + i)) * 4 : 0 });
+      });
+      // 松鼠从树干后探出头，溜到树根上
+      const sk = prog(t, tSq - 0.5, tSq + 0.8, 'out');
+      sq.set({ x: TX - 120 * TS + sk * -40, y: lerp(TY - 300, TY - 10, sk), s: 0.9, flip: -1, tail: Math.sin(t * 5), head: Math.sin(t * 2) * 10, blink: A.blink(t, 5) });
+      op(sq.g, clamp(sk * 4));
+      // 山狸从花丛里钻出来，蹲着看热闹
+      const ck = prog(t, tCat - 0.6, tCat + 1.0, 'out');
+      cat.set({ x: lerp(1800, 1520, ck), y: 1080, flip: -1, walk: ck > 0 && ck < 1 ? t * 2 : null, tail: Math.sin(t * 2.5), head: ck >= 1 ? Math.sin(t * 1.5) * 8 : 0, blink: A.blink(t, 6) });
+      op(cat.g, clamp(ck * 3));
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 11：s12 —— 这就是我们可爱的小学，一所边疆的小学
+ * ===================================================================== */
+shot({
+  name: 'aerial', start: mid(12), end: mid(13),
+  build(cam) {
+    const s = 12;
+    const t2 = at(s, '一所边疆');
+    skyRect(cam, [[0, '#5d9fd8'], [0.5, '#a8d4ef'], [0.75, '#ffe9c0'], [1, '#ffe2b0']], -3000, 5000, -3000, 2000);
+    const sun = A.sun(cam, 1500, 200, 70);
+    const clouds = [[200, 120, 1.2], [1100, 60, 0.9], [1900, 160, 1.1], [-500, 80, 1]].map(([x, y, s2]) => A.cloud(cam, x, y, s2, 0.95));
+    hills(cam, 380, 81, -3000, 5000, ['#b8c9e0', '#a2bfd6', '#8fb8c4']);
+    A.mist(cam, 900, 450, 2200, 90, 0.7);
+    hills(cam, 560, 85, -3000, 5000, ['#86b597', '#6aa47a']);
+    // 梯田
+    const terr = g(cam);
+    for (let i = 0; i < 9; i++) add(terr, `<path d="M -2000 ${640 + i * 48} Q 300 ${600 + i * 54} 960 ${650 + i * 50} T 4000 ${640 + i * 48} L 4000 2000 L -2000 2000 Z" fill="${['#9ccf6a', '#8cc160', '#a8d478'][i % 3]}" stroke="#c7e39a" stroke-width="4"/>`);
+    // 蜿蜒小河
+    add(cam, `<path d="M -800 1200 C 0 1100 300 1300 700 1180 C 1100 1060 1500 1250 2700 1100" stroke="#bfe6f2" stroke-width="60" fill="none" stroke-linecap="round" opacity=".9"/>
+      <path d="M -800 1200 C 0 1100 300 1300 700 1180 C 1100 1060 1500 1250 2700 1100" stroke="#fff" stroke-width="10" fill="none" opacity=".5" stroke-dasharray="40 80"/>`);
+    // 学校（小）
+    const school = g(cam);
+    A.rect(school, 600, 880, 760, 160, '#e2cfa6', { rx: 20 });
+    A.school(school, 1060, 940, 0.42, { w: 900, h: 260, nw: 5 });
+    const flag = A.flag(school, 1290, 950, 260, 90);
+    const tree = A.banyan(school, 760, 990, 0.42, { seed: 3 });
+    A.bell(school, 760 - 250 * 0.42, 990 - 405 * 0.42, 0.25);
+    const tiny = [0, 1, 2, 3, 4].map(i => mkKid(school, i, 0.22));
+    // 寨子竹楼
+    [[300, 900], [1600, 920], [1800, 860], [150, 1000]].forEach(([x, y], i) => add(cam, `<g transform="translate(${x} ${y}) scale(.5)"><rect x="-70" y="-90" width="140" height="70" fill="#c9a46a"/><path d="M -110 -84 L 0 -170 L 110 -84 Z" fill="#7a5a3a"/>${[-60, -20, 20, 60].map(xx => `<rect x="${xx - 4}" y="-20" width="8" height="40" fill="#7a5a3a"/>`).join('')}</g>`));
+    const birds = [0, 1, 2, 3].map(i => A.bird(cam, { color: '#3a3a4a', belly: '#5a5a6a', s: 0.45 }));
+    const motes = A.motes(cam, 25, [0, 200, 1920, 900], 13, '#fff1c0');
+    return (t) => {
+      const k = prog(t, mid(12), mid(13), 'sine');
+      camera(cam, lerp(960, 960, k), lerp(900, 640, k), lerp(P(2.0, 1.8), P(0.95, 0.8), k));
+      sun.update(t); flag.update(t); tree.update(t, 0.6); motes.update(t);
+      clouds.forEach((c, i) => c.set({ x: [200, 1100, 1900, -500][i] + t * 12 }));
+      tiny.forEach((kk, i) => kk.set({ x: 880 + i * 34, y: 1010, armR: 150 + Math.sin(t * 8 + i) * 25, armL: 12, jump: Math.max(0, Math.sin(t * 5 + i)) * 6, blink: 0 }));
+      birds.forEach((b, i) => b.set({ x: -200 + (t - mid(12)) * 300 + i * 80, y: 300 + i * 30 + Math.sin(t * 3 + i) * 10, flap: (Math.sin(t * 18 + i) + 1) / 2 }));
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 12：s13 —— 古老的铜钟，挂在大青树粗壮的枝干上
+ * ===================================================================== */
+shot({
+  name: 'bellclose', start: mid(13), end: mid(14),
+  build(cam) {
+    const s = 13;
+    const tHang = at(s, '挂在'), tThick = at(s, '粗壮');
+    skyRect(cam, [[0, '#9fd0ea'], [1, '#e9f3d8']]);
+    // 背景虚化的树叶光斑
+    const bokeh = g(cam);
+    const r = rng(5);
+    for (let i = 0; i < 40; i++) el('circle', { cx: R(r() * 2400 - 200), cy: R(r() * 1400 - 200), r: R(30 + r() * 90), fill: ['#7ab85a', '#9ccf6a', '#5f9e4a', '#fff4c0'][i % 4], opacity: R(0.25 + r() * 0.3) }, bokeh);
+    // 粗壮的枝干（带树皮纹理和青苔）
+    add(cam, `<path d="M -400 60 C 300 120 900 230 2400 60 L 2400 330 C 1500 300 1200 360 900 380 C 500 400 200 330 -400 330 Z" fill="#6e5038"/>
+      <path d="M 1500 200 C 1700 100 1900 -60 2100 -300 L 2300 -300 C 2100 -20 1900 160 1700 260 Z" fill="#6e5038"/>
+      <path d="M -400 300 C 200 310 600 380 900 370 C 1200 360 1600 290 2400 300" stroke="#4e3826" stroke-width="22" fill="none" opacity=".45"/>
+      <path d="M -400 150 C 300 190 900 270 2400 170" stroke="#8a6a4a" stroke-width="18" fill="none" opacity=".6"/>
+      ${Array.from({ length: 30 }, (_, i) => `<path d="M ${-300 + i * 90} ${200 + Math.sin(i) * 20} q 30 ${10 + (i % 3) * 6} 60 0" stroke="#4e3826" stroke-width="5" fill="none" opacity=".6"/>`).join('')}
+      ${Array.from({ length: 16 }, (_, i) => `<ellipse cx="${-200 + i * 160}" cy="${150 + Math.sin(i * 1.3) * 18}" rx="${50 + (i % 3) * 20}" ry="16" fill="#7fae4a" opacity=".85"/>`).join('')}
+`);
+    const leafG = g(cam);
+    for (let i = 0; i < 26; i++) add(leafG, `<ellipse cx="${R(-200 + i * 95)}" cy="${R(120 + (i % 2 ? -40 : 30) + Math.sin(i) * 20)}" rx="44" ry="20" fill="${['#3f8a44', '#58a84c', '#2f6b3a'][i % 3]}" transform="rotate(${(i % 2 ? -25 : 30)} ${R(-200 + i * 95)} ${R(120 + (i % 2 ? -40 : 30) + Math.sin(i) * 20)})"/>`);
+    const bell = A.bell(cam, 820, 300, 2.3);
+    const bird = A.bird(cam, { color: '#ffcf3f', s: 1.1 });
+    // 光束
+    const rays = g(cam, { opacity: 0.5 });
+    for (let i = 0; i < 6; i++) add(rays, `<path d="M ${1500 + i * 120} -300 L ${600 + i * 170} 1400 L ${700 + i * 170} 1400 L ${1560 + i * 120} -300 Z" fill="#fff8d8" opacity="${0.12 + (i % 2) * 0.08}"/>`);
+    const motes = A.motes(cam, 30, [0, 0, 1920, 1100], 17);
+    return (t) => {
+      const k = prog(t, mid(13), mid(14), 'sine');
+      camera(cam, keys(t, [[mid(13), 840], [tHang, 860], [tThick + 0.5, P(1050, 900)]]), keys(t, [[mid(13), 600], [tThick + 0.5, P(480, 560)]]), keys(t, [[mid(13), P(1.2, 1.15)], [tThick + 0.5, P(0.92, 0.9)]]));
+      tf(bokeh, `translate(${R(Math.sin(t * 0.3) * 30)} 0)`);
+      bell.update(Math.sin(t * 1.3) * 2.2, 0.25 + 0.1 * Math.sin(t * 2));
+      tf(leafG, `translate(0 ${R(Math.sin(t * 1.2) * 4)})`);
+      op(rays, 0.4 + 0.15 * Math.sin(t * 0.8));
+      motes.update(t);
+      // 小鸟飞来落在钟顶
+      const bk = prog(t, tThick - 0.6, tThick + 0.8, 'out');
+      bird.set({ x: lerp(1900, 860, bk), y: lerp(-100, 412, bk) - Math.sin(bk * Math.PI) * 60, flap: bk < 1 ? (Math.sin(t * 22) + 1) / 2 : 0, flip: -1, head: bk >= 1 ? Math.sin(t * 2) * 10 : 0 });
+    };
+  },
+});
+
+/* =====================================================================
+ * 镜头 13：s14 —— 凤尾竹的影子，在洁白的粉墙上摇晃……（+ 片尾）
+ * ===================================================================== */
+shot({
+  name: 'bamboo', start: mid(14), end: K.T.duration + 1, fadeOut: 0,
+  build(cam) {
+    // 暖白粉墙 + 瓦檐
+    A.rect(cam, -1500, -1500, 5000, 4000, lg([[0, '#fffaf0'], [1, '#f6ecd8']]));
+    add(cam, `<rect x="-1500" y="-200" width="5000" height="70" fill="#5e524a"/><rect x="-1500" y="-140" width="5000" height="16" fill="#3e342e"/>
+      ${Array.from({ length: 60 }, (_, i) => `<path d="M ${-1500 + i * 84} -200 q 42 -30 84 0" fill="#6e625a"/>`).join('')}
+      <rect x="-1500" y="980" width="5000" height="400" fill="#d9cbb0"/><rect x="-1500" y="975" width="5000" height="10" fill="#c4b494"/>`);
+    // 墙上的竹影（用阴影色画的竹子，斜投影）
+    const shadowG = g(cam, { opacity: 0.32, transform: 'skewX(-18)' });
+    const sh1 = A.bamboo(shadowG, 1150, 1000, 1.25, { seed: 31, stem: '#4a5a78', leaf: '#4a5a78', node: '#4a5a78', n: 12, lean: -0.6 });
+    const sh2 = A.bamboo(shadowG, 650, 1000, 1.0, { seed: 32, stem: '#4a5a78', leaf: '#4a5a78', node: '#4a5a78', n: 9, lean: -0.3 });
+    // 阳光斑驳
+    const sunPatch = el('ellipse', { cx: 700, cy: 450, rx: 900, ry: 500, fill: rg([[0, '#fff1c8', 0.5], [1, '#fff1c8', 0]]) }, cam);
+    // 真实的凤尾竹（画面右侧）
+    const real = A.bamboo(cam, P(1800, 1000), 1000, P(1.2, 1.05), { seed: 33, n: 14, lean: -0.7, stem: ['#7fb04e', '#6fa14a', '#8cbf58'] });
+    add(cam, `<ellipse cx="${P(1800, 1000)}" cy="1000" rx="160" ry="24" fill="#8a7a5a" opacity=".5"/>`);
+    const motes = A.motes(cam, 18, [0, 0, 1920, 1000], 21);
+    const butterfly = A.butterfly(cam, { s: 0.9, c1: '#ffd36b', c2: '#ff9a6b' });
+    const outroA = S(14).end + 1.4;
+    K.setOutroWindow(outroA, K.T.duration);
+    return (t) => {
+      const k = prog(t, mid(14), K.T.duration, 'sine');
+      camera(cam, lerp(P(960, 760), P(1000, 700), k), 480, P(1.0, 1.0) + k * 0.05);
+      sh1.update(t * 0.8, 2.6); sh2.update(t * 0.8 + 2, 2.6); real.update(t * 0.8, 2.2);
+      tf(shadowG, `skewX(-18) translate(${R(Math.sin(t * 0.9) * 14)} 0)`);
+      op(sunPatch, 0.7 + 0.2 * Math.sin(t * 0.7));
+      motes.update(t);
+      butterfly.set({ x: 300 + (t - mid(14)) * 90, y: 520 + Math.sin(t * 2) * 60, flap: (Math.sin(t * 16) + 1) / 2, rot: Math.sin(t * 2) * 15 });
+      // 片尾时画面稍稍压暗，让标题更醒目
+      op(K.flash, 0);
+    };
+  },
+});
+
+window.SCENE_READY = true;
+</script>
+</body>
+</html>

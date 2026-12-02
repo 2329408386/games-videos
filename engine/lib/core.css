@@ -1,0 +1,35 @@
+@font-face { font-family: "WenKai"; src: url("../fonts/LXGWWenKai-Regular.ttf"); }
+html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+#stage { position: relative; overflow: hidden; background: #cfe6ef; font-family: "WenKai", "Noto Serif CJK SC", serif; }
+#svg { position: absolute; left: 0; top: 0; display: block; }
+
+/* ---------- 字幕 ---------- */
+#subtitle { position: absolute; left: 0; right: 0; bottom: 58px; display: flex; justify-content: center; pointer-events: none; }
+.sub-inner {
+  padding: 14px 44px 18px; border-radius: 999px;
+  background: linear-gradient(180deg, rgba(58, 38, 20, .62), rgba(40, 26, 12, .72));
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .25), inset 0 1px 0 rgba(255, 240, 200, .25);
+  font-size: 62px; line-height: 1.2; letter-spacing: 4px; color: #fffaf0; white-space: nowrap;
+  text-shadow: 0 2px 3px rgba(0, 0, 0, .55);
+}
+.sub-inner span { display: inline-block; transition: none; color: #fffaf0; }
+.sub-inner span.on { color: #ffd45c; transform: translateY(calc(var(--k) * -2px)); text-shadow: 0 0 14px rgba(255, 200, 80, .55), 0 2px 3px rgba(0, 0, 0, .6); }
+
+/* 竖屏 */
+body.portrait #subtitle { bottom: 300px; padding: 0 40px; }
+body.portrait .sub-inner { font-size: 54px; letter-spacing: 2px; padding: 16px 34px 20px; border-radius: 40px; white-space: normal; text-align: center; max-width: 960px; }
+
+/* ---------- 片头 / 片尾 ---------- */
+#titlecard { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
+.tc-meta { font-size: 40px; letter-spacing: 8px; color: #fff6dc; padding: 8px 30px; border-radius: 999px; background: rgba(120, 70, 20, .45); text-shadow: 0 2px 4px rgba(0,0,0,.4); margin-bottom: 26px; }
+.tc-title { font-size: 168px; letter-spacing: 14px; line-height: 1.15; }
+.tc-title span { display: inline-block; color: #fffdf3;
+  -webkit-text-stroke: 10px #8a3e10; paint-order: stroke fill; font-weight: bold;
+  text-shadow: 0 6px 0 #a8541c, 0 10px 18px rgba(60, 20, 0, .55), 0 0 40px rgba(255, 220, 140, .6); }
+.tc-author { margin-top: 26px; font-size: 54px; letter-spacing: 10px; color: #fff6dc; text-shadow: 0 2px 6px rgba(0,0,0,.55); }
+body.portrait .tc-title { font-size: 128px; letter-spacing: 8px; text-align: center; max-width: 1000px; }
+body.portrait .tc-meta { font-size: 34px; letter-spacing: 4px; }
+body.portrait #titlecard { justify-content: flex-start; padding-top: 420px; }
+
+/* ---------- 场景内文字标签 ---------- */
+.tag { font-family: "WenKai", serif; font-size: 44px; font-weight: bold; }

@@ -1,0 +1,131 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html, body { margin: 0; background: transparent; }
+body { width: 1080px; height: 1920px; position: relative; font-family: "Noto Sans CJK SC", sans-serif; font-weight: 700; }
+#c { position: absolute; left: 0; right: 0; top: 140px; display: flex; justify-content: center; }
+#c > .sign { flex: none; }
+.panel, .row, .tag, .txt, .t-vol, .t-name, .t-ep, .big, .note { white-space: nowrap; }
+.sign { position: relative; padding: 18px; border-radius: 46px;
+  background: linear-gradient(180deg, #d9984f 0%, #b9772f 55%, #9c5f22 100%);
+  box-shadow: 0 10px 0 #6e3e14, 0 22px 30px rgba(0,0,0,.35), inset 0 3px 0 rgba(255,255,255,.35); }
+.sign::before, .sign::after { content: ""; position: absolute; top: 22px; width: 18px; height: 18px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff2c4, #a8742c); box-shadow: 0 2px 0 #6e3e14; }
+.sign::before { left: 22px; } .sign::after { right: 22px; }
+.panel { background: linear-gradient(180deg, #fffaf0, #fbefd6); border-radius: 32px; padding: 26px 56px 30px; text-align: center;
+  box-shadow: inset 0 0 0 4px #f0d9ae; min-width: 520px; }
+.big { font-size: 118px; line-height: 1.1; color: #ffcf33; font-weight: 900; letter-spacing: 6px;
+  -webkit-text-stroke: 10px #6b3a12; paint-order: stroke fill; text-shadow: 0 8px 0 #6b3a12; }
+.py { font-size: 46px; color: #e8590c; font-family: "Noto Sans CJK SC", sans-serif; letter-spacing: 2px; margin-top: 4px; }
+.note { font-size: 42px; color: #5a3a1a; margin-top: 14px; font-weight: 700; }
+.head { display: inline-block; font-size: 40px; color: #fff; background: #e8590c; border-radius: 26px; padding: 4px 28px; margin-bottom: 14px; }
+.row { display: flex; align-items: center; justify-content: center; gap: 22px; margin: 10px 0; }
+.tag { font-size: 38px; color: #fff; background: #3b82f6; border-radius: 20px; padding: 4px 18px; }
+.tag.anti { background: #e03131; } .tag.near { background: #2f9e44; } .tag.py2 { background: #7048e8; min-width: 120px; }
+.txt { font-size: 66px; color: #4a2a0c; }
+.pair { display: flex; gap: 40px; justify-content: center; }
+.pc { text-align: center; }
+.pc .ch { width: 170px; height: 170px; border-radius: 34px; display: flex; align-items: center; justify-content: center; font-size: 130px; color: #fff; font-weight: 900;
+  -webkit-text-stroke: 6px rgba(0,0,0,.25); paint-order: stroke fill; }
+.pc .w { font-size: 52px; color: #4a2a0c; margin-top: 8px; }
+/* 修改符号 */
+.mk { position: relative; display: block; width: fit-content; padding: 104px 16px 26px; margin: 0 auto; }
+.mk-line { font-size: 62px; color: #4a2a0c; white-space: nowrap; line-height: 1.2; }
+.mk svg, .ico { overflow: visible; }
+.mk svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.pen { fill: none; stroke: #e03131; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+.pen-t { fill: #e03131; font-weight: 900; text-anchor: middle; dominant-baseline: central; font-family: "Noto Sans CJK SC", sans-serif; }
+.ico { width: 150px; height: 84px; flex: none; }
+/* 片头 */
+.t-vol { display: inline-block; font-size: 54px; color: #fff8e1; background: #8a4b17; border-radius: 30px; padding: 6px 36px; margin-bottom: 10px; }
+.t-name { font-size: 96px; color: #ffcf33; font-weight: 900; -webkit-text-stroke: 12px #6b3a12; paint-order: stroke fill; text-shadow: 0 9px 0 #6b3a12; line-height: 1.25; }
+.t-ep { font-size: 76px; color: #fffaf0; font-weight: 900; -webkit-text-stroke: 9px #c2410c; paint-order: stroke fill; margin-top: 6px; }
+</style></head>
+<body><div id="c"></div>
+<script>
+const C = document.getElementById('c');
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const NS = 'http://www.w3.org/2000/svg';
+const ICON = {
+  fix: '<ellipse class="pen" cx="34" cy="60" rx="22" ry="16"/><path class="pen" d="M50 50 Q70 30 96 26"/><circle class="pen" cx="116" cy="24" r="19"/>',
+  add: '<path class="pen" d="M28 76 L44 58 L60 76"/><path class="pen" d="M44 58 L44 26 Q44 20 52 20"/><ellipse class="pen" cx="90" cy="20" rx="38" ry="17"/>',
+  del: '',
+};
+// 删除号：一笔绕圈（略成螺旋），收笔越过起笔、在右边出头，再往右上拉出两个小圈
+function delMark(cx, cy, rx, ry, k = 1) {
+  // 起笔在右下圈外（出头），绕一整圈后收笔与起笔在右侧交叉，再往右上拉出两个小圈
+  const pts = [], P = (a, f) => { const t = a * Math.PI / 180; pts.push([cx + rx * f * Math.cos(t), cy + ry * f * Math.sin(t)]); };
+  for (let a = 28; a >= -10; a -= 3) P(a, 1.0 + 0.2 * (a + 10) / 38);
+  for (let a = -13; a >= -370; a -= 6) P(a, 1.0);
+  for (let a = -373; a >= -405; a -= 3) P(a, 1.0 + 0.22 * (-370 - a) / 35);
+  const [ex, ey] = pts[pts.length - 1];
+  const tx = ex + 24 * k, ty = ey - 18 * k, r = 9 * k;
+  const d = 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L') + ` L${tx} ${ty}`;
+  return `<path class="pen" d="${d}"/><circle class="pen" cx="${tx + r * 0.8}" cy="${ty - r * 0.9}" r="${r}"/>` +
+         `<circle class="pen" cx="${tx + r * 2.8}" cy="${ty - r * 0.9}" r="${r}"/>`;
+}
+ICON.del = delMark(50, 52, 38, 19, 0.85);
+const icon = k => `<svg class="ico" viewBox="0 0 150 84">${ICON[k]}</svg>`;
+function drawMark(box, m, hide) {
+  const svg = box.querySelector('svg'), B = box.getBoundingClientRect();
+  const R = [...box.querySelectorAll('.mk-line span')].map(e => { const r = e.getBoundingClientRect();
+    return { l: r.left - B.left, r: r.right - B.left, t: r.top - B.top, b: r.bottom - B.top }; });
+  const add = (tag, attrs, text) => { const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]); if (text) e.textContent = text; svg.appendChild(e); return e; };
+  const a = R[m.at], z = R[m.at + (m.len || 1) - 1];
+  const cx = (a.l + z.r) / 2, cy = (a.t + a.b) / 2, h = a.b - a.t, fs = 46;
+  const bub = (x, y, w) => { const rx = Math.max(30, w.length * fs * 0.55 + 14);
+    add('ellipse', { class: 'pen', cx: x, cy: y, rx, ry: 30 }); add('text', { class: 'pen-t', x, y: y + 2, 'font-size': fs }, w); return rx; };
+  if (m.type === 'fix') {
+    const rx = (z.r - a.l) / 2 + 8, ry = h * 0.42;
+    add('ellipse', { class: 'pen', cx, cy, rx, ry });
+    const bx = cx + rx + 70, by = a.t - 52;
+    add('path', { class: 'pen', d: `M${cx + rx * 0.72} ${cy - ry * 0.72} Q${cx + rx + 10} ${by + 30} ${bx - 34} ${by + 14}` });
+    bub(bx, by, m.word);
+  } else if (m.type === 'add') {
+    const x = a.l, yb = a.b - 4;
+    add('path', { class: 'pen', d: `M${x - 15} ${yb + 18} L${x} ${yb} L${x + 15} ${yb + 18}` });
+    add('path', { class: 'pen', d: `M${x} ${yb} L${x} ${a.t - 34}` });
+    bub(x, a.t - 64, m.word);
+  } else if (m.type === 'del') {
+    const rx = (z.r - a.l) / 2 + 14, ry = h * 0.46;
+    svg.insertAdjacentHTML('beforeend', delMark(cx, cy, rx, ry, 1.1));
+  }
+  if (hide) svg.style.visibility = 'hidden';
+}
+window.draw = d => {
+  let h = '';
+  if (d.type === 'title') {
+    h = `<div class="sign"><div class="panel" style="padding:34px 60px 40px">
+      <div class="t-vol">${d.tag ? esc(d.tag) : `${esc(d.vol)} · 第${d.no}课`}</div>
+      <div class="t-name">${d.tag ? esc(d.lesson) : `《${esc(d.lesson)}》`}</div>
+      <div class="t-ep">${esc(d.ep)}</div></div></div>`;
+  } else {
+    let inner = '';
+    if (d.head) inner += `<div class="head">${esc(d.head)}</div>`;
+    if (d.big) inner += `<div class="big">${esc(d.big)}</div>`;
+    if (d.py) inner += `<div class="py">${esc(d.py)}</div>`;
+    if (d.pair) {
+      const cols = ['#ff8a3d', '#20a99a'];
+      inner += `<div class="pair">${d.pair.map(([c, w], i) => `<div class="pc"><div class="ch" style="background:${cols[i]}">${esc(c)}</div><div class="w">${esc(w)}</div></div>`).join('')}</div>`;
+    }
+    if (d.rows) inner += d.rows.map(([t, x]) => {
+      const cls = t === '反义词' ? 'anti' : t === '近义词' ? 'near' : /[a-zāáǎàēéěèīíǐìōóǒòūúǔù]/.test(t) ? 'py2' : '';
+      const tg = t && t[0] === '@' ? icon(t.slice(1)) : t ? `<span class="tag ${cls}">${esc(t)}</span>` : '';
+      return `<div class="row">${tg}<span class="txt">${esc(x)}</span></div>`;
+    }).join('');
+    if (d.mark) inner += `<div class="mk"><div class="mk-line">${[...d.mark.text].map(c => `<span>${esc(c)}</span>`).join('')}</div><svg></svg></div>`;
+    if (d.note) inner += `<div class="note">${esc(d.note)}</div>`;
+    h = `<div class="sign"><div class="panel">${inner}</div></div>`;
+  }
+  C.innerHTML = h;
+  const el = C.firstElementChild;
+  const mk = C.querySelector('.mk'); if (mk) drawMark(mk, d.mark, d.hideMark);
+  const w0 = el.getBoundingClientRect().width;
+  if (w0 > 1000) el.style.zoom = (1000 / w0).toFixed(4);  // 太宽就整体缩小，不换行
+  const r = el.getBoundingClientRect();
+  const pad = 30;
+  return { x: Math.max(0, Math.floor(r.left - pad)), y: Math.max(0, Math.floor(r.top - pad)), width: Math.ceil(r.width + pad * 2), height: Math.ceil(r.height + pad * 2 + 20) };
+};
+document.fonts.ready.then(() => { window.READY = true; });
+</script></body></html>
