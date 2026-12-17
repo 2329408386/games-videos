@@ -1,0 +1,1193 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "多边形的面积",
+  "ep_title": "平行四边形的面积",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 多边形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school garden with two vegetable plots side by side bordered by low wooden planks: one rectangular plot and one slanted parallelogram plot, both full of green lettuce. The penguin stands between them scratching his head, the bunny girl holds a small notebook",
+      "action": "The penguin looks back and forth between the two plots, puzzled; the bunny girl smiles and taps her notebook with a pencil.",
+      "lines": [
+        [
+          "墨",
+          "这块平行四边形的菜地，面积怎么算呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "把它变成长方形，就好算啦！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_cut",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "剪一剪，拼一拼",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70
+        },
+        {
+          "id": "pa",
+          "type": "poly",
+          "x": 470.0,
+          "y": 720.0,
+          "pts": [
+            [
+              -280.0,
+              140.0
+            ],
+            [
+              -140.0,
+              -140.0
+            ],
+            [
+              280.0,
+              -140.0
+            ],
+            [
+              140.0,
+              140.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "tz",
+          "type": "poly",
+          "x": 540.0,
+          "y": 720.0,
+          "pts": [
+            [
+              -210.0,
+              -140.0
+            ],
+            [
+              210.0,
+              -140.0
+            ],
+            [
+              70.0,
+              140.0
+            ],
+            [
+              -210.0,
+              140.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "poly",
+          "x": 260.0,
+          "y": 720.0,
+          "pts": [
+            [
+              -70.0,
+              140.0
+            ],
+            [
+              70.0,
+              -140.0
+            ],
+            [
+              70.0,
+              140.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "pts2": [
+            [
+              350.0,
+              140.0
+            ],
+            [
+              490.0,
+              -140.0
+            ],
+            [
+              490.0,
+              140.0
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              330,
+              580
+            ],
+            [
+              330,
+              860
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "拼成了长方形",
+          "x": 540,
+          "y": 1110,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "高"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "剪下"
+          ],
+          "do": "set",
+          "obj": "tz",
+          "prop": "op",
+          "v": 1,
+          "dur": 0.05
+        },
+        {
+          "at": [
+            0,
+            "剪下"
+          ],
+          "do": "set",
+          "obj": "tr",
+          "prop": "op",
+          "v": 1,
+          "dur": 0.05
+        },
+        {
+          "at": [
+            0,
+            "剪下"
+          ],
+          "do": "hide",
+          "obj": "pa",
+          "dur": 0.05
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "set",
+          "obj": "tr",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "沿着高剪下左边这个三角形，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "向右平移到另一边，拼成一个长方形！",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "面积不变",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70
+        },
+        {
+          "id": "re",
+          "type": "poly",
+          "x": 540.0,
+          "y": 720.0,
+          "pts": [
+            [
+              -210.0,
+              -140.0
+            ],
+            [
+              210.0,
+              -140.0
+            ],
+            [
+              210.0,
+              140.0
+            ],
+            [
+              -210.0,
+              140.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "L1",
+          "type": "text",
+          "text": "长 = 底",
+          "x": 540,
+          "y": 910,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "W1",
+          "type": "text",
+          "text": "宽 = 高",
+          "x": 860,
+          "y": 720,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "长方形面积 = 长 × 宽",
+            "平行四边形面积 = [r]底 × 高[/]",
+            "[o]S = ah[/]"
+          ],
+          "fs": 54,
+          "build": true,
+          "lh": 78
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长"
+          ],
+          "do": "show",
+          "obj": "L1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "宽"
+          ],
+          "do": "show",
+          "obj": "W1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "面积没变"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "底乘高"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "长方形的长就是平行四边形的底，宽就是高。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "面积没变，所以平行四边形面积等于底乘高！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "用字母写，就是这样。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：菜地的面积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540.0,
+          "y": 650.0,
+          "pts": [
+            [
+              -300.0,
+              150.0
+            ],
+            [
+              -180.0,
+              -150.0
+            ],
+            [
+              300.0,
+              -150.0
+            ],
+            [
+              180.0,
+              150.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              360,
+              500
+            ],
+            [
+              360,
+              800
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "5m",
+          "x": 415,
+          "y": 650,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "8m",
+          "x": 480.0,
+          "y": 850,
+          "size": 50,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "8 × 5 = 40（m²）"
+          ],
+          "fs": 72,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底八米"
+          ],
+          "do": "show",
+          "obj": "bl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高五米"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "高五米"
+          ],
+          "do": "show",
+          "obj": "hl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一块平行四边形菜地，底八米，高五米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "八乘五等于四十，面积是四十平方米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "用哪条边？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 485.0,
+          "y": 740.0,
+          "pts": [
+            [
+              -315.0,
+              140.0
+            ],
+            [
+              -105.0,
+              -140.0
+            ],
+            [
+              315.0,
+              -140.0
+            ],
+            [
+              105.0,
+              140.0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              380,
+              600
+            ],
+            [
+              380,
+              880
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "4cm",
+          "x": 440,
+          "y": 740,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "sl",
+          "type": "text",
+          "text": "5cm",
+          "x": 205,
+          "y": 720,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "6cm",
+          "x": 380.0,
+          "y": 930,
+          "size": 48,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "6 × 5 = 30"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 1030,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1140,
+          "lines": [
+            "[g]6 × 4 = 24（cm²）[/]"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sl"
+        },
+        {
+          "at": [
+            0,
+            "六乘五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "斜边"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "斜边"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "不是高"
+          ],
+          "do": "show",
+          "obj": "hl"
+        },
+        {
+          "at": [
+            2,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "底六厘米，这条边五厘米，六乘五等于三十！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "五厘米是斜边，不是高！要用底乘高。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "六乘四，等于二十四平方厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：反过来求高",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 570.0,
+          "y": 640.0,
+          "pts": [
+            [
+              -330.0,
+              180.0
+            ],
+            [
+              -150.0,
+              -180.0
+            ],
+            [
+              330.0,
+              -180.0
+            ],
+            [
+              150.0,
+              180.0
+            ]
+          ],
+          "fill": "#d0bfff",
+          "color": "#7048e8"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              420,
+              460
+            ],
+            [
+              420,
+              820
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 1
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "?m",
+          "x": 470,
+          "y": 640,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "8m",
+          "x": 480.0,
+          "y": 870,
+          "size": 50,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "面积 48m²",
+          "x": 680,
+          "y": 660,
+          "size": 50,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "高 = 面积 ÷ 底",
+            "48 ÷ 8 = 6（m）"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "hl"
+        },
+        {
+          "at": [
+            1,
+            "面积除以底"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "六米"
+          ],
+          "do": "text",
+          "obj": "hl",
+          "text": "6m"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "面积是四十八平方米，底八米，高是多少？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "面积等于底乘高，那高就等于面积除以底！",
+          {
+            "ctx": "思考后回答"
+          }
+        ],
+        [
+          "墨",
+          "四十八除以八，高是六米。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "平行四边形面积 = 底 × 高",
+            "S = ah",
+            "（拼成长方形推导）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底乘高"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：平行四边形的面积等于底乘高，是拼成长方形推出来的。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：底十二米，高七米的平行四边形，面积是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "十二乘七，八十四平方米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540.0,
+          "y": 682.5,
+          "pts": [
+            [
+              -340.0,
+              157.5
+            ],
+            [
+              -200.0,
+              -157.5
+            ],
+            [
+              340.0,
+              -157.5
+            ],
+            [
+              200.0,
+              157.5
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "12m",
+          "x": 470,
+          "y": 890,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              340,
+              525
+            ],
+            [
+              340,
+              840
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131"
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "7m",
+          "x": 390,
+          "y": 690,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": false
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "12 × 7 = 84（m²）",
+          "x": 480,
+          "y": 1100,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 893,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same school garden vegetable plots; the penguin and the bunny girl stand at the corner of the parallelogram plot holding a long measuring tape stretched straight across it",
+      "action": "They stretch the tape straight across the plot, look at each other and give a high five, then wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "割补成长方形，底乘高就是面积！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次看看，长方形框架拉一拉会怎样！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

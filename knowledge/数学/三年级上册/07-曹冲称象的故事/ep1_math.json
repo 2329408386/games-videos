@@ -1,0 +1,1122 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "曹冲称象的故事",
+  "ep_title": "曹冲称象与等量代换",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 曹冲称象的故事",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A big round wooden washtub full of clear water on the grass of a sunny backyard; floating in it is a small wooden toy boat; next to the tub on the grass sit a small grey toy elephant and a little pile of smooth pebbles. The penguin kneels by the tub holding the toy elephant up in both flippers with a puzzled face; the bunny girl kneels beside him smiling, pointing at the floating toy boat",
+      "action": "The penguin lifts the toy elephant and asks with a puzzled face; then the bunny girl points at the toy boat and answers brightly.",
+      "lines": [
+        [
+          "墨",
+          "大象那么重，秤都放不下，古人怎么称它呀？",
+          {
+            "ctx": "发愁、好奇"
+          }
+        ],
+        [
+          "柚",
+          "有个叫曹冲的小朋友，想了个妙招！",
+          {
+            "ctx": "神秘、兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_elephant",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b1",
+          "type": "boat",
+          "x": 540,
+          "y": 640,
+          "w": 480,
+          "s": 1.3,
+          "load": "大象",
+          "loadColor": "#868e96",
+          "loadW": 220,
+          "loadH": 140,
+          "lfs": 60,
+          "mkAt": 17.5,
+          "hidden": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "画线做记号",
+          "x": 540,
+          "y": 1100,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "mka",
+          "type": "arrow",
+          "x1": 170,
+          "y1": 541,
+          "x2": 312,
+          "y2": 659,
+          "hidden": true
+        },
+        {
+          "id": "mkt",
+          "type": "text",
+          "text": "记号线",
+          "x": 170,
+          "y": 496,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b1",
+          "prop": "lk",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "船上"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "lk",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下沉"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "sink",
+          "v": 0.45,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "画一条线"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "mk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "画一条线"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "画一条线"
+          ],
+          "do": "show",
+          "obj": "mka",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "画一条线"
+          ],
+          "do": "show",
+          "obj": "mkt",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            2,
+            "沉了多少"
+          ],
+          "do": "pulse",
+          "obj": "t",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先把大象赶到船上，船就往下沉。",
+          {
+            "ctx": "讲故事一样"
+          }
+        ],
+        [
+          "柚",
+          "在船身齐水面的地方，画一条线。",
+          {
+            "ctx": "讲故事一样"
+          }
+        ],
+        [
+          "墨",
+          "这条线记住了船沉了多少！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_stones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b1",
+          "type": "boat",
+          "x": 540,
+          "y": 640,
+          "w": 480,
+          "s": 1.3,
+          "load": "大象",
+          "loadColor": "#868e96",
+          "loadW": 220,
+          "loadH": 140,
+          "lfs": 60,
+          "mkAt": 17.5,
+          "sink": 0.45,
+          "hidden": false
+        },
+        {
+          "id": "b2",
+          "type": "boat",
+          "x": 540,
+          "y": 640,
+          "w": 480,
+          "s": 1.3,
+          "load": "石头",
+          "loadColor": "#a9714b",
+          "loadW": 220,
+          "loadH": 140,
+          "lfs": 60,
+          "mkAt": 17.5,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "石头的重量 = 大象的重量",
+          "x": 540,
+          "y": 1100,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "mka",
+          "type": "arrow",
+          "x1": 170,
+          "y1": 541,
+          "x2": 312,
+          "y2": 659,
+          "hidden": false
+        },
+        {
+          "id": "mkt",
+          "type": "text",
+          "text": "记号线",
+          "x": 170,
+          "y": 496,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b1",
+          "prop": "mk",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b2",
+          "prop": "mk",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b2",
+          "prop": "lk",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "牵走大象"
+          ],
+          "do": "hide",
+          "obj": "mka"
+        },
+        {
+          "at": [
+            0,
+            "牵走大象"
+          ],
+          "do": "hide",
+          "obj": "mkt"
+        },
+        {
+          "at": [
+            1,
+            "一样重"
+          ],
+          "do": "show",
+          "obj": "mka"
+        },
+        {
+          "at": [
+            1,
+            "一样重"
+          ],
+          "do": "show",
+          "obj": "mkt"
+        },
+        {
+          "at": [
+            0,
+            "牵走大象"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "lk",
+          "v": 0,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "牵走大象"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "sink",
+          "v": 0,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            0,
+            "装石头"
+          ],
+          "do": "hide",
+          "obj": "b1",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "装石头"
+          ],
+          "do": "show",
+          "obj": "b2",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "装石头"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "lk",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "直到"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "sink",
+          "v": 0.45,
+          "dur": 1.5
+        },
+        {
+          "at": [
+            1,
+            "一样重"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "牵走大象，往船上装石头，直到水面碰到那条线。",
+          {
+            "ctx": "讲故事一样"
+          }
+        ],
+        [
+          "墨",
+          "石头和大象，一样重！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_weigh",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "st",
+          "type": "items",
+          "kind": "ball",
+          "n": 12,
+          "cols": 4,
+          "gap": 150,
+          "size": 52,
+          "x": 540,
+          "y": 520,
+          "group": 4,
+          "hidden": false
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "分开称，再加起来",
+          "x": 540,
+          "y": 820,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "石头的总重量",
+            "= 大象的重量"
+          ],
+          "fs": 64,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分开称"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "分开称"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "加起来"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "石头一块块小，可以分开称，再加起来。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "加起来的重量，就是大象的重量！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_idea",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "等量代换",
+          "x": 540,
+          "y": 320,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "大象",
+          "x": 300,
+          "y": 600,
+          "size": 80,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "=",
+          "x": 540,
+          "y": 600,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "石头",
+          "x": 780,
+          "y": 600,
+          "size": 80,
+          "color": "#a9714b",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 780,
+          "y1": 700,
+          "x2": 300,
+          "y2": 700,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "rp",
+          "type": "text",
+          "text": "用石头替换大象来称",
+          "x": 540,
+          "y": 800,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "替换的量要相等",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tt"
+        },
+        {
+          "at": [
+            0,
+            "等量代换"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "等量代换"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "等量代换"
+          ],
+          "do": "show",
+          "obj": "b",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "替换"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            0,
+            "替换"
+          ],
+          "do": "show",
+          "obj": "rp"
+        },
+        {
+          "at": [
+            1,
+            "一定要相等"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这个办法叫等量代换：用一个相等的量去替换另一个量。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "柚",
+          "替换的时候，两个量一定要相等。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b2",
+          "type": "boat",
+          "x": 540,
+          "y": 640,
+          "w": 480,
+          "s": 1.3,
+          "load": "石头",
+          "loadColor": "#a9714b",
+          "loadW": 220,
+          "loadH": 140,
+          "lfs": 60,
+          "mkAt": 17.5,
+          "sink": 0.1,
+          "hidden": false
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 380,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "mka",
+          "type": "arrow",
+          "x1": 170,
+          "y1": 509,
+          "x2": 312,
+          "y2": 627,
+          "hidden": false
+        },
+        {
+          "id": "mkt",
+          "type": "text",
+          "text": "记号线",
+          "x": 170,
+          "y": 464,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": false
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "还没到线",
+          "x": 540,
+          "y": 1080,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 380,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b2",
+          "prop": "mk",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "差不多"
+          ],
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "没到"
+          ],
+          "do": "pulse",
+          "obj": "q",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "hide",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "hide",
+          "obj": "mka"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "hide",
+          "obj": "mkt"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "sink",
+          "v": 0.45,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 1.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "石头装得差不多就行了吧？",
+          {
+            "ctx": "随意、想偷懒"
+          }
+        ],
+        [
+          "柚",
+          "不行哦！水面没到那条线，石头就比大象轻。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "等量代换",
+            "把一个量用另一个相等的量替换",
+            "替换时，要保证替换的量相等"
+          ],
+          "fs": 54,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "等量代换"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相等的量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "保证"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：等量代换，就是把一个量用另一个相等的量替换，要保证替换的量相等。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "items",
+          "kind": "star",
+          "n": 1,
+          "x": 260,
+          "y": 520,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "=",
+          "x": 430,
+          "y": 520,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 2,
+          "gap": 130,
+          "x": 640,
+          "y": 520,
+          "size": 50,
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "items",
+          "kind": "star",
+          "n": 2,
+          "gap": 130,
+          "x": 230,
+          "y": 820,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "=",
+          "x": 430,
+          "y": 820,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "qm",
+          "type": "text",
+          "text": "？",
+          "x": 700,
+          "y": 820,
+          "size": 110,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 4,
+          "gap": 120,
+          "x": 720,
+          "y": 820,
+          "size": 46,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4个苹果",
+          "x": 600,
+          "y": 1020,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1020,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "一颗星"
+          ],
+          "do": "show",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            0,
+            "一颗星"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            0,
+            "两个苹果"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "两颗星"
+          ],
+          "do": "show",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            0,
+            "两颗星"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            0,
+            "几个"
+          ],
+          "do": "show",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "四个"
+          ],
+          "do": "hide",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "四个"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "四个"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "四个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一颗星和两个苹果一样重，两颗星和几个苹果一样重？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "一颗换两个，两颗就换四个苹果！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "A big round wooden washtub full of clear water on the grass of a sunny backyard; floating in it is a small wooden toy boat; next to the tub on the grass sit a small grey toy elephant and a little pile of smooth pebbles. The toy boat now floats low in the water loaded with pebbles. The bunny girl and the penguin kneel by the tub and high-five each other happily",
+      "action": "The penguin points at the pebble-loaded toy boat and talks happily; then the bunny girl smiles at the camera and talks.",
+      "lines": [
+        [
+          "墨",
+          "用石头换大象，曹冲真聪明！",
+          {
+            "ctx": "佩服、开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来认识更重的质量单位，吨！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

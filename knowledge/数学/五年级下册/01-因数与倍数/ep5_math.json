@@ -1,0 +1,842 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "因数与倍数",
+  "ep_title": "3的倍数的特征",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 因数与倍数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright cozy classroom; the bunny girl and the penguin stand at a wooden table; a small chalkboard on an easel beside them with nothing written on it; the penguin holds a piece of chalk confidently",
+      "action": "The penguin taps the chalkboard and announces his idea; the bunny girl shakes her head gently and smiles.",
+      "lines": [
+        [
+          "墨",
+          "三的倍数，是不是看个位是三、六、九？",
+          {
+            "ctx": "自信"
+          }
+        ],
+        [
+          "柚",
+          "十三个位是三，可它不是三的倍数哦！",
+          {
+            "ctx": "笑着摇头"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_no",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 450,
+          "y": 400,
+          "lines": [
+            "1[r]3[/] ÷ 3 = 4 …… 1"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 920,
+          "y": 400,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 450,
+          "y": 620,
+          "lines": [
+            "1[r]2[/] ÷ 3 = 4"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "o",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 620,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "看个位不管用",
+          "x": 540,
+          "y": 850,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十三除以三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "有余数"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "却是三的倍数"
+          ],
+          "do": "show",
+          "obj": "o",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不管用"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十三除以三有余数；十二个位是二，却是三的倍数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "看个位不管用了！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_sum",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "75",
+          "x": 540,
+          "y": 380,
+          "size": 130
+        },
+        {
+          "id": "s",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "7 + 5 = [r]12[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "12 是 3 的倍数",
+            "→ 75 是 3 的倍数"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 110,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "text": "75 ÷ 3 = 25",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "各位上的数"
+          ],
+          "do": "pulse",
+          "obj": "n",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "七加五"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二是三的倍数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七十五也是"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "v"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要把各位上的数加起来，七加五等于十二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "十二是三的倍数，所以七十五也是三的倍数。"
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 480,
+          "y": 420,
+          "lines": [
+            "124：1 + 2 + 4 = [r]7[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 420,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 480,
+          "y": 660,
+          "lines": [
+            "201：2 + 0 + 1 = [g]3[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "o",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 660,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "201 ÷ 3 = 67",
+          "x": 540,
+          "y": 880,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一加二加四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "不是三的倍数"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二加零加一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于三"
+          ],
+          "do": "show",
+          "obj": "o",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一百二十四：一加二加四等于七，不是三的倍数。",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "墨",
+          "二百零一：二加零加一等于三，是！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_235",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "同时是 2、3、5 的倍数",
+          "x": 540,
+          "y": 340,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "① 个位上是 [r]0[/]",
+            "② 各位上数的和是 [r]3 的倍数[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "30、60、90、120 ……",
+          "x": 540,
+          "y": 820,
+          "size": 66,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位得是零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三的倍数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "同时是二、三、五的倍数呢？个位得是零，",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "各位数字的和还得是三的倍数。"
+        ]
+      ]
+    },
+    {
+      "id": "06_min",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "既是 2 又是 3 的倍数",
+            "最小三位数：[r]102[/]",
+            "1 + 0 + 2 = 3"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 105
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "同时是 2、3、5 的倍数",
+            "最小三位数：[r]120[/]",
+            "1 + 2 + 0 = 3"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 105
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "既是二又是三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百零二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一加零加二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "二、三、五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "一百二十"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "一百二十"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "既是二又是三的倍数，最小的三位数是几？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "一百零二！个位是二，一加零加二等于三。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "那同时是二、三、五的倍数呢？",
+          {
+            "ctx": "追问"
+          }
+        ],
+        [
+          "墨",
+          "个位要是零，最小是一百二十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "各位上的数的和是 3 的倍数",
+            "这个数就是 3 的倍数",
+            "2、3、5 的倍数：个位是 0",
+            "且各数字之和是 3 的倍数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "各位上的数的和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "这个数就是"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位是零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：各位上的数的和是三的倍数，这个数就是三的倍数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "墨",
+          "二、三、五的倍数，还要个位是零！",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "5[r]□[/]1 是 3 的倍数，□ 里可以填几？"
+          ],
+          "fs": 64,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "[r]0、3、6、9[/]",
+            "501　531　561　591"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1010,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "零、三、六、九"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "都可以"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五百几十一是三的倍数，十位可以填几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五加一等于六，零、三、六、九都可以！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom with the blank chalkboard on an easel; the penguin and the bunny girl bump fists cheerfully",
+      "action": "The two friends cheer and wave happily at the camera, the bunny girl speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "三的倍数，要把各位上的数加起来看！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们认识质数和合数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

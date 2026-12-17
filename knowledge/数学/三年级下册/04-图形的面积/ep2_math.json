@@ -1,0 +1,1057 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "图形的面积",
+  "ep_title": "面积单位：平方厘米、平方分米、平方米",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 图形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. A wooden student desk with nothing on top except one closed textbook. The penguin measures the desk top by pressing his flipper down again and again; the bunny girl measures it by laying the textbook down",
+      "action": "The penguin moves his flipper across the desk top step by step, then looks at the bunny girl, confused. The bunny girl lays the book down twice and then shakes her head with a smile.",
+      "lines": [
+        [
+          "墨",
+          "我量课桌面是十二个手掌，你怎么是六本书？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "测量面积，要用统一的面积单位！",
+          {
+            "ctx": "温柔又认真地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_cm2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "边长一厘米的正方形，面积是一平方厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "小骰子的一个面，大约就是一平方厘米！",
+          {
+            "ctx": "开心地联想"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平方厘米",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "sq",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -70.0,
+              -70.0
+            ],
+            [
+              70.0,
+              -70.0
+            ],
+            [
+              70.0,
+              70.0
+            ],
+            [
+              -70.0,
+              70.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6",
+          "fk": 0
+        },
+        {
+          "id": "ls",
+          "type": "text",
+          "text": "边长1厘米",
+          "x": 540,
+          "y": 505.0,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m0",
+          "type": "text",
+          "text": "1平方厘米",
+          "x": 540,
+          "y": 750.0,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "sym",
+          "type": "text",
+          "text": "写作 1cm²",
+          "x": 540,
+          "y": 860,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "dice",
+          "type": "solid",
+          "kind": "cube",
+          "x": 540,
+          "y": 1040,
+          "size": 110,
+          "color": "#ffffff",
+          "hidden": true
+        },
+        {
+          "id": "ld",
+          "type": "text",
+          "text": "小骰子的一个面",
+          "x": 820,
+          "y": 1040,
+          "size": 46,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "sq",
+          "prop": "fk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "面积"
+          ],
+          "do": "show",
+          "obj": "m0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一平方厘米"
+          ],
+          "do": "show",
+          "obj": "sym",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "小骰子"
+          ],
+          "do": "show",
+          "obj": "dice",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个面"
+          ],
+          "do": "show",
+          "obj": "ld"
+        }
+      ]
+    },
+    {
+      "id": "03_dm2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "边长一分米的正方形，面积是一平方分米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "魔方的一个面，大人的手掌，都接近一平方分米。",
+          {
+            "ctx": "开心地联想"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平方分米",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "sq",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -130.0,
+              -130.0
+            ],
+            [
+              130.0,
+              -130.0
+            ],
+            [
+              130.0,
+              130.0
+            ],
+            [
+              -130.0,
+              130.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "fk": 0
+        },
+        {
+          "id": "ls",
+          "type": "text",
+          "text": "边长1分米",
+          "x": 540,
+          "y": 445.0,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 44,
+          "lines": [
+            "1平方分米",
+            "1dm²"
+          ],
+          "build": true,
+          "lh": 64
+        },
+        {
+          "id": "cube",
+          "type": "rect",
+          "x": 300,
+          "y": 1020,
+          "w": 180,
+          "h": 180,
+          "rows": 3,
+          "cols": 3,
+          "shaded": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "hidden": true
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "魔方的一个面",
+          "x": 300,
+          "y": 1150,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "lh",
+          "type": "text",
+          "text": "大人的手掌",
+          "x": 760,
+          "y": 1020,
+          "size": 52,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "sq",
+          "prop": "fk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "面积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "面积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "魔方"
+          ],
+          "do": "show",
+          "obj": "cube",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "魔方"
+          ],
+          "do": "show",
+          "obj": "lc"
+        },
+        {
+          "at": [
+            1,
+            "手掌"
+          ],
+          "do": "show",
+          "obj": "lh",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "04_m2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "边长一米的正方形，面积是一平方米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四个小朋友手拉手围成的正方形，接近一平方米。",
+          {
+            "ctx": "耐心讲解，画面感强"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平方米",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "sq",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -170.0,
+              -170.0
+            ],
+            [
+              170.0,
+              -170.0
+            ],
+            [
+              170.0,
+              170.0
+            ],
+            [
+              -170.0,
+              170.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44",
+          "fk": 0
+        },
+        {
+          "id": "ls",
+          "type": "text",
+          "text": "边长1米",
+          "x": 540,
+          "y": 405.0,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 56,
+          "lines": [
+            "1平方米",
+            "1m²"
+          ],
+          "build": true,
+          "lh": 80
+        },
+        {
+          "id": "k0",
+          "type": "items",
+          "x": 340,
+          "y": 430,
+          "n": 1,
+          "kind": "bunny",
+          "size": 36,
+          "hidden": true
+        },
+        {
+          "id": "k1",
+          "type": "items",
+          "x": 740,
+          "y": 430,
+          "n": 1,
+          "kind": "bunny",
+          "size": 36,
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "items",
+          "x": 740,
+          "y": 810,
+          "n": 1,
+          "kind": "bunny",
+          "size": 36,
+          "hidden": true
+        },
+        {
+          "id": "k3",
+          "type": "items",
+          "x": 340,
+          "y": 810,
+          "n": 1,
+          "kind": "bunny",
+          "size": 36,
+          "hidden": true
+        },
+        {
+          "id": "lk",
+          "type": "text",
+          "text": "小方桌的桌面也接近1平方米",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "sq",
+          "prop": "fk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "面积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "面积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四个小朋友"
+          ],
+          "do": "show",
+          "obj": "k0",
+          "delay": 0.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个小朋友"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "delay": 0.25,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个小朋友"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个小朋友"
+          ],
+          "do": "show",
+          "obj": "k3",
+          "delay": 0.75,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "接近"
+          ],
+          "do": "show",
+          "obj": "lk"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "教室地面的面积，大约是五十平方厘米！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "太小啦！教室地面要用平方米，大约五十平方米。",
+          {
+            "ctx": "温和地纠正，忍不住笑"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "选对面积单位",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "教室地面约50（　　）",
+          "x": 540,
+          "y": 520,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "平方厘米",
+          "x": 470,
+          "y": 700,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 700,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "平方米",
+          "x": 470,
+          "y": 860,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 860,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "大的面积用平方米",
+          "x": 540,
+          "y": 1040,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "平方厘米"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "太小啦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "平方米"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五十平方米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五十平方米"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "邮票约六平方厘米，课桌面约二十四平方分米，",
+          {
+            "ctx": "耐心举例"
+          }
+        ],
+        [
+          "柚",
+          "黑板面大约四平方米。",
+          {
+            "ctx": "耐心举例"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "生活中的面积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "build": true,
+          "fs": 54,
+          "rh": 120,
+          "cw": [
+            300,
+            460
+          ],
+          "rows": [
+            [
+              "物体",
+              "面积大约是"
+            ],
+            [
+              "邮票",
+              "6平方厘米"
+            ],
+            [
+              "课桌面",
+              "24平方分米"
+            ],
+            [
+              "黑板面",
+              "4平方米"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "邮票"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "课桌面"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "黑板面"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：边长一厘米、一分米、一米的正方形，面积是一平方厘米、一平方分米、一平方米。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 60,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "边长1厘米 → 1平方厘米",
+            "边长1分米 → 1平方分米",
+            "边长1米 → 1平方米"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一厘米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一分米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：一块手帕面积约四，填什么单位？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "手帕比手掌大一些，填平方分米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -150.0,
+              -150.0
+            ],
+            [
+              150.0,
+              -150.0
+            ],
+            [
+              150.0,
+              150.0
+            ],
+            [
+              -150.0,
+              150.0
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "手帕面积约4（　　）",
+          "x": 540,
+          "y": 820,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "平方分米",
+          "x": 500,
+          "y": 1000,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1000,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "平方分米"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "平方分米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. On the wooden desk lie a white dice, a colorful puzzle cube and a square handkerchief. The bunny girl and the penguin sit behind the desk, smiling",
+      "action": "The penguin holds up the dice and then the puzzle cube, comparing them happily. The bunny girl nods and talks.",
+      "lines": [
+        [
+          "墨",
+          "骰子一个面一平方厘米，魔方一个面一平方分米！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学怎么算长方形的面积！",
+          {
+            "ctx": "开心地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

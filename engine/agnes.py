@@ -23,7 +23,54 @@ def _env():
 
 
 ENV = _env()
-BASE = ENV.get("AGNES_BASE", "https://apihub.agnes-ai.com/v1")
+
+# 直连绕过本机 mihomo（TUN 全局模式时代理出口连不上 api.agnes-ai.cn，2026-12-02）：
+# .env 写 AGNES_DIRECT_HOSTS=agnes-ai.cn（逗号分隔的域名后缀），这些域名用阿里 DoH 解析真实 IP、
+# socket 绑定物理网卡 AGNES_DIRECT_IFACE（默认 eth0）直连，其余流量照常走代理。
+import socket as _sock
+_DIRECT = [h.strip() for h in ENV.get("AGNES_DIRECT_HOSTS", "").split(",") if h.strip()]
+if _DIRECT:
+    _IFACE = ENV.get("AGNES_DIRECT_IFACE", "eth0").encode()
+    _DOH = "223.5.5.5"
+    _dns, _orig_cc = {}, _sock.create_connection
+
+    def _is_direct(host):
+        return host == _DOH or any(host == h or host.endswith("." + h) for h in _DIRECT)
+
+    def _resolve(host):
+        hit = _dns.get(host)
+        if hit and hit[1] > time.time():
+            return hit[0]
+        with urllib.request.urlopen(f"https://{_DOH}/resolve?name={host}&type=A", timeout=15) as r:
+            ans = [a for a in json.loads(r.read()).get("Answer", []) if a.get("type") == 1]
+        if not ans:
+            raise OSError(f"DoH 解析失败: {host}")
+        _dns[host] = (ans[0]["data"], time.time() + 300)
+        return ans[0]["data"]
+
+    def _direct_cc(address, timeout=_sock._GLOBAL_DEFAULT_TIMEOUT, source_address=None, **kw):
+        host, port = address[0], address[1]
+        if not _is_direct(host):
+            return _orig_cc(address, timeout, source_address, **kw)
+        ip = host if host == _DOH else _resolve(host)
+        s = _sock.socket(_sock.AF_INET, _sock.SOCK_STREAM)
+        try:
+            s.setsockopt(_sock.SOL_SOCKET, _sock.SO_BINDTODEVICE, _IFACE)
+            if timeout is not _sock._GLOBAL_DEFAULT_TIMEOUT:
+                s.settimeout(timeout)
+            s.connect((ip, port))
+            return s
+        except Exception:
+            s.close()
+            raise
+
+    _sock.create_connection = _direct_cc
+    # 环境里设了 HTTPS_PROXY 时 urllib 会先连代理端口，直连补丁就失效（2026-12-03 tmux 重启后出现）：把直连域名加进 no_proxy
+    for _k in ("no_proxy", "NO_PROXY"):
+        _cur = os.environ.get(_k, "")
+        os.environ[_k] = ",".join([x for x in [_cur] + _DIRECT + [_DOH] if x])
+
+BASE =ENV.get("AGNES_BASE", "https://apihub.agnes-ai.com/v1")
 # 多账号并行：AGNES_API_KEY/AGNES_BASE 为 0 号，AGNES_API_KEY_2/AGNES_BASE_2 … 依次追加
 ACCOUNTS = [(BASE, ENV.get("AGNES_API_KEY"))]
 for _i in range(2, 40):
@@ -71,6 +118,32 @@ def cur_workers():
     return _live("AGNES_NIGHT_WORKERS", NIGHT_WORKERS) if is_night() else DAY_WORKERS
 
 
+# 优先任务（如插队的知识点视频）：环境变量 AGNES_PRIORITY=1 的进程在 /run/lock 写 agnes_prio_<pid>，
+# 存活期间其他进程不再占新槽（已占的做完才放），优先进程独享全部账号。
+import glob as _glob
+import atexit as _atexit
+PRIORITY = os.environ.get("AGNES_PRIORITY") == "1"
+if PRIORITY:
+    _pf = f"/run/lock/agnes_prio_{os.getpid()}"
+    open(_pf, "w").close()
+    _atexit.register(lambda: os.path.exists(_pf) and os.remove(_pf))
+
+
+def _prio_busy():
+    for f in _glob.glob("/run/lock/agnes_prio_*"):
+        try:
+            os.kill(int(f.rsplit("_", 1)[1]), 0)
+            return True
+        except (ProcessLookupError, ValueError):
+            try:
+                os.remove(f)
+            except OSError:
+                pass
+        except PermissionError:
+            return True
+    return False
+
+
 class slot:
     """视频任务并发槽（跨进程）：每个 key 有 cur_workers() 个槽文件，flock 占住一个才提交/轮询。
     优先空闲最多的账号；全满时每 5 秒重试（白天→夜间槽位自动变多，夜间→白天已占的槽做完才释放）。"""
@@ -78,6 +151,9 @@ class slot:
 
     def __enter__(self):
         while True:
+            if not PRIORITY and _prio_busy():
+                time.sleep(15)
+                continue
             n, lim = len(ACCOUNTS), cur_workers()
             start = slot._rr[0]
             slot._rr[0] += 1
@@ -166,6 +242,20 @@ def image(prompt, out_dir, size="720x1280", tag="img", regen=False, extra=None, 
     meta = path + ".json"
     if os.path.exists(path) and os.path.exists(meta) and not regen:
         return path, json.load(open(meta))["url"]
+    # 同一张图可能被并行的几集同时请求（kpmath 同单元各集共用课桌首帧图）：加文件锁，后到的等先到的生成完直接复用，
+    # 否则两次生成互相覆盖，先用旧图提交的配音镜头在合成时 hash 对不上而全部重做（2026-12-10 三下 01 单元 ep3）。
+    import fcntl
+    lk = open(path + ".lock", "w")
+    fcntl.flock(lk, fcntl.LOCK_EX)
+    try:
+        if os.path.exists(path) and os.path.exists(meta) and not regen:
+            return path, json.load(open(meta))["url"]
+        return _image_gen(body, path, meta, tag, acct)
+    finally:
+        fcntl.flock(lk, fcntl.LOCK_UN); lk.close()
+
+
+def _image_gen(body, path, meta, tag, acct):
     for attempt in range(12):
         try:
             res = _req("POST", "/images/generations", body, acct=acct)
@@ -177,7 +267,7 @@ def image(prompt, out_dir, size="720x1280", tag="img", regen=False, extra=None, 
         except (AgnesError, KeyError, urllib.error.URLError, TimeoutError, OSError) as e:
             if "quota" in str(e):
                 raise
-            if "无法生成该内容" in str(e) and attempt >= 1:  # 内容审核拒绝：重试无用，换提示词
+            if "无法生成该内容" in str(e) and attempt >= 3:  # 内容审核拒绝：结果有随机性（同一提示词时过时不过），试 4 次再放弃
                 raise AgnesError("内容审核拒绝: " + tag)
             wait = 30 * (attempt + 1) if "429" in str(e) else 5
             print(f"  图片重试 {attempt + 1}（等 {wait}s）[{tag}]: {str(e)[:80]}")
@@ -297,12 +387,32 @@ def video(prompt, out_dir, image_url=None, duration=5, tag="vid", regen=False, e
                     continue
             if acct is None:
                 acct = 0
+    resumed = bool(tid)
     if not tid:
         tid, body = video_submit(prompt, image_url, duration, extra, acct=acct)
         json.dump({"task_id": tid, "body": body, "base": ACCOUNTS[acct][0], "key": ACCOUNTS[acct][1][:12]}, open(meta, "w"),
                   ensure_ascii=False, indent=1)
         print(f"  [{tag}] 已提交 {tid}（账号 {acct}）")
-    url, res = video_poll(tid, acct=acct)
+    try:
+        url, res = video_poll(tid, acct=acct)
+    except AgnesError as e:
+        if "视频任务失败" not in str(e):
+            raise
+        # 失败的任务不能留在 meta 里，否则以后每次续跑都读到同一个失败结果（upload_failed 等，2026-12-07）
+        os.remove(meta)
+        if not resumed:
+            raise
+        print(f"  [{tag}] 旧任务 {tid} 已失败，重新提交", flush=True)
+        tid, body = video_submit(prompt, image_url, duration, extra, acct=acct)
+        json.dump({"task_id": tid, "body": body, "base": ACCOUNTS[acct][0], "key": ACCOUNTS[acct][1][:12]}, open(meta, "w"),
+                  ensure_ascii=False, indent=1)
+        print(f"  [{tag}] 已提交 {tid}（账号 {acct}）")
+        try:
+            url, res = video_poll(tid, acct=acct)
+        except AgnesError as e2:
+            if "视频任务失败" in str(e2) and os.path.exists(meta):
+                os.remove(meta)
+            raise
     _download(url, path)
     m = json.load(open(meta))
     m.update({"url": url, "result": res})

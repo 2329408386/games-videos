@@ -1,0 +1,773 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "混合运算",
+  "ep_title": "同级运算从左往右",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 混合运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy kids' playroom with a soft rug. On the rug is a big colorful toy bus on a play mat with many tiny round wooden peg figures, some inside the bus and some standing beside it. The bunny girl kneels by the bus moving the little figures out of the bus door; the penguin sits next to her holding a small blank notepad and a pencil",
+      "action": "The bunny girl takes some figures out of the bus and puts a few others in while talking; the penguin raises his pencil eagerly and answers.",
+      "lines": [
+        [
+          "柚",
+          "玩具车上有四十二个小人，下去三十八个，又上来二十七个。",
+          {
+            "ctx": "讲故事一样，清楚地说"
+          }
+        ],
+        [
+          "墨",
+          "车上现在有几个？我来列个算式！",
+          {
+            "ctx": "积极、兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_addsub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "只有加、减法",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 290,
+          "y1": 430,
+          "x2": 790,
+          "y2": 430,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "al",
+          "type": "text",
+          "text": "从左往右",
+          "x": 540,
+          "y": 380,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "42 − 38 + 27",
+            "= 4 + 27",
+            "= 31"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "车上有31个",
+          "x": 540,
+          "y": 1080,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "al"
+        },
+        {
+          "at": [
+            1,
+            "先算"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r]42 − 38[/] + 27",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "再算"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "= [r]4 + 27[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "三十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "三十一"
+          ],
+          "do": "show",
+          "obj": "ans"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十二减三十八加二十七，先算哪一步？",
+          {
+            "ctx": "认真地问"
+          }
+        ],
+        [
+          "柚",
+          "只有加减法，从左往右算，先算四十二减三十八。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "等于四，再算四加二十七，等于三十一。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "车上现在有三十一个小人！",
+          {
+            "ctx": "开心地报答案"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_muldiv",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "只有乘、除法",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 290,
+          "y1": 430,
+          "x2": 790,
+          "y2": 430,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "al",
+          "type": "text",
+          "text": "从左往右",
+          "x": 540,
+          "y": 380,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "48 ÷ 6 × 2",
+            "= 8 × 2",
+            "= 16"
+          ],
+          "fs": 100,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "al"
+        },
+        {
+          "at": [
+            2,
+            "先算"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r]48 ÷ 6[/] × 2",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "再乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "= [r]8 × 2[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那只有乘、除法的算式呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "也是从左往右，比如四十八除以六乘二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "先算四十八除以六得八，再乘二，等于十六。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "50 − [r]20 + 10[/]",
+            "= 50 − 30",
+            "= 20"
+          ],
+          "fs": 80,
+          "hidden": false,
+          "lh": 112
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 470,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "[g]50 − 20[/] + 10",
+            "= 30 + 10",
+            "= 40"
+          ],
+          "fs": 80,
+          "hidden": true,
+          "lh": 112
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 930,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "先算"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五十减二十"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "得三十"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "四十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十减二十加十，我先算二十加十，得数是二十！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦！要从左往右，先算五十减二十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "五十减二十得三十，再加十，等于四十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "只有加、减法或只有乘、除法",
+            "属于同一级运算",
+            "按从左往右的顺序计算"
+          ],
+          "fs": 60,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "只有加减法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同一级运算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：只有加减法，或只有乘除法，是同一级运算，从左往右按顺序算。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "72 ÷ 8 × 3",
+            "= 9 × 3",
+            "= 27"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 840,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "七十二除以八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r]72 ÷ 8[/] × 3",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "得九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七十二除以八乘三，等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "先算七十二除以八得九，九乘三等于二十七！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy kids' playroom. On the rug is a big colorful toy bus on a play mat with many tiny round wooden peg figures, some inside the bus and some standing beside it. The bunny girl and the penguin sit side by side next to the bus, smiling and giving each other a high five",
+      "action": "The penguin gives the bunny girl a happy high five and talks; then the bunny girl smiles at the camera and talks.",
+      "lines": [
+        [
+          "墨",
+          "从左往右，一步一步算，就不会错啦！",
+          {
+            "ctx": "开心、有成就感"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来学先乘除后加减！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

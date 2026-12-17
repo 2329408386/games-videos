@@ -1,0 +1,1551 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "植树问题",
+  "ep_title": "两端都栽",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 植树问题",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny park path lined with fresh soil; several small young saplings in pots wait beside the path, a small shovel lies on the grass. The penguin holds one sapling pot and looks along the path; the bunny girl stands beside him holding a watering can",
+      "action": "The penguin looks down the long path and scratches his head, then the bunny girl smiles and points along the path.",
+      "lines": [
+        [
+          "墨",
+          "小路长二十米，每隔五米种一棵，要种几棵？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们先画个图看一看！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_draw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "小路长 20 米，每隔 5 米种一棵（两端都栽）",
+          "x": 540,
+          "y": 320,
+          "size": 44,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 140,
+          "y1": 640,
+          "x2": 940,
+          "y2": 640,
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "t0",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 140.0,
+          "y": 577.3,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 340.0,
+          "y": 577.3,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 540.0,
+          "y": 577.3,
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 740.0,
+          "y": 577.3,
+          "hidden": true
+        },
+        {
+          "id": "t4",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 940.0,
+          "y": 577.3,
+          "hidden": true
+        },
+        {
+          "id": "i0",
+          "type": "text",
+          "text": "5m",
+          "x": 240.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "i1",
+          "type": "text",
+          "text": "5m",
+          "x": 440.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "i2",
+          "type": "text",
+          "text": "5m",
+          "x": 640.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "i3",
+          "type": "text",
+          "text": "5m",
+          "x": 840.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ta",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 765,
+          "x2": 140,
+          "y2": 765,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 765,
+          "x2": 940,
+          "y2": 765,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "20 m",
+          "x": 540,
+          "y": 765,
+          "size": 48,
+          "color": "#7048e8",
+          "bg": "#f3f0ff",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "间隔数：20 ÷ 5 = [o]4[/]",
+            "棵数：4 + 1 = [r]5[/]（棵）"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ln",
+          "prop": "k",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "画一条线"
+          ],
+          "do": "set",
+          "obj": "ln",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "二十米"
+          ],
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": [
+            0,
+            "二十米"
+          ],
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "二十米"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "种一棵"
+          ],
+          "do": "show",
+          "obj": "t0",
+          "delay": 0.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "种一棵"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "种一棵"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "种一棵"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            0,
+            "种一棵"
+          ],
+          "do": "show",
+          "obj": "t4",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "四个间隔"
+          ],
+          "do": "show",
+          "obj": "i0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "四个间隔"
+          ],
+          "do": "show",
+          "obj": "i1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "四个间隔"
+          ],
+          "do": "show",
+          "obj": "i2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四个间隔"
+          ],
+          "do": "show",
+          "obj": "i3",
+          "delay": 0.6000000000000001
+        },
+        {
+          "at": [
+            1,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "种五棵"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "画一条线表示二十米，每隔五米种一棵。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十除以五等于四，有四个间隔。"
+        ],
+        [
+          "柚",
+          "两端都栽，树比间隔多一棵。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "四加一，种五棵！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 140,
+          "y1": 640,
+          "x2": 940,
+          "y2": 640,
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "t0",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 140.0,
+          "y": 577.3
+        },
+        {
+          "id": "t1",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 340.0,
+          "y": 577.3
+        },
+        {
+          "id": "t2",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 540.0,
+          "y": 577.3
+        },
+        {
+          "id": "t3",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 740.0,
+          "y": 577.3
+        },
+        {
+          "id": "t4",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 940.0,
+          "y": 577.3
+        },
+        {
+          "id": "i0",
+          "type": "text",
+          "text": "5m",
+          "x": 240.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "i1",
+          "type": "text",
+          "text": "5m",
+          "x": 440.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "i2",
+          "type": "text",
+          "text": "5m",
+          "x": 640.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "i3",
+          "type": "text",
+          "text": "5m",
+          "x": 840.0,
+          "y": 690,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "ex",
+          "type": "text",
+          "text": "多出 1 棵",
+          "x": 900,
+          "y": 420,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "棵数 = 间隔数 + 1"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ln"
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "set",
+          "obj": "t0",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "pulse",
+          "obj": "i0",
+          "delay": 0.0,
+          "hold": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "set",
+          "obj": "t1",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "pulse",
+          "obj": "i1",
+          "delay": 0.6,
+          "hold": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.2
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "pulse",
+          "obj": "i2",
+          "delay": 1.2,
+          "hold": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "set",
+          "obj": "t3",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.7999999999999998
+        },
+        {
+          "at": [
+            0,
+            "一棵树配一个间隔"
+          ],
+          "do": "pulse",
+          "obj": "i3",
+          "delay": 1.7999999999999998,
+          "hold": 0.4
+        },
+        {
+          "at": [
+            0,
+            "多出最后一棵"
+          ],
+          "do": "pulse",
+          "obj": "t4",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "多出最后一棵"
+          ],
+          "do": "show",
+          "obj": "ex",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "加一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一棵树配一个间隔，配完还多出最后一棵。",
+          {
+            "ctx": "耐心讲道理"
+          }
+        ],
+        [
+          "墨",
+          "所以棵数等于间隔数加一！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "20 ÷ 5 = 4（棵）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 480,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "4 是[o]间隔数[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "4 + 1 = 5（棵）"
+          ],
+          "fs": 80,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 880,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "种四棵"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "间隔数"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "加一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "加一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十除以五等于四，种四棵！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，四是间隔数，两端都栽还要加一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "路长 100 米，每隔 10 米竖一根电线杆，两端都竖",
+          "x": 540,
+          "y": 300,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 120,
+          "y1": 600,
+          "x2": 960,
+          "y2": 600,
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "t0",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 120.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 204.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 288.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 372.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t4",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 456.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t5",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 540.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t6",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 624.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t7",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 708.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t8",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 792.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t9",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 876.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t10",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 960.0,
+          "y": 560.1,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "100 ÷ 10 = 10（个）",
+            "10 + 1 = [r]11[/]（根）"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "delay": 0.08
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "delay": 0.16
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "delay": 0.24
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t4",
+          "delay": 0.32
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t5",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t6",
+          "delay": 0.48
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t7",
+          "delay": 0.56
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t8",
+          "delay": 0.64
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t9",
+          "delay": 0.72
+        },
+        {
+          "at": [
+            0,
+            "两端都竖"
+          ],
+          "do": "show",
+          "obj": "t10",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "十个间隔"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十一根"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百米的路，每隔十米竖一根电线杆，两端都竖。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "十个间隔，要十一根！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "6 根电线杆，间距 50 米，路长多少米？",
+          "x": 540,
+          "y": 300,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 140,
+          "y1": 600,
+          "x2": 940,
+          "y2": 600,
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "t0",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "x": 140.0,
+          "y": 543.0,
+          "color": "#868e96"
+        },
+        {
+          "id": "t1",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "x": 300.0,
+          "y": 543.0,
+          "color": "#868e96"
+        },
+        {
+          "id": "t2",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "x": 460.0,
+          "y": 543.0,
+          "color": "#868e96"
+        },
+        {
+          "id": "t3",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "x": 620.0,
+          "y": 543.0,
+          "color": "#868e96"
+        },
+        {
+          "id": "t4",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "x": 780.0,
+          "y": 543.0,
+          "color": "#868e96"
+        },
+        {
+          "id": "t5",
+          "type": "items",
+          "kind": "tree",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "x": 940.0,
+          "y": 543.0,
+          "color": "#868e96"
+        },
+        {
+          "id": "i0",
+          "type": "text",
+          "text": "50m",
+          "x": 220.0,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "i1",
+          "type": "text",
+          "text": "50m",
+          "x": 380.0,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "i2",
+          "type": "text",
+          "text": "50m",
+          "x": 540.0,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "i3",
+          "type": "text",
+          "text": "50m",
+          "x": 700.0,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "i4",
+          "type": "text",
+          "text": "50m",
+          "x": 860.0,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ta",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 725,
+          "x2": 140,
+          "y2": 725,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 725,
+          "x2": 940,
+          "y2": 725,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "？米",
+          "x": 540,
+          "y": 725,
+          "size": 48,
+          "color": "#7048e8",
+          "bg": "#f3f0ff",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "间隔数：6 − 1 = 5（个）",
+            "总长：50 × 5 = [r]250[/]（米）"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "路多长"
+          ],
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": [
+            0,
+            "路多长"
+          ],
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "路多长"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六减一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五十乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二百五十米"
+          ],
+          "do": "set",
+          "obj": "tot",
+          "prop": "text",
+          "v": "250 米",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，六根电线杆，间距五十米，路多长？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "间隔数六减一等于五，五十乘五，二百五十米！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "间隔数 = 总长 ÷ 间距",
+            "两端都栽：棵数 = 间隔数 + 1",
+            "总长 = 间距 × 间隔数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "间隔数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两端都栽"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "总长等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：间隔数等于总长除以间距，两端都栽，棵数等于间隔数加一，总长等于间距乘间隔数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "小路长 30 米，每隔 3 米栽一棵",
+            "两端都栽，栽几棵？"
+          ],
+          "fs": 58,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "30 ÷ 3 + 1 = [r]11[/]（棵）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "加一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十一棵"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十米的小路，每隔三米栽一棵，两端都栽，栽几棵？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十个间隔，加一，栽十一棵！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny park path, now lined on one side with a neat row of young saplings planted in the soil; the bunny girl waters a sapling and the penguin pats the soil with a small shovel",
+      "action": "The bunny girl waters the sapling happily, then the penguin stands up and cheers with the shovel raised.",
+      "lines": [
+        [
+          "柚",
+          "两端都栽，棵数等于间隔数加一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，两端都不栽怎么办？",
+          {
+            "ctx": "好奇地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

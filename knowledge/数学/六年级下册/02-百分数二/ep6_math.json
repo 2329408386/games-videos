@@ -1,0 +1,798 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "百分数（二）",
+  "ep_title": "税后利息",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 百分数（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright friendly bank hall; the penguin reads an old yellowed paper savings booklet without readable writing found in a wooden box, the bunny girl stands beside him holding a modern bank card, both curious",
+      "action": "The penguin turns the old booklet over and looks surprised; the bunny girl leans in, nods and starts to explain with a gentle smile.",
+      "lines": [
+        [
+          "墨",
+          "爷爷的旧存折上写着，利息还要交税？",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "那是以前的利息税，我们来看看怎么算！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_what",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 420,
+          "w": 800,
+          "h": 120,
+          "cols": 20,
+          "rows": 1
+        },
+        {
+          "id": "rl",
+          "type": "text",
+          "text": "利息",
+          "x": 540,
+          "y": 320,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "tx",
+          "type": "text",
+          "text": "交税 5%",
+          "x": 160,
+          "y": 530,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "kp",
+          "type": "text",
+          "text": "留下 95%",
+          "x": 600,
+          "y": 530,
+          "size": 44,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "税后利息 = 本金 × 利率 × 存期",
+            "× (1 − 利息税率)"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之五"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#e03131"
+        },
+        {
+          "at": [
+            0,
+            "百分之五"
+          ],
+          "do": "show",
+          "obj": "tx"
+        },
+        {
+          "at": [
+            0,
+            "剩下"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "color": "#b2f2bb"
+        },
+        {
+          "at": [
+            0,
+            "剩下"
+          ],
+          "do": "show",
+          "obj": "kp"
+        },
+        {
+          "at": [
+            1,
+            "税后利息"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一减"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "以前利息要交百分之五的利息税，剩下的才归你。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以税后利息等于本金乘利率乘存期，再乘一减利息税率。"
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "存 10000 元一年，年利率 3%，利息税 5%",
+          "x": 540,
+          "y": 300,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "利息：10000 × 3% × 1 = 300（元）",
+            "税后：300 × (1 − 5%) = [r]285[/]（元）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "或：300 − 300 × 5% = 300 − 15 = 285（元）"
+          ],
+          "fs": 46,
+          "build": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三百元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百八十五元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十五元"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一万元存一年，年利率百分之三，利息是三百元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "三百元交百分之五，就是十五元税，税后二百八十五元！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "税 = 10000 × 5% = 500（元）"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 500,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "利息税只按利息算",
+          "x": 540,
+          "y": 610,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "税 = [g]300[/] × 5% = [g]15[/]（元）"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五百元"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "只按利息"
+          ],
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": [
+            1,
+            "十五元"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一万乘百分之五，要交五百元税？",
+          {
+            "ctx": "吃惊"
+          }
+        ],
+        [
+          "柚",
+          "不对，本金不收税，只按利息算，三百乘百分之五，十五元。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "存 2000 元两年，年利率 2.5%，利息税 5%",
+          "x": 540,
+          "y": 300,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "2000 × 2.5% × 2 × (1 − 5%)",
+            "= 100 × 95% = [r]95[/]（元）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一减百分之五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九十五元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：两千乘百分之二点五乘二，再乘一减百分之五。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "利息一百元，税后九十五元！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_now",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "现在呢？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "2008 年 10 月起",
+            "储蓄存款利息税[r]暂免征收[/]"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "现在：税后利息 = 利息"
+          ],
+          "fs": 58,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "国债、教育储蓄的利息：不纳税",
+          "x": 540,
+          "y": 900,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "现在"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "暂时不用交"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "全归你"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "国债"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "不过现在暂时不用交利息税啦，利息全归你。",
+          {
+            "ctx": "开心地说明"
+          }
+        ],
+        [
+          "墨",
+          "我知道，国债和教育储蓄的利息，本来就不纳税！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "利息税只按利息算，不按本金",
+            "税后利息 = 利息 × (1 − 利息税率)",
+            "国债、教育储蓄的利息不纳税",
+            "现在利息税暂免征收"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "只按利息"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "税后利息"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "国债"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "暂免征收"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：利息税只按利息算，税后利息等于利息乘一减利息税率；国债、教育储蓄不纳税，现在利息税暂免征收。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "利息 200 元，按 5% 缴利息税",
+            "税后利息是多少？"
+          ],
+          "fs": 60,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "200 × (1 − 5%) = [r]190[/]（元）"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一减百分之五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百九十元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：利息二百元，按百分之五缴税，税后利息多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二百乘一减百分之五，一百九十元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright bank hall; the penguin carefully puts grandpa's old booklet back into the wooden box, the bunny girl holds her modern bank card, both smiling",
+      "action": "The penguin closes the wooden box gently and pats it; the bunny girl waves the bank card and both smile at the camera.",
+      "lines": [
+        [
+          "柚",
+          "税后利息会算了，现在利息税暂免征收哦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们去小卖部学利润！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "分数的基本性质",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny classroom table with two identical round pizzas on two plates; one pizza is cut into two equal halves with one half eaten, the other is cut into four equal slices with two slices eaten; the penguin and the bunny girl sit at the table",
+      "action": "The penguin points at the two plates and looks puzzled, then the bunny girl smiles and shakes her head gently.",
+      "lines": [
+        [
+          "墨",
+          "我吃了四分之二，你吃了二分之一，谁吃得多？",
+          {
+            "ctx": "得意地比较"
+          }
+        ],
+        [
+          "柚",
+          "一样多！这里面藏着分数的基本性质。",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_bars",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 600,
+          "y": 380,
+          "w": 700,
+          "h": 140,
+          "cols": 2,
+          "rows": 1
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 600,
+          "y": 620,
+          "w": 700,
+          "h": 140,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "c",
+          "type": "rect",
+          "x": 600,
+          "y": 860,
+          "w": 700,
+          "h": 140,
+          "cols": 8,
+          "rows": 1
+        },
+        {
+          "id": "fa",
+          "type": "math",
+          "x": 160,
+          "y": 380,
+          "lines": [
+            "{1/2}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "fb",
+          "type": "math",
+          "x": 160,
+          "y": 620,
+          "lines": [
+            "{2/4}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "fc",
+          "type": "math",
+          "x": 160,
+          "y": 860,
+          "lines": [
+            "{4/8}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 600,
+          "y1": 280,
+          "x2": 600,
+          "y2": 960,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "{1/2} = {2/4} = {4/8}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二分之一"
+          ],
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "二分之一"
+          ],
+          "do": "set",
+          "obj": "fa",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四分之二"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0,
+            1
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "四分之二"
+          ],
+          "do": "set",
+          "obj": "fb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八分之四"
+          ],
+          "do": "shade",
+          "obj": "c",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "八分之四"
+          ],
+          "do": "set",
+          "obj": "fc",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一样长"
+          ],
+          "do": "show",
+          "obj": "ln"
+        },
+        {
+          "at": [
+            1,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "同样长的纸条，涂出二分之一、四分之二、八分之四。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "涂色部分一样长，这三个分数相等！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{1/2} = {1×2/2×2} = {2/4}",
+            "{1/2} = {1×4/2×4} = {4/8}",
+            "{4/8} = {4÷4/8÷4} = {1/2}"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 250
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "同时乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "同时乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "同时除以四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二分之一的分子分母同时乘二，得到四分之二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "同时乘四，得到八分之四，大小不变。"
+        ],
+        [
+          "墨",
+          "反过来，八分之四同时除以四，又变回二分之一！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "{1/2} = {1×0/2×0} = {0/0}"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 480,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "分母不能是 0",
+          "x": 540,
+          "y": 760,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "（0 除外）",
+          "x": 540,
+          "y": 960,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "同时乘零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分母不能是零"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "零除外"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那分子分母同时乘零，行不行？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "不行，分母不能是零，所以要零除外。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "lines": [
+            "{3/5} = {□/20}"
+          ],
+          "fs": 90,
+          "lh": 200
+        },
+        {
+          "id": "a2",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "{3/5} = {3×4/5×4} = [r]{12/20}[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 790,
+          "lines": [
+            "{18/24} = {3/□}"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "b2",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "{18/24} = {18÷6/24÷6} = [r]{3/4}[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "分母乘了四"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "几分之三"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "同时除以六"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五分之三等于二十分之几？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "分母乘了四，分子也乘四，是二十分之十二。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "二十四分之十八等于几分之三？同时除以六，是四分之三。"
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 430,
+          "lines": [
+            "{3/5} = {3+2/5+2} = {5/7}"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 430,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "{3/5} = 0.6　　{5/7} ≈ 0.71"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "只能同时乘或除以相同的数",
+          "x": 540,
+          "y": 1000,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不相等"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "同时乘或除以"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五分之三，分子分母同时加二，等于七分之五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，这两个分数不相等，只能同时乘或除以相同的数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "分数的分子和分母",
+            "同时乘或者除以相同的数（0除外）",
+            "分数的大小不变",
+            "这叫做分数的基本性质"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分子和分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零除外"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大小不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "基本性质"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数的分子和分母同时乘或者除以相同的数，零除外，分数的大小不变，这叫做分数的基本性质。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "{2/3} = {□/15}"
+          ],
+          "fs": 110,
+          "lh": 230,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{2×5/3×5} = [r]{10/15}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "同时乘五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十五分之十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三分之二等于十五分之几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "分子分母同时乘五，是十五分之十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom table; the two pizzas sit side by side, the penguin and the bunny girl each hold up the same amount of pizza and grin",
+      "action": "The bunny girl speaks while holding her pizza, then the penguin nods and takes a happy bite.",
+      "lines": [
+        [
+          "柚",
+          "同时乘或除以相同的数，零除外，大小不变！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们找公因数和最大公因数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

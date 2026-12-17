@@ -1,0 +1,913 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "毫米、分米和千米",
+  "ep_title": "生活中的长度",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 毫米、分米和千米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy living room with a soft sofa. The bunny girl and the penguin sit together on the sofa looking at a big open photo album on their laps, a tiny knitted baby hat lying beside them",
+      "action": "The penguin points at the photo album curiously and talks. The bunny girl smiles and holds her paws apart a little to show a small length.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，我们刚出生的时候，有多长呀？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "新生儿出生时，身长大约五十厘米哦！",
+          {
+            "ctx": "温柔地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_baby",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "1米",
+          "x": 540,
+          "y": 470,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 900,
+          "h": 90,
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "约50厘米",
+          "x": 315,
+          "y": 720,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "fs": 86,
+          "lines": [
+            "50厘米 = [r]5分米[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "五十厘米"
+          ],
+          "do": "split",
+          "obj": "bar",
+          "cols": 2
+        },
+        {
+          "at": [
+            0,
+            "五十厘米"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            0,
+            "五十厘米"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五分米"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "半米"
+          ],
+          "do": "pulse",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五十厘米，就是五分米，差不多半米长。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "我现在可比那时候长高多啦！",
+          {
+            "ctx": "骄傲地挺起胸"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rain",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 330,
+          "y": 720,
+          "w": 220,
+          "h": 500,
+          "rows": 10,
+          "cols": 1,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "暴雨红色预警",
+          "x": 720,
+          "y": 420,
+          "size": 56,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#e03131"
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "text": "3小时内",
+          "x": 720,
+          "y": 560,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "100毫米",
+          "x": 720,
+          "y": 760,
+          "size": 80,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "text",
+          "text": "以上",
+          "x": 720,
+          "y": 900,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "g"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            0,
+            "三小时内"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            9
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.15,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            8
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.3,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            7
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.45,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            6
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.6,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            5
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.75,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            4
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 0.9,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            3
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 1.05,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            2
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 1.2,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            1
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "降雨量"
+          ],
+          "delay": 1.35,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            0
+          ],
+          "color": "#4dabf7",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百毫米"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "以上"
+          ],
+          "do": "show",
+          "obj": "ar"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "暴雨红色预警是指三小时内，",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "柚",
+          "降雨量将达一百毫米以上。",
+          {
+            "ctx": "在“一百毫米”上加重"
+          }
+        ],
+        [
+          "墨",
+          "原来雨下了多少，也用毫米量！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_maglev",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "高速磁浮试验样车",
+          "x": 540,
+          "y": 450,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 120,
+          "y1": 640,
+          "x2": 960,
+          "y2": 640,
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "text": "时速 600千米",
+          "x": 540,
+          "y": 820,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            0,
+            "六百千米"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "六百千米"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            0,
+            "六百千米"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.7,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "六百千米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "v",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "太快了"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "我国时速六百千米的高速磁浮试验样车，成功试跑啦！",
+          {
+            "ctx": "自豪地介绍"
+          }
+        ],
+        [
+          "墨",
+          "一小时能跑六百千米，太快了！",
+          {
+            "ctx": "惊叹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_choose",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 76,
+          "lh": 150,
+          "lines": [
+            "铅笔长约 18（　　）",
+            "课桌高约 7（　　）",
+            "硬币厚约 2（　　）",
+            "两地相距 25（　　）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "十八厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "铅笔长约 18（[r]厘米[/]）",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "七分米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "课桌高约 7（[r]分米[/]）",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两毫米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t2",
+          "v": "硬币厚约 2（[r]毫米[/]）",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十五千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t3",
+          "v": "两地相距 25（[r]千米[/]）",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "铅笔长约十八厘米，课桌高约七分米。",
+          {
+            "ctx": "认真地填空"
+          }
+        ],
+        [
+          "柚",
+          "硬币厚约两毫米，两地相距二十五千米。",
+          {
+            "ctx": "接着填，很流利"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 100,
+          "lines": [
+            "身高 130毫米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "一个手掌"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一百三十厘米"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "一百三十厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "身高 130[g]厘米[/]"
+        },
+        {
+          "at": [
+            1,
+            "一百三十厘米"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "一百三十厘米"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我的身高是一百三十毫米！",
+          {
+            "ctx": "骄傲地挺胸"
+          }
+        ],
+        [
+          "柚",
+          "那才一个手掌长！你是一百三十厘米。",
+          {
+            "ctx": "忍不住笑着纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "很短很薄 → 毫米",
+            "长长的路程 → 千米",
+            "选单位，想想实际长短"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "很短很薄"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "路程"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "选单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：很短很薄用毫米，长长的路程用千米，选单位要想想实际长短。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "fs": 96,
+          "lines": [
+            "一张床长约 2（ ? ）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "米",
+          "x": 480,
+          "y": 880,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 660,
+          "y": 880,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "两米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "两米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "一张床长约 2（[r]米[/]）"
+        },
+        {
+          "at": [
+            1,
+            "两米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一张床长约二，填什么单位？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "床比我们俩都长，是两米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy living room. The bunny girl and the penguin stand back to back against a plain white wall, comparing their heights, both giggling",
+      "action": "The two friends stand back to back comparing heights; the bunny girl turns to the camera and talks happily, then the penguin jumps up and cheers.",
+      "lines": [
+        [
+          "柚",
+          "长度单位，就藏在我们的生活里！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "这个单元的长度单位，我们全学会啦！",
+          {
+            "ctx": "兴奋地欢呼"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "把一些物体看作整体",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy kitchen. On a wooden table stands one round plate with exactly six shiny red apples arranged in a neat row. The penguin holds two red apples in his flippers and looks puzzled, the bunny girl stands beside the plate smiling",
+      "action": "The penguin lifts the two apples and asks with a puzzled look. Then the bunny girl draws a big circle in the air around the plate with her paw and answers.",
+      "lines": [
+        [
+          "墨",
+          "一盘六个苹果，我拿了两个，是几分之几？",
+          {
+            "ctx": "疑惑地问"
+          }
+        ],
+        [
+          "柚",
+          "把一盘苹果看作一个整体，就能用分数表示！",
+          {
+            "ctx": "亲切又认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_whole",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "六个苹果看作一个整体，平均分成三份。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每份两个，是这盘苹果的三分之一。",
+          {
+            "ctx": "清楚地讲解，在“三分之一”上加重"
+          }
+        ],
+        [
+          "墨",
+          "我拿了三分之一！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 6,
+          "cols": 6,
+          "gap": 150,
+          "size": 62,
+          "group": 2,
+          "x": 540,
+          "y": 600,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "看作一个整体",
+          "x": 540,
+          "y": 340,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 3,
+          "x": 540,
+          "y": 960,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ap"
+        },
+        {
+          "at": [
+            0,
+            "整体"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "每份两个"
+          ],
+          "do": "shade",
+          "obj": "ap",
+          "parts": [
+            0,
+            1
+          ]
+        },
+        {
+          "at": [
+            1,
+            "每份两个"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_some",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "八颗糖平均分成四份，取其中三份。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "份数作分母，取的份数作分子，是四分之三。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "cd",
+          "type": "items",
+          "kind": "candy",
+          "n": 8,
+          "cols": 4,
+          "gap": 170,
+          "size": 50,
+          "group": 2,
+          "x": 540,
+          "y": 600,
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 3,
+          "den": 4,
+          "x": 340,
+          "y": 1010,
+          "size": 160,
+          "build": true,
+          "labels": {
+            "num": "取的份数",
+            "den": "平均分的份数"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cd"
+        },
+        {
+          "at": [
+            0,
+            "四份"
+          ],
+          "do": "set",
+          "obj": "cd",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "cd",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "set",
+          "obj": "cd",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "份数作分母"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "line"
+        },
+        {
+          "at": [
+            1,
+            "份数作分母"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "den"
+        },
+        {
+          "at": [
+            1,
+            "分母"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_den",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "取的份数"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "num"
+        },
+        {
+          "at": [
+            1,
+            "分子"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_num",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四分之三"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_num",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "取一份是两颗糖，所以是四分之二！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，分子是取的份数，取一份就是四分之一。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "cd",
+          "type": "items",
+          "kind": "candy",
+          "n": 8,
+          "cols": 4,
+          "gap": 170,
+          "size": 50,
+          "group": 2,
+          "x": 540,
+          "y": 600
+        },
+        {
+          "id": "w",
+          "type": "frac",
+          "num": 2,
+          "den": 4,
+          "x": 330,
+          "y": 1010,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 470,
+          "y": 1010,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 750,
+          "y": 1010,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 890,
+          "y": 1010,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "cd",
+          "prop": "gk",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "两颗糖"
+          ],
+          "do": "shade",
+          "obj": "cd",
+          "parts": [
+            0,
+            1
+          ]
+        },
+        {
+          "at": [
+            0,
+            "四分之二"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "取的份数"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "取一份"
+          ],
+          "do": "set",
+          "obj": "cd",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：把一些物体看作整体，平均分的份数作分母，取的份数作分子。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "把多个物体看作一个整体",
+            "平均分的份数作分母",
+            "所取的份数作分子"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整体"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 960,
+      "lines": [
+        [
+          "柚",
+          "考考你：涂色的球占全部的几分之几？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "平均分成五份，涂了两份，是五分之二！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "items",
+          "kind": "ball",
+          "n": 10,
+          "cols": 6,
+          "gap": 140,
+          "size": 50,
+          "group": 2,
+          "x": 540,
+          "y": 620,
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 2,
+          "den": 5,
+          "x": 540,
+          "y": 960,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 960,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": 0.2,
+          "do": "shade",
+          "obj": "bl",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "五份"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "两份"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "五分之二"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "五分之二"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright cozy kitchen. On the wooden table a round plate of red apples and a small open paper bag of colorful wrapped candies. The bunny girl and the penguin stand behind the table, the penguin hugging the candy bag, both smiling",
+      "action": "The bunny girl circles her paw around the plate of apples and talks happily, then the penguin lifts the candy bag and cheers.",
+      "lines": [
+        [
+          "柚",
+          "一盘苹果、一袋糖，都能看作一个整体！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们来求一个数的几分之几！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

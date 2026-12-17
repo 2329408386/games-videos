@@ -1,0 +1,804 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "小数的初步认识",
+  "ep_title": "简单的小数减法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 小数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy little stationery shop counter with a small toy cash register. The penguin holds a few coins and a new notebook, counting the coins carefully; the bunny girl stands beside him smiling",
+      "action": "The penguin looks at his coins and asks, a bit worried. Then the bunny girl smiles and lines up her paws as if aligning something.",
+      "lines": [
+        [
+          "墨",
+          "我有五点八元，买了二点三元的本子，还剩多少？",
+          {
+            "ctx": "有点担心地问"
+          }
+        ],
+        [
+          "柚",
+          "小数减法，也要先把小数点对齐！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_align",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "小数点对齐，相同数位对齐，再按整数减法算。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "八减三得五，五减二得三，点上小数点，是三点五元。",
+          {
+            "ctx": "一步一步算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "lines": [
+            "5.8 − 2.3 = ？"
+          ],
+          "x": 540,
+          "y": 320,
+          "fs": 64
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "a": "5.8",
+          "b": "2.3",
+          "res": "3.5",
+          "x": 540,
+          "y": 700,
+          "op": "-",
+          "fs": 130,
+          "cw": 112
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "小数点对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "dp",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "dp",
+          "v": 0,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "点上小数点"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三点五元"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "t0",
+          "v": "5.8 − 2.3 = [r]3.5[/]（元）",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_borrow",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "七点二减四点五：二减五不够减，从前一位退一。",
+          {
+            "ctx": "一步一步算"
+          }
+        ],
+        [
+          "柚",
+          "十二减五得七，六减四得二，是二点七。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "lines": [
+            "7.2 − 4.5 = ？"
+          ],
+          "x": 540,
+          "y": 320,
+          "fs": 64
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "a": "7.2",
+          "b": "4.5",
+          "res": "2.7",
+          "x": 540,
+          "y": 700,
+          "op": "-",
+          "fs": 130,
+          "cw": 112,
+          "carries": {
+            "1": "·"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二减五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二减五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "六减四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六减四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二点七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二点七"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "t0",
+          "v": "7.2 − 4.5 = [r]2.7[/]",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "八点五减三，我把三对着五写，得八点二！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，三是整数，要和八对齐，八点五减三等于五点五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "lines": [
+            "8.5 − 3 = 8.2"
+          ],
+          "x": 540,
+          "y": 330,
+          "fs": 70
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 330,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "a": "8.5",
+          "b": "3",
+          "res": "5.5",
+          "x": 540,
+          "y": 720,
+          "op": "-",
+          "fs": 130,
+          "cw": 112,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 890,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "和八对齐"
+          ],
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "和八对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "和八对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五点五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五点五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "五点五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五点五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再来一题：九点三减五点六。",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三减六不够，退一，十三减六得七，八减五得三，是三点七！",
+          {
+            "ctx": "认真地一步一步算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "lines": [
+            "9.3 − 5.6 = ？"
+          ],
+          "x": 540,
+          "y": 320,
+          "fs": 64
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "a": "9.3",
+          "b": "5.6",
+          "res": "3.7",
+          "x": 540,
+          "y": 700,
+          "op": "-",
+          "fs": 130,
+          "cw": 112,
+          "carries": {
+            "1": "·"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三点七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三点七"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "t0",
+          "v": "9.3 − 5.6 = [r]3.7[/]",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：小数点对齐，按整数减法算，不够减从前一位退一，最后点上小数点。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 小数点对齐（相同数位对齐）",
+            "② 按整数减法计算",
+            "③ 不够减，从前一位退 1",
+            "④ 得数点上小数点，与上面对齐"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "小数点对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "整数减法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "点上小数点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1040,
+      "lines": [
+        [
+          "柚",
+          "考考你：六点四减二点八等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十四减八得六，五减二得三，是三点六！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "a": "6.4",
+          "b": "2.8",
+          "res": "3.6",
+          "x": 540,
+          "y": 650,
+          "op": "-",
+          "fs": 130,
+          "cw": 112,
+          "carries": {
+            "1": "·"
+          }
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "6.4 − 2.8 = 3.6",
+          "x": 540,
+          "y": 1040,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1040,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "十四减八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三点六"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三点六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy stationery shop counter. The penguin happily puts his remaining coins into a little piggy bank, the bunny girl claps beside him, both smiling",
+      "action": "The penguin drops the coins into the piggy bank and talks happily, then the bunny girl claps and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "还剩三点五元，我存进小猪存钱罐！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "小数的初步认识，我们都学会啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ]
+      ]
+    }
+  ]
+}

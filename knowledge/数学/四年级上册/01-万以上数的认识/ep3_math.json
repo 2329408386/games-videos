@@ -1,0 +1,1018 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "万以上数的认识",
+  "ep_title": "大数的读法",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 万以上数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy reading corner in a classroom with a big window. The penguin holds an open newspaper close to his face, squinting with a puzzled look; the bunny girl sits next to him on a small bench holding a cup of milk, leaning over to look",
+      "action": "The penguin lowers the newspaper and asks with a confused face, then the bunny girl smiles and raises one finger like a little teacher.",
+      "lines": [
+        [
+          "墨",
+          "报纸上这个数好长，到底该怎么读呀？",
+          {
+            "ctx": "皱着眉头，很苦恼"
+          }
+        ],
+        [
+          "柚",
+          "读大数有窍门：先分级，再从最高级读起。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_split",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "3080007",
+          "cw": 90,
+          "x": 540,
+          "y": 560,
+          "groups": [
+            [
+              3,
+              6,
+              "个级",
+              "#2f9e44"
+            ],
+            [
+              0,
+              2,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "四位一级"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "万级"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "万级"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "比如这个数，先从右往左四位一级。"
+        ],
+        [
+          "柚",
+          "分成万级三零八，个级零零零七。"
+        ],
+        [
+          "墨",
+          "然后从万级读起吗？",
+          {
+            "ctx": "试探着问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "3080007",
+          "cw": 90,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              3,
+              6,
+              "个级",
+              "#2f9e44"
+            ],
+            [
+              0,
+              2,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "g0": 1,
+          "g1": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "308[b]万[/] → 三百零八万",
+            "0007 → [r]零[/]七",
+            "读作：三百零八万零七"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "三百零八万"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三百零八万"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三百零八万"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三百零八万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "读零七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "合起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "对，万级按个级的读法读，再加个万字：三百零八万。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "个级开头有三个零，只读一个零，读零七。",
+          {
+            "ctx": "强调“只读一个”"
+          }
+        ],
+        [
+          "墨",
+          "合起来，三百零八万零七！",
+          {
+            "ctx": "开心地读出来"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_end0",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "520060000",
+          "cw": 86,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              5,
+              8,
+              "个级",
+              "#2f9e44"
+            ],
+            [
+              1,
+              4,
+              "万级",
+              "#1c7ed6"
+            ],
+            [
+              0,
+              0,
+              "亿级",
+              "#e8590c"
+            ]
+          ],
+          "g0": 1,
+          "g1": 1,
+          "g2": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "5[o]亿[/] → 五亿",
+            "2006[b]万[/] → 二千零六万",
+            "0000 → [r]不读[/]",
+            "读作：五亿二千零六万"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 105
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "五亿"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二千零六万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "全是零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d7",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d8",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "读作"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看这个数，亿级读五亿，万级读二千零六万。"
+        ],
+        [
+          "柚",
+          "个级全是零，每级末尾的零都不读。",
+          {
+            "ctx": "强调“都不读”"
+          }
+        ],
+        [
+          "墨",
+          "读作五亿二千零六万！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "60030000",
+          "cw": 90,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              4,
+              7,
+              "个级",
+              "#2f9e44"
+            ],
+            [
+              0,
+              3,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "g0": 1,
+          "g1": 1
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 800,
+          "lines": [
+            "六千零零三万"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 850,
+          "y": 800,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 470,
+          "y": 1030,
+          "lines": [
+            "六千零三万"
+          ],
+          "fs": 72,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 1030,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "六千零零三万"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "几个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "几个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "六千零三万"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "六千零三万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来读：六千零零三万！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，中间连着几个零，都只读一个零。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "读作六千零三万。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "1200800",
+          "cw": 90,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              3,
+              6,
+              "个级",
+              "#2f9e44"
+            ],
+            [
+              0,
+              2,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "g0": 1,
+          "g1": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "读作：一百二十万零八百"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 990,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "一百二十万零八百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "完全正确"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "开头的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "开头的零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我再试一个：一百二十万零八百！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "完全正确！万级末尾的零不读，个级开头的零读一个。",
+          {
+            "ctx": "开心地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "① 先分级，从最高级读起",
+            "② 亿级、万级按个级读，加“亿”“万”",
+            "③ 每级末尾的0不读",
+            "④ 中间或开头的0只读一个"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先分级"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "读起"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "末尾"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "中间"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先分级，从最高级读起；每级末尾的零不读，中间或开头的零只读一个。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "40070500",
+          "cw": 90,
+          "x": 540,
+          "y": 560,
+          "groups": [
+            [
+              4,
+              7,
+              "个级",
+              "#2f9e44"
+            ],
+            [
+              0,
+              3,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "四千零七万零五百",
+          "x": 540,
+          "y": 880,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "万级"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个级"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四千零七万零五百"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "四千零七万零五百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这个数怎么读？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "万级四千零七，个级零五百：四千零七万零五百！",
+          {
+            "ctx": "一边分级一边读，越读越自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy reading corner. The penguin holds the newspaper proudly with both flippers and smiles; the bunny girl sits beside him clapping happily",
+      "action": "The bunny girl talks cheerfully and claps, then the penguin waves the newspaper and cheers.",
+      "lines": [
+        [
+          "柚",
+          "先分级，再读数，零的读法别忘了！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来学大数的写法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

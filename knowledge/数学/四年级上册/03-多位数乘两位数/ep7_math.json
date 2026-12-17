@@ -1,0 +1,644 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "多位数乘两位数",
+  "ep_title": "积不变的规律",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 多位数乘两位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom with a big empty wooden table. The penguin is arranging small square colored tiles into a neat rectangle on the table; the bunny girl stands across the table, rearranging the same tiles into a longer, thinner rectangle",
+      "action": "The penguin looks at the two rectangles and asks a question, puzzled. The bunny girl smiles and points at both shapes.",
+      "lines": [
+        [
+          "墨",
+          "排法不一样，方块的总数会变吗？",
+          {
+            "ctx": "疑惑地问"
+          }
+        ],
+        [
+          "柚",
+          "这就是今天要学的积不变的规律！",
+          {
+            "ctx": "神秘又开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 650,
+          "rows": [
+            [
+              "因数",
+              "因数",
+              "积"
+            ],
+            [
+              "6",
+              "100",
+              "600"
+            ],
+            [
+              "×2 ↓",
+              "÷2 ↓",
+              "不变"
+            ],
+            [
+              "12",
+              "50",
+              "600"
+            ],
+            [
+              "×2 ↓",
+              "÷2 ↓",
+              "不变"
+            ],
+            [
+              "24",
+              "25",
+              "600"
+            ]
+          ],
+          "cw": 280,
+          "rh": 110,
+          "fs": 64,
+          "build": true,
+          "color": [
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              "#fff1d6",
+              "#fff1d6",
+              "#fff1d6"
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              "#fff1d6",
+              "#fff1d6",
+              "#fff1d6"
+            ],
+            [
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "六百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六乘二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二乘五十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还是六百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c3_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c3_2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "再来一次"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "二十四乘二十五"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l5",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "还是六百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c5_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六乘一百等于六百。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "六乘二，一百除以二，变成十二乘五十，积还是六百。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "再来一次，二十四乘二十五，积还是六百！",
+          {
+            "ctx": "发现规律，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 84,
+          "lines": [
+            "12 × 50 = 600",
+            "[r]24[/] × [r]100[/] = [r]2400[/]",
+            "2400 是 600 的 [r]4[/] 倍"
+          ],
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 955,
+          "y": 675,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "一个乘几，另一个除以同一个数",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "都乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "四倍"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "同一个数"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那两个因数都乘二，积也不变吧？",
+          {
+            "ctx": "得意地抢答"
+          }
+        ],
+        [
+          "柚",
+          "不对，二十四乘一百是两千四百，积变成了四倍。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "要一个乘几，另一个除以同一个数，积才不变。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_board",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 60,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "一个乘数乘几（0除外），",
+            "另一个乘数除以相同的数，",
+            "积不变。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以相同的数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个乘数乘几，另一个乘数除以相同的数，积不变。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "25 × 16 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "fs": 80,
+          "lines": [
+            "25 × 16",
+            "= ([b]25 × 4[/]) × ([o]16 ÷ 4[/])",
+            "= [b]100[/] × [o]4[/]",
+            "= [r]400[/]"
+          ],
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "除以四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "四百"
+          ],
+          "do": "text",
+          "obj": "tt",
+          "text": "25 × 16 = 400",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "用这个规律还能巧算：二十五乘十六。",
+          {
+            "ctx": "俏皮地举例"
+          }
+        ],
+        [
+          "柚",
+          "二十五乘四，十六除以四，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "变成一百乘四，一下就得四百！",
+          {
+            "ctx": "惊喜地抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 96,
+          "lines": [
+            "36 × 5 = 180",
+            "18 × 10 = ?"
+          ],
+          "lh": 150
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "180",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "一百八十"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百八十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十六乘五等于一百八十，十八乘十是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三十六除以二，五乘二，积不变，还是一百八十！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same classroom. On the wooden table lie two different neat rectangles made of small colored square tiles. The bunny girl and the penguin stand behind the table giving each other a high five",
+      "action": "The two friends high-five, then the penguin talks happily and the bunny girl nods with a smile.",
+      "lines": [
+        [
+          "墨",
+          "一个乘几，一个除以几，积就不变！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学怎样估算乘法。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

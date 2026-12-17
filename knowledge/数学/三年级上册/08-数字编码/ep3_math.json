@@ -1,0 +1,895 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "数字编码",
+  "ep_title": "编学号",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 数字编码",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright primary school classroom with wooden desks. On the desk in front of the penguin lies a blank name badge card and a pencil. The penguin scratches his head looking at the blank card, the bunny girl sits at the next desk smiling and leaning over to help",
+      "action": "The penguin holds up the blank badge card and asks with a puzzled face. Then the bunny girl counts on her fingers and answers cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "老师让我们给自己编学号，怎么编呀？",
+          {
+            "ctx": "有点发愁"
+          }
+        ],
+        [
+          "柚",
+          "学号要包含年级、班级这些信息，一起来编！",
+          {
+            "ctx": "热心又开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_info",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "学号一般包含入学年份、班级和班内序号。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "还可以加上性别码。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "信息还真不少！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "c0",
+          "type": "text",
+          "text": "入学年份",
+          "x": 540,
+          "y": 400,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "班级",
+          "x": 540,
+          "y": 570,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "班内序号",
+          "x": 540,
+          "y": 740,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "text": "性别码",
+          "x": 540,
+          "y": 910,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "（可以加上）",
+          "x": 820,
+          "y": 910,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c0"
+        },
+        {
+          "at": [
+            0,
+            "班级"
+          ],
+          "do": "show",
+          "obj": "c1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "班内序号"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "性别码"
+          ],
+          "do": "show",
+          "obj": "c3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "性别码"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "03_build",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "二零二六年入学，可以用两位数二六表示。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三班写零三，十五号写一五，男生写一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：2026 年入学 · 3 班 · 15 号 · 男生",
+          "x": 540,
+          "y": 320,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "2603151",
+          "cw": 118,
+          "x": 540,
+          "y": 640,
+          "lfs": 42,
+          "groups": [
+            [
+              0,
+              1,
+              "入学年份",
+              "#e8590c"
+            ],
+            [
+              2,
+              3,
+              "班级",
+              "#1c7ed6"
+            ],
+            [
+              4,
+              5,
+              "班内序号",
+              "#2f9e44"
+            ],
+            [
+              6,
+              6,
+              "性别码",
+              "#7048e8"
+            ]
+          ]
+        },
+        {
+          "id": "g",
+          "type": "text",
+          "text": "性别码：1 男，2 女（我们自己规定）",
+          "x": 540,
+          "y": 1010,
+          "size": 48,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "op",
+          "v": 0.25
+        },
+        {
+          "at": [
+            0,
+            "二六"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "op",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二六"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零三"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一五"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "男生"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写一"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_order",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "排的时候，信息范围要从大到小。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "年份最大，再是班级，最后是我自己！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "2603151",
+          "cw": 118,
+          "x": 540,
+          "y": 620,
+          "lfs": 42,
+          "groups": [
+            [
+              0,
+              1,
+              "入学年份",
+              "#e8590c"
+            ],
+            [
+              2,
+              3,
+              "班级",
+              "#1c7ed6"
+            ],
+            [
+              4,
+              5,
+              "班内序号",
+              "#2f9e44"
+            ],
+            [
+              6,
+              6,
+              "性别码",
+              "#7048e8"
+            ]
+          ]
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 160,
+          "y1": 900,
+          "x2": 920,
+          "y2": 900,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "范围大",
+          "x": 220,
+          "y": 990,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "范围小",
+          "x": 860,
+          "y": 990,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g3",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "从大到小"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            0,
+            "从大到小"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "从大到小"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            0,
+            "从大到小"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "从大到小"
+          ],
+          "delay": 0.9,
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "年份"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d0",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "年份"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d1",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "班级"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "班级"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "我自己"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d4",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "我自己"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d5",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我把序号放最前面，编成一五零三二六一！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，要从大到小，入学年份放在最前面。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "w",
+          "type": "boxes",
+          "text": "1503261",
+          "cw": 118,
+          "x": 540,
+          "y": 520,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 700,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "boxes",
+          "text": "2603151",
+          "cw": 118,
+          "x": 540,
+          "y": 950,
+          "lfs": 42,
+          "groups": [
+            [
+              0,
+              1,
+              "入学年份",
+              "#e8590c"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1130,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "序号"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "序号"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "d0",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "序号"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "d1",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "入学年份"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "入学年份"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "最前面"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：学号包含年份、班级、序号，按从大到小排列。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "编学号",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "入学年份 + 班级 + 班内序号 + 性别码",
+            "信息范围从大到小排列",
+            "入学年份可以用两位数表示"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "年份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "从大到小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "排列"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：学号二六零三一五一，是几班的？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "中间的零三，是三班的！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：是几班的？",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "2603151",
+          "cw": 118,
+          "x": 540,
+          "y": 620,
+          "lfs": 42,
+          "groups": [
+            [
+              2,
+              3,
+              "班级",
+              "#1c7ed6"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3 班",
+          "x": 540,
+          "y": 1000,
+          "size": 90,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            1,
+            "零三"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "零三"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "零三"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "三班"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "三班"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright primary school classroom. The penguin proudly pins a name badge card onto his red scarf, the bunny girl wears a similar badge, both smiling and giving thumbs up, no readable writing on the badges",
+      "action": "The bunny girl points at her badge and talks happily, then the penguin taps his badge proudly and cheers.",
+      "lines": [
+        [
+          "柚",
+          "按从大到小，你也来编一个学号吧！",
+          {
+            "ctx": "开心地邀请观众"
+          }
+        ],
+        [
+          "墨",
+          "我的学号，我自己来编！",
+          {
+            "ctx": "骄傲又开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

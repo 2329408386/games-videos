@@ -1,0 +1,1105 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "数学广角——鸽巢问题",
+  "ep_title": "摸球问题：保证摸出两个同色球",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 数学广角——鸽巢问题",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A classroom game corner; a soft cloth drawstring bag on a little table, red and blue balls peeking out of its opening; the penguin wears a playful blindfold made of a scarf and reaches into the bag, the bunny girl stands beside him holding the bag open",
+      "action": "The penguin gropes inside the bag with his flipper, blindfolded and giggling, then the bunny girl smiles and raises three fingers.",
+      "lines": [
+        [
+          "墨",
+          "红球蓝球都有很多，闭着眼摸，至少摸几个才能保证两个同色？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "按运气最差的情况想一想！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_worst",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bag",
+          "type": "poly",
+          "x": 540,
+          "y": 400,
+          "pts": [
+            [
+              -160.0,
+              -100.0
+            ],
+            [
+              160.0,
+              -100.0
+            ],
+            [
+              190.0,
+              100.0
+            ],
+            [
+              -190.0,
+              100.0
+            ]
+          ],
+          "fill": "#e9d8c4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "in0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "color": "#e03131",
+          "x": 470,
+          "y": 420
+        },
+        {
+          "id": "in1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "color": "#4dabf7",
+          "x": 540,
+          "y": 400
+        },
+        {
+          "id": "in2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "color": "#e03131",
+          "x": 610,
+          "y": 420
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "最不利：先摸到一红一蓝",
+          "x": 540,
+          "y": 580,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "color": "#e03131",
+          "x": 300,
+          "y": 760,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "color": "#4dabf7",
+          "x": 450,
+          "y": 760,
+          "hidden": true
+        },
+        {
+          "id": "r3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "color": "#e03131",
+          "x": 680,
+          "y": 760,
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "color": "#e03131",
+          "x": 300,
+          "y": 960,
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "color": "#4dabf7",
+          "x": 450,
+          "y": 960,
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "color": "#4dabf7",
+          "x": 680,
+          "y": 960,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "第 3 个",
+          "x": 680,
+          "y": 1080,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 760,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 960,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一红"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一蓝"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "颜色不同"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            1,
+            "红"
+          ],
+          "do": "show",
+          "obj": "r3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "红"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "蓝"
+          ],
+          "do": "show",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            1,
+            "蓝"
+          ],
+          "do": "show",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            1,
+            "蓝"
+          ],
+          "do": "show",
+          "obj": "s3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "蓝"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "同色"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "运气最差时，先摸到一红一蓝，两个颜色不同。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "第三个不管是红还是蓝，都能和前面的配成同色！"
+        ]
+      ]
+    },
+    {
+      "id": "03_nest",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c0",
+          "type": "poly",
+          "x": 330,
+          "y": 560,
+          "pts": [
+            [
+              -130.0,
+              -100.0
+            ],
+            [
+              130.0,
+              -100.0
+            ],
+            [
+              116.0,
+              100.0
+            ],
+            [
+              -116.0,
+              100.0
+            ]
+          ],
+          "fill": "#ffe8cc",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "cL0",
+          "type": "text",
+          "text": "红色",
+          "x": 330,
+          "y": 705.0,
+          "size": 40,
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "c1",
+          "type": "poly",
+          "x": 750,
+          "y": 560,
+          "pts": [
+            [
+              -130.0,
+              -100.0
+            ],
+            [
+              130.0,
+              -100.0
+            ],
+            [
+              116.0,
+              100.0
+            ],
+            [
+              -116.0,
+              100.0
+            ]
+          ],
+          "fill": "#ffe8cc",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "cL1",
+          "type": "text",
+          "text": "蓝色",
+          "x": 750,
+          "y": 705.0,
+          "size": 40,
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "x0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "color": "#e03131",
+          "x": 290,
+          "y": 560
+        },
+        {
+          "id": "x1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "color": "#4dabf7",
+          "x": 750,
+          "y": 560
+        },
+        {
+          "id": "x2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "color": "#e03131",
+          "x": 370,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "颜色 = 鸽巢    球 = 物体",
+          "x": 540,
+          "y": 330,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "3 ÷ 2 = 1 …… 1",
+            "1 + 1 = [r]2[/]（同色）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "鸽巢"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "摸三个球"
+          ],
+          "do": "show",
+          "obj": "x2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商一余一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两个同色"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把颜色看成鸽巢，两种颜色就是两个鸽巢。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "摸三个球，三除以二商一余一，至少两个同色！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "cw": [
+            260,
+            330,
+            260
+          ],
+          "rh": 120,
+          "fs": 50,
+          "build": true,
+          "rows": [
+            [
+              "颜色数",
+              "最不利先摸",
+              "至少摸"
+            ],
+            [
+              "2 种",
+              "2 个",
+              "2 + 1 = 3"
+            ],
+            [
+              "3 种",
+              "3 个",
+              "3 + 1 = 4"
+            ],
+            [
+              "4 种",
+              "4 个",
+              "4 + 1 = 5"
+            ]
+          ]
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "至少摸：颜色数 + 1",
+          "x": 540,
+          "y": 960,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三种颜色"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四种颜色"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "颜色数加一"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三种颜色，最不利先各摸一个，再摸一个，要四个。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "四种颜色就要五个，就是颜色数加一！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "color": "#e03131",
+          "x": 420,
+          "y": 450,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 60,
+          "color": "#4dabf7",
+          "x": 620,
+          "y": 450,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 640,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "摸 2 个：可能一红一蓝",
+          "x": 540,
+          "y": 800,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "“保证”要按最不利想：摸 3 个",
+          "x": 540,
+          "y": 980,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            0,
+            "两个"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "一红一蓝"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一红一蓝"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "摸三个"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "要两个同色，摸两个就够了！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "可能一红一蓝呀！要保证，就按最差的想，摸三个。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "扑克牌：4 种花色",
+          "x": 540,
+          "y": 310,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "s0",
+          "type": "text",
+          "text": "♠",
+          "x": 300,
+          "y": 520,
+          "size": 140,
+          "color": "#212529",
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "♥",
+          "x": 460,
+          "y": 520,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "♣",
+          "x": 620,
+          "y": 520,
+          "size": 140,
+          "color": "#212529",
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "text": "♦",
+          "x": 780,
+          "y": 520,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "4 + 1 = [r]5[/]（张）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "保证 2 张同花色",
+          "x": 540,
+          "y": 1000,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四种花色"
+          ],
+          "do": "show",
+          "obj": "s0"
+        },
+        {
+          "at": [
+            0,
+            "四种花色"
+          ],
+          "do": "show",
+          "obj": "s1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "四种花色"
+          ],
+          "do": "show",
+          "obj": "s2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四种花色"
+          ],
+          "do": "show",
+          "obj": "s3",
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四加一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五张"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一副扑克牌去掉大小王，有四种花色，要保证两张同花色呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "四种花色是四个鸽巢，四加一，摸五张。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "保证摸出 2 个同色球",
+            "最不利：每种颜色先各摸 1 个",
+            "再摸 1 个，一定同色",
+            "至少摸：颜色数 + 1"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个同色"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最不利"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再摸一个"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "颜色数加一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：保证两个同色，按最不利想，每种颜色先各摸一个，再摸一个，就是颜色数加一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "5 种颜色的球各有很多",
+            "保证摸出 2 个同色，至少摸几个？"
+          ],
+          "fs": 58,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "5 + 1 = [r]6[/]（个）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五种颜色的球各有很多，保证摸出两个同色，至少摸几个？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "颜色数加一，五加一，六个！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom game corner; the penguin has taken off his scarf blindfold and holds up two red balls proudly, the bunny girl claps beside the cloth bag",
+      "action": "The penguin lifts the two red balls high and cheers, the bunny girl claps and speaks, then the penguin waves.",
+      "lines": [
+        [
+          "柚",
+          "按最不利来想，颜色数加一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，要保证三个同色，又该摸几个？",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

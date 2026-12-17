@@ -1,0 +1,882 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "数量间的乘除关系",
+  "ep_title": "已知一个数的几倍是多少，求这个数",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 数量间的乘除关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy living room with a low wooden table; a big glass jar full of colorful wrapped candies sits in front of the penguin, and a small empty bowl sits in front of the bunny girl",
+      "action": "The penguin hugs the big candy jar proudly; the bunny girl taps her chin, thinking, then smiles.",
+      "lines": [
+        [
+          "墨",
+          "我的糖是柚柚的三倍，有十五颗！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "那我有几颗呢？我们倒过来想一想！",
+          {
+            "ctx": "思考"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_show",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "na",
+          "type": "text",
+          "text": "墨点儿",
+          "x": 130,
+          "y": 520,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#4dabf7"
+        },
+        {
+          "id": "all",
+          "type": "items",
+          "kind": "candy",
+          "n": 15,
+          "cols": 5,
+          "size": 40,
+          "gap": 120,
+          "x": 560,
+          "y": 520,
+          "group": 5
+        },
+        {
+          "id": "x",
+          "type": "text",
+          "text": "15 颗",
+          "x": 560,
+          "y": 790,
+          "size": 56,
+          "color": "#e8590c"
+        },
+        {
+          "id": "f0",
+          "type": "text",
+          "text": "5 颗",
+          "x": 950,
+          "y": 400,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "f1",
+          "type": "text",
+          "text": "5 颗",
+          "x": 950,
+          "y": 520,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "f2",
+          "type": "text",
+          "text": "5 颗",
+          "x": 950,
+          "y": 640,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "柚柚",
+          "x": 130,
+          "y": 960,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#f59f00",
+          "hidden": true
+        },
+        {
+          "id": "yy",
+          "type": "items",
+          "kind": "candy",
+          "n": 5,
+          "cols": 5,
+          "size": 40,
+          "gap": 120,
+          "x": 560,
+          "y": 960,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三份一样多"
+          ],
+          "do": "set",
+          "obj": "all",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平均分成三份"
+          ],
+          "do": "pulse",
+          "obj": "all"
+        },
+        {
+          "at": [
+            2,
+            "每份五颗"
+          ],
+          "do": "show",
+          "obj": "f0"
+        },
+        {
+          "at": [
+            2,
+            "每份五颗"
+          ],
+          "do": "show",
+          "obj": "f1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            2,
+            "每份五颗"
+          ],
+          "do": "show",
+          "obj": "f2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            2,
+            "柚柚有五颗"
+          ],
+          "do": "show",
+          "obj": "nb"
+        },
+        {
+          "at": [
+            2,
+            "柚柚有五颗"
+          ],
+          "do": "show",
+          "obj": "yy",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三倍，就是三份一样多。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "把十五颗平均分成三份，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "每份五颗，柚柚有五颗！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_eq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "一个数的 3 倍是 15，这个数是多少？",
+          "x": 540,
+          "y": 360,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "15 ÷ 3 = [r]5[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "已知几倍是多少，求这个数：用除法",
+          "x": 540,
+          "y": 790,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "验算：5 × 3 = [g]15[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 990,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用除法"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五乘三"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "对啦"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十五除以三等于五，求这个数，用除法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "五乘三等于十五，检查一下，对啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "一个数的 3 倍是 15",
+          "x": 540,
+          "y": 360,
+          "size": 60,
+          "color": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "15 × 3 = 45"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 540,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "15 已经是 3 倍了，要平均分成 3 份",
+          "x": 540,
+          "y": 730,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "15 ÷ 3 = [g]5[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 920,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五乘三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十五已经是三倍"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "平均分成三份"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "用除法"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "用除法"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一个数的三倍是十五，那就十五乘三！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "十五已经是三倍啦，要平均分成三份，用除法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "一个数的 2 倍是 16",
+          "x": 540,
+          "y": 340,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 16,
+          "cols": 8,
+          "size": 40,
+          "gap": 110,
+          "x": 540,
+          "y": 580,
+          "group": 8
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "16 ÷ 2 = [r]8[/]"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "平均分成两份"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一个数的二倍是十六，这个数是几？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十六平均分成两份，十六除以二，等于八。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 440,
+          "lines": [
+            "3 的 4 倍是多少？",
+            "3 × 4 = [b]12[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "text": "用乘法",
+          "x": 540,
+          "y": 610,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "一个数的 4 倍是 12，",
+            "这个数是多少？",
+            "12 ÷ 4 = [o]3[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 105
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "text": "用除法",
+          "x": 540,
+          "y": 1050,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三的四倍"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "用乘"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "用乘"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个数的四倍"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一个数的四倍"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "用除"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "用除"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "比一比：三的四倍是多少，用乘。",
+          {
+            "ctx": "清楚地对比"
+          }
+        ],
+        [
+          "柚",
+          "一个数的四倍是十二，求这个数，用除。",
+          {
+            "ctx": "清楚地对比"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "已知一个数的几倍是多少，",
+            "求这个数，",
+            "用除法。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几倍是多少"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "求这个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用除法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：已知一个数的几倍是多少，求这个数，用除法。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "一个数的 5 倍是 30，",
+            "这个数是多少？"
+          ],
+          "fs": 72,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "30 ÷ 5 = [r]6[/]"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "三十除以五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一个数的五倍是三十，这个数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "用除法，三十除以五，等于六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy living room; the penguin pours some candies from the big jar into the bunny girl's small bowl; both sit at the low wooden table smiling",
+      "action": "The penguin shares candies with the bunny girl, she claps happily and they both wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "已知几倍是多少，求这个数，用除法！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看关键词，选乘法还是除法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

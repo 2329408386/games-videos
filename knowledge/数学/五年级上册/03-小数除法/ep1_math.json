@@ -1,0 +1,995 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数除法",
+  "ep_title": "除数是整数的小数除法",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny school snack corner with a wooden table; four identical bottles of orange juice stand in a row on the table. The penguin holds a small paper receipt and scratches his head; the bunny girl stands beside him holding a little notebook and pencil",
+      "action": "The penguin points at the four bottles and asks with a puzzled face, then the bunny girl smiles confidently and opens her notebook.",
+      "lines": [
+        [
+          "墨",
+          "四瓶果汁一共九点六元，一瓶多少钱呀？",
+          {
+            "ctx": "挠头，有点犯难"
+          }
+        ],
+        [
+          "柚",
+          "除数是整数的小数除法，我们一起来算！",
+          {
+            "ctx": "笑眯眯、有把握"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_think",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "9.6 ÷ 4 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 84,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "9.6元 = [o]96角[/]",
+            "96 ÷ 4 = [o]24[/]（角）",
+            "24角 = [r]2.4元[/]"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "九十六角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十四角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二点四元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二点四元"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先换个单位想：九点六元就是九十六角。",
+          {
+            "ctx": "启发地讲"
+          }
+        ],
+        [
+          "柚",
+          "九十六除以四，等于二十四角。"
+        ],
+        [
+          "墨",
+          "二十四角，就是二点四元！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_vdiv",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "x": 540,
+          "y": 560,
+          "type": "vdiv",
+          "a": "9.6",
+          "b": "4",
+          "q": "2.4",
+          "rows": [
+            {
+              "t": "8",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "16",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "16",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1150,
+          "lines": [
+            "9.6 ÷ 4 = [r]2.4[/]（元）"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "落下六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "落下六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "除尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            3,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            4,
+            "二点四元"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "列竖式，先按整数除法去除。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "九除以四商二，余一，落下六。"
+        ],
+        [
+          "柚",
+          "十六除以四商四，正好除尽。"
+        ],
+        [
+          "柚",
+          "商的小数点，要和被除数的小数点对齐。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "所以一瓶二点四元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "x": 540,
+          "y": 520,
+          "type": "vdiv",
+          "a": "9.6",
+          "b": "4",
+          "q": "2.4",
+          "rows": [
+            {
+              "t": "8",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "16",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "16",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "q0": 1,
+          "q1": 1,
+          "r0": 1,
+          "L0": 1,
+          "r1": 1,
+          "d1": 1,
+          "r2": 1,
+          "L2": 1,
+          "r3": 1,
+          "qd": 0
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "一瓶 24 元？",
+          "x": 540,
+          "y": 1150,
+          "size": 66,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 1150,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "一瓶 2.4 元",
+          "x": 540,
+          "y": 1150,
+          "size": 66,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 1150,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "二十四元"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "点上"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "点上"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            3,
+            "对齐"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            3,
+            "对齐"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            3,
+            "二点四元"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            3,
+            "二点四元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "商是二十四，一瓶二十四元！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，商的小数点忘了点。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "被除数在这儿有小数点，商就在同一位置点上。"
+        ],
+        [
+          "墨",
+          "对齐以后，是二点四元！",
+          {
+            "ctx": "不好意思地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "再来一题：22.4 ÷ 4",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 560,
+          "type": "vdiv",
+          "a": "22.4",
+          "b": "4",
+          "q": "5.6",
+          "rows": [
+            {
+              "t": "20",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1150,
+          "lines": [
+            "22.4 ÷ 4 = [r]5.6[/]"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "二不够除"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "看二十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            2,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "点上"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "五点六"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来试试二十二点四除以四。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "二不够除，看二十二，商五，余二。"
+        ],
+        [
+          "柚",
+          "对！落下四，二十四除以四商六。",
+          {
+            "ctx": "鼓励"
+          }
+        ],
+        [
+          "墨",
+          "点上小数点，商是五点六！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "① 按整数除法的方法去除",
+            "② 商的小数点要和",
+            "被除数的小数点对齐"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "按整数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商的小数点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：按整数除法的方法去除，商的小数点要和被除数的小数点对齐。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "8.52 ÷ 3 = ?"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "8.52 ÷ 3 = [r]2.84[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二点八四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二点八四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八点五二除以三，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "商的小数点对齐，等于二点八四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny school snack corner; the bunny girl and the penguin each hold a bottle of orange juice and clink them together happily, sitting at the wooden table",
+      "action": "Both clink bottles and smile; the bunny girl speaks warmly, then the penguin raises his flipper and cheers.",
+      "lines": [
+        [
+          "柚",
+          "小数点对齐，小数除法一点也不难！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学商零和添零再除！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1373 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "20 以内的进位加法",
+  "ep_title": "8、7、6加几",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 20 以内的进位加法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny classroom desk with a candy tray that has ten round slots in two rows, eight slots filled with colorful wrapped candies and two slots empty, and a small pile of loose candies beside it; the penguin and the bunny girl sit behind the desk",
+      "action": "The penguin counts the empty slots on his flipper and frowns; the bunny girl smiles and points at the two empty slots.",
+      "lines": [
+        [
+          "墨",
+          "九加几会了，八加几怎么算呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "还是凑十！看八差几个是十。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_frame",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "fr",
+          "type": "grid",
+          "x": 190.0,
+          "y": 260,
+          "cols": 5,
+          "rows": 2,
+          "u": 140,
+          "cells": []
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 260,
+          "y": 330.0
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 400,
+          "y": 330.0
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 540,
+          "y": 330.0
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 680,
+          "y": 330.0
+        },
+        {
+          "id": "a4",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 820,
+          "y": 330.0
+        },
+        {
+          "id": "a5",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 260,
+          "y": 470.0
+        },
+        {
+          "id": "a6",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 400,
+          "y": 470.0
+        },
+        {
+          "id": "a7",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "size": 48,
+          "x": 540,
+          "y": 470.0
+        },
+        {
+          "id": "b0",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 48,
+          "x": 220.0,
+          "y": 770.0
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 48,
+          "x": 380.0,
+          "y": 770.0
+        },
+        {
+          "id": "b2",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 48,
+          "x": 540.0,
+          "y": 770.0
+        },
+        {
+          "id": "b3",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 48,
+          "x": 700.0,
+          "y": 770.0
+        },
+        {
+          "id": "b4",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 48,
+          "x": 860.0,
+          "y": 770.0
+        },
+        {
+          "id": "t10",
+          "type": "text",
+          "text": "凑成 10",
+          "x": 540,
+          "y": 600,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "8 + 2 = 10",
+            "10 + 3 = [r]13[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "空两格"
+          ],
+          "do": "pulse",
+          "obj": "fr"
+        },
+        {
+          "at": [
+            1,
+            "拿两颗"
+          ],
+          "do": "move",
+          "obj": "b0",
+          "x": 680,
+          "y": 470.0,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "拿两颗"
+          ],
+          "do": "move",
+          "obj": "b1",
+          "x": 820,
+          "y": 470.0,
+          "dur": 0.9,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "凑成十"
+          ],
+          "do": "show",
+          "obj": "t10",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "凑成十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十加三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "八加五：八颗糖，十格框还空两格。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "从五颗里拿两颗，凑成十。"
+        ],
+        [
+          "墨",
+          "十加三，等于十三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_small",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "8",
+          "x": 246.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "+",
+          "x": 372.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "5",
+          "x": 498.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 624.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "13",
+          "x": 792.0,
+          "y": 360,
+          "size": 140,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 498.0,
+          "y": 390.2,
+          "top": "5",
+          "parts": [
+            "2",
+            "3"
+          ],
+          "w": 220,
+          "h": 170,
+          "fs": 72,
+          "tk": 0,
+          "k": 0
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "拆小数，凑大数",
+          "x": 540,
+          "y": 725,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "8 + 2 = 10",
+            "10 + 3 = [r]13[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五分成二和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "五分成二和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五分成二和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "拆小数"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八加二得十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十加三得十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十加三得十三"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "写成算式：拆小数，五分成二和三。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "八加二得十，十加三得十三。"
+        ]
+      ]
+    },
+    {
+      "id": "04_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "8",
+          "x": 246.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "+",
+          "x": 372.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "5",
+          "x": 498.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 624.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "13",
+          "x": 792.0,
+          "y": 360,
+          "size": 140,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 246.0,
+          "y": 390.2,
+          "top": "8",
+          "parts": [
+            "3",
+            "5"
+          ],
+          "w": 220,
+          "h": 170,
+          "fs": 72,
+          "tk": 0,
+          "k": 0
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "拆大数，凑小数",
+          "x": 540,
+          "y": 725,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "5 + 5 = 10",
+            "10 + 3 = [r]13[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八分成三和五"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "八分成三和五"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八分成三和五"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "拆大数"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五加五得十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十加三得十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "答案一样"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "也可以拆大数：八分成三和五。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "五加五得十，十加三得十三。"
+        ],
+        [
+          "墨",
+          "两种拆法，答案一样！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "7",
+          "x": 246.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "+",
+          "x": 372.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "6",
+          "x": 498.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 624.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "13",
+          "x": 792.0,
+          "y": 360,
+          "size": 140,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 498.0,
+          "y": 390.2,
+          "top": "6",
+          "parts": [
+            "3",
+            "3"
+          ],
+          "w": 220,
+          "h": 170,
+          "fs": 72,
+          "tk": 0,
+          "k": 0
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "7 差 3 就是 10",
+          "x": 540,
+          "y": 725,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "7 + 3 = 10",
+            "10 + 3 = [r]13[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七差三"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六分成三和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "六分成三和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六分成三和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七加三得十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十加三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于十三"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "七加六呢？七差三就是十。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "六分成三和三，七加三得十。"
+        ],
+        [
+          "墨",
+          "十加三，等于十三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "6",
+          "x": 246.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "+",
+          "x": 372.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "7",
+          "x": 498.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 624.0,
+          "y": 360,
+          "size": 140
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "13",
+          "x": 792.0,
+          "y": 360,
+          "size": 140,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 498.0,
+          "y": 390.2,
+          "top": "7",
+          "parts": [
+            "3",
+            "4"
+          ],
+          "w": 220,
+          "h": 170,
+          "fs": 72,
+          "tk": 0,
+          "k": 1,
+          "p0": 1,
+          "p1": 1
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 700,
+          "lines": [
+            "6 + 3 = 9"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 700,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "6 差 4 才是 10",
+          "x": 540,
+          "y": 860,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1040,
+          "lines": [
+            "6 + 4 = 10",
+            "10 + 3 = [r]13[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三和四"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "六加三"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "六差四"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七要分成四和三"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "七要分成四和三"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "七要分成四和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "4",
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七要分成四和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "3",
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            3,
+            "六加四得十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "十加三得十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "十加三得十三"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六加七，七分成三和四！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "六加三才得九，不是十哦。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "六差四才是十，七要分成四和三。"
+        ],
+        [
+          "墨",
+          "六加四得十，十加三得十三！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 64,
+          "lines": [
+            "8、7、6 加几，用凑十法：",
+            "可以拆小数、凑大数，",
+            "也可以拆大数、凑小数。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "凑十法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "拆小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "拆大数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：八、七、六加几用凑十法，可以拆小数凑大数，也可以拆大数凑小数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q0",
+          "type": "text",
+          "text": "7",
+          "x": 288.0,
+          "y": 470,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "q1",
+          "type": "text",
+          "text": "+",
+          "x": 414.0,
+          "y": 470,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "text": "5",
+          "x": 540.0,
+          "y": 470,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "q3",
+          "type": "text",
+          "text": "=",
+          "x": 666.0,
+          "y": 470,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "q4",
+          "type": "text",
+          "text": "?",
+          "x": 792.0,
+          "y": 470,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 540.0,
+          "y": 504.5,
+          "top": "5",
+          "parts": [
+            "3",
+            "2"
+          ],
+          "w": 220,
+          "h": 150,
+          "fs": 66,
+          "tk": 0,
+          "k": 0
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "12",
+          "x": 540,
+          "y": 900,
+          "size": 160,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q0"
+        },
+        {
+          "at": 0.30000000000000004,
+          "do": "show",
+          "obj": "q1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "q2"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "q3"
+        },
+        {
+          "at": 0.6000000000000001,
+          "do": "show",
+          "obj": "q4"
+        },
+        {
+          "at": [
+            1,
+            "五分成三和二"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "五分成三和二"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分成三和二"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于十二"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "等于十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七加五，等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五分成三和二，七加三得十，等于十二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom desk; the candy tray is full with all ten slots filled, a few extra candies beside it; the bunny girl and the penguin sit behind it smiling",
+      "action": "The penguin happily claps his flippers, the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "墨",
+          "看看差几个是十，就好算啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学五、四、三、二加几！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

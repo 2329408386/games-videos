@@ -1,0 +1,1052 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "平行四边形和梯形",
+  "ep_title": "平行四边形的高和底",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 平行四边形和梯形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school garden with a flower bed shaped like a slanted parallelogram, bordered with low wooden planks and full of colorful flowers. The penguin holds a tape measure, the bunny girl kneels beside the bed",
+      "action": "The penguin stretches the tape measure along the slanted edge, confused. The bunny girl stops him gently and points across the bed straight up and down.",
+      "lines": [
+        [
+          "墨",
+          "这块平行四边形的花坛，有多高呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "要先找到它的底和高！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "从一条边上任意一点，向对边画一条垂线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这条垂线段就是高，这条对边叫做底。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "高和底",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "hline": [
+            [
+              -50,
+              -156
+            ],
+            [
+              -50,
+              156
+            ]
+          ],
+          "sides": {
+            "2": "底"
+          }
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "●",
+          "x": 490,
+          "y": 564,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "任意一点"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "垂线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "高"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "底"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "03_many",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "换不同的点画，能画出很多条高。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "平行四边形有无数条高，而且都一样长！",
+          {
+            "ctx": "惊奇"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "无数条高",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "hline": [
+            [
+              -50,
+              -156
+            ],
+            [
+              -50,
+              156
+            ]
+          ],
+          "hk": 1,
+          "sides": {
+            "2": "底"
+          },
+          "sl": 1
+        },
+        {
+          "id": "h0",
+          "type": "geo",
+          "kind": "segment",
+          "x": 390,
+          "y": 564,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 312,
+          "color": "#e03131",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "h1",
+          "type": "geo",
+          "kind": "segment",
+          "x": 590,
+          "y": 564,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 312,
+          "color": "#e03131",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "h2",
+          "type": "geo",
+          "kind": "segment",
+          "x": 690,
+          "y": 564,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 312,
+          "color": "#e03131",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "无数条",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "很多条高"
+          ],
+          "do": "show",
+          "obj": "h0",
+          "dur": 0.1,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "很多条高"
+          ],
+          "do": "set",
+          "obj": "h0",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.0,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "很多条高"
+          ],
+          "do": "show",
+          "obj": "h1",
+          "dur": 0.1,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "很多条高"
+          ],
+          "do": "set",
+          "obj": "h1",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.4,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "很多条高"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "dur": 0.1,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "很多条高"
+          ],
+          "do": "set",
+          "obj": "h2",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.8,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "无数条高"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_other",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把右边这条边当作底，也能画高。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "高要和底互相垂直，对吧？",
+          {
+            "ctx": "认真地问"
+          }
+        ],
+        [
+          "柚",
+          "对！底换了，高也跟着换。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "换一条底",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "hline": [
+            [
+              -186,
+              -156
+            ],
+            [
+              228.2,
+              82.9
+            ]
+          ],
+          "sides": {
+            "1": "底"
+          },
+          "hlab": "高"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "这条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "这条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "画高"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.9
+        },
+        {
+          "at": [
+            2,
+            "跟着换"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这条斜斜的边，就是它的高吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "斜边不和底垂直，不是高。高是垂线段。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "斜边是高吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "hline": [
+            [
+              -186,
+              -156
+            ],
+            [
+              -186,
+              156
+            ]
+          ],
+          "sides": {
+            "2": "底"
+          },
+          "sl": 1
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 230,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "斜斜的边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不是高"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "垂线段"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "垂线段"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "用三角尺画高：一条直角边和底重合。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "另一条直角边经过上边的点，画出垂线段。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：画高",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "hline": [
+            [
+              0,
+              -156
+            ],
+            [
+              0,
+              156
+            ]
+          ]
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 564,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 260,
+          "y": 876,
+          "size": 340,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三角尺"
+          ],
+          "do": "show",
+          "obj": "tr"
+        },
+        {
+          "at": [
+            0,
+            "重合"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "经过"
+          ],
+          "do": "move",
+          "obj": "tr",
+          "x": 540,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "画出"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "垂线段"
+          ],
+          "do": "hide",
+          "obj": "tr",
+          "delay": 0.6
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "这个平行四边形，底六厘米，斜边五厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "和底垂直的这条四厘米，才是高！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：哪个是高？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -105,
+              -140
+            ],
+            [
+              315,
+              -140
+            ],
+            [
+              105,
+              140
+            ],
+            [
+              -315,
+              140
+            ]
+          ],
+          "hline": [
+            [
+              -105,
+              -140
+            ],
+            [
+              -105,
+              140
+            ]
+          ],
+          "hlab": "4cm",
+          "sides": {
+            "2": "6cm",
+            "3": "5cm"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底六厘米"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "底六厘米"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "斜边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：从一边上任意一点向对边画垂线，垂线段是高，对边是底。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "从一条边上任意一点向对边画垂线",
+            "这条垂线段是高，对边是底",
+            "平行四边形有无数条高"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "任意一点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "对边是底"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "对边是底"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：平行四边形有几条高？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "无数条！从边上任意一点都能画！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "无数条",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same school garden with the parallelogram flower bed. The penguin holds the tape measure straight up and down across the bed, the bunny girl gives a thumbs up",
+      "action": "The penguin measures straight across the flower bed proudly, and the bunny girl cheers and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "高和底一一对应，找准垂线段！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来认识梯形！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

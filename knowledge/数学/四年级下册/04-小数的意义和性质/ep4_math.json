@@ -1,0 +1,662 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "小数的读法和写法",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cheerful little supermarket aisle with shelves of colorful fruit and snacks; small blank white price cards (nothing written on them) stand in front of the goods. The penguin squints at a price card, holding a shopping basket; the bunny girl walks up beside him pushing a small shopping cart",
+      "action": "The penguin scratches his head at the price card and sighs. Then the bunny girl smiles and explains, raising one finger.",
+      "lines": [
+        [
+          "墨",
+          "超市价签上的小数，我老是读错。",
+          {
+            "ctx": "苦恼地叹气"
+          }
+        ],
+        [
+          "柚",
+          "读小数有方法，整数部分和小数部分读法不一样哦！",
+          {
+            "ctx": "亲切、鼓励"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "12.05",
+          "cw": 140,
+          "fs": 100,
+          "x": 540,
+          "y": 500,
+          "groups": [
+            [
+              0,
+              1,
+              "读作 十二",
+              "#1c7ed6"
+            ],
+            [
+              3,
+              4,
+              "依次读 零、五",
+              "#e8590c"
+            ]
+          ],
+          "lfs": 50,
+          "hidden": true
+        },
+        {
+          "id": "dt",
+          "type": "text",
+          "text": "读作“点”",
+          "x": 540,
+          "y": 830,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "12.05 读作：[r]十二点零五[/]"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "读作十二"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "读作点"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "读作点"
+          ],
+          "do": "show",
+          "obj": "dt"
+        },
+        {
+          "at": [
+            1,
+            "依次"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十二点零五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二点零五：整数部分按整数的读法，读作十二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "小数点读作点，小数部分依次读出每一个数字。"
+        ],
+        [
+          "墨",
+          "零、五，合起来读作十二点零五！",
+          {
+            "ctx": "跟着读，开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "0.375 读作：零点三七五",
+            "105.6[r]0[/] 读作：一百零五点六[r]零[/]",
+            "3.[r]00[/]8 读作：三点[r]零零[/]八"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "就读作"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "中间"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点三七五，整数部分是零，就读作零点三七五。",
+          {
+            "ctx": "认真地读"
+          }
+        ],
+        [
+          "柚",
+          "一百零五点六零，末尾的零也要读出来。"
+        ],
+        [
+          "柚",
+          "三点零零八，中间的两个零也要一个个读。"
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 440,
+          "lines": [
+            "20.375 读作：二十点三百七十五"
+          ],
+          "fs": 52,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 970,
+          "y": 440,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 520,
+          "y": 800,
+          "lines": [
+            "20.375 读作：二十点[g]三七五[/]"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 1000,
+          "y": 800,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "读作"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "应该"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三七五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十点三七五，读作二十点三百七十五！",
+          {
+            "ctx": "大声、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，小数部分不能按整数读，要一个数字一个数字地读。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "应该读作二十点三七五。"
+        ]
+      ]
+    },
+    {
+      "id": "05_write",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "wr",
+          "type": "text",
+          "text": "30",
+          "x": 540,
+          "y": 520,
+          "size": 180,
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 720,
+          "y1": 760,
+          "x2": 600,
+          "y2": 620,
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "写在个位的右下角",
+          "x": 640,
+          "y": 820,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "lines": [
+            "零点六零四 → [r]0.604[/]"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先写三十"
+          ],
+          "do": "show",
+          "obj": "wr"
+        },
+        {
+          "at": [
+            1,
+            "右下角"
+          ],
+          "do": "text",
+          "obj": "wr",
+          "text": "30."
+        },
+        {
+          "at": [
+            1,
+            "右下角"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "右下角"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零和八"
+          ],
+          "do": "text",
+          "obj": "wr",
+          "text": "30.08",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "六零四"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "写三十点零八：整数部分照整数写，先写三十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "小数点写在个位的右下角，再依次写零和八。"
+        ],
+        [
+          "墨",
+          "我也会！零点六零四，写成零、点、六零四！",
+          {
+            "ctx": "抢着说，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "整数部分：按整数读、写",
+            "小数点：读“点”，写在个位右下角",
+            "小数部分：依次读、写每个数字"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小数点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小数部分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：整数部分照整数读写，小数点读作点，小数部分依次读写每个数字。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "四十点零六 怎么写？"
+          ],
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "40.06",
+          "x": 540,
+          "y": 900,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "零和六"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "零和六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四十点零六，怎么写？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "先写四十，点上小数点，再写零和六！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright supermarket aisle with blank price cards. The penguin and the bunny girl stand side by side with their shopping cart full of fruit, smiling at the camera",
+      "action": "The penguin proudly points at a price card and talks, then the bunny girl gives a thumbs up.",
+      "lines": [
+        [
+          "墨",
+          "以后价签上的小数，我都能读对、写对啦！",
+          {
+            "ctx": "开心自豪"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们来学小数的性质！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

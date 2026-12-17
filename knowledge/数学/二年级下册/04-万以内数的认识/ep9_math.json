@@ -1,0 +1,728 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内数的认识",
+  "ep_title": "用估算解决问题",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright home appliance store with a white microwave oven and a shiny rice cooker on a display shelf, no visible price tags; the penguin holds a small purse, the bunny girl stands beside him pointing at the shelf",
+      "action": "The bunny girl points at the microwave and the rice cooker; the penguin opens his purse, looks inside and scratches his head.",
+      "lines": [
+        [
+          "柚",
+          "带了一千元，买微波炉和电饭锅，钱够吗？",
+          {
+            "ctx": "认真地问"
+          }
+        ],
+        [
+          "墨",
+          "一个个算好麻烦，能估一估吗？",
+          {
+            "ctx": "发愁"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_gu",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "带了 1000 元",
+          "x": 540,
+          "y": 290,
+          "size": 56,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "微波炉 389 元",
+          "x": 290,
+          "y": 420,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "电饭锅 497 元",
+          "x": 790,
+          "y": 420,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ya",
+          "type": "arrow",
+          "x1": 290,
+          "y1": 490,
+          "x2": 290,
+          "y2": 640,
+          "hidden": true
+        },
+        {
+          "id": "yb",
+          "type": "arrow",
+          "x1": 790,
+          "y1": 490,
+          "x2": 790,
+          "y2": 640,
+          "hidden": true
+        },
+        {
+          "id": "ea",
+          "type": "text",
+          "text": "≈ 400",
+          "x": 290,
+          "y": 710,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "eb",
+          "type": "text",
+          "text": "≈ 500",
+          "x": 790,
+          "y": 710,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "st",
+          "type": "text",
+          "text": "第一步：估（往大估）",
+          "x": 540,
+          "y": 940,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "估"
+          ],
+          "do": "show",
+          "obj": "st",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "看成四百"
+          ],
+          "do": "show",
+          "obj": "ya"
+        },
+        {
+          "at": [
+            0,
+            "看成四百"
+          ],
+          "do": "show",
+          "obj": "ea",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "看成五百"
+          ],
+          "do": "show",
+          "obj": "yb"
+        },
+        {
+          "at": [
+            0,
+            "看成五百"
+          ],
+          "do": "show",
+          "obj": "eb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "往大估"
+          ],
+          "do": "pulse",
+          "obj": "st"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先估：三百八十九看成四百，四百九十七看成五百。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "都往大估了。"
+        ]
+      ]
+    },
+    {
+      "id": "03_suan",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "第二步：算",
+          "x": 540,
+          "y": 320,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "400 + 500 = [r]900[/]"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "text": "第三步：比",
+          "x": 540,
+          "y": 680,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "900 [r]<[/] 1000"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "text",
+          "text": "钱够！",
+          "x": 540,
+          "y": 1040,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比"
+          ],
+          "do": "show",
+          "obj": "s3"
+        },
+        {
+          "at": [
+            1,
+            "比一千小"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一定够"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再算：四百加五百是九百。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "最后比：九百比一千小，往大估都够，钱一定够！",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "微波炉 389 元",
+          "x": 290,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "电饭锅 497 元",
+          "x": 790,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "300 + 400 = 700"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "往小估：实际比 700 多，说不准",
+          "x": 540,
+          "y": 690,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 840,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "看钱够不够：往大估",
+          "x": 540,
+          "y": 1030,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七百"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不保险"
+          ],
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "不保险"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "往大估"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我往小估：三百加四百是七百，够啦！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "往小估不保险，看钱够不够，要往大估。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "第一批 612 本",
+          "x": 290,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "第二批 521 本",
+          "x": 790,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "书架只能放 1000 本",
+          "x": 540,
+          "y": 440,
+          "size": 54,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "估小：600 + 500 = [r]1100[/]",
+            "1100 [r]>[/] 1000"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "ok",
+          "type": "text",
+          "text": "往小估都超了，放不下！",
+          "x": 540,
+          "y": 1000,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一千一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比一千多"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "放不下"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两批书，六百一十二本和五百二十一本，书架放一千本，放得下吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "往小估：六百加五百是一千一百，比一千多，放不下。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "估：想好往大估还是往小估",
+            "算：整百、整千数加减",
+            "比：比一比，得出答案"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "估大还是估小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "整百整千"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比一比"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先估，想好估大还是估小；再算整百整千数加减；最后比一比，得出答案。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 550,
+          "lines": [
+            "带 800 元",
+            "书包 296 元，鞋 398 元",
+            "够吗？"
+          ],
+          "fs": 66,
+          "hidden": true,
+          "lh": 110
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "300 + 400 = 700 [r]<[/] 800  [g]够[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "够啦"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "够啦"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：带八百元，买二百九十六元的书包和三百九十八元的鞋，够吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "往大估，三百加四百是七百，比八百小，够啦！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright appliance store; the penguin happily carries a boxed microwave oven and the bunny girl carries a boxed rice cooker toward the exit",
+      "action": "The penguin bounces happily with his box; the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "估一估、算一算、比一比，问题就解决啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "万以内数的认识，我们都学会啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

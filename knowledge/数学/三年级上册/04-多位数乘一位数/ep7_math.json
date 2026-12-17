@@ -1,0 +1,844 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "多位数乘一位数",
+  "ep_title": "因数末尾有0的乘法",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 多位数乘一位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A warm cozy bookstore with tall wooden shelves. On a table lie three identical stacks of picture books, each tied with a ribbon. The penguin hugs one stack of books happily; the bunny girl stands beside him holding a small notebook and pencil",
+      "action": "The penguin hugs the books and asks a question eagerly. The bunny girl smiles, taps her pencil on the notebook and nods confidently.",
+      "lines": [
+        [
+          "墨",
+          "一套书二百四十元，买三套要多少钱？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "二百四十末尾有零，竖式有个简便写法！",
+          {
+            "ctx": "神秘又轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_align",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "240",
+          "b": "3",
+          "res": "720",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "2": "1"
+          },
+          "bshift": 1,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "3 和 4 对齐",
+          "x": 540,
+          "y": 1050,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "四对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "四对齐"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "放一边"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把三和零前面的四对齐，末尾的零先放一边。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "240",
+          "b": "3",
+          "res": "720",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "2": "1"
+          },
+          "bshift": 1
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1050,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "四乘三"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            0,
+            "四乘三"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "4 × 3 = 12"
+        },
+        {
+          "at": [
+            0,
+            "写二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "进一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "二乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "二乘三"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "2 × 3 = 6"
+        },
+        {
+          "at": [
+            1,
+            "加一"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "6 + 1 = 7"
+        },
+        {
+          "at": [
+            1,
+            "得七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先算二十四乘三：四乘三得十二，写二进一。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "二乘三得六，加一得七。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "240",
+          "b": "3",
+          "res": "720",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "2": "1"
+          },
+          "bshift": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "fs": 84,
+          "lines": [
+            "240 × 3 = [o]720[/]（元）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "末尾有一个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "七百二十"
+          ],
+          "do": "show",
+          "obj": "m"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "因数末尾有一个零，积的末尾就添一个零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "是七百二十元！",
+          {
+            "ctx": "开心地欢呼"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_two",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "2300",
+          "b": "3",
+          "res": "6900",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "bshift": 2,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "三和三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "六十九"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十九"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "六千九百"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那两千三百乘三呢？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "三和三对齐，二十三乘三得六十九，再添两个零。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "六千九百！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 104,
+          "lines": [
+            "240 × 3 = 72"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "别忘了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "添上"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "添上"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "240 × 3 = 72[r]0[/]"
+        },
+        {
+          "at": [
+            1,
+            "添上"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "七百二十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十四乘三得七十二，答案是七十二！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "别忘了末尾的零，要添上，是七百二十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 一位数和0前面的数对齐",
+            "② 先用0前面的数去乘",
+            "③ 末尾有几个0，积就添几个0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几个零就添"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：和零前面的数对齐，先乘零前面的数，末尾几个零就添几个零。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "350",
+          "b": "2",
+          "res": "700",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "2": "1"
+          },
+          "bshift": 1,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "得七十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得七十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "得七十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三百五十乘二等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三十五乘二得七十，再添一个零，是七百！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same warm cozy bookstore. The bunny girl and the penguin sit on a soft rug between the shelves, each reading an open picture book, smiling happily",
+      "action": "The bunny girl looks up from her book and talks happily, then the penguin lifts his book and cheers.",
+      "lines": [
+        [
+          "柚",
+          "末尾有零的乘法，又快又准！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "这个单元的乘法，我们全学会啦！",
+          {
+            "ctx": "兴奋地欢呼"
+          }
+        ]
+      ]
+    }
+  ]
+}

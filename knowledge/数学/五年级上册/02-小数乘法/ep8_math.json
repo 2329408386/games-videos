@@ -1,0 +1,775 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "减法性质、除法性质和去括号",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy bakery with shelves of bread. The penguin holds a long ribbon and a pair of scissors, cutting off pieces, the bunny girl stands at the counter tying ribbons around bread bags",
+      "action": "The penguin snips the ribbon twice and talks; the bunny girl smiles and holds up two pieces together.",
+      "lines": [
+        [
+          "墨",
+          "连着减两次，好麻烦，有没有简便的方法？",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "有！减法性质和除法性质来帮忙。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "a − b − c = a − (b + c)",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "8.7 − 2.3 − 1.7",
+            "= 8.7 − [r](2.3 + 1.7)[/]",
+            "= 8.7 − 4",
+            "= [g]4.7[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "减去它们的和"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "凑成四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四点七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数连续减去两个数，等于减去它们的和。",
+          {
+            "ctx": "讲规律"
+          }
+        ],
+        [
+          "墨",
+          "二点三加一点七凑成四，八点七减四，等于四点七！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "a ÷ b ÷ c = a ÷ (b × c)",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "4.8 ÷ 2.5 ÷ 4",
+            "= 4.8 ÷ [r](2.5 × 4)[/]",
+            "= 4.8 ÷ 10",
+            "= [g]0.48[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "除以它们的积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二点五乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点四八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数连续除以两个数，等于除以它们的积。",
+          {
+            "ctx": "讲规律"
+          }
+        ],
+        [
+          "墨",
+          "二点五乘四得十，四点八除以十，是零点四八！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_brk",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "a − (b − c) = a − b + c",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "9.6 − (3.6 − 1.5)",
+            "= 9.6 − 3.6 [r]+[/] 1.5",
+            "= 6 + 1.5",
+            "= [g]7.5[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "变加号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "括号前面是减号，去掉括号，括号里的减号要变加号。",
+          {
+            "ctx": "强调“变号”"
+          }
+        ],
+        [
+          "墨",
+          "九点六减三点六得六，再加一点五，是七点五！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 440,
+          "lines": [
+            "9.6 − (3.6 − 1.5)",
+            "= 9.6 − 3.6 [r]−[/] 1.5"
+          ],
+          "fs": 66,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 440,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 500,
+          "y": 740,
+          "lines": [
+            "9.6 − (3.6 − 1.5)",
+            "= 9.6 − 3.6 [g]+[/] 1.5"
+          ],
+          "fs": 66,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 740,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "括号前是 −，去括号要变号",
+          "x": 540,
+          "y": 1000,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "加号"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "加号"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "加号"
+          ],
+          "do": "show",
+          "obj": "t",
+          "delay": 0.6
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "去括号嘛，直接擦掉，后面照样减一点五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，括号前是减号，里面的减要变成加号。",
+          {
+            "ctx": "温和纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 460,
+          "lines": [
+            "a + (b − c) = a + b − c",
+            "a × (b ÷ c) = a × b ÷ c",
+            "a ÷ (b ÷ c) = a ÷ b × c"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "7.2 ÷ (0.72 ÷ 5)",
+            "= [r]7.2 ÷ 0.72[/] × 5",
+            "= 10 × 5 = [g]50[/]"
+          ],
+          "fs": 66,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "乘号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "除号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "七点二除以"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "七点二除以"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l1",
+          "v": 1,
+          "delay": 0.6,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "括号前是加号或乘号，去括号后符号不变；",
+          {
+            "ctx": "讲规律"
+          }
+        ],
+        [
+          "柚",
+          "括号前是除号，括号里的除号要变成乘号。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "墨",
+          "七点二除以零点七二再乘五，",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "七点二是零点七二的十倍，十乘五得五十！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "a − b − c = a − (b + c)",
+            "a ÷ b ÷ c = a ÷ (b × c)",
+            "a − (b − c) = a − b + c",
+            "a ÷ (b ÷ c) = a ÷ b × c"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "连续减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "连续除以"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "减号或除号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "变号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：连续减，减去和；连续除以，除以积；括号前是减号或除号，去括号要变号。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "12.5 − 3.8 − 6.2",
+          "x": 540,
+          "y": 470,
+          "size": 84,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "= 12.5 − (3.8 + 6.2)",
+          "x": 540,
+          "y": 620,
+          "size": 66,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "= 12.5 − 10 = 2.5",
+          "x": 540,
+          "y": 820,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 820,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "三点八加六点二"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二点五"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "二点五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十二点五减三点八再减六点二，怎么简便？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "先算三点八加六点二得十，十二点五减十，等于二点五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy bakery. The penguin and the bunny girl hold up neatly wrapped bread bags tied with ribbons, both smiling at the camera",
+      "action": "The penguin lifts his bread bag proudly and talks, then the bunny girl smiles and waves.",
+      "lines": [
+        [
+          "墨",
+          "去括号先看前面的符号，记住变号！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "小数乘法这个单元，我们学完啦！",
+          {
+            "ctx": "温柔收尾"
+          }
+        ]
+      ]
+    }
+  ]
+}

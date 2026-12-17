@@ -1,0 +1,1055 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "浸水体积问题",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A glass fish tank half filled with clear water on a classroom table, a few smooth gray pebbles beside it; the penguin holds a big pebble above the water, the bunny girl watches the water line",
+      "action": "The penguin gently drops the pebble into the water and the water level rises a little; the bunny girl points at the higher water line in surprise.",
+      "lines": [
+        [
+          "墨",
+          "石头形状怪怪的，它的体积怎么算？",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "放进水里，看水面升高了多少！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_rise",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "水面升高了",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 540,
+          "y": 680,
+          "w": 520,
+          "h": 440,
+          "lv": 0.5,
+          "obj": {
+            "kind": "stone",
+            "size": 130
+          },
+          "hlFrom": 0.5
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "升高部分的体积 = 石头的体积",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "放进"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "ok",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "升高"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.64,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "这部分"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "hl",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "石头的体积"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把石头放进水里，水面升高了。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "升高的这部分水的体积，就是石头的体积。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "怎么算？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 540,
+          "y": 600,
+          "w": 520,
+          "h": 360,
+          "lv": 0.64,
+          "obj": {
+            "kind": "stone",
+            "size": 110
+          },
+          "hlFrom": 0.5,
+          "ok": 1,
+          "hl": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "石头体积 = 升高部分水的体积",
+            "= [o]容器底面积[/] × [r]水面上升的高度[/]"
+          ],
+          "fs": 50,
+          "build": true,
+          "lh": 100
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "扁扁"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        },
+        {
+          "at": [
+            0,
+            "扁扁"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "上升的高度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "升高的水，像一块扁扁的长方体！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "对，用容器底面积乘水面上升的高度。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：圆柱形杯子",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 360,
+          "y": 620,
+          "w": 300,
+          "h": 380,
+          "lv": 0.45,
+          "obj": {
+            "kind": "stone",
+            "size": 100
+          },
+          "hlFrom": 0.45
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "r = 5cm",
+          "x": 360,
+          "y": 400,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "升高 2cm",
+          "x": 640,
+          "y": 620,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "V = 3.14 × 5² × 2",
+            "= [r]157[/]（cm³）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "放入"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "ok",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "升高"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.6,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "二厘米"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "hl",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二厘米"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百五十七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆柱形杯子底面半径五厘米，放入石头，水面升高二厘米，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "三点一四乘二十五乘二，一百五十七立方厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "底面积 50cm²",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 250,
+          "y": 640,
+          "w": 300,
+          "h": 400,
+          "lv": 0.6666666666666666,
+          "obj": {
+            "kind": "stone",
+            "size": 100
+          },
+          "hlFrom": 0.6666666666666666,
+          "unit": 12,
+          "marks": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "8",
+            "",
+            "",
+            "11",
+            ""
+          ]
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 660,
+          "y": 540,
+          "lines": [
+            "50 × 11 = 550"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 540,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 710,
+          "y": 760,
+          "lines": [
+            "11 − 8 = 3（cm）",
+            "50 × 3 = [r]150[/]（cm³）"
+          ],
+          "fs": 54,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "升到"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "ok",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "升到"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.9166666666666666,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "乘十一"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "上升的高度"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "上升的高度"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "hl",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "水面从八厘米升到十一厘米，五十乘十一！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "要乘上升的高度三厘米，是一百五十立方厘米。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：长方体水槽",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 540,
+          "y": 600,
+          "w": 600,
+          "h": 300,
+          "lv": 0.4,
+          "obj": {
+            "kind": "cube",
+            "size": 110
+          },
+          "hlFrom": 0.4
+        },
+        {
+          "id": "l",
+          "type": "text",
+          "text": "长 20cm   宽 10cm",
+          "x": 540,
+          "y": 400,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "升高 3cm",
+          "x": 540,
+          "y": 800,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "V = 20 × 10 × 3 = [r]600[/]（cm³）"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "放进"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "ok",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "升高三"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.55,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "升高三"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "hl",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "升高三"
+          ],
+          "do": "show",
+          "obj": "u",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "六百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "长方体水槽长二十、宽十厘米，放进铁块，水升高三厘米，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "二十乘十乘三，铁块六百立方厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_out",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例三：拿出来，水面下降",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 360,
+          "y": 620,
+          "w": 380,
+          "h": 380,
+          "lv": 0.6,
+          "obj": {
+            "kind": "stone",
+            "size": 110
+          },
+          "ok": 1
+        },
+        {
+          "id": "band",
+          "type": "poly",
+          "x": 360,
+          "y": 582.0,
+          "pts": [
+            [
+              -190,
+              0
+            ],
+            [
+              190,
+              0
+            ],
+            [
+              190,
+              38
+            ],
+            [
+              -190,
+              38
+            ]
+          ],
+          "fill": "#ffd43b",
+          "color": "#f59f00",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "r = 10cm",
+          "x": 360,
+          "y": 400,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "下降 1cm",
+          "x": 680,
+          "y": 450,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "V = 3.14 × 10² × 1",
+            "= [r]314[/]（cm³）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拿出来"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "ok",
+          "v": 0,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "拿出来"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.5,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "下降"
+          ],
+          "do": "show",
+          "obj": "band",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下降"
+          ],
+          "do": "show",
+          "obj": "u"
+        },
+        {
+          "at": [
+            1,
+            "铁球体积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三百一十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把铁球拿出来，水面下降一厘米，杯底半径十厘米，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "下降的水就是铁球体积，三百一十四立方厘米！",
+          {
+            "ctx": "思考后回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "物体体积 = 水面上升（下降）部分的体积",
+            "= 容器底面积 × 水面变化的高度",
+            "上升高度 = 后来水面 − 原来水面"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "上升"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "底面积"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：物体体积等于水面上升部分的体积，就是容器底面积乘上升的高度，上升高度要相减求。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：底面积四十平方厘米的量杯，放入土豆，水面升高五厘米，土豆体积多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "四十乘五，二百立方厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 540,
+          "y": 660,
+          "w": 300,
+          "h": 360,
+          "lv": 0.7,
+          "obj": {
+            "kind": "stone",
+            "size": 100
+          },
+          "hlFrom": 0.55,
+          "ok": 1,
+          "hl": 1
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "S = 40cm²   升高 5cm",
+          "x": 540,
+          "y": 420,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "V = 40 × 5 = 200（cm³）",
+          "x": 480,
+          "y": 1100,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 932,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same classroom table; the glass fish tank now has several pebbles resting on the bottom and the water is higher, the penguin and the bunny girl look through the glass",
+      "action": "The penguin drops one more small pebble and watches the water rise, then claps; the bunny girl laughs and both wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "水面升高的那部分，就是物体的体积！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，把圆柱捏成圆锥！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

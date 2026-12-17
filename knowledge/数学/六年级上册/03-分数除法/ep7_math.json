@@ -1,0 +1,654 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数除法",
+  "ep_title": "分数乘除混合运算",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; the penguin sits at his desk scratching his head with a pencil over a long worksheet; the bunny girl leans over the desk beside him and points at the paper with a smile",
+      "action": "The penguin sighs and scratches his head with the pencil, then the bunny girl taps the worksheet and smiles with an idea.",
+      "lines": [
+        [
+          "墨",
+          "又乘又除，一步一步算好麻烦！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "先把除法都变成乘法，就能一起约分！",
+          {
+            "ctx": "有把握"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_turn",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "{4/5} ÷ {8/15} × {2/3}",
+            "= {4/5} × [r]{15/8}[/] × {2/3}"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "除以一个数 = 乘它的倒数",
+          "x": 540,
+          "y": 900,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "八分之十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "全部变成乘法"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "除以十五分之八，变成乘八分之十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "全部变成乘法，就能统一约分。"
+        ]
+      ]
+    },
+    {
+      "id": "03_cancel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "{4/5} × {15/8} × {2/3}",
+            "= {4×15×2/5×8×3}",
+            "= [r]1[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 220
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "写在一起"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "结果是一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "分子分母写在一起：四和八约，十五和五约。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "剩下二和二、三和三也约掉，结果是一！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "{5/6} ÷ {5/9} × 3"
+          ],
+          "fs": 80,
+          "lh": 170
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 590,
+          "lines": [
+            "先算 {5/9} × 3 = {5/3}",
+            "{5/6} ÷ {5/3} = {1/2}"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 590,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "= {5/6} × {9/5} × 3 = [r]{9/2}[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "o",
+          "type": "text",
+          "text": "从左往右按顺序算",
+          "x": 540,
+          "y": 1120,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先算"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "先算"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "o"
+        },
+        {
+          "at": [
+            1,
+            "二分之九"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这道我先算后面的乘法，得二分之一！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，只有乘除法，要从左往右算，结果是二分之九。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_law",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "{4/9} ÷ {1/5} + {5/9} ÷ {1/5}",
+            "= {4/9} × 5 + {5/9} × 5",
+            "= ({4/9} + {5/9}) × 5",
+            "= 1 × 5 = [r]5[/]"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "分配律"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "简便运算也一样：除以五分之一，变成乘五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "再用乘法分配律，九分之四加九分之五是一，等于五！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "{7/12} ÷ {7/8} × {9/10}",
+            "= {7/12} × {8/7} × {9/10}",
+            "= [r]{3/5}[/]"
+          ],
+          "fs": 82,
+          "build": true,
+          "lh": 210
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "七分之八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分之三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十二分之七除以八分之七，乘七分之八。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "再乘十分之九，约分后等于五分之三。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "除法全部转化为乘法",
+            "统一约分后再计算",
+            "运算顺序、运算律同样适用"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "转化为乘法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "统一约分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "运算律"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数乘除混合运算，全部转化为乘法，统一约分；运算律同样适用。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "{3/8} ÷ {9/16} × {3/4} = ?"
+          ],
+          "fs": 90,
+          "lh": 190,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{3/8} × {16/9} × {3/4} = [r]{1/2}[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "九分之十六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二分之一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八分之三除以十六分之九，再乘四分之三？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "乘九分之十六，约分得二分之一！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom; the penguin holds up his finished worksheet proudly with a big smile, the bunny girl gives him a thumbs up",
+      "action": "The bunny girl gives a thumbs up and speaks, then the penguin waves his worksheet and cheers.",
+      "lines": [
+        [
+          "柚",
+          "除法变乘法，一起约分，又快又准！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "分数除法这一单元，我全学会啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

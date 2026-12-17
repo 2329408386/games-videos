@@ -1,0 +1,842 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "圆柱的侧面展开图",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy craft table with a round tin can wrapped in a plain bright blue paper label with no writing, child safety scissors nearby; the penguin holds the can, the bunny girl holds the scissors",
+      "action": "The penguin peels at the edge of the blue paper label curiously; the bunny girl carefully cuts the label straight down from top to bottom and starts to unroll it.",
+      "lines": [
+        [
+          "墨",
+          "罐头外面这张包装纸，撕下来是什么形状？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "沿着高剪开，展开看一看！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_open",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "沿高剪开",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 540,
+          "y": 720,
+          "r": 100,
+          "h": 300,
+          "k": 0
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "长方形",
+          "x": 540,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "剪开"
+          ],
+          "do": "pulse",
+          "obj": "n",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "展开"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 2.2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "沿着圆柱的高剪开，把侧面展开，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "哇，变成了一个长方形！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "长和宽",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 500,
+          "y": 700,
+          "r": 100,
+          "h": 300,
+          "k": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "长 = 底面周长",
+            "宽 = 圆柱的高"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 86
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "绕着"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "底面周长"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "高"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "长方形的长原来绕着底面一圈，就是底面周长；",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "宽呢，就是圆柱的高。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_square",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "底面周长 = 高",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 540,
+          "y": 700,
+          "r": 55,
+          "h": 345.6,
+          "k": 0,
+          "color": "#b2f2bb"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "直径 6cm：周长 3.14 × 6 = 18.84（cm）",
+            "高 18.84cm → [r]正方形[/]"
+          ],
+          "fs": 48,
+          "build": true,
+          "lh": 80
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "展开"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 2.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "正方形"
+          ],
+          "do": "pulse",
+          "obj": "n"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "如果底面周长和高相等，比如都是十八点八四厘米，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "展开就是一个正方形！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_slant",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "斜着剪开",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 500,
+          "y": 700,
+          "r": 90,
+          "h": 280,
+          "k": 0,
+          "slant": true,
+          "color": "#ffd8a8"
+        },
+        {
+          "id": "cut",
+          "type": "poly",
+          "x": 410,
+          "y": 840,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              130,
+              -280
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "平行四边形",
+          "x": 540,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "斜着"
+          ],
+          "do": "set",
+          "obj": "cut",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "展开"
+          ],
+          "do": "hide",
+          "obj": "cut"
+        },
+        {
+          "at": [
+            0,
+            "展开"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 2.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "平行四边形"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要是斜着沿一条直线剪开，再展开呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "变成了一个平行四边形！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "长是底面直径吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 500,
+          "y": 640,
+          "r": 80,
+          "h": 220,
+          "k": 1,
+          "lab": 1
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 400,
+          "y": 1000,
+          "lines": [
+            "长 = 底面直径"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 1000,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "lines": [
+            "长 = 底面[r]周长[/]"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直径"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一整圈"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "周长"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "长方形的长，就是底面直径吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "它绕底面一整圈，是底面周长，不是直径。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：半径 2cm，高 10cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 470,
+          "y": 640,
+          "r": 52,
+          "h": 260,
+          "k": 0,
+          "color": "#d0bfff",
+          "bottom": "长 = 12.56cm",
+          "side": "宽 = 10cm"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "长：2 × 3.14 × 2 = [r]12.56[/]（cm）",
+            "宽：[b]10[/] cm"
+          ],
+          "fs": 50,
+          "build": true,
+          "lh": 80
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "展开"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "十二点五六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "宽十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "宽十"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "底面半径二厘米、高十厘米，展开后长和宽是多少？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "长是二乘三点一四乘二，十二点五六厘米，宽十厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "沿高剪开 → 长方形",
+            "长 = 底面周长   宽 = 高",
+            "底面周长 = 高 → 正方形",
+            "斜着剪开 → 平行四边形"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "周长"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平行四边形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：沿高剪开是长方形，长是底面周长，宽是高；周长等于高是正方形；斜着剪是平行四边形。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：底面直径五厘米、高十五点七厘米，沿高展开是什么形状？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "周长也是十五点七，是正方形！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 540,
+          "y": 680,
+          "r": 50,
+          "h": 314.2,
+          "k": 0,
+          "color": "#b2f2bb"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3.14 × 5 = 15.7 = 高 → 正方形",
+          "x": 480,
+          "y": 1100,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 971,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same craft table; the blue paper label lies flat as a rectangle next to the bare tin can, the penguin and the bunny girl hold the paper up together",
+      "action": "The penguin rolls the flat blue paper back around the can and it fits perfectly; the bunny girl claps, and both wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "侧面展开，长是底面周长，宽是高！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，用它来算圆柱的侧面积！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

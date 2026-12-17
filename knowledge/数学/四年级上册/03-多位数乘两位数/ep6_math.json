@@ -1,0 +1,835 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "多位数乘两位数",
+  "ep_title": "积的变化规律",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 多位数乘两位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cheerful small bakery with a glass display case full of identical round cupcakes in neat rows. The penguin presses his face close to the glass, the bunny girl stands beside him holding a little paper bag and smiling",
+      "action": "The penguin points at the cupcakes and asks excitedly. The bunny girl lifts one finger and answers with a knowing smile.",
+      "lines": [
+        [
+          "墨",
+          "一个蛋糕六元，买的越多，花的钱怎么变呢？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "这里面藏着一个规律，我们一起找一找！",
+          {
+            "ctx": "神秘又开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 650,
+          "rows": [
+            [
+              "因数",
+              "因数",
+              "积"
+            ],
+            [
+              "2",
+              "6",
+              "12"
+            ],
+            [
+              "×10 ↓",
+              "不变",
+              "×10 ↓"
+            ],
+            [
+              "20",
+              "6",
+              "120"
+            ],
+            [
+              "×10 ↓",
+              "不变",
+              "×10 ↓"
+            ],
+            [
+              "200",
+              "6",
+              "1200"
+            ]
+          ],
+          "cw": 280,
+          "rh": 110,
+          "fs": 64,
+          "build": true,
+          "color": [
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              "#fff1d6",
+              "#fff1d6",
+              "#fff1d6"
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              "#fff1d6",
+              "#fff1d6",
+              "#fff1d6"
+            ],
+            [
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "变成二十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "变成二十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积也乘十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c3_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c3_2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "再乘十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "再乘十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l5",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一千二百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c5_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二乘六，等于十二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二乘十变成二十，积也乘十，是一百二十。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "二十再乘十，积也跟着乘十，是一千二百！",
+          {
+            "ctx": "发现规律，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 650,
+          "rows": [
+            [
+              "因数",
+              "因数",
+              "积"
+            ],
+            [
+              "80",
+              "5",
+              "400"
+            ],
+            [
+              "÷2 ↓",
+              "不变",
+              "÷2 ↓"
+            ],
+            [
+              "40",
+              "5",
+              "200"
+            ],
+            [
+              "÷2 ↓",
+              "不变",
+              "÷2 ↓"
+            ],
+            [
+              "20",
+              "5",
+              "100"
+            ]
+          ],
+          "cw": 280,
+          "rh": 110,
+          "fs": 64,
+          "build": true,
+          "color": [
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              "#fff1d6",
+              "#fff1d6",
+              "#fff1d6"
+            ],
+            [
+              null,
+              null,
+              null
+            ],
+            [
+              "#fff1d6",
+              "#fff1d6",
+              "#fff1d6"
+            ],
+            [
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积也除以二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c3_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c3_2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "再除以二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "再除以二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l5",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c5_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来也一样：八十乘五等于四百。",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "柚",
+          "八十除以二变成四十，积也除以二，是二百。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "四十再除以二，积就是一百。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "fs": 84,
+          "lines": [
+            "12 × 5 = 60",
+            "12 × 15 = [r]70[/]",
+            "5 × [b]3[/] = 15",
+            "60 × [b]3[/] = [g]180[/]"
+          ],
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 570,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 850,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "七十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百八十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一百八十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十二乘五等于六十，五加了十，十二乘十五就是七十！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对，五变成十五，是乘三，不是加十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "积也要乘三，是一百八十。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 56,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "一个乘数不变，",
+            "另一个乘数乘几或除以几（0除外），",
+            "积也乘几或除以几。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积也"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个乘数不变，另一个乘数乘几或除以几，积也乘几或除以几。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "墨",
+          "零除外，我也记住啦！",
+          {
+            "ctx": "开心地补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "fs": 84,
+          "lines": [
+            "15 × 6 = 90",
+            "15 × 6[o]0[/] = ?",
+            "6 × [b]10[/] → 积 × [b]10[/]",
+            "15 × 60 = [r]900[/]"
+          ],
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "乘十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "用一用：十五乘六等于九十，十五乘六十呢？",
+          {
+            "ctx": "俏皮地提问"
+          }
+        ],
+        [
+          "墨",
+          "六乘十变成六十，积也乘十，是九百！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 96,
+          "lines": [
+            "25 × 4 = 100",
+            "25 × 12 = ?"
+          ],
+          "lh": 150
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "300",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "三百"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十五乘四等于一百，二十五乘十二是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四乘三变成十二，积也乘三，是三百！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cheerful bakery. The bunny girl holds a paper bag of cupcakes and the penguin happily eats a cupcake, both smiling at the camera",
+      "action": "The penguin munches a cupcake and talks happily, then the bunny girl laughs and nods.",
+      "lines": [
+        [
+          "墨",
+          "一个乘数变，积也跟着变，真有意思！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看看怎样变，积才不变。",
+          {
+            "ctx": "神秘地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

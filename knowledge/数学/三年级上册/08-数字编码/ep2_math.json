@@ -1,0 +1,761 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "数字编码",
+  "ep_title": "邮政编码",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 数字编码",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A small friendly post office counter with a bright green mailbox beside it. The penguin holds a plain white envelope with a row of six small empty red squares printed in its top-left corner and a pencil, looking puzzled. The bunny girl stands next to him",
+      "action": "The penguin points his pencil at the row of small red squares on the envelope and asks. Then the bunny girl smiles and points at the green mailbox as she answers.",
+      "lines": [
+        [
+          "墨",
+          "寄信时，信封左上角要填六个数字，是什么？",
+          {
+            "ctx": "疑惑地问"
+          }
+        ],
+        [
+          "柚",
+          "那是邮政编码，信就靠它找到路！",
+          {
+            "ctx": "亲切又神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_prov",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "邮政编码由六位数字组成。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "前两位表示省、自治区或直辖市。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "这里的四四，表示湖北省！",
+          {
+            "ctx": "开心地发现"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "示例：湖北省沙洋县五里镇",
+          "x": 540,
+          "y": 320,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "448268",
+          "cw": 130,
+          "x": 540,
+          "y": 620,
+          "lfs": 46,
+          "hidden": true,
+          "groups": [
+            [
+              0,
+              1,
+              "省",
+              "#e8590c"
+            ],
+            [
+              2,
+              2,
+              "邮区",
+              "#1c7ed6"
+            ],
+            [
+              3,
+              3,
+              "县（市）",
+              "#2f9e44"
+            ],
+            [
+              4,
+              5,
+              "投递局（所）",
+              "#7048e8"
+            ]
+          ]
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "6 位数字",
+          "x": 540,
+          "y": 900,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "fs": 64,
+          "lines": [
+            "[o]44[/] → 湖北省"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "六位"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四四"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_rest",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第三位表示邮区，第四位表示县或市。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "最后两位表示投递局。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "范围一步步越来越小！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "示例：湖北省沙洋县五里镇",
+          "x": 540,
+          "y": 320,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "448268",
+          "cw": 130,
+          "x": 540,
+          "y": 620,
+          "lfs": 46,
+          "groups": [
+            [
+              0,
+              1,
+              "省",
+              "#e8590c"
+            ],
+            [
+              2,
+              2,
+              "邮区",
+              "#1c7ed6"
+            ],
+            [
+              3,
+              3,
+              "县（市）",
+              "#2f9e44"
+            ],
+            [
+              4,
+              5,
+              "投递局（所）",
+              "#7048e8"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "fs": 56,
+          "lines": [
+            "[o]44[/] 湖北省",
+            "[b]8[/] 荆门邮区",
+            "[g]2[/] 沙洋县",
+            "[r]68[/] 五里镇支局"
+          ],
+          "lh": 76
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "邮区"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "邮区"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "县或市"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "县或市"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "投递局"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "投递局"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "最后两位六八，表示省份吧？",
+          {
+            "ctx": "自作聪明"
+          }
+        ],
+        [
+          "柚",
+          "不对，前两位才表示省，最后两位是投递局。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "448268",
+          "cw": 130,
+          "x": 540,
+          "y": 620,
+          "lfs": 46,
+          "groups": [
+            [
+              0,
+              1,
+              "省",
+              "#e8590c"
+            ],
+            [
+              2,
+              2,
+              "邮区",
+              "#1c7ed6"
+            ],
+            [
+              3,
+              3,
+              "县（市）",
+              "#2f9e44"
+            ],
+            [
+              4,
+              5,
+              "投递局（所）",
+              "#7048e8"
+            ]
+          ]
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "68 → 省？",
+          "x": 540,
+          "y": 920,
+          "size": 66,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 810,
+          "y": 920,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六八"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d4",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "六八"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d5",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "省份"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d4",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d5",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "投递局"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：邮编六位，前两位是省，第三位邮区，第四位县市，最后两位投递局。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "邮政编码 6 位",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "前两位：省（自治区、直辖市）",
+            "第三位：邮区",
+            "第四位：县（市）",
+            "最后两位：投递局（所）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "第四位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最后两位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：邮政编码一共有几位数字？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "六位！前两位还表示省呢！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：邮编有几位？",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "??????",
+          "cw": 130,
+          "x": 540,
+          "y": 620,
+          "hidden": true
+        },
+        {
+          "id": "bx2",
+          "type": "boxes",
+          "text": "448268",
+          "cw": 130,
+          "x": 540,
+          "y": 620,
+          "groups": [
+            [
+              0,
+              1,
+              "省",
+              "#e8590c"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "6 位",
+          "x": 540,
+          "y": 1000,
+          "size": 90,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            1,
+            "六位"
+          ],
+          "do": "hide",
+          "obj": "bx",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "六位"
+          ],
+          "do": "show",
+          "obj": "bx2"
+        },
+        {
+          "at": [
+            1,
+            "六位"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "六位"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bx2",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same small friendly post office with the bright green mailbox. The penguin happily drops a plain white envelope into the slot of the green mailbox, the bunny girl stands beside him clapping",
+      "action": "The bunny girl claps and talks happily, then the penguin waves goodbye to the letter and cheers.",
+      "lines": [
+        [
+          "柚",
+          "写对邮政编码，信就能准确送到！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们自己来编学号！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

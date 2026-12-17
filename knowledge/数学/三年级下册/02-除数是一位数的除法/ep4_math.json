@@ -1,0 +1,566 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "用除法估算解决问题",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school gate on a sunny spring morning. Three big tour buses are parked in a row, and many students' small backpacks are piled beside them. The penguin stands on a backpack trying to count; the bunny girl holds a clipboard",
+      "action": "The penguin tries to count the backpacks and scratches his head; the bunny girl taps her clipboard and answers kindly.",
+      "lines": [
+        [
+          "墨",
+          "一百八十二个同学坐三辆车去春游，每辆车大约坐多少人？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "问的是大约，我们可以估算！",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_est",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "fs": 88,
+          "lines": [
+            "182 ÷ 3 ≈ ?"
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 88,
+          "lines": [
+            "182 ≈ [o]180[/]",
+            "180 ÷ 3 = 60",
+            "182 ÷ 3 ≈ [g]60[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 170
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "18 ÷ 3 = 6",
+          "x": 540,
+          "y": 1080,
+          "size": 50,
+          "color": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "接近的一百八十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            2,
+            "大约坐六十人"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "除数三不变，把一百八十二看作接近的一百八十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一百八十除以三得六十。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "每辆车大约坐六十人！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "fs": 88,
+          "lines": [
+            "412 ÷ 2 ≈ ?"
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 88,
+          "lines": [
+            "412 ≈ [o]400[/]",
+            "400 ÷ 2 = 200",
+            "412 ÷ 2 ≈ [g]200[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "整百数四百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四百一十二除以二，大约是多少？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "四百一十二接近整百数四百，四百除以二约是二百。",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "fs": 88,
+          "lines": [
+            "247 ÷ 6 ≈ ?"
+          ]
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 80,
+          "lines": [
+            "247 ≈ [r]250[/]",
+            "250 ÷ 6 = ?"
+          ],
+          "hidden": true,
+          "lh": 130
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 965,
+          "y": 600,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "fs": 80,
+          "lines": [
+            "247 ≈ [o]240[/]",
+            "240 ÷ 6 = [g]40[/]"
+          ],
+          "hidden": true,
+          "lh": 130
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 940,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "二百五十"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不好算"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二百四十"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二百四十七除以六，我把二百四十七看作二百五十。",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "二百五十除以六不好算！看作二百四十，除以六约是四十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 740,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 除数不变",
+            "② 被除数看作接近的整百数",
+            "     或几百几十数（能除尽）",
+            "③ 再口算出结果"
+          ],
+          "fs": 56,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除数不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "接近的"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "能除尽"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "口算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：除数不变，被除数看作接近的、能除尽的整百数或几百几十数，再口算。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 90,
+          "lines": [
+            "359 ÷ 9 ≈ ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "fs": 80,
+          "lines": [
+            "359 ≈ 360",
+            "360 ÷ 9 = [o]40[/]"
+          ],
+          "hidden": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三百五十九除以九，大约是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "看作三百六十，除以九约是四十！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "A green park on a sunny spring day. Three tour buses are parked at the edge of the park. The bunny girl and the penguin sit on a picnic blanket under a blossoming tree, sharing sandwiches",
+      "action": "The two friends wave at the camera from the picnic blanket; the bunny girl talks, then the penguin raises his sandwich and cheers.",
+      "lines": [
+        [
+          "柚",
+          "估算时，把被除数看作好算的数就行啦！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学用竖式算除法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

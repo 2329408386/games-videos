@@ -11,6 +11,7 @@
   python3 engine/build_ai.py <课目录> --shots 01_title,02_hillside   只处理这些镜头的生成
 """
 import argparse
+import http.client
 import json
 import os
 import re
@@ -163,8 +164,17 @@ def gen_videos(lesson_dir, shots, regen=(), wait_quota=False, workers=2):
                     print(f"  … {sh['id']} 额度暂不可用，10 分钟后重试", time.strftime("%H:%M"), flush=True)
                     time.sleep(600)
                     continue
+                if "视频任务失败" in msg and sh.get("_vfail", 0) < 2:  # 服务端偶发 upload_failed：失败任务已从 meta 清掉，重新提交
+                    sh["_vfail"] = sh.get("_vfail", 0) + 1
+                    print(f"  … {sh['id']} 视频任务失败，重新提交（第 {sh['_vfail']} 次）：{msg[:80]}", flush=True)
+                    continue
                 print(f"  ! {sh['id']} 视频失败：{e}", flush=True)
                 return sh["id"], None
+            except (OSError, http.client.HTTPException) as e:  # SSL EOF / 断连 / 超时（URLError 是 OSError 子类）
+                # 2026-12-04 六下 11/15 因一次 SSL EOF 整课退出；已提交的任务有 meta，重进 video() 会续查不重复提交
+                print(f"  … {sh['id']} 网络错误，45s 后重试：{str(e)[:100]}", time.strftime("%H:%M"), flush=True)
+                time.sleep(45)
+                continue
         try:
             p = agnes.video(sh["video_prompt"], out, image_url=sh["img_url"], duration=sh.get("clip", 5),
                             tag=sh["id"], regen=sh["id"] in regen)
@@ -236,7 +246,8 @@ def build_ambience(cache, shots, total, cfg):
     vids = [sh["video"] for sh in shots if sh.get("video")]
     asr = os.path.join(ROOT, ".venv-asr", "bin", "python")
     if os.path.exists(asr) and vids:
-        subprocess.run([asr, os.path.join(HERE, "speechscan.py"), FFMPEG, *vids])
+        subprocess.run([asr, os.path.join(HERE, "speechscan.py"), FFMPEG, *vids],
+                       env={**{k: v for k, v in os.environ.items() if k.lower() != "all_proxy"}, "HF_HUB_OFFLINE": "1"})  # ALL_PROXY=socks5 时 hf 联网检查会报错
     mute = set(cfg.get("amb_mute", []))
     out = np.zeros((int((total + 2) * SR), 2), np.float32)  # float32：长课省内存
     acc, used = 0.0, 0

@@ -1,0 +1,822 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100 以内的笔算加减法",
+  "ep_title": "不退位减法竖式",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100 以内的笔算加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom with a big glass jar full of colorful wrapped candies on the teacher's desk; the penguin holds the jar, the bunny girl holds a small paper bag to share candies with friends",
+      "action": "The penguin pours some candies into the bunny girl's paper bag; then he peeks into the jar and wonders how many are left.",
+      "lines": [
+        [
+          "墨",
+          "罐子里有四十三颗糖，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "分给同学十三颗，还剩几颗？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "43 − 13 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "43",
+          "b": "13",
+          "res": "30",
+          "op": "-",
+          "carries": {},
+          "line": 0,
+          "s": 1.4
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "相同数位对齐，从个位减起",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三减三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三减三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "三十"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "相同数位对齐，从个位减起。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "个位三减三，得零。"
+        ],
+        [
+          "墨",
+          "十位四减一，得三！",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "还剩三十颗。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "个位的 0 要不要写？",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "vadd",
+          "x": 290,
+          "y": 640,
+          "a": "43",
+          "b": "13",
+          "res": "30",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.15
+        },
+        {
+          "id": "r",
+          "type": "vadd",
+          "x": 790,
+          "y": 640,
+          "a": "43",
+          "b": "13",
+          "res": "30",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.15
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "w3",
+          "type": "text",
+          "text": "3？",
+          "x": 290,
+          "y": 1080,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "得数个位是 0，也要写",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不用写"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "要写"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "变成三"
+          ],
+          "do": "show",
+          "obj": "w3"
+        },
+        {
+          "at": [
+            2,
+            "写零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "写零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "三十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三十"
+          ],
+          "do": "hide",
+          "obj": "w3"
+        },
+        {
+          "at": [
+            2,
+            "三十"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "个位是零，不用写吧？",
+          {
+            "ctx": "满不在乎"
+          }
+        ],
+        [
+          "柚",
+          "要写！不写就变成三了。",
+          {
+            "ctx": "认真提醒"
+          }
+        ],
+        [
+          "柚",
+          "个位写零，得数才是三十。"
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "58 − 26 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "58",
+          "b": "26",
+          "res": "32",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.4
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三十二"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十八减二十六，八减六得二，",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "五减二得三，三十二！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "从个位减起，算得对！",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "67 − 5 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "67",
+          "b": "5",
+          "res": "62",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.4
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "5 写在个位下面",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位下面"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "个位下面"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "六不变"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "六十二"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六十七减五，五写在个位下面。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "七减五得二，十位六不变，六十二。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 70,
+          "lines": [
+            "相同数位对齐",
+            "从个位减起",
+            "得数个位是 0 也要写"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "也要写"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：相同数位对齐，从个位减起，",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "柚",
+          "得数个位是零，也要写上。"
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 892,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 620,
+          "a": "86",
+          "b": "46",
+          "res": "40",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.3
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 892,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "得零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八十六减四十六等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "六减六得零，八减四得四，四十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom; little paper bags of candies are lined up on the desks for every classmate; the bunny girl and the penguin stand beside the candy jar smiling",
+      "action": "They each hold up a paper bag of candies, smile and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "个位是零，也要写上哦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学退位减法竖式！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

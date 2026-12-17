@@ -1,0 +1,837 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "混合运算",
+  "ep_title": "两积相加的巧算",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 混合运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny playroom with two open boxes of small colorful bouncy balls on a low table, the bunny girl's stack of boxes is taller than the penguin's. The bunny girl stands next to her boxes and the penguin stands next to his, both looking at the balls happily",
+      "action": "The bunny girl pats her boxes and explains; then the penguin pats his own boxes and asks curiously.",
+      "lines": [
+        [
+          "柚",
+          "我买了七盒小球，你买了三盒，每盒都是四个。",
+          {
+            "ctx": "开心地说"
+          }
+        ],
+        [
+          "墨",
+          "我们一共有多少个小球呢？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_plain",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "ball",
+          "n": 28,
+          "cols": 7,
+          "gap": 78,
+          "size": 28,
+          "x": 360,
+          "y": 520,
+          "hidden": false
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "ball",
+          "n": 12,
+          "cols": 3,
+          "gap": 78,
+          "size": 28,
+          "x": 850,
+          "y": 520,
+          "hidden": false
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "7个4",
+          "x": 360,
+          "y": 720,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lB",
+          "type": "text",
+          "text": "3个4",
+          "x": 850,
+          "y": 720,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "7 × 4 + 3 × 4",
+            "= 28 + 12",
+            "= 40"
+          ],
+          "fs": 76,
+          "hidden": false,
+          "lh": 108
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "七乘四"
+          ],
+          "do": "show",
+          "obj": "lA"
+        },
+        {
+          "at": [
+            0,
+            "三乘四"
+          ],
+          "do": "show",
+          "obj": "lB"
+        },
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十八加十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我先算七乘四，再算三乘四，最后加起来。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "二十八加十二，等于四十，没错！",
+          {
+            "ctx": "肯定地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_smart",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "ball",
+          "n": 28,
+          "cols": 7,
+          "gap": 78,
+          "size": 28,
+          "x": 360,
+          "y": 520,
+          "hidden": false
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "ball",
+          "n": 12,
+          "cols": 3,
+          "gap": 78,
+          "size": 28,
+          "x": 850,
+          "y": 520,
+          "hidden": false
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "7个4",
+          "x": 360,
+          "y": 720,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "lB",
+          "type": "text",
+          "text": "3个4",
+          "x": 850,
+          "y": 720,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": false
+        },
+        {
+          "id": "l10",
+          "type": "text",
+          "text": "10个4",
+          "x": 540,
+          "y": 720,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "7 × 4 + 3 × 4",
+            "= [r](7 + 3)[/] × 4",
+            "= 10 × 4",
+            "= 40"
+          ],
+          "fs": 72,
+          "hidden": false,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "就是十个四"
+          ],
+          "do": "move",
+          "obj": "B",
+          "x": 750
+        },
+        {
+          "at": [
+            0,
+            "就是十个四"
+          ],
+          "do": "hide",
+          "obj": "lA"
+        },
+        {
+          "at": [
+            0,
+            "就是十个四"
+          ],
+          "do": "hide",
+          "obj": "lB"
+        },
+        {
+          "at": [
+            0,
+            "就是十个四"
+          ],
+          "do": "move",
+          "obj": "A",
+          "x": 360
+        },
+        {
+          "at": [
+            0,
+            "十个四"
+          ],
+          "do": "show",
+          "obj": "l10",
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十个四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "十乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "还有个巧办法：七个四加三个四，就是十个四。",
+          {
+            "ctx": "神秘又开心"
+          }
+        ],
+        [
+          "墨",
+          "十乘四，一下就等于四十！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_minus",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "9 × 5 − 4 × 5",
+            "= [r](9 − 4)[/] × 5",
+            "= 5 × 5",
+            "= 25"
+          ],
+          "fs": 96,
+          "hidden": false,
+          "lh": 135
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "相减也可以",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "九减四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "相减也行：九乘五减四乘五，等于九减四的差乘五。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "五乘五，等于二十五！",
+          {
+            "ctx": "开心地抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "6 × [b]3[/] + 2 × [o]4[/]",
+            "= 8 × 7 ？"
+          ],
+          "fs": 96,
+          "hidden": false,
+          "lh": 140
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 590,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "要乘同一个数",
+          "x": 540,
+          "y": 920,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "八乘七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "相同的数"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那六乘三加二乘四，就是八乘七吧？",
+          {
+            "ctx": "得意、想当然"
+          }
+        ],
+        [
+          "柚",
+          "不行哦！两个乘法里要有相同的数，才能这样算。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "两个数分别与一个数相乘",
+            "再相加（或相减）",
+            "可以转化为这两个数的和（或差）",
+            "与这个数相乘，结果不变"
+          ],
+          "fs": 52,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分别"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "和或差"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘这个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：两个数分别乘同一个数再相加或相减，就等于它们的和或差乘这个数。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "8 × 6 + 2 × 6",
+            "= (8 + 2) × 6",
+            "= 60"
+          ],
+          "fs": 96,
+          "hidden": false
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 840,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "八加二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八乘六加二乘六，怎样算最快？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "八加二等于十，十乘六等于六十！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny playroom with two open boxes of small colorful bouncy balls on a low table, the bunny girl's stack of boxes is taller than the penguin's. The bunny girl and the penguin push their boxes together into one row and cheer",
+      "action": "The penguin pushes his boxes next to hers and talks happily; then the bunny girl cheers and smiles at the camera.",
+      "lines": [
+        [
+          "墨",
+          "凑成整十再去乘，算得又快又对！",
+          {
+            "ctx": "开心、有成就感"
+          }
+        ],
+        [
+          "柚",
+          "混合运算的小本领，我们都学会啦！",
+          {
+            "ctx": "开心地收尾"
+          }
+        ]
+      ]
+    }
+  ]
+}

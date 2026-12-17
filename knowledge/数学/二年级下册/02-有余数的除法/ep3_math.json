@@ -1,0 +1,952 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "有余数的除法",
+  "ep_title": "除法竖式的写法",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 有余数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom with a big empty green chalkboard. The penguin holds a piece of chalk and looks at the empty chalkboard puzzled; the bunny girl stands next to him holding a pointer stick and smiling",
+      "action": "The penguin scratches his head with the chalk and asks. Then the bunny girl nods confidently and taps the chalkboard with her pointer.",
+      "lines": [
+        [
+          "墨",
+          "除法也能像加法一样列竖式吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "能！除法竖式有个像厂字的除号。",
+          {
+            "ctx": "有信心、神秘"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_frame",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ch",
+          "type": "text",
+          "text": "厂",
+          "x": 540,
+          "y": 620,
+          "size": 300,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 600,
+          "y": 620,
+          "fs": 130,
+          "cw": 110,
+          "a": "13",
+          "b": "4",
+          "q": "3",
+          "rows": [
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "1",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "1",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "被除数",
+          "x": 860,
+          "y": 800,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "除数",
+          "x": 300,
+          "y": 800,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "top",
+          "type": "text",
+          "text": "13 ÷ 4",
+          "x": 540,
+          "y": 330,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "top"
+        },
+        {
+          "at": [
+            0,
+            "厂字"
+          ],
+          "do": "show",
+          "obj": "ch",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "hide",
+          "obj": "ch"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "v",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "里面"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "除数四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "左边"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先写除号，样子像个厂字。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "被除数十三写在里面，",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "柚",
+          "除数四写在左边。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_write",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 520,
+          "y": 540,
+          "fs": 150,
+          "cw": 125,
+          "a": "13",
+          "b": "4",
+          "q": "3",
+          "rows": [
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "1",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "1"
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "13 ÷ 4 = 3……1",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "下面"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "得一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "余数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "余数"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "商三写在被除数上面，和个位对齐。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "四乘三得十二，写在十三下面，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "十三减十二得一，写在横线下面。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "这个一就是余数！",
+          {
+            "ctx": "发现，开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "vdiv",
+          "x": 330,
+          "y": 560,
+          "fs": 100,
+          "cw": 85,
+          "a": "13",
+          "b": "4",
+          "q": "3",
+          "rows": [
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "1",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "1",
+          "qoff": 1,
+          "q0": 1
+        },
+        {
+          "id": "r",
+          "type": "vdiv",
+          "x": 790,
+          "y": 560,
+          "fs": 100,
+          "cw": 85,
+          "a": "13",
+          "b": "4",
+          "q": "3",
+          "rows": [
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "1",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "1"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 330,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一的上面"
+          ],
+          "do": "pulse",
+          "obj": "w",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "个位上面"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位上面"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把商三写在一的上面！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，商要写在个位上面，和三对齐。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "top",
+          "type": "text",
+          "text": "17 ÷ 5",
+          "x": 540,
+          "y": 300,
+          "size": 72
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 560,
+          "y": 580,
+          "fs": 150,
+          "cw": 125,
+          "a": "17",
+          "b": "5",
+          "q": "3",
+          "rows": [
+            {
+              "t": "15",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "2",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "2"
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "17 ÷ 5 = 3……2",
+          "x": 540,
+          "y": 1130,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "2 < 5",
+          "x": 900,
+          "y": 960,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二比五小"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二比五小"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            2,
+            "二比五小"
+          ],
+          "do": "show",
+          "obj": "e",
+          "delay": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来试试十七除以五！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "商三写在个位上，五乘三得十五，",
+          {
+            "ctx": "一步一步"
+          }
+        ],
+        [
+          "柚",
+          "十七减十五得二，二比五小。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "① 先写除号“厂”",
+            "② 被除数在里面，除数在左边",
+            "③ 商写在个位上面",
+            "④ 乘、减，数位对齐"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "被除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商写在"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先写除号，被除数在里面，除数在左边，商写在个位上面，数位要对齐。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "用竖式算：23 ÷ 5",
+          "x": 540,
+          "y": 420,
+          "size": 70
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 600,
+          "y": 700,
+          "fs": 120,
+          "cw": 100,
+          "a": "23",
+          "b": "5",
+          "q": "4",
+          "rows": [
+            {
+              "t": "20",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "3",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "3",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "23 ÷ 5 = 4……3",
+          "x": 540,
+          "y": 1150,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1150,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "余三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "余三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四余三"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四余三"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十三除以五，竖式怎么写？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "商四，五四二十，余三，等于四余三！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The bright classroom with the green chalkboard. The penguin proudly holds up a small notebook with neat writing facing himself, the bunny girl claps her paws happily",
+      "action": "The penguin hugs his notebook proudly and talks, then the bunny girl claps and waves to the camera.",
+      "lines": [
+        [
+          "墨",
+          "除法竖式，我会写啦！",
+          {
+            "ctx": "骄傲、开心"
+          }
+        ],
+        [
+          "柚",
+          "下次学一商二乘三减四比！",
+          {
+            "ctx": "开心，预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

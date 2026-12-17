@@ -1,0 +1,912 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "有余数的除法",
+  "ep_title": "一商、二乘、三减、四比",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 有余数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy classroom corner with a big empty green chalkboard. The penguin sits at a small desk holding a pencil, looking at his notebook with a worried face; the bunny girl leans over his shoulder smiling and raising four fingers",
+      "action": "The penguin taps the pencil on his head and sighs. Then the bunny girl counts on her fingers one by one cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "三十八除以五，商几呀？好难猜！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "别急，用四步：一商、二乘、三减、四比！",
+          {
+            "ctx": "有节奏、轻快"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_try",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "top",
+          "type": "text",
+          "text": "38 ÷ 5，商几？",
+          "x": 540,
+          "y": 320,
+          "size": 76
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 430,
+          "y": 680,
+          "lines": [
+            "5 × 6 = 30",
+            "5 × 7 = [g]35[/]",
+            "5 × 8 = [r]40[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "最接近 38",
+          "x": 850,
+          "y": 680,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "超过 38",
+          "x": 850,
+          "y": 850,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "商 7",
+          "x": 540,
+          "y": 1100,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五乘几"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五七三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五七三十五"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五八四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "超过了"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "商七"
+          ],
+          "do": "show",
+          "obj": "q",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五乘几最接近三十八，又不超过它？",
+          {
+            "ctx": "引导思考"
+          }
+        ],
+        [
+          "墨",
+          "五七三十五，五八四十超过了！",
+          {
+            "ctx": "边想边说"
+          }
+        ],
+        [
+          "柚",
+          "所以商七。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_steps",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 330,
+          "y": 600,
+          "fs": 140,
+          "cw": 118,
+          "a": "38",
+          "b": "5",
+          "q": "7",
+          "rows": [
+            {
+              "t": "35",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "3",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "3"
+        },
+        {
+          "id": "s0",
+          "type": "text",
+          "text": "① 商",
+          "x": 920,
+          "y": 440,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "② 乘",
+          "x": 920,
+          "y": 600,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "③ 减",
+          "x": 920,
+          "y": 760,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "text": "④ 比",
+          "x": 920,
+          "y": 920,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "cmp",
+          "type": "text",
+          "text": "3 < 5",
+          "x": 330,
+          "y": 1090,
+          "size": 84,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "对啦"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一商"
+          ],
+          "do": "show",
+          "obj": "s0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二乘"
+          ],
+          "do": "show",
+          "obj": "s1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三减"
+          ],
+          "do": "show",
+          "obj": "s2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "四比"
+          ],
+          "do": "show",
+          "obj": "s3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "三比五小"
+          ],
+          "do": "show",
+          "obj": "cmp",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一商，商七写在个位上面；",
+          {
+            "ctx": "一步一步，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "二乘，五乘七得三十五；",
+          {
+            "ctx": "一步一步"
+          }
+        ],
+        [
+          "柚",
+          "三减，三十八减三十五得三；",
+          {
+            "ctx": "一步一步"
+          }
+        ],
+        [
+          "柚",
+          "四比，三比五小，对啦！",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "vdiv",
+          "x": 400,
+          "y": 560,
+          "fs": 140,
+          "cw": 118,
+          "a": "38",
+          "b": "5",
+          "q": "6",
+          "rows": [
+            {
+              "t": "30",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "8",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "q0": 1,
+          "r0": 1,
+          "L0": 1
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "8 > 5",
+          "x": 820,
+          "y": 900,
+          "size": 84,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 560,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "fix",
+          "type": "text",
+          "text": "商小了，改商 7",
+          "x": 540,
+          "y": 1100,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "剩八"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八比五还大"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "八比五还大"
+          ],
+          "do": "show",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "商小了"
+          ],
+          "do": "show",
+          "obj": "fix",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我商六，五六三十，剩八！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "八比五还大，说明商小了，要商七。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "top",
+          "type": "text",
+          "text": "29 ÷ 4",
+          "x": 540,
+          "y": 300,
+          "size": 72
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 480,
+          "y": 640,
+          "fs": 150,
+          "cw": 125,
+          "a": "29",
+          "b": "4",
+          "q": "7",
+          "rows": [
+            {
+              "t": "28",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "1",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "1"
+        },
+        {
+          "id": "cmp",
+          "type": "text",
+          "text": "1 < 4",
+          "x": 860,
+          "y": 1000,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "29 ÷ 4 = 7……1",
+          "x": 540,
+          "y": 1150,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "剩一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一比四小"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一比四小"
+          ],
+          "do": "show",
+          "obj": "cmp",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "等于七余一"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十九除以四，我来！商七，",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "四七二十八，减完剩一，一比四小！",
+          {
+            "ctx": "一步一步，越来越自信"
+          }
+        ],
+        [
+          "柚",
+          "二十九除以四等于七余一，真棒！",
+          {
+            "ctx": "热情地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "一商：积最接近、不超过被除数",
+            "二乘：除数 × 商",
+            "三减：被除数 − 积",
+            "四比：余数 < 除数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一商"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四比"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一商、二乘、三减、四比，余数一定要比除数小。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "45 ÷ 7 = ？……？",
+          "x": 540,
+          "y": 380,
+          "size": 80
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 480,
+          "y": 720,
+          "fs": 120,
+          "cw": 100,
+          "a": "45",
+          "b": "7",
+          "q": "6",
+          "rows": [
+            {
+              "t": "42",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "3",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "rem": "3",
+          "hidden": true,
+          "q0": 1,
+          "r0": 1,
+          "L0": 1,
+          "r1": 1,
+          "qr": 1
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "45 ÷ 7 = 6……3",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1120,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "v",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商六余三"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "商六余三"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四十五除以七，商几？余几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "六七四十二，商六余三！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The cozy classroom corner. The penguin stands on his chair proudly holding up his notebook with a big smile, the bunny girl gives him a thumbs up",
+      "action": "The penguin counts four steps on his flippers happily, then the bunny girl waves to the camera.",
+      "lines": [
+        [
+          "墨",
+          "一商二乘三减四比，我会啦！",
+          {
+            "ctx": "骄傲、有节奏"
+          }
+        ],
+        [
+          "柚",
+          "下次用它解决生活里的问题！",
+          {
+            "ctx": "开心，预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

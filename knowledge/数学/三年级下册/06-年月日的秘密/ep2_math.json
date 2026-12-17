@@ -1,0 +1,1005 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "年、月、日的秘密",
+  "ep_title": "平年和闰年",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 年、月、日的秘密",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cheerful classroom decorated for a birthday, with balloons and a small birthday cake on a desk. The penguin holds a party hat and looks surprised; the bunny girl stands beside the cake smiling",
+      "action": "The penguin asks with wide surprised eyes. Then the bunny girl smiles and lifts one finger, explaining.",
+      "lines": [
+        [
+          "墨",
+          "我同桌说他四年才过一次生日，真的吗？",
+          {
+            "ctx": "非常惊讶"
+          }
+        ],
+        [
+          "柚",
+          "他生日是二月二十九日，这就要说到闰年啦！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_feb",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "看这张表，二月有二十九天的年份是闰年。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二月有二十八天的年份是平年。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "rows": [
+            [
+              "年份",
+              "2023",
+              "2024",
+              "2025",
+              "2026",
+              "2027",
+              "2028"
+            ],
+            [
+              "2月天数",
+              "28",
+              "29",
+              "28",
+              "28",
+              "28",
+              "29"
+            ],
+            [
+              "全年天数",
+              "365",
+              "366",
+              "365",
+              "365",
+              "365",
+              "366"
+            ]
+          ],
+          "cw": [
+            200,
+            115,
+            115,
+            115,
+            115,
+            115,
+            115
+          ],
+          "rh": 110,
+          "fs": 46
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "2 月 29 天 → 闰年",
+          "x": 540,
+          "y": 860,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "2 月 28 天 → 平年",
+          "x": 540,
+          "y": 990,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "二十九天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "二十九天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二十九天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二十九天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二十九天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "闰年"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "平年"
+          ],
+          "do": "show",
+          "obj": "p",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "03_total",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "平年全年三百六十五天，闰年三百六十六天！",
+          {
+            "ctx": "发现了秘密，兴奋"
+          }
+        ],
+        [
+          "柚",
+          "对，闰年二月多一天，全年就多一天。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "rows": [
+            [
+              "年份",
+              "2023",
+              "2024",
+              "2025",
+              "2026",
+              "2027",
+              "2028"
+            ],
+            [
+              "2月天数",
+              "28",
+              "29",
+              "28",
+              "28",
+              "28",
+              "29"
+            ],
+            [
+              "全年天数",
+              "365",
+              "366",
+              "365",
+              "365",
+              "365",
+              "366"
+            ]
+          ],
+          "cw": [
+            200,
+            115,
+            115,
+            115,
+            115,
+            115,
+            115
+          ],
+          "rh": 110,
+          "fs": 46
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "平年：365 天",
+            "闰年：[r]366[/] 天"
+          ],
+          "x": 540,
+          "y": 930,
+          "fs": 72,
+          "lh": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "平年"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平年"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三百六十五天"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "二月多一天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "全年"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c2_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_rule4",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "怎么判断？公历年份是四的倍数，就是闰年。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二零二四除以四等于五百零六，是四的倍数，闰年。",
+          {
+            "ctx": "清楚地算"
+          }
+        ],
+        [
+          "墨",
+          "二零二三除以四余三，不是四的倍数，是平年！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "年份是 4 的倍数 → 闰年",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "lines": [
+            "2024 ÷ 4 = 506"
+          ],
+          "x": 540,
+          "y": 560,
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "ra",
+          "type": "text",
+          "text": "闰年",
+          "x": 540,
+          "y": 680,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "lines": [
+            "2023 ÷ 4 = 505……3"
+          ],
+          "x": 540,
+          "y": 860,
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "rc",
+          "type": "text",
+          "text": "平年",
+          "x": 540,
+          "y": 980,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四的倍数"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以四"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "闰年"
+          ],
+          "do": "show",
+          "obj": "ra",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "余三"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "平年"
+          ],
+          "do": "show",
+          "obj": "rc",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_century",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "整百年要特别注意：必须是四百的倍数，才是闰年。",
+          {
+            "ctx": "加重语气提醒"
+          }
+        ],
+        [
+          "柚",
+          "二零零零除以四百等于五，所以是闰年。",
+          {
+            "ctx": "清楚地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "整百年：是 400 的倍数才是闰年",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "lines": [
+            "2000 ÷ 400 = 5"
+          ],
+          "x": 540,
+          "y": 620,
+          "fs": 84,
+          "hidden": true
+        },
+        {
+          "id": "ra",
+          "type": "text",
+          "text": "闰年",
+          "x": 540,
+          "y": 760,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整百年"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以四百"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "闰年"
+          ],
+          "do": "show",
+          "obj": "ra",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "一九零零也是四的倍数，它是闰年吧？",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "整百年要看四百，一九零零除以四百有余数，是平年。",
+          {
+            "ctx": "温和但认真地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "lines": [
+            "1900 ÷ 4 = 475"
+          ],
+          "x": 540,
+          "y": 440,
+          "fs": 76
+        },
+        {
+          "id": "ww",
+          "type": "text",
+          "text": "闰年？",
+          "x": 540,
+          "y": 560,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 560,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "lines": [
+            "1900 ÷ 400 = 4……300"
+          ],
+          "x": 540,
+          "y": 780,
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "rr",
+          "type": "text",
+          "text": "平年",
+          "x": 540,
+          "y": 900,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "闰年"
+          ],
+          "do": "show",
+          "obj": "ww"
+        },
+        {
+          "at": [
+            1,
+            "整百年"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "除以四百"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "平年"
+          ],
+          "do": "show",
+          "obj": "rr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平年"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_more",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再试两个：二零三零年和二一零零年。",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二零三零除以四余二，平年；二一零零除以四百有余数，也是平年！",
+          {
+            "ctx": "认真地一个一个算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "lines": [
+            "2030 ÷ 4 = 507……2"
+          ],
+          "x": 540,
+          "y": 480,
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "ra",
+          "type": "text",
+          "text": "平年",
+          "x": 540,
+          "y": 600,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "lines": [
+            "2100 ÷ 400 = 5……100"
+          ],
+          "x": 540,
+          "y": 800,
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "rc",
+          "type": "text",
+          "text": "平年（整百年）",
+          "x": 540,
+          "y": 920,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二零三零年"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "二一零零年"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "余二"
+          ],
+          "do": "show",
+          "obj": "ra",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "也是平年"
+          ],
+          "do": "show",
+          "obj": "rc",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：二月二十九天是闰年，二十八天是平年；四年一闰，整百年看四百。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "2 月 29 天：闰年，全年 366 天",
+            "2 月 28 天：平年，全年 365 天",
+            "年份是 4 的倍数：闰年",
+            "整百年：是 400 的倍数才是闰年"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "闰年"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平年"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四年一闰"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "整百年"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 980,
+      "lines": [
+        [
+          "柚",
+          "考考你：二零二八年是平年还是闰年？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二零二八除以四等于五百零七，是闰年！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "2028 年",
+          "x": 540,
+          "y": 560,
+          "size": 110
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "2028 ÷ 4 = 507"
+          ],
+          "x": 540,
+          "y": 770,
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "闰年",
+          "x": 540,
+          "y": 980,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 980,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "除以四"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "闰年"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "闰年"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same birthday classroom with balloons. The penguin wears a party hat and holds the small birthday cake, the bunny girl claps happily beside him, both smiling",
+      "action": "The penguin lifts the cake and talks happily, then the bunny girl claps and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "原来二月二十九日四年才有一次！",
+          {
+            "ctx": "恍然大悟、开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学二十四时计时法。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

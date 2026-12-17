@@ -1,0 +1,799 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100以内数的认识",
+  "ep_title": "最大最小的数",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A classroom carpet with a row of big colorful number cards placed face down and a small toy trophy; the penguin holds up one card proudly, the bunny girl sits facing him",
+      "action": "The penguin raises the card high like a champion; the bunny girl laughs and shakes her head playfully.",
+      "lines": [
+        [
+          "墨",
+          "最大的一位数是几？我知道！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "那最小的两位数呢？比一比！",
+          {
+            "ctx": "俏皮"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_one",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "x": 540,
+          "y": 450,
+          "text": "0123456789",
+          "cw": 88,
+          "fs": 70
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "最大的一位数：9",
+          "x": 540,
+          "y": 760,
+          "size": 84,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零到九"
+          ],
+          "do": "pulse",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            1,
+            "九"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d9",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "九"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一位数，有零到九。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "最大的一位数是九。"
+        ]
+      ]
+    },
+    {
+      "id": "03_ten",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "最小的两位数：10",
+          "x": 540,
+          "y": 360,
+          "size": 84,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 430,
+          "y": 700,
+          "lines": [
+            "10 − 9 = [r]1[/]",
+            "9 + 10 = [r]19[/]"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "相差 1",
+          "x": 870,
+          "y": 600,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "和是 19",
+          "x": 870,
+          "y": 790,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "只差一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "只差一"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            2,
+            "十九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十九"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "最小的两位数是十。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "十和九只差一！",
+          {
+            "ctx": "发现"
+          }
+        ],
+        [
+          "柚",
+          "九加十，和是十九。"
+        ]
+      ]
+    },
+    {
+      "id": "04_99",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 3,
+          "vals": [
+            0,
+            9,
+            9
+          ],
+          "u": 210,
+          "bh": 28,
+          "fs": 50,
+          "v0": 0,
+          "v1": 9,
+          "v2": 9
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "99",
+          "x": 540,
+          "y": 280,
+          "size": 90,
+          "color": "#e03131"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "最大的两位数：99",
+          "x": 540,
+          "y": 960,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "最小的三位数：100",
+          "x": 540,
+          "y": 1080,
+          "size": 70,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九十九"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添一个"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v2",
+          "v": 10,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "就是一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v2",
+          "v": 0,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "就是一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v1",
+          "v": 0,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "就是一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "就是一百"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "text",
+          "v": "100",
+          "dur": 0.4,
+          "delay": 0.9
+        },
+        {
+          "at": [
+            2,
+            "三位数"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "最大的两位数是九十九。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再添一个，就是一百，"
+        ],
+        [
+          "柚",
+          "最小的三位数是一百，它们也只差一。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "100",
+          "x": 540,
+          "y": 420,
+          "size": 140,
+          "color": "#7048e8",
+          "hidden": false
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 780,
+          "y": 420,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "100 是三位数",
+          "x": 540,
+          "y": 620,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "99",
+          "x": 540,
+          "y": 860,
+          "size": 140,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "rr",
+          "type": "text",
+          "text": "最大的两位数",
+          "x": 540,
+          "y": 1040,
+          "size": 70,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "三位数"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "九十九"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "最大的两位数"
+          ],
+          "do": "show",
+          "obj": "rr",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "最大的两位数，是一百吧？",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，一百是三位数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "九十九才是最大的两位数。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ca",
+          "type": "text",
+          "text": "3",
+          "x": 420,
+          "y": 400,
+          "size": 130,
+          "color": "#e8590c",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "cb",
+          "type": "text",
+          "text": "8",
+          "x": 660,
+          "y": 400,
+          "size": 130,
+          "color": "#1c7ed6",
+          "bg": "#e7f5ff"
+        },
+        {
+          "id": "mx",
+          "type": "text",
+          "text": "最大：83",
+          "x": 540,
+          "y": 700,
+          "size": 100,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "mn",
+          "type": "text",
+          "text": "最小：38",
+          "x": 540,
+          "y": 900,
+          "size": 100,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "大的数放十位",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三和八"
+          ],
+          "do": "pulse",
+          "obj": "ca"
+        },
+        {
+          "at": [
+            0,
+            "三和八"
+          ],
+          "do": "pulse",
+          "obj": "cb",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "八十三"
+          ],
+          "do": "show",
+          "obj": "mx",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十八"
+          ],
+          "do": "show",
+          "obj": "mn",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十位"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "用三和八，摆两位数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "最大是八十三，最小是三十八！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "对，大的数放在十位，数就大。",
+          {
+            "ctx": "表扬"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "最大的一位数是 9，",
+            "最小的两位数是 10，相差 1，和是 19。",
+            "最大的两位数是 99，",
+            "最小的三位数是 100，相差 1。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最大的一位数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最小的两位数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "九十九"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：最大的一位数是九，最小的两位数是十；最大的两位数是九十九，最小的三位数是一百。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "ca",
+          "type": "text",
+          "text": "5",
+          "x": 420,
+          "y": 480,
+          "size": 130,
+          "color": "#e8590c",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "cb",
+          "type": "text",
+          "text": "2",
+          "x": 660,
+          "y": 480,
+          "size": 130,
+          "color": "#1c7ed6",
+          "bg": "#e7f5ff"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "52",
+          "x": 540,
+          "y": 950,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "五十二"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：用五和二，摆最大的两位数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五放十位，是五十二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom carpet with the big colorful number cards now face up in a row; the bunny girl and the penguin sit together",
+      "action": "The penguin holds the toy trophy and shares it with the bunny girl, both laugh and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "九十九添一就是一百，真神奇！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，去百数图里找规律！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

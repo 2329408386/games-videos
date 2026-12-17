@@ -1,0 +1,923 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "计数单位间的进率",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy living room with a low wooden table. On the table sits a pink piggy bank and several small neat towers of shiny coins. The penguin carefully stacks one more coin on a tower; the bunny girl kneels beside the table, counting the towers with her paw",
+      "action": "The penguin finishes stacking the coin tower and talks proudly. Then the bunny girl nods and explains, holding up one coin.",
+      "lines": [
+        [
+          "墨",
+          "十个一角的硬币摞起来，正好换一元！",
+          {
+            "ctx": "得意地展示"
+          }
+        ],
+        [
+          "柚",
+          "小数的计数单位也一样，满十就进一哦。",
+          {
+            "ctx": "亲切地讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_grid",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sq",
+          "type": "rect",
+          "x": 540,
+          "y": 580,
+          "w": 540,
+          "h": 540,
+          "rows": 10,
+          "cols": 10
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "10个0.01 = [r]0.1[/]",
+            "10个0.1 = [r]1[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sq"
+        },
+        {
+          "at": [
+            0,
+            "一小格"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "一列"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            10,
+            20,
+            30,
+            40,
+            50,
+            60,
+            70,
+            80,
+            90
+          ]
+        },
+        {
+          "at": [
+            1,
+            "一个零点一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "涂满十列"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "整数一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把正方形平均分成一百格，一小格是零点零一。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "十个零点零一，涂满一列，就是一个零点一。"
+        ],
+        [
+          "墨",
+          "涂满十列，十个零点一，正好是整数一！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_stair",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "0.001",
+          "x": 210,
+          "y": 1020,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "0.01",
+          "x": 430,
+          "y": 800,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "0.1",
+          "x": 650,
+          "y": 580,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "1",
+          "x": 870,
+          "y": 360,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "arrow",
+          "x1": 250,
+          "y1": 940,
+          "x2": 380,
+          "y2": 870,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "arrow",
+          "x1": 470,
+          "y1": 720,
+          "x2": 600,
+          "y2": 650,
+          "hidden": true
+        },
+        {
+          "id": "r3",
+          "type": "arrow",
+          "x1": 690,
+          "y1": 500,
+          "x2": 830,
+          "y2": 430,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "10个",
+          "x": 250,
+          "y": 840,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "10个",
+          "x": 470,
+          "y": 620,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "10个",
+          "x": 690,
+          "y": 400,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "进率都是 10",
+          "x": 300,
+          "y": 420,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "百分之一"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            0,
+            "百分之一"
+          ],
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": [
+            0,
+            "百分之一"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十分之一"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "十分之一"
+          ],
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": [
+            1,
+            "十分之一"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十分之一是一"
+          ],
+          "do": "show",
+          "obj": "r3"
+        },
+        {
+          "at": [
+            1,
+            "十分之一是一"
+          ],
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": [
+            1,
+            "十分之一是一"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "都是十"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从小往大看：十个千分之一，是一个百分之一。"
+        ],
+        [
+          "柚",
+          "十个百分之一是一个十分之一，十个十分之一是一。"
+        ],
+        [
+          "墨",
+          "相邻两个计数单位间的进率，都是十！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_money",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "1分 = 0.01元",
+            "1角 = 0.1元",
+            "10个1分 = 1角",
+            "10个1角 = 1元"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十个一分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十个一角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看钱：一分是零点零一元，一角是零点一元。"
+        ],
+        [
+          "墨",
+          "十个一分是一角，十个一角是一元，进率也是十！",
+          {
+            "ctx": "举一反三，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "0.1",
+          "x": 230,
+          "y": 420,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "0.01",
+          "x": 540,
+          "y": 420,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "0.001",
+          "x": 850,
+          "y": 420,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 640,
+          "lines": [
+            "0.1 和 0.001 进率是 10？"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 640,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "10 × 10 = 100",
+            "0.1 = [r]100[/]个0.001"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "进率也是十"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "隔着"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "隔着"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            2,
+            "十乘十"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一百个"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点一和零点零零一，进率也是十吧？",
+          {
+            "ctx": "想当然"
+          }
+        ],
+        [
+          "柚",
+          "不对，中间还隔着零点零一，它们不相邻。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "十乘十，零点一里有一百个零点零零一。",
+          {
+            "ctx": "认真讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "10个0.001 = 0.01",
+            "10个0.01 = 0.1",
+            "10个0.1 = 1",
+            "相邻计数单位进率都是 10"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "记一记"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "计数单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都是十"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：小数每相邻两个计数单位之间的进率，都是十。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "多少个 0.001 是 0.1？"
+          ],
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "100个0.001 = 0.1",
+          "x": 540,
+          "y": 900,
+          "size": 68,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一百个"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "一百个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：多少个零点零零一是零点一？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十个十个地数，一共是一百个！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy living room. The bunny girl and the penguin sit by the low table with the piggy bank and coin towers, smiling at the camera and giving a high five",
+      "action": "The two friends give each other a high five, then the bunny girl talks happily and the penguin nods.",
+      "lines": [
+        [
+          "柚",
+          "满十进一，小数和整数一样有规律！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学小数的读法和写法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

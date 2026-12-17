@@ -1,0 +1,1027 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "运算定律",
+  "ep_title": "乘法分配律",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 运算定律",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright school uniform shop. On a long counter there are four neat sets of uniforms, each set made of a folded blue jacket and folded blue trousers. The penguin points at the sets with wide eyes; the bunny girl holds a small notebook and pencil",
+      "action": "The penguin counts the uniform sets and asks. Then the bunny girl writes in her notebook and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "一件上衣三十五元，一条裤子二十五元，买四套多少钱？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "有两种算法，我们比一比！",
+          {
+            "ctx": "引出问题"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_two",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 275,
+          "y": 680,
+          "lines": [
+            "(35 + 25) × 4",
+            "= 60 × 4",
+            "= [g]240[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 805,
+          "y": 680,
+          "lines": [
+            "35 × 4 + 25 × 4",
+            "= 140 + 100",
+            "= [g]240[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "先算一套",
+          "x": 275,
+          "y": 420,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "分开算",
+          "x": 805,
+          "y": 420,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "结果一样",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "六十元"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二百四十元"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "分开算"
+          ],
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            1,
+            "分开算"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百四十元"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "合起来一样"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "合起来一样"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先算一套六十元，再乘四，是二百四十元。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "分开算：上衣一百四十元，裤子一百元，合起来一样！",
+          {
+            "ctx": "兴奋地发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 560,
+          "w": 960,
+          "fs": 50,
+          "title": "乘法分配律",
+          "build": true,
+          "lines": [
+            "两个数的和与一个数相乘，",
+            "可以先把这两个数分别与这个数相乘，",
+            "再把积相加"
+          ]
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "(a + b) × c = a × c + b × c"
+          ],
+          "fs": 76,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分别与这个数相乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再把积相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再把积相加"
+          ],
+          "do": "show",
+          "obj": "f",
+          "delay": 0.6,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个数的和与一个数相乘，可以先把这两个数分别与这个数相乘，再把积相加。",
+          {
+            "ctx": "清楚、一字一句地讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_area",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 840,
+          "h": 260,
+          "parts": [
+            [
+              0,
+              0,
+              0.5833333333333334,
+              1
+            ],
+            [
+              0.5833333333333334,
+              0,
+              1,
+              1
+            ]
+          ],
+          "cutk": 0
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "35",
+          "x": 365.0,
+          "y": 470,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "25",
+          "x": 785.0,
+          "y": 470,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "4",
+          "x": 80,
+          "y": 640,
+          "size": 56,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "35 × 4 = 140",
+          "x": 365.0,
+          "y": 640,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "25 × 4 = 100",
+          "x": 785.0,
+          "y": 640,
+          "size": 40,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "(35 + 25) × 4 = 35 × 4 + 25 × 4"
+          ],
+          "fs": 64,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三十五加二十五"
+          ],
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": [
+            0,
+            "三十五加二十五"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "宽是四"
+          ],
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": [
+            1,
+            "分成两块"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "cutk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "分成两块"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "color": "#ffa94d",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "分成两块"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            1
+          ],
+          "color": "#74c0fc",
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "分别算"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "分别算"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "面积一样"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "画成长方形：长是三十五加二十五，宽是四。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "分成两块分别算，再加起来，面积一样。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 480,
+          "y": 420,
+          "lines": [
+            "(20 + 7) × 5 = 20 × 5 + 7",
+            "= 107"
+          ],
+          "fs": 64,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 470,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 870,
+          "lines": [
+            "(20 + 7) × 5",
+            "= 20 × 5 + [r]7 × 5[/]",
+            "= 100 + 35",
+            "= [g]135[/]"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 1030,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七也要乘五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百加三十五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百三十五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百三十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "括号二十加七乘五，我算出一百零七！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，七也要乘五，一百加三十五得一百三十五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "102 × 45",
+            "= (100 + 2) × 45",
+            "= 100 × 45 + 2 × 45",
+            "= 4500 + 90",
+            "= [g]4590[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百加二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二乘四十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四千五百九十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四千五百九十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百零二乘四十五，把一百零二看成一百加二。",
+          {
+            "ctx": "轻快地讲"
+          }
+        ],
+        [
+          "墨",
+          "一百乘四十五加二乘四十五，是四千五百九十！",
+          {
+            "ctx": "自信地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "36 × 7 + 64 × 7",
+            "= (36 + 64) × 7",
+            "= 100 × 7",
+            "= [g]700[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "反过来也能用",
+          "x": 540,
+          "y": 360,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百乘七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于七百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来也行：三十六乘七加六十四乘七。",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三十六加六十四是一百，一百乘七等于七百！",
+          {
+            "ctx": "兴奋地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "(a + b) × c = a × c + b × c",
+            "和乘一个数，可以分别相乘再相加",
+            "反过来也能用"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "和乘一个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分别相乘再相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "反过来"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：和乘一个数，可以分别相乘再相加，反过来也能用。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "(40 + 8) × 25",
+            "= 40 × 25 + 8 × 25",
+            "= 1000 + 200",
+            "= [g]1200[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 940,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "分别乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千加二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一千二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一千二百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：括号四十加八，再乘二十五，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十和八分别乘二十五，一千加二百，一千二百！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same bright school uniform shop. The penguin happily holds up a folded blue uniform set; the bunny girl stands next to him smiling at the camera",
+      "action": "The penguin holds up the uniform set and talks happily; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "分别相乘再相加，我学会分配律啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看看连续除以两个数。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

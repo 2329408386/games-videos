@@ -1,0 +1,851 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "运算定律",
+  "ep_title": "乘法交换律和结合律",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 运算定律",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school playground. In the background many small chairs are lined up in neat rows and columns for a sports meeting. The penguin stands in front pointing at the rows of chairs; the bunny girl holds a clipboard and a pencil",
+      "action": "The penguin points along the rows of chairs and asks. Then the bunny girl looks at her clipboard and answers with a curious smile.",
+      "lines": [
+        [
+          "墨",
+          "操场上每排十二个座位，摆了八排，一共多少个？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十二乘八和八乘十二，结果一样吗？",
+          {
+            "ctx": "引出问题"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_comm",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 720,
+          "h": 420,
+          "rows": 8,
+          "cols": 12
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "12 × 8 = 96 = 8 × 12"
+          ],
+          "fs": 84,
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "乘法交换律",
+          "x": 540,
+          "y": 970,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "a × b = b × a"
+          ],
+          "fs": 80,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "交换因数的位置"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘法交换律"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "写成字母"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个数相乘，交换因数的位置，积不变，这叫乘法交换律。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "写成字母：a乘b等于b乘a！",
+          {
+            "ctx": "抢着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_assoc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 275,
+          "y": 640,
+          "lines": [
+            "[r](25 × 4)[/] × 3",
+            "= 100 × 3",
+            "= [g]300[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 805,
+          "y": 640,
+          "lines": [
+            "25 × [r](4 × 3)[/]",
+            "= 25 × 12",
+            "= [g]300[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "乘法结合律",
+          "x": 540,
+          "y": 920,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "(a × b) × c = a × (b × c)"
+          ],
+          "fs": 76,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "前两个数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "再乘第三个数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再乘第三个数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "后两个数"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再乘第一个数"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积不变"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "乘法结合律"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "乘法结合律"
+          ],
+          "do": "show",
+          "obj": "f",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三个数相乘，先把前两个数相乘，再乘第三个数；",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "或者先把后两个数相乘，再乘第一个数，积不变。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "这是乘法结合律！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_main",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 720,
+          "lines": [
+            "[o]125[/] × 78 × [o]8[/]",
+            "= 125 × 8 × 78",
+            "= (125 × 8) × 78",
+            "= 1000 × 78",
+            "= [g]78000[/]"
+          ],
+          "fs": 82,
+          "build": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "交换律",
+          "x": 900,
+          "y": 650,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "结合律",
+          "x": 900,
+          "y": 769,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得一千"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先交换"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先交换"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "再结合"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "再结合"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            2,
+            "一千乘七十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "七万八千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百二十五乘七十八乘八，怎么简便？",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "柚",
+          "一百二十五乘八得一千，先交换再结合。",
+          {
+            "ctx": "眼睛一亮"
+          }
+        ],
+        [
+          "墨",
+          "一千乘七十八，等于七万八千！",
+          {
+            "ctx": "兴奋地抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_hard",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "25 × 37 × 4",
+            "= (25 × 4) × 37",
+            "= 100 × 37",
+            "= [g]3700[/]"
+          ],
+          "fs": 88,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "25 × 4 = 100",
+          "x": 540,
+          "y": 360,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十五乘四"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十五乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再乘三十七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十五乘三十七乘四，从左往右好难算！",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "别硬算，先算二十五乘四得一百，再乘三十七。",
+          {
+            "ctx": "温柔地提示"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "5 × 46 × 20",
+            "= 46 × (5 × 20)",
+            "= 46 × 100",
+            "= [g]4600[/]"
+          ],
+          "fs": 88,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五乘二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百乘四十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四千六百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五乘四十六乘二十呢？",
+          {
+            "ctx": "俏皮地追问"
+          }
+        ],
+        [
+          "墨",
+          "五乘二十得一百，一百乘四十六，四千六百！",
+          {
+            "ctx": "自信地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "交换律：a × b = b × a",
+            "结合律：(a × b) × c = a × (b × c)",
+            "好朋友：25 × 4 = 100",
+            "　　　　125 × 8 = 1000"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "交换因数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先乘后两个"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积也不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积也不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：交换因数位置积不变；三个数相乘，可以先乘后两个，积也不变。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "4 × 83 × 25",
+            "= 83 × (4 × 25)",
+            "= 83 × 100",
+            "= [g]8300[/]"
+          ],
+          "fs": 88,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 940,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四乘二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八千三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八千三百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四乘八十三乘二十五，怎样简便？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "先算四乘二十五得一百，再乘八十三，八千三百！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground with neat rows of small chairs in the background. The penguin and the bunny girl give each other a high five and smile at the camera",
+      "action": "The penguin and the bunny girl give a high five; the penguin talks happily, then the bunny girl waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "找到好朋友先乘，算得飞快！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学乘法分配律。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

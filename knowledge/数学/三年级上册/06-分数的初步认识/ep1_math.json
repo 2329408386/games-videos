@@ -1,0 +1,820 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "认识几分之一",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny kitchen. On a wooden table lies one long rectangular strawberry cake on a board, and three small empty plates in a row in front of it. The penguin holds a cake knife and looks at the cake thoughtfully, the bunny girl stands beside him counting the three plates",
+      "action": "The penguin points the cake knife at the long cake and asks. Then the bunny girl points at the three plates one by one and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "这块蛋糕要平均分给三个人，每人多少？",
+          {
+            "ctx": "认真地发问"
+          }
+        ],
+        [
+          "柚",
+          "每人分到它的三分之一，我们一起来看看！",
+          {
+            "ctx": "亲切、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_split",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把蛋糕平均分成三份，每份同样大。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每份就是这块蛋糕的三分之一。",
+          {
+            "ctx": "耐心讲解，在“三分之一”上加重"
+          }
+        ],
+        [
+          "墨",
+          "我拿一份，就是三分之一！",
+          {
+            "ctx": "开心地抢答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 780,
+          "h": 300,
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平均分",
+          "x": 540,
+          "y": 360,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 3,
+          "x": 540,
+          "y": 1010,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ck"
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "split",
+          "obj": "ck",
+          "cols": 3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "同样大"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "每份"
+          ],
+          "do": "shade",
+          "obj": "ck",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一份"
+          ],
+          "do": "pulse",
+          "obj": "ck",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "03_write",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "三分之一这样写：中间一条分数线，表示平均分。",
+          {
+            "ctx": "耐心、清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "下面写三是分母，表示平均分成的份数。",
+          {
+            "ctx": "耐心、清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "上面写一是分子，表示取的份数。",
+          {
+            "ctx": "耐心、清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "读作三分之一！",
+          {
+            "ctx": "大声、开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "rect",
+          "x": 540,
+          "y": 400,
+          "w": 480,
+          "h": 170,
+          "cols": 3,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 3,
+          "x": 400,
+          "y": 800,
+          "size": 200,
+          "build": true,
+          "labels": {
+            "num": "分子",
+            "line": "分数线",
+            "den": "分母"
+          }
+        },
+        {
+          "id": "rd",
+          "type": "text",
+          "text": "读作：三分之一",
+          "x": 540,
+          "y": 1120,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分数线"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "line"
+        },
+        {
+          "at": [
+            0,
+            "平均分"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_line",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "写三"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "den"
+        },
+        {
+          "at": [
+            1,
+            "份数"
+          ],
+          "do": "pulse",
+          "obj": "ck",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "分母"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_den",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "写一"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "num"
+        },
+        {
+          "at": [
+            2,
+            "分子"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_num",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "取的份数"
+          ],
+          "do": "pulse",
+          "obj": "ck",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            3,
+            "读作"
+          ],
+          "do": "show",
+          "obj": "rd",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "平均分成四份，每份是四分之一。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "平均分成六份，每份是六分之一。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "分成几份，分母就是几！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "pe",
+          "type": "pie",
+          "x": 290,
+          "y": 600,
+          "r": 190,
+          "hidden": true
+        },
+        {
+          "id": "f4",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 290,
+          "y": 990,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "rc",
+          "type": "rect",
+          "x": 790,
+          "y": 600,
+          "w": 300,
+          "h": 380,
+          "hidden": true
+        },
+        {
+          "id": "f6",
+          "type": "frac",
+          "num": 1,
+          "den": 6,
+          "x": 790,
+          "y": 990,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pe"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "rc"
+        },
+        {
+          "at": [
+            0,
+            "四份"
+          ],
+          "do": "split",
+          "obj": "pe",
+          "n": 4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "每份"
+          ],
+          "do": "shade",
+          "obj": "pe",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            0,
+            "四分之一"
+          ],
+          "do": "show",
+          "obj": "f4",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "六份"
+          ],
+          "do": "split",
+          "obj": "rc",
+          "rows": 3,
+          "cols": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "每份"
+          ],
+          "do": "shade",
+          "obj": "rc",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "六分之一"
+          ],
+          "do": "show",
+          "obj": "f6",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "分母"
+          ],
+          "do": "set",
+          "obj": "f4",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            2,
+            "分母"
+          ],
+          "do": "set",
+          "obj": "f6",
+          "prop": "hl_den",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "三分之一，我把三写在上面，一写在下面！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "反啦！分母三在下面，分子一在上面。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "w",
+          "type": "frac",
+          "num": 3,
+          "den": 1,
+          "x": 320,
+          "y": 680,
+          "size": 190,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 320,
+          "y": 1040,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "frac",
+          "num": 1,
+          "den": 3,
+          "x": 760,
+          "y": 680,
+          "size": 190,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1040,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三写在上面"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "反啦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分母三"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "分母三"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "分子一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "分子一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "上面"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：分数线表示平均分，分母是平均分成的份数，分子是取的份数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "分数线：表示平均分",
+            "分母：平均分成的份数",
+            "分子：表示取的份数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分数线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1060,
+      "lines": [
+        [
+          "柚",
+          "考考你：涂色部分是这个长方形的几分之一？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "平均分成五份，涂了一份，是五分之一！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "rc",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 800,
+          "h": 240,
+          "cols": 5,
+          "shaded": [
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 5,
+          "x": 540,
+          "y": 1060,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1060,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "rc"
+        },
+        {
+          "at": [
+            1,
+            "五份"
+          ],
+          "do": "pulse",
+          "obj": "rc",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "一份"
+          ],
+          "do": "pulse",
+          "obj": "rc",
+          "parts": [
+            2
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "五分之一"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "五分之一"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy sunny kitchen. On the wooden table three small plates in a row, each with one equal-sized slice of strawberry cake. The bunny girl and the penguin stand behind the table smiling, each holding a little fork",
+      "action": "The bunny girl points at the three equal slices and talks happily, then the penguin raises his fork and cheers.",
+      "lines": [
+        [
+          "柚",
+          "三块蛋糕一样大，每人三分之一！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下次我们来比一比几分之一的大小！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

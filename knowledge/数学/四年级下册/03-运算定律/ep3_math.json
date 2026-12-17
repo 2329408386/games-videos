@@ -1,0 +1,749 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "运算定律",
+  "ep_title": "连减的性质",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 运算定律",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy bedroom with a reading lamp. The penguin sits on the bed holding a thick open storybook with a bookmark in it; the bunny girl sits on a chair beside the bed holding a notebook",
+      "action": "The penguin opens the thick storybook, shows the bookmark and talks. Then the bunny girl writes in her notebook and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "这本书二百三十四页，我读了六十六页，又读了三十四页。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "还剩多少页？有两种算法！",
+          {
+            "ctx": "亲切、引出问题"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_two",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 275,
+          "y": 680,
+          "lines": [
+            "234 − 66 − 34",
+            "= 168 − 34",
+            "= [g]134[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 805,
+          "y": 680,
+          "lines": [
+            "234 − (66 + 34)",
+            "= 234 − 100",
+            "= [g]134[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "一天一天减",
+          "x": 275,
+          "y": 400,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "先算一共读了多少",
+          "x": 805,
+          "y": 400,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "结果一样",
+          "x": 540,
+          "y": 1020,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "先减六十六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一百三十四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一共读了一百页"
+          ],
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            1,
+            "一共读了一百页"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百三十四减一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "也是一百三十四"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "也是一百三十四"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一天一天减：先减六十六，再减三十四，剩一百三十四。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "先算一共读了一百页，二百三十四减一百，也是一百三十四！",
+          {
+            "ctx": "兴奋地发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 560,
+          "w": 960,
+          "fs": 58,
+          "title": "连减的性质",
+          "build": true,
+          "lines": [
+            "一个数连续减去两个数，",
+            "等于这个数减去那两个数的和"
+          ]
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "a − b − c = a − (b + c)"
+          ],
+          "fs": 86,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "连续减去两个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "那两个数的和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写成字母"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数连续减去两个数，等于这个数减去那两个数的和。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "写成字母：a减b减c等于a减括号b加c！",
+          {
+            "ctx": "抢着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q0",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "500 − 186 − 114"
+          ],
+          "fs": 84
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 540,
+          "lines": [
+            "= 500 − (186 [r]−[/] 114)"
+          ],
+          "fs": 76,
+          "hidden": true,
+          "color": "#868e96"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 540,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "= 500 − (186 [g]+[/] 114)",
+            "= 500 − 300",
+            "= [g]200[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 965,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "括号"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "加号"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "结果是二百"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "结果是二百"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "结果是二百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把它写成五百减括号一百八十六减一百一十四！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，括号里是加号，结果是二百。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "480 − (80 + 125)",
+            "= 480 − 80 − 125",
+            "= 400 − 125",
+            "= [g]275[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "反过来也能用",
+          "x": 540,
+          "y": 360,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "先减八十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得四百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百七十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来：四百八十减括号八十加一百二十五。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "墨",
+          "先减八十得四百，再减一百二十五，二百七十五！",
+          {
+            "ctx": "自信地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 56,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "a − b − c = a − (b + c)",
+            "连续减去两个数，",
+            "等于减去这两个数的和",
+            "反过来也能用"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "连续减去两个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "连续减去两个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两个数的和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两个数的和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：连续减去两个数，等于减去这两个数的和。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "650 − 47 − 53",
+            "= 650 − (47 + 53)",
+            "= 650 − 100",
+            "= [g]550[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 940,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "五百五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五百五十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六百五十减四十七减五十三，怎样简便？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十七加五十三是一百，六百五十减一百，五百五十！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy bedroom with a reading lamp. The penguin closes the thick storybook and hugs it happily; the bunny girl smiles at the camera",
+      "action": "The penguin hugs the storybook and talks happily; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "连减两个数，先把它们加起来！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学乘法交换律和结合律。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

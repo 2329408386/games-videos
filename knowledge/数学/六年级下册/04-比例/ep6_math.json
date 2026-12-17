@@ -1,0 +1,841 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "判断正比例还是反比例",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny classroom; on the desk lie a stack of identical storybooks, a jump rope and a small toy car; the penguin holds two picture cards and scratches his head, the bunny girl stands beside him holding a little magnifying glass",
+      "action": "The penguin looks back and forth between the two cards in confusion, then the bunny girl raises her magnifying glass with a confident smile.",
+      "lines": [
+        [
+          "墨",
+          "这么多量，到底谁成正比例、谁成反比例呀？",
+          {
+            "ctx": "犯愁"
+          }
+        ],
+        [
+          "柚",
+          "别急，只要看商一定还是积一定！",
+          {
+            "ctx": "自信地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_method",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "① 是不是两种相关联的量？",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "② 商一定 → 成正比例",
+          "x": 540,
+          "y": 520,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "text": "③ 积一定 → 成反比例",
+          "x": 540,
+          "y": 700,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "s4",
+          "type": "text",
+          "text": "④ 都不是 → 不成比例",
+          "x": 540,
+          "y": 880,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "{y/x} = k　　[b]xy = k[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0
+          ],
+          "do": "show",
+          "obj": "s1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "正比例"
+          ],
+          "do": "show",
+          "obj": "s2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "反比例"
+          ],
+          "do": "show",
+          "obj": "s3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "不成比例"
+          ],
+          "do": "show",
+          "obj": "s4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第一步，先看是不是两种相关联的量。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "再看对应数：商一定，成正比例；积一定，成反比例。"
+        ],
+        [
+          "墨",
+          "商和积都不一定，就不成比例！",
+          {
+            "ctx": "接话"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "每本书页数一定：总页数和本数",
+          "x": 540,
+          "y": 330,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "总页数 ÷ 本数 = 每本页数",
+            "[r]商一定[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "成正比例",
+          "x": 540,
+          "y": 940,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总页数除以本数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成正比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "每本书的页数一定，总页数除以本数，等于每本页数。",
+          {
+            "ctx": "认真分析"
+          }
+        ],
+        [
+          "柚",
+          "商一定，所以总页数和本数成正比例。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "全班人数一定：每排人数和排数",
+          "x": 540,
+          "y": 330,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "每排人数 × 排数 = 总人数",
+            "[b]积一定[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "成反比例",
+          "x": 540,
+          "y": 940,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "每排人数乘排数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成反比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "全班人数一定，每排人数乘排数，等于总人数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "积一定，每排人数和排数成反比例！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 400,
+          "cw": [
+            240,
+            150,
+            150,
+            150
+          ],
+          "rh": 120,
+          "fs": 46,
+          "rows": [
+            [
+              "小明/岁",
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "妈妈/岁",
+              "26",
+              "27",
+              "28"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "26 ÷ 1 = 26　　27 ÷ 2 = 13.5",
+            "26 − 1 = 27 − 2 = [g]25[/]"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "差一定，商不一定：不成比例",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "商不一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "商不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "差一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不成比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "小明和妈妈的年龄一起增加，成正比例！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "它们商不一定，差一定，不成比例。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex3",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "rope",
+          "type": "rect",
+          "x": 540,
+          "y": 420,
+          "w": 800,
+          "h": 60,
+          "cols": 10,
+          "rows": 1
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "一根绳子长 10 米",
+          "x": 540,
+          "y": 310,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "用去 3 米，剩下 7 米",
+            "用去 4 米，剩下 6 米",
+            "用去 + 剩下 = [g]10[/]（和一定）"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "和一定：不成比例",
+          "x": 540,
+          "y": 1020,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用去三米"
+          ],
+          "do": "shade",
+          "obj": "rope",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "用去三米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "用去四米"
+          ],
+          "do": "shade",
+          "obj": "rope",
+          "parts": [
+            3
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "用去四米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "和一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不成比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一根绳子十米，用去三米剩七米，用去四米剩六米。",
+          {
+            "ctx": "边量边说"
+          }
+        ],
+        [
+          "柚",
+          "用去的和剩下的，和一定，也不成比例。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "先看是否相关联",
+            "商一定 → 正比例",
+            "积一定 → 反比例",
+            "和一定、差一定 → 不成比例"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相关联"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "反比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不成比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先看是否相关联，商一定成正比例，积一定成反比例，和一定、差一定都不成比例。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "工作总量一定，",
+            "工作效率和工作时间？"
+          ],
+          "fs": 72,
+          "lh": 120,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "效率 × 时间 = 总量（一定）",
+            "[b]成反比例[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "效率乘时间"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成反比例"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "成反比例"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：工作总量一定，工作效率和工作时间成什么比例？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "效率乘时间等于总量，积一定，成反比例！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom; the penguin sorts the two picture cards into two neat piles on the desk, the bunny girl gives him a thumbs-up",
+      "action": "The penguin places the last card proudly, the bunny girl gives a thumbs-up and speaks, then the penguin waves happily.",
+      "lines": [
+        [
+          "柚",
+          "看商还是看积，一下就分清！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们认识地图上的比例尺！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1169 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "加法模型和乘法模型",
+  "ep_title": "速度、时间和路程",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 加法模型和乘法模型",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "Inside a bright high-speed train carriage, green fields and hills streaking past the big window. The penguin presses his face and flippers against the window, amazed; the bunny girl sits across the little table holding a folded paper map, smiling",
+      "action": "The penguin turns from the window and talks excitedly, then the bunny girl answers and traces a line on the map with her paw.",
+      "lines": [
+        [
+          "墨",
+          "火车跑得好快！每小时能跑多远呀？",
+          {
+            "ctx": "惊叹、兴奋"
+          }
+        ],
+        [
+          "柚",
+          "每小时跑多远，就叫速度。今天学速度、时间和路程！",
+          {
+            "ctx": "开心地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_concept",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sp",
+          "type": "text",
+          "text": "速度：80千米/时",
+          "x": 310,
+          "y": 310,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tm",
+          "type": "text",
+          "text": "时间：3时",
+          "x": 800,
+          "y": 310,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 840,
+          "h": 80,
+          "cols": 1,
+          "hidden": true
+        },
+        {
+          "id": "s0",
+          "type": "text",
+          "text": "80千米",
+          "x": 260,
+          "y": 465,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "80千米",
+          "x": 540,
+          "y": 465,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "80千米",
+          "x": 820,
+          "y": 465,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "h0",
+          "type": "text",
+          "text": "1时",
+          "x": 260,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "1时",
+          "x": 540,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "1时",
+          "x": 820,
+          "y": 650,
+          "size": 40,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 730,
+          "x2": 130,
+          "y2": 730,
+          "hidden": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 730,
+          "x2": 950,
+          "y2": 730,
+          "hidden": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "dist",
+          "type": "text",
+          "text": "路程：？千米",
+          "x": 540,
+          "y": 810,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "八十千米"
+          ],
+          "do": "show",
+          "obj": "s0"
+        },
+        {
+          "at": [
+            0,
+            "速度"
+          ],
+          "do": "show",
+          "obj": "sp",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "split",
+          "obj": "bar",
+          "cols": 3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "show",
+          "obj": "s1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "show",
+          "obj": "s2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "show",
+          "obj": "h0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "show",
+          "obj": "h1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "时间"
+          ],
+          "do": "show",
+          "obj": "tm",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一共"
+          ],
+          "do": "show",
+          "obj": "ar1"
+        },
+        {
+          "at": [
+            2,
+            "一共"
+          ],
+          "do": "show",
+          "obj": "ar2"
+        },
+        {
+          "at": [
+            2,
+            "路程"
+          ],
+          "do": "show",
+          "obj": "dist",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "汽车每小时行八十千米，这就是它的速度。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "行了三小时，三小时是时间。"
+        ],
+        [
+          "柚",
+          "一共行的距离，叫路程。"
+        ]
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sp",
+          "type": "text",
+          "text": "速度：80千米/时",
+          "x": 310,
+          "y": 270,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "tm",
+          "type": "text",
+          "text": "时间：3时",
+          "x": 800,
+          "y": 270,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 840,
+          "h": 80,
+          "cols": 3
+        },
+        {
+          "id": "s0",
+          "type": "text",
+          "text": "80千米",
+          "x": 260,
+          "y": 425,
+          "size": 44,
+          "color": "#e8590c"
+        },
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "80千米",
+          "x": 540,
+          "y": 425,
+          "size": 44,
+          "color": "#e8590c"
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "80千米",
+          "x": 820,
+          "y": 425,
+          "size": 44,
+          "color": "#e8590c"
+        },
+        {
+          "id": "h0",
+          "type": "text",
+          "text": "1时",
+          "x": 260,
+          "y": 610,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "1时",
+          "x": 540,
+          "y": 610,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "1时",
+          "x": 820,
+          "y": 610,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 690,
+          "x2": 130,
+          "y2": 690,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 690,
+          "x2": 950,
+          "y2": 690,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "dist",
+          "type": "text",
+          "text": "路程：？千米",
+          "x": 540,
+          "y": 770,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "[g]路程[/] = 速度 × 时间",
+            "80 × 3 = 240（千米）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": 0.3,
+          "do": "pulse",
+          "obj": "dist",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "路程等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "八十乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百四十千米"
+          ],
+          "do": "text",
+          "obj": "dist",
+          "text": "路程：240千米",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "路程等于速度乘时间。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "柚",
+          "八十乘三，等于二百四十千米。"
+        ]
+      ]
+    },
+    {
+      "id": "04_reverse",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "路程 240千米  时间 3时  速度 80千米/时",
+          "x": 540,
+          "y": 300,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "[o]速度[/] = 路程 ÷ 时间",
+            "240 ÷ 3 = 80（千米/时）",
+            "[b]时间[/] = 路程 ÷ 速度",
+            "240 ÷ 80 = 3（时）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "知道两个，求第三个",
+          "x": 540,
+          "y": 1090,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "速度等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "除以时间"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "时间等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "除以速度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "第三个"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，速度等于路程除以时间。"
+        ],
+        [
+          "柚",
+          "时间等于路程除以速度。"
+        ],
+        [
+          "墨",
+          "知道两个，就能求第三个！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_walk",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "65米/分 × 12分",
+          "x": 540,
+          "y": 280,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "lm",
+          "type": "lmul",
+          "x": 540,
+          "y": 430,
+          "a": "65",
+          "b": "12",
+          "rows": [
+            {
+              "t": "130",
+              "note": "2×65"
+            },
+            {
+              "t": "65",
+              "shift": 1,
+              "note": "10×65"
+            }
+          ],
+          "res": "780",
+          "line": 0
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "六十五乘十二"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "二乘"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "二乘"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "p0",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "一百三十"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "n0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "十乘"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十乘"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十乘"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "p1",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "六百五十"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "n1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "line2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "lm",
+          "prop": "r",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            3,
+            "七百八十米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小明每分钟走六十五米，走了十二分钟。"
+        ],
+        [
+          "墨",
+          "路程就是六十五乘十二！",
+          {
+            "ctx": "抢着说"
+          }
+        ],
+        [
+          "柚",
+          "二乘六十五得一百三十，十乘六十五得六百五十。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "加起来，一共七百八十米！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "速度：60千米/时",
+          "x": 300,
+          "y": 320,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "路程：420千米",
+          "x": 790,
+          "y": 320,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "时间：？",
+          "x": 540,
+          "y": 460,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 440,
+          "y": 700,
+          "lines": [
+            "60 ÷ 420"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 700,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 460,
+          "y": 940,
+          "lines": [
+            "420 ÷ 60 = 7（时）"
+          ],
+          "fs": 80,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 940,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "几小时"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "除以"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "反了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "路程除以速度"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            3,
+            "除以六十"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "七小时"
+          ],
+          "do": "text",
+          "obj": "c",
+          "text": "时间：7时"
+        },
+        {
+          "at": [
+            3,
+            "七小时"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每小时行六十千米，四百二十千米要几小时？"
+        ],
+        [
+          "墨",
+          "六十除以四百二十……除不开呀！",
+          {
+            "ctx": "抓耳挠腮"
+          }
+        ],
+        [
+          "柚",
+          "反了，时间等于路程除以速度。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "四百二十除以六十，等于七小时。"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "路程 = 速度 × 时间",
+            "速度 = 路程 ÷ 时间",
+            "时间 = 路程 ÷ 速度"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "速度乘时间"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "速度等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "时间等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：路程等于速度乘时间，速度等于路程除以时间，时间等于路程除以速度。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "自行车每分钟行 210 米",
+            "6 分钟行多少米？"
+          ],
+          "fs": 60,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "210 × 6 = 1260（米）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二百一十乘六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一千二百六十米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：自行车每分钟行二百一十米，六分钟行多少米？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二百一十乘六，等于一千二百六十米！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright high-speed train carriage, sunset light through the big window. The penguin and the bunny girl sit side by side at the little table, smiling and waving at the camera",
+      "action": "The bunny girl talks happily, then the penguin cheers and waves both flippers.",
+      "lines": [
+        [
+          "柚",
+          "速度、时间、路程，知道两个就能求第三个！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "两种模型，我们都学会啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

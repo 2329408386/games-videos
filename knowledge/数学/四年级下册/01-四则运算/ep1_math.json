@@ -1,0 +1,1155 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "四则运算",
+  "ep_title": "加、减法的意义和各部分间的关系",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 四则运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny apple orchard. Two small wicker baskets stand on the green grass: one full of red apples, one full of green apples. The penguin holds up a shiny red apple proudly; the bunny girl kneels next to the basket of green apples, smiling",
+      "action": "The penguin lifts the red apple and talks happily. Then the bunny girl pushes the two baskets together and explains with a smile.",
+      "lines": [
+        [
+          "墨",
+          "我摘了二十五个红苹果，你摘了十七个青苹果！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "合起来一共多少个？这要用加法啦。",
+          {
+            "ctx": "温柔、引出问题"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_add",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ba",
+          "type": "rect",
+          "x": 330,
+          "y": 900,
+          "w": 400,
+          "h": 80,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "bb",
+          "type": "rect",
+          "x": 740,
+          "y": 900,
+          "w": 272,
+          "h": 80,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "na",
+          "type": "text",
+          "text": "25",
+          "x": 330,
+          "y": 800,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "17",
+          "x": 740,
+          "y": 800,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "合起来：42",
+          "x": 466,
+          "y": 1040,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "25",
+          "x": 250,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "+",
+          "x": 400,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "17",
+          "x": 540,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 680,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "42",
+          "x": 840,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "加数",
+          "x": 250,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "加数",
+          "x": 540,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "和",
+          "x": 840,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ba"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bb"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "na"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "nb"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "bb",
+          "parts": [
+            0
+          ],
+          "color": "#74c0fc",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "合并"
+          ],
+          "do": "move",
+          "obj": "bb",
+          "x": 666,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "合并"
+          ],
+          "do": "move",
+          "obj": "nb",
+          "x": 666,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "合并"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "叫做加法"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            0,
+            "叫做加法"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            0,
+            "叫做加法"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            0,
+            "叫做加法"
+          ],
+          "do": "show",
+          "obj": "e3"
+        },
+        {
+          "at": [
+            0,
+            "叫做加法"
+          ],
+          "do": "show",
+          "obj": "e4"
+        },
+        {
+          "at": [
+            1,
+            "是加数"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "是加数"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "叫做和"
+          ],
+          "do": "show",
+          "obj": "lc",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把两个数合并成一个数的运算，叫做加法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十五和十七是加数，加得的四十二叫做和。",
+          {
+            "ctx": "一个一个指着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ba",
+          "type": "rect",
+          "x": 330,
+          "y": 900,
+          "w": 400,
+          "h": 80,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "bb",
+          "type": "rect",
+          "x": 666,
+          "y": 900,
+          "w": 272,
+          "h": 80,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "na",
+          "type": "text",
+          "text": "25",
+          "x": 330,
+          "y": 800,
+          "size": 64,
+          "color": "#e8590c"
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "？",
+          "x": 666,
+          "y": 800,
+          "size": 64,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "一共：42",
+          "x": 466,
+          "y": 1040,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "42",
+          "x": 250,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "−",
+          "x": 400,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "25",
+          "x": 540,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 680,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "17",
+          "x": 840,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "被减数",
+          "x": 250,
+          "y": 640,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "减数",
+          "x": 540,
+          "y": 640,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "差",
+          "x": 840,
+          "y": 640,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "inv",
+          "type": "text",
+          "text": "减法是加法的逆运算",
+          "x": 540,
+          "y": 340,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "bb",
+          "parts": [
+            0
+          ],
+          "color": "#dee2e6",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            1,
+            "另一个加数"
+          ],
+          "do": "pulse",
+          "obj": "bb",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            2,
+            "四十二减二十五"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            2,
+            "四十二减二十五"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            2,
+            "四十二减二十五"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            2,
+            "四十二减二十五"
+          ],
+          "do": "show",
+          "obj": "e3"
+        },
+        {
+          "at": [
+            2,
+            "等于十七"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于十七"
+          ],
+          "do": "text",
+          "obj": "nb",
+          "text": "17"
+        },
+        {
+          "at": [
+            2,
+            "等于十七"
+          ],
+          "do": "shade",
+          "obj": "bb",
+          "parts": [
+            0
+          ],
+          "color": "#74c0fc",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "等于十七"
+          ],
+          "do": "show",
+          "obj": "la",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "等于十七"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            2,
+            "等于十七"
+          ],
+          "do": "show",
+          "obj": "lc",
+          "delay": 0.7
+        },
+        {
+          "at": [
+            2,
+            "逆运算"
+          ],
+          "do": "show",
+          "obj": "inv",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "要是只知道一共四十二个，红的二十五个呢？",
+          {
+            "ctx": "好奇地追问"
+          }
+        ],
+        [
+          "柚",
+          "已知和与一个加数，求另一个加数，就用减法。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "柚",
+          "四十二减二十五等于十七，减法是加法的逆运算。",
+          {
+            "ctx": "清楚、肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "各部分间的关系",
+          "build": true,
+          "lines": [
+            "和 = 加数 + 加数",
+            "加数 = 和 − 另一个加数",
+            "差 = 被减数 − 减数",
+            "减数 = 被减数 − 差",
+            "被减数 = 减数 + 差"
+          ],
+          "lh": 100
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加法里"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减法里"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于减数加差"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "加法里，加数等于和减另一个加数。",
+          {
+            "ctx": "一条一条讲"
+          }
+        ],
+        [
+          "柚",
+          "减法里，减数等于被减数减差，",
+          {
+            "ctx": "一条一条讲"
+          }
+        ],
+        [
+          "墨",
+          "被减数等于减数加差！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "□ − 18 = 30",
+          "x": 540,
+          "y": 420,
+          "size": 110
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 620,
+          "lines": [
+            "□ = 30 − 18 = 12"
+          ],
+          "fs": 84,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 620,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "rule",
+          "type": "text",
+          "text": "被减数 = 减数 + 差",
+          "x": 540,
+          "y": 820,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 500,
+          "y": 1000,
+          "lines": [
+            "□ = 18 + 30 = [g]48[/]"
+          ],
+          "fs": 84,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 1000,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "是十二"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "被减数等于"
+          ],
+          "do": "show",
+          "obj": "rule",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十八加三十"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            2,
+            "方框是四十八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "方框减十八等于三十，方框是十二！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，被减数等于减数加差，",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "十八加三十，方框是四十八。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "63 − □ = 27",
+          "x": 540,
+          "y": 420,
+          "size": 110
+        },
+        {
+          "id": "rule",
+          "type": "text",
+          "text": "减数 = 被减数 − 差",
+          "x": 540,
+          "y": 620,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "□ = 63 − 27 = [g]36[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "chk",
+          "type": "text",
+          "text": "验算：63 − 36 = 27",
+          "x": 540,
+          "y": 1020,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 1020,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "等于被减数减差"
+          ],
+          "do": "show",
+          "obj": "rule",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六十三减二十七"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            2,
+            "验算"
+          ],
+          "do": "show",
+          "obj": "chk"
+        },
+        {
+          "at": [
+            2,
+            "正好是二十七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看：六十三减方框等于二十七。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "墨",
+          "方框是减数，等于被减数减差！",
+          {
+            "ctx": "认真思考后回答"
+          }
+        ],
+        [
+          "柚",
+          "六十三减二十七得三十六，验算正好是二十七。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "加法：把两个数合并成一个数",
+            "减法：已知和与一个加数，",
+            "　　　求另一个加数",
+            "减法是加法的逆运算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "合并"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "求另一个加数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "求另一个加数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "逆运算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：加法是合并，减法是求另一个加数，减法是加法的逆运算。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "□ + 45 = 120",
+          "x": 540,
+          "y": 520,
+          "size": 110
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "□ = 120 − 45 = [g]75[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 950,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "七十五"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：方框加四十五等于一百二十，方框是几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "加数等于和减另一个加数，一百二十减四十五，等于七十五！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny apple orchard. The two wicker baskets of red and green apples now stand side by side on the grass. The penguin and the bunny girl each hold an apple and smile at the camera",
+      "action": "The penguin raises his apple happily and talks; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "原来减法是加法的逆运算！",
+          {
+            "ctx": "恍然大悟、开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看乘法和除法的关系。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

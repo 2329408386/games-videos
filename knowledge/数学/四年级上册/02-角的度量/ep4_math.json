@@ -1,0 +1,1072 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "角的度量",
+  "ep_title": "平角和周角",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 角的度量",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table by a sunny window. The penguin holds a round paper folding fan that can open all the way into a full circle; the bunny girl sits beside him holding a ruler",
+      "action": "The penguin slowly opens the paper fan wider and wider until it becomes a full circle, eyes wide in surprise. The bunny girl claps and explains.",
+      "lines": [
+        [
+          "墨",
+          "扇子一直打开，打开成一个圆，这还是角吗？",
+          {
+            "ctx": "惊奇"
+          }
+        ],
+        [
+          "柚",
+          "是呀！今天认识两个特别的角，平角和周角。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_flat",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "角的一条边不动，另一条边继续旋转。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "转到两条边成一条直线，就是平角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "平角等于一百八十度！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平角",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 820,
+          "rot": 0,
+          "deg": 100,
+          "len": 380,
+          "fill": 1
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "平角 = 180°",
+          "x": 540,
+          "y": 1100,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一条边不动"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "继续旋转"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 140,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "一条直线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 180,
+          "sfx": "pop",
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "一百八十度"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "平角不就是一条直线吗？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不一样！平角有一个顶点和两条边。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "直线没有顶点，也没有边。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平角 ≠ 直线",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 720,
+          "rot": 0,
+          "deg": 180,
+          "len": 320,
+          "fill": 1,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 980,
+          "x1": -300,
+          "y1": 0,
+          "x2": 300,
+          "y2": 0,
+          "ext": 0.6,
+          "color": "#868e96"
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "平角是直线？",
+          "x": 480,
+          "y": 1120,
+          "size": 64,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 780,
+          "y": 1120,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "平角",
+          "x": 150,
+          "y": 650,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "直线",
+          "x": 150,
+          "y": 920,
+          "size": 56,
+          "color": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直线"
+          ],
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "不一样"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "平角"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "两条边"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "lab",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            2,
+            "直线"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            2,
+            "没有顶点"
+          ],
+          "do": "pulse",
+          "obj": "l"
+        }
+      ]
+    },
+    {
+      "id": "04_full",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "边再继续转，转回到原来的位置。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一条射线绕端点旋转一周，就形成了周角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "周角等于三百六十度！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "周角",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 760,
+          "rot": 0,
+          "deg": 180,
+          "len": 330,
+          "fill": 1
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "周角 = 360°",
+          "x": 540,
+          "y": 1150,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "继续转"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 270,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "旋转一周"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 359.5,
+          "sfx": "pop",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            2,
+            "三百六十度"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rel",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一个周角里，能分出两个平角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "也能分出四个直角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一周角等于两平角，等于四直角！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "它们的关系",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "pie",
+          "type": "pie",
+          "x": 540,
+          "y": 680,
+          "r": 280,
+          "n": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "lines": [
+            "1周角 = 2平角 = 4直角",
+            "360° = 2×180° = 4×90°"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个平角"
+          ],
+          "do": "split",
+          "obj": "pie",
+          "n": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "两个平角"
+          ],
+          "do": "shade",
+          "obj": "pie",
+          "parts": [
+            0
+          ],
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "四个直角"
+          ],
+          "do": "unshade",
+          "obj": "pie"
+        },
+        {
+          "at": [
+            1,
+            "四个直角"
+          ],
+          "do": "split",
+          "obj": "pie",
+          "n": 4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "四个直角"
+          ],
+          "do": "shade",
+          "obj": "pie",
+          "parts": [
+            0,
+            2
+          ],
+          "delay": 0.6
+        },
+        {
+          "at": [
+            2,
+            "一周角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            2,
+            "四直角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "两个直角拼起来，九十加九十，是一百八十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "正好一个平角！两个平角拼起来就是周角！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：拼一拼",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 540,
+          "y": 720,
+          "rot": 0,
+          "deg": 90,
+          "len": 300,
+          "right": true,
+          "fill": 1
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 540,
+          "y": 720,
+          "rot": 90,
+          "deg": 90,
+          "len": 300,
+          "hidden": true,
+          "right": true,
+          "color": "#e8590c",
+          "fill": 1
+        },
+        {
+          "id": "a3",
+          "type": "angle",
+          "x": 540,
+          "y": 720,
+          "rot": 180,
+          "deg": 180,
+          "len": 300,
+          "hidden": true,
+          "color": "#2f9e44",
+          "fill": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "90° + 90° = 180°  平角",
+            "180° + 180° = 360°  周角"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个直角"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一百八十度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "两个平角"
+          ],
+          "do": "show",
+          "obj": "a3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "周角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把学过的角排排队，从小到大。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "锐角、直角、钝角、平角、周角！",
+          {
+            "ctx": "一口气说出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：排排队",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "k1",
+          "type": "angle",
+          "x": 330,
+          "y": 480,
+          "rot": 0,
+          "deg": 40,
+          "len": 140,
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "angle",
+          "x": 330,
+          "y": 650,
+          "rot": 0,
+          "deg": 90,
+          "len": 140,
+          "hidden": true,
+          "right": true
+        },
+        {
+          "id": "k3",
+          "type": "angle",
+          "x": 380,
+          "y": 810,
+          "rot": 0,
+          "deg": 135,
+          "len": 140,
+          "hidden": true
+        },
+        {
+          "id": "k4",
+          "type": "angle",
+          "x": 330,
+          "y": 950,
+          "rot": 0,
+          "deg": 180,
+          "len": 140,
+          "hidden": true
+        },
+        {
+          "id": "k5",
+          "type": "angle",
+          "x": 330,
+          "y": 1110,
+          "rot": 0,
+          "deg": 359.5,
+          "len": 95,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "锐角  小于90°",
+          "x": 700,
+          "y": 440,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "直角  90°",
+          "x": 700,
+          "y": 600,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "钝角  90°~180°",
+          "x": 700,
+          "y": 770,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "n4",
+          "type": "text",
+          "text": "平角  180°",
+          "x": 700,
+          "y": 920,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "n5",
+          "type": "text",
+          "text": "周角  360°",
+          "x": 700,
+          "y": 1100,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "排排队"
+          ],
+          "do": "show",
+          "obj": "k1"
+        },
+        {
+          "at": [
+            0,
+            "排排队"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "delay": 0.15
+        },
+        {
+          "at": [
+            0,
+            "排排队"
+          ],
+          "do": "show",
+          "obj": "k3",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "排排队"
+          ],
+          "do": "show",
+          "obj": "k4",
+          "delay": 0.45
+        },
+        {
+          "at": [
+            0,
+            "排排队"
+          ],
+          "do": "show",
+          "obj": "k5",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "锐角"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "直角"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "钝角"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平角"
+          ],
+          "do": "show",
+          "obj": "n4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "周角"
+          ],
+          "do": "show",
+          "obj": "n5",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：平角一百八十度，周角三百六十度，一周角等于两平角，等于四直角。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "平角 = 180°，平角不是直线",
+            "周角 = 360°",
+            "1周角 = 2平角 = 4直角"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "周角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四直角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：一个周角等于几个直角？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三百六十除以九十，是四个直角！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 700,
+          "rot": 0,
+          "deg": 359.5,
+          "len": 260,
+          "hidden": true,
+          "fill": 1
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "1周角 = ? 直角",
+          "x": 540,
+          "y": 1000,
+          "size": 72,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4 个直角",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 1120,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "qq"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1120
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom table by a sunny window. The round paper fan lies fully opened into a circle on the table. The bunny girl and the penguin spin around once happily",
+      "action": "The penguin spins around one full turn like a ray going around, then the bunny girl laughs and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "平角一百八十，周角三百六十，记住啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们自己用量角器画角！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

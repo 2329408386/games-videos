@@ -1,0 +1,780 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "百分数",
+  "ep_title": "百分数的读写",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 百分数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; the penguin stands at a green chalkboard holding chalk, frowning and tilting his head; the bunny girl stands beside him holding a small notebook, smiling",
+      "action": "The penguin raises his chalk toward the board but hesitates, then the bunny girl smiles and gestures toward the board helpfully.",
+      "lines": [
+        [
+          "墨",
+          "百分之四十五怎么写？百分号放在前面吗？",
+          {
+            "ctx": "犹豫"
+          }
+        ],
+        [
+          "柚",
+          "先写分子，再在后面加百分号！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_write",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "{45/100}"
+          ],
+          "fs": 110,
+          "lh": 230
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 520,
+          "x2": 540,
+          "y2": 640,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "45",
+          "x": 455,
+          "y": 760,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "%",
+          "x": 615,
+          "y": 760,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "百分号 %",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先写分子"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            0,
+            "四十五"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分号"
+          ],
+          "do": "show",
+          "obj": "p",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分号"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "写百分数，先写分子四十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "再在分子后面加上百分号，就写好了。"
+        ]
+      ]
+    },
+    {
+      "id": "03_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "text",
+          "text": "45%",
+          "x": 540,
+          "y": 420,
+          "size": 130,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "百分之",
+          "x": 400,
+          "y": 700,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "四十五",
+          "x": 680,
+          "y": 700,
+          "size": 90,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先读百分号，再读前面的数",
+          "x": 540,
+          "y": 950,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先读百分号"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再读前面的数"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之四十五"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "读的时候先读百分号，读作百分之，再读前面的数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以读作百分之四十五！",
+          {
+            "ctx": "跟着读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w1",
+          "type": "text",
+          "text": "%45",
+          "x": 330,
+          "y": 420,
+          "size": 110,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "mark",
+          "kind": "no",
+          "x": 330,
+          "y": 560,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "text": "一百分之四十五",
+          "x": 760,
+          "y": 420,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 560,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": "45%",
+          "x": 330,
+          "y": 860,
+          "size": 110,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "百分之四十五",
+          "x": 760,
+          "y": 860,
+          "size": 66,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "写在前面"
+          ],
+          "do": "show",
+          "obj": "w1"
+        },
+        {
+          "at": [
+            0,
+            "读作一百分之"
+          ],
+          "do": "show",
+          "obj": "w2"
+        },
+        {
+          "at": [
+            1,
+            "后面"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "后面"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            1,
+            "没有一百"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "没有一百"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "百分号写在前面，读作一百分之四十五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "百分号写在后面，读的时候也没有一百。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "rows": [
+            [
+              "写作",
+              "读作"
+            ],
+            [
+              "12.5%",
+              "百分之十二点五"
+            ],
+            [
+              "100%",
+              "百分之一百"
+            ],
+            [
+              "0.6%",
+              "百分之零点六"
+            ],
+            [
+              "150%",
+              "百分之一百五十"
+            ]
+          ],
+          "cw": [
+            300,
+            560
+          ],
+          "rh": 130,
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十二点五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分之一百"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零点六"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百五十"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来读：百分之十二点五，百分之一百。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "还有百分之零点六，百分之一百五十。",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q1",
+          "type": "text",
+          "text": "百分之三百",
+          "x": 300,
+          "y": 450,
+          "size": 70,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "300%",
+          "x": 800,
+          "y": 450,
+          "size": 100,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "text": "百分之八点二",
+          "x": 300,
+          "y": 750,
+          "size": 70,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "8.2%",
+          "x": 800,
+          "y": 750,
+          "size": 100,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "x1",
+          "type": "arrow",
+          "x1": 545,
+          "y1": 450,
+          "x2": 650,
+          "y2": 450,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "x2",
+          "type": "arrow",
+          "x1": 545,
+          "y1": 750,
+          "x2": 650,
+          "y2": 750,
+          "color": "#adb5bd"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三百百分号"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八点二"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "百分之三百，写成三百百分号。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "百分之八点二，写八点二，后面加百分号！",
+          {
+            "ctx": "跟着写"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "写：先写分子，再在后面加%",
+            "读：先读百分号“百分之”，",
+            "再读%前面的数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先写分子"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先读百分之"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "前面的数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：写的时候先写分子再加百分号；读的时候先读百分之，再读前面的数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "百分之七十六点四 写作？",
+          "x": 540,
+          "y": 540,
+          "size": 70,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "76.4%",
+          "x": 540,
+          "y": 860,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "七十六点四"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "百分号"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：百分之七十六点四，怎么写？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "先写七十六点四，再加百分号！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom; the penguin proudly points at the chalkboard behind him, the bunny girl claps her paws happily",
+      "action": "The bunny girl claps and speaks, then the penguin bows proudly and cheers.",
+      "lines": [
+        [
+          "柚",
+          "百分数会读又会写啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学小数和百分数互化！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1314 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "平均数和条形统计图",
+  "ep_title": "平均数：先合后分",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 平均数和条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom recycling corner with four big transparent bins full of empty plastic bottles, each bin filled to a different level. The penguin is crouching, trying to count bottles one by one and looks tired; the bunny girl stands beside him holding a notebook",
+      "action": "The penguin lifts bottles from one bin to another and sighs. Then the bunny girl smiles, taps her notebook and explains cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "四个组收的瓶子这么多，移多补少好麻烦！",
+          {
+            "ctx": "累坏了、发愁"
+          }
+        ],
+        [
+          "柚",
+          "那就先合后分：先求总数，再平均分。",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_data",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "四个组收集塑料瓶：十二个、十五个、九个、十六个。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "数这么大，一个一个移太慢啦。",
+          {
+            "ctx": "发愁"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "四个组收集塑料瓶",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 220,
+          "y": 830,
+          "w": 700,
+          "h": 340,
+          "cats": [
+            "一组",
+            "二组",
+            "三组",
+            "四组"
+          ],
+          "series": [
+            {
+              "name": "个数",
+              "color": "#4dabf7",
+              "vals": [
+                12,
+                15,
+                9,
+                16
+              ]
+            }
+          ],
+          "max": 20,
+          "step": 4,
+          "unit": "个数（个）",
+          "build": true,
+          "fs": 42
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "十二个"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "十五个"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "九个"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "十六个"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "十六个"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "太慢"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.8
+        }
+      ]
+    },
+    {
+      "id": "03_method",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先合：把四个组合起来，一共五十二个。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "再分：五十二除以四等于十三，平均每组十三个。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "总数除以份数，就是平均数！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "先合后分",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 220,
+          "y": 830,
+          "w": 700,
+          "h": 340,
+          "cats": [
+            "一组",
+            "二组",
+            "三组",
+            "四组"
+          ],
+          "series": [
+            {
+              "name": "个数",
+              "color": "#4dabf7",
+              "vals": [
+                12,
+                15,
+                9,
+                16
+              ]
+            }
+          ],
+          "max": 20,
+          "step": 4,
+          "unit": "个数（个）",
+          "build": false,
+          "fs": 42,
+          "v": 1
+        },
+        {
+          "id": "av0",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 215.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av1",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 265.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av2",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 315.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av3",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 365.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av4",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 415.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av5",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 465.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av6",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 515.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av7",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 565.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av8",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 615.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av9",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 665.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av10",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 715.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av11",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 765.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av12",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 815.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av13",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 865.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "av14",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 915.0,
+          "y": 609.0,
+          "x1": -15.0,
+          "y1": 0.0,
+          "x2": 15.0,
+          "y2": 0.0,
+          "hidden": true
+        },
+        {
+          "id": "al",
+          "type": "text",
+          "text": "13",
+          "x": 980,
+          "y": 609.0,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1005,
+          "lines": [
+            "先合：12 + 15 + 9 + 16 = 52（个）",
+            "再分：52 ÷ 4 = 13（个）"
+          ],
+          "fs": 50,
+          "build": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "总数 ÷ 份数 = 平均数",
+          "x": 540,
+          "y": 1150,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "合起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av0",
+          "delay": 0.0,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av1",
+          "delay": 0.043,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av2",
+          "delay": 0.086,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av3",
+          "delay": 0.129,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av4",
+          "delay": 0.171,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av5",
+          "delay": 0.214,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av6",
+          "delay": 0.257,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av7",
+          "delay": 0.3,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av8",
+          "delay": 0.343,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av9",
+          "delay": 0.386,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av10",
+          "delay": 0.429,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av11",
+          "delay": 0.471,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av12",
+          "delay": 0.514,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av13",
+          "delay": 0.557,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "平均每组"
+          ],
+          "do": "show",
+          "obj": "av14",
+          "delay": 0.6,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            1,
+            "十三个"
+          ],
+          "do": "show",
+          "obj": "al",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "总数"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "柚柚五天看书的页数：二十、二十五、十八、二十二、三十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "合起来一百一十五页，除以五天，平均每天二十三页！",
+          {
+            "ctx": "认真地算出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：柚柚五天看书",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 480,
+          "rows": [
+            [
+              "",
+              "周一",
+              "周二",
+              "周三",
+              "周四",
+              "周五"
+            ],
+            [
+              "页数",
+              "20",
+              "25",
+              "18",
+              "22",
+              "30"
+            ]
+          ],
+          "cw": [
+            140,
+            140,
+            140,
+            140,
+            140,
+            140
+          ],
+          "rh": 90,
+          "fs": 44
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "20 + 25 + 18 + 22 + 30 = 115（页）",
+            "115 ÷ 5 = 23（页）"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "平均每天看 23 页",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "页数"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 0.0
+        },
+        {
+          "at": [
+            0,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            0,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            0,
+            "十八"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            0,
+            "二十二"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_4",
+          "v": 1,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            0,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_5",
+          "v": 1,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "合起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以五天"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十三页"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "一共二十四个，零那天不算，除以三得八！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，零也是一天，份数是四，平均每天六个。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "墨点儿算的平均数",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 480,
+          "rows": [
+            [
+              "",
+              "第1天",
+              "第2天",
+              "第3天",
+              "第4天"
+            ],
+            [
+              "卖出风筝/个",
+              "6",
+              "0",
+              "8",
+              "10"
+            ]
+          ],
+          "cw": [
+            240,
+            150,
+            150,
+            150,
+            150
+          ],
+          "rh": 90,
+          "fs": 44
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "6 + 0 + 8 + 10 = 24（个）",
+            "24 ÷ 3 = 8（个）"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 840,
+          "y": 770,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "24 ÷ 4 = 6（个）"
+          ],
+          "fs": 60,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "okm",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 940,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "一共"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零那天"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "零也是一天"
+          ],
+          "do": "pulse",
+          "obj": "tb",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "份数是四"
+          ],
+          "do": "set",
+          "obj": "ok",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个"
+          ],
+          "do": "show",
+          "obj": "okm",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：先合后分，总数除以份数等于平均数。数据少时也可以移多补少。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "求平均数的方法：",
+            "数据较少：移多补少",
+            "常用方法：先合后分",
+            "总数 ÷ 份数 = 平均数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先合后分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "先合后分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于平均数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "移多补少"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：三次测验九十、八十五、九十五分，平均几分？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "合起来二百七十，除以三，平均九十分！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "rows": [
+            [
+              "",
+              "第1次",
+              "第2次",
+              "第3次"
+            ],
+            [
+              "成绩/分",
+              "90",
+              "85",
+              "95"
+            ]
+          ],
+          "cw": [
+            200,
+            160,
+            160,
+            160
+          ],
+          "rh": 96,
+          "fs": 48
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "90 + 85 + 95 = 270（分）",
+            "270 ÷ 3 = 90（分）"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "平均 90 分",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 1080,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "二百七十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九十分"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same classroom recycling corner with the four bins of plastic bottles. The bunny girl and the penguin stand side by side, the penguin holding a notebook, both smiling at the camera",
+      "action": "The penguin taps the notebook proudly and talks, then the bunny girl claps and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "先合后分，再多的数据也不怕！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来认识复式条形统计图！",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

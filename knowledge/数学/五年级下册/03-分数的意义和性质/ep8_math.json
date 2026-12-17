@@ -1,0 +1,696 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "约分和最简分数",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bakery workbench with a big rectangular tray of brownies cut into many small equal squares; the penguin stares at the many small pieces with wide eyes, the bunny girl wears a baker hat and holds a spatula",
+      "action": "The penguin counts the tiny pieces and looks overwhelmed, then the bunny girl laughs and taps the tray with her spatula.",
+      "lines": [
+        [
+          "墨",
+          "二十四分之十八，数太大了，能变简单点吗？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "能！用约分，把它变成最简分数。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_simple",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "{3/4}　　{2/5}"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 230
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "只有公因数 1 → 最简分数",
+          "x": 540,
+          "y": 600,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "{6/8}"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 230
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "还有公因数 2 → 不是最简分数",
+          "x": 540,
+          "y": 1000,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四分之三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最简分数"
+          ],
+          "do": "show",
+          "obj": "ta",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "八分之六"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不是最简分数"
+          ],
+          "do": "show",
+          "obj": "tb",
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四分之三，分子分母只有公因数一，这就是最简分数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "八分之六，分子分母还有公因数二，不是最简分数。"
+        ]
+      ]
+    },
+    {
+      "id": "03_yue",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "约分：化成和它相等、分子分母都比较小的分数",
+          "x": 540,
+          "y": 300,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "{18/24} = {18÷2/24÷2} = {9/12}",
+            "{9/12} = {9÷3/12÷3} = [r]{3/4}[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 260
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "约分"
+          ],
+          "do": "show",
+          "obj": "d"
+        },
+        {
+          "at": [
+            1,
+            "同时除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "同时除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "约分，就是把分数化成和它相等、分子分母都比较小的分数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十四分之十八，先同时除以二，得十二分之九。"
+        ],
+        [
+          "柚",
+          "再同时除以三，得到最简分数四分之三。"
+        ]
+      ]
+    },
+    {
+      "id": "04_fast",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "text",
+          "text": "18 和 24 的最大公因数是 6",
+          "x": 540,
+          "y": 380,
+          "size": 58,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{18/24} = {18÷6/24÷6} = [r]{3/4}[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "一步约成最简分数",
+          "x": 540,
+          "y": 980,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "最大公因数六"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一步"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四分之三"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "能不能一次就约完？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "能！用最大公因数六去除，一步就是四分之三。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "{16/40} = {16÷8/40÷8} = [r]{2/5}[/]",
+            "{15/45} = {15÷15/45÷15} = [r]{1/3}[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 280
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四十分之十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十五分之十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十分之十六，最大公因数是八，约分得五分之二！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "四十五分之十五，最大公因数是十五，约成三分之一。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 430,
+          "lines": [
+            "{18/24} = {9/12}　约完啦"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "{9/12} 还能约：= [g]{3/4}[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 760,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "一般要约到最简分数为止",
+          "x": 540,
+          "y": 1020,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "约完啦"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "还能约"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "最简分数为止"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "最简分数为止"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十四分之十八约成十二分之九，我约完啦！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "十二分之九还能约，一般要约到最简分数为止。",
+          {
+            "ctx": "温和地提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "分子和分母只有公因数1的",
+            "分数叫做最简分数",
+            "约分：化成和它相等，但分子",
+            "和分母都比较小的分数",
+            "一般要约到最简分数为止"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "公因数一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最简分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "约分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比较小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "为止"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分子分母只有公因数一叫最简分数；约分让分子分母都比较小，一般约到最简为止。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "{12/30} 约成最简分数"
+          ],
+          "fs": 90,
+          "lh": 200,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{12÷6/30÷6} = [r]{2/5}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "同时除以六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五分之二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十分之十二约成最简分数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "同时除以六，是五分之二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bakery workbench; the brownies are now cut into a few bigger equal squares neatly arranged, the penguin and the bunny girl each hold a big brownie square happily",
+      "action": "The bunny girl holds up her brownie and speaks, then the penguin takes a bite and gives a thumbs up.",
+      "lines": [
+        [
+          "柚",
+          "约分要约到最简分数，又简单又清楚！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学习公倍数和最小公倍数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

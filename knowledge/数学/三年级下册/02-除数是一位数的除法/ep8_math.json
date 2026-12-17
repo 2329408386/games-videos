@@ -1,0 +1,800 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "除法的验算",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy study corner at home in the evening with a warm desk lamp. An open exercise notebook and a pencil lie on the desk. The penguin sits at the desk holding up the notebook with a puzzled face; the bunny girl leans over his shoulder",
+      "action": "The penguin holds up his notebook and asks a worried question; the bunny girl smiles, points at the notebook and answers.",
+      "lines": [
+        [
+          "墨",
+          "除法算完了，怎么知道算得对不对呢？",
+          {
+            "ctx": "担心、疑惑"
+          }
+        ],
+        [
+          "柚",
+          "用乘法验算一下就知道啦！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_nr",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 540,
+          "y": 360,
+          "fs": 64,
+          "cw": 60,
+          "a": "184",
+          "b": "4",
+          "q": "46",
+          "rows": [
+            {
+              "t": "16",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "q0": 1,
+          "q1": 1,
+          "r0": 1,
+          "L0": 1,
+          "r1": 1,
+          "d1": 1,
+          "r2": 1,
+          "L2": 1,
+          "r3": 1
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "fs": 70,
+          "lines": [
+            "商 × 除数 = 被除数"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 84,
+          "lines": [
+            "[o]46[/] × [b]4[/] = 184"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 1080,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商乘除数"
+          ],
+          "do": "pulse",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "四十六乘四"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "算对了"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "没有余数时：商乘除数，等于被除数。",
+          {
+            "ctx": "清楚地讲"
+          }
+        ],
+        [
+          "柚",
+          "四十六乘四得一百八十四，和被除数一样，算对了！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rem",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 540,
+          "y": 360,
+          "fs": 64,
+          "cw": 60,
+          "a": "237",
+          "b": "5",
+          "q": "47",
+          "rem": "2",
+          "rows": [
+            {
+              "t": "20",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "37",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "35",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "2",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "q0": 1,
+          "q1": 1,
+          "r0": 1,
+          "L0": 1,
+          "r1": 1,
+          "d1": 1,
+          "r2": 1,
+          "L2": 1,
+          "r3": 1,
+          "qr": 1
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "fs": 66,
+          "lines": [
+            "商 × 除数 + 余数 = 被除数"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "fs": 76,
+          "lines": [
+            "[o]47[/] × [b]5[/] + [r]2[/]",
+            "= 235 + 2",
+            "= 237"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 115
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1185,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加上余数"
+          ],
+          "do": "pulse",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "四十七乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百三十七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "被除数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "有余数时，商乘除数，还要加上余数。",
+          {
+            "ctx": "在“加上余数”上加重"
+          }
+        ],
+        [
+          "柚",
+          "四十七乘五得二百三十五，加二得二百三十七。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "正好等于被除数，算对啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 80,
+          "lines": [
+            "47 × 5 = 235",
+            "235 ≠ 237 ?"
+          ],
+          "hidden": true,
+          "lh": 130
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 585,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 520,
+          "y": 900,
+          "fs": 84,
+          "lines": [
+            "47 × 5 + [r]2[/] = 237"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "有余数，别忘了加余数",
+          "x": 540,
+          "y": 1090,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "别忘了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "余数二"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "正好"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十七乘五得二百三十五，不是二百三十七，算错啦？",
+          {
+            "ctx": "慌张"
+          }
+        ],
+        [
+          "柚",
+          "别忘了加上余数二，正好二百三十七。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_find",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "hw",
+          "type": "text",
+          "text": "墨点儿的作业",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 84,
+          "lines": [
+            "92 ÷ 7 = 13……[r]2[/]"
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 76,
+          "lines": [
+            "13 × 7 + 2 = [r]93[/]",
+            "93 ≠ 92"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "lh": 120
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 480,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "fs": 76,
+          "lines": [
+            "92 ÷ 7 = 13……[g]1[/]",
+            "13 × 7 + 1 = 92"
+          ],
+          "hidden": true,
+          "lh": 120
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不是九十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不是九十二"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "余数是一"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            2,
+            "余数是一"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "墨点儿的作业，我来验算：十三乘七加二。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "得九十三，不是九十二，说明算错了。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "我再算一遍，余数是一！",
+          {
+            "ctx": "不好意思地挠头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 740,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 没有余数：",
+            "     商 × 除数 = 被除数",
+            "② 有余数：",
+            "     商 × 除数 + 余数 = 被除数"
+          ],
+          "fs": 56,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于被除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "有余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：没有余数，商乘除数等于被除数；有余数，商乘除数再加余数。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 210,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 80,
+          "lines": [
+            "验算：85 ÷ 4 = 21……1"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 88,
+          "lines": [
+            "21 × 4 + 1 = [o]85[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "八十五"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "算对了"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八十五除以四商二十一余一，怎么验算？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二十一乘四加一，得八十五，算对了！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy study corner. The exercise notebook is closed with a shiny gold star sticker on its cover. The bunny girl and the penguin give each other a high five beside the desk lamp",
+      "action": "The two friends high-five and laugh; the bunny girl talks to the camera, then the penguin holds up the notebook proudly.",
+      "lines": [
+        [
+          "柚",
+          "算完验一验，错了也能马上发现！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们看看除法里的零！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

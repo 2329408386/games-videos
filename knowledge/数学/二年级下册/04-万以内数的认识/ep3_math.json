@@ -1,0 +1,975 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内数的认识",
+  "ep_title": "万以内数的写法",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; the bunny girl stands by a big blank whiteboard holding a marker, the penguin stands in front of the whiteboard holding another marker with a confused face",
+      "action": "The bunny girl hands the marker to the penguin and gestures for him to write; the penguin hesitates and scratches his head with the marker.",
+      "lines": [
+        [
+          "柚",
+          "我说一个数，你来写：三千零六。",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "三千零六？那个零要写在哪儿呀？",
+          {
+            "ctx": "发愁"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_basic",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "二千六百三十四",
+          "x": 540,
+          "y": 340,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              " ",
+              " ",
+              " ",
+              " "
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "写作：[r]2634[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "千位写二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_0",
+          "v": "2",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百位写六"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "6",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十位写三"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "3",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位写四"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_3",
+          "v": "4",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位写四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "写数从最高位写起：两个千，千位写二。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "接着百位写六，十位写三，个位写四。"
+        ]
+      ]
+    },
+    {
+      "id": "03_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "三千零六",
+          "x": 540,
+          "y": 340,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              " ",
+              " ",
+              " ",
+              " "
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "写作：[r]3006[/]"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "一个也没有，写 0 占位",
+          "x": 540,
+          "y": 1080,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三个千"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_0",
+          "v": "3",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个一"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_3",
+          "v": "6",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个也没有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一个也没有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "写零占位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "0",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写零占位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "0",
+          "dur": 0.2,
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "占位"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "占位"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三千零六，有三个千和六个一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "百位、十位一个也没有，就写零占位。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "三千零六",
+          "x": 540,
+          "y": 340,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "x",
+          "type": "math",
+          "x": 420,
+          "y": 620,
+          "lines": [
+            "306"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "y",
+          "type": "math",
+          "x": 420,
+          "y": 900,
+          "lines": [
+            "3[g]00[/]6"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三零六"
+          ],
+          "do": "set",
+          "obj": "x",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "y",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我写好了：三零六！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，那是三百零六，要写两个零占位。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "五千四百",
+          "x": 540,
+          "y": 340,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              " ",
+              " ",
+              " ",
+              " "
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "写作：[r]5400[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五千四百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_0",
+          "v": "5",
+          "dur": 0.2,
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五千四百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "4",
+          "dur": 0.2,
+          "delay": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "写两个零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "0",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写两个零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_3",
+          "v": "0",
+          "dur": 0.2,
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写两个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那五千四百怎么写？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十位和个位都没有，末尾写两个零。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "八百零九",
+          "x": 540,
+          "y": 340,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            [
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              " ",
+              " ",
+              " "
+            ]
+          ],
+          "cw": 210,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "写作：[r]809[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_0",
+          "v": "8",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "9",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "写零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "0",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八零九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "八百零九：百位写八，个位写九。",
+          {
+            "ctx": "举例子"
+          }
+        ],
+        [
+          "墨",
+          "十位一个也没有，写零：八零九！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "从最高位写起",
+            "有几个千，千位就写几",
+            "哪一位一个也没有",
+            "就写 0 占位"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "千位写几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一个也没有"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "占位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：从最高位写起，有几个千就在千位写几；哪一位一个也没有，就写零占位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "七千零二十",
+          "x": 540,
+          "y": 520,
+          "size": 96,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "写作：[r]7020[/]"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1010,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "七零二零"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七零二零"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七千零二十怎么写？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "百位和个位写零占位，七零二零！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the whiteboard covered in colorful doodles of stars and smiley faces; the penguin and the bunny girl stand in front of it holding markers",
+      "action": "The penguin twirls his marker proudly, the bunny girl gives him a high five and they both smile at the camera.",
+      "lines": [
+        [
+          "墨",
+          "零来占位，写数再也不怕啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，看看最大最小的几位数！",
+          {
+            "ctx": "开心地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

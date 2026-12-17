@@ -1,0 +1,1496 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "平行四边形和梯形",
+  "ep_title": "点到直线的距离",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 平行四边形和梯形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny park lawn next to a long straight road with a sidewalk. The penguin stands on the grass some distance from the road, looking at it and thinking; the bunny girl stands next to him",
+      "action": "The penguin points at different spots along the road, unsure which way to walk. The bunny girl points straight ahead to the road and smiles.",
+      "lines": [
+        [
+          "墨",
+          "从我这儿走到马路边，走哪条路最近？",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "垂直走过去最近！我们来看看为什么。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_draw",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "从直线外一点A，向直线画几条线段。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "其中和直线垂直的这条，叫垂线段。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "从一点画线段",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 1000,
+          "x1": -420,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "A",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "A",
+          "x": 580,
+          "y": 660,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ab",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": -400,
+          "y2": 300,
+          "color": "#868e96",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "ah",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e03131",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "ad",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 125,
+          "y2": 300,
+          "color": "#868e96",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "lB",
+          "type": "text",
+          "text": "B",
+          "x": 140,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "lH",
+          "type": "text",
+          "text": "H",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "lD",
+          "type": "text",
+          "text": "D",
+          "x": 665,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "hidden": true,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "垂线段",
+          "x": 700,
+          "y": 860,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几条线段"
+          ],
+          "do": "show",
+          "obj": "ab",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "几条线段"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "几条线段"
+          ],
+          "do": "show",
+          "obj": "ad",
+          "dur": 0.1,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "几条线段"
+          ],
+          "do": "set",
+          "obj": "ad",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.5,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "几条线段"
+          ],
+          "do": "show",
+          "obj": "lB",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "几条线段"
+          ],
+          "do": "show",
+          "obj": "lD",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "垂直"
+          ],
+          "do": "show",
+          "obj": "ah",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "垂直"
+          ],
+          "do": "set",
+          "obj": "ah",
+          "prop": "k",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "垂直"
+          ],
+          "do": "show",
+          "obj": "lH",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "垂直"
+          ],
+          "do": "show",
+          "obj": "r",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "垂线段"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_short",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "量一量这几条线段，垂线段AH最短。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "从直线外一点到这条直线，垂线段最短！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "垂线段最短",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 1000,
+          "x1": -420,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "A",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "A",
+          "x": 580,
+          "y": 660,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ab",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": -400,
+          "y2": 300,
+          "color": "#868e96",
+          "k": 1
+        },
+        {
+          "id": "ah",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e03131",
+          "k": 1
+        },
+        {
+          "id": "ad",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 125,
+          "y2": 300,
+          "color": "#868e96",
+          "k": 1
+        },
+        {
+          "id": "lB",
+          "type": "text",
+          "text": "B",
+          "x": 140,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "lH",
+          "type": "text",
+          "text": "H",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "lD",
+          "type": "text",
+          "text": "D",
+          "x": 665,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "m1",
+          "type": "text",
+          "text": "20mm",
+          "x": 290,
+          "y": 800,
+          "size": 48,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "text": "12mm",
+          "x": 460,
+          "y": 860,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m3",
+          "type": "text",
+          "text": "13mm",
+          "x": 700,
+          "y": 820,
+          "size": 48,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "AH 最短",
+          "x": 540,
+          "y": 1140,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "量一量"
+          ],
+          "do": "show",
+          "obj": "m1"
+        },
+        {
+          "at": [
+            0,
+            "量一量"
+          ],
+          "do": "show",
+          "obj": "m3",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "最短"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最短"
+          ],
+          "do": "pulse",
+          "obj": "ah"
+        },
+        {
+          "at": [
+            1,
+            "垂线段最短"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_dist",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "垂线段的长度，叫做点到直线的距离。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "点A到这条直线的距离，就是十二毫米！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "点到直线的距离",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 1000,
+          "x1": -420,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "A",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "A",
+          "x": 580,
+          "y": 660,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ah",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e03131"
+        },
+        {
+          "id": "lH",
+          "type": "text",
+          "text": "H",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "text": "12mm",
+          "x": 460,
+          "y": 860,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "点 A 到直线的距离：12mm",
+          "x": 540,
+          "y": 1140,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长度"
+          ],
+          "do": "pulse",
+          "obj": "ah"
+        },
+        {
+          "at": [
+            0,
+            "距离"
+          ],
+          "do": "show",
+          "obj": "m2"
+        },
+        {
+          "at": [
+            1,
+            "十二毫米"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_one",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "过直线外一点，只能画一条直线和它垂直。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "过直线上一点，也只能画一条。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "有且只有一条",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 1000,
+          "x1": -420,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "A",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "A",
+          "x": 580,
+          "y": 660,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "p1",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 820,
+          "x1": 0,
+          "y1": -260,
+          "x2": 0,
+          "y2": 180,
+          "ext": 0,
+          "color": "#e03131",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "hidden": true,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "P",
+          "type": "text",
+          "text": "●",
+          "x": 300,
+          "y": 1000,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "p2",
+          "type": "geo",
+          "kind": "line",
+          "x": 300,
+          "y": 820,
+          "x1": 0,
+          "y1": -260,
+          "x2": 0,
+          "y2": 180,
+          "ext": 0,
+          "color": "#e8590c",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "angle",
+          "x": 300,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "hidden": true,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "只能画一条",
+          "x": 760,
+          "y": 520,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一条直线"
+          ],
+          "do": "show",
+          "obj": "p1",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "一条直线"
+          ],
+          "do": "set",
+          "obj": "p1",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "垂直"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "只能"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "直线上一点"
+          ],
+          "do": "show",
+          "obj": "P",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一条"
+          ],
+          "do": "show",
+          "obj": "p2",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "一条"
+          ],
+          "do": "set",
+          "obj": "p2",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "一条"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "delay": 0.6
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "从点A斜着量过去，这段就是距离吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "斜线段可不行，要量垂线段的长度才是距离。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "量哪一段？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 1000,
+          "x1": -420,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "A",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "A",
+          "x": 580,
+          "y": 660,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ab",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": -400,
+          "y2": 300,
+          "color": "#868e96",
+          "k": 1
+        },
+        {
+          "id": "ah",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e03131",
+          "k": 1
+        },
+        {
+          "id": "lB",
+          "type": "text",
+          "text": "B",
+          "x": 140,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "lH",
+          "type": "text",
+          "text": "H",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 280,
+          "y": 780,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 630,
+          "y": 820,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "斜着"
+          ],
+          "do": "pulse",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            1,
+            "斜线段"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "垂线段"
+          ],
+          "do": "pulse",
+          "obj": "ah"
+        },
+        {
+          "at": [
+            1,
+            "垂线段"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "跳远量成绩，就是从脚印到起跳线画垂线段。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "原来量的是点到直线的距离！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：量跳远",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "j",
+          "type": "geo",
+          "kind": "line",
+          "x": 300,
+          "y": 740,
+          "x1": 0,
+          "y1": -320,
+          "x2": 0,
+          "y2": 320,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "jt",
+          "type": "text",
+          "text": "起跳线",
+          "x": 300,
+          "y": 1120,
+          "size": 50,
+          "color": "#4a3222"
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "脚印",
+          "x": 820,
+          "y": 620,
+          "size": 50,
+          "color": "#e8590c"
+        },
+        {
+          "id": "fp",
+          "type": "text",
+          "text": "●",
+          "x": 760,
+          "y": 680,
+          "size": 40,
+          "color": "#e03131"
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 300,
+          "y": 680,
+          "x1": 460,
+          "y1": 0,
+          "x2": 0,
+          "y2": 0,
+          "color": "#e03131",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 300,
+          "y": 680,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "hidden": true,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "成绩 = 点到直线的距离",
+          "x": 650,
+          "y": 960,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "垂线段"
+          ],
+          "do": "show",
+          "obj": "s",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "垂线段"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "垂线段"
+          ],
+          "do": "show",
+          "obj": "r",
+          "delay": 0.7
+        },
+        {
+          "at": [
+            1,
+            "距离"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：垂线段最短，垂线段的长度就是点到直线的距离。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "直线外一点到直线，垂线段最短",
+            "垂线段的长度叫点到直线的距离",
+            "过一点只能画一条垂线"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "垂线段最短"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "距离"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "距离"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：从点A出发的三条线段，哪条最短？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "第二条，它是垂线段，垂线段最短！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 1000,
+          "x1": -420,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "ext": 0,
+          "color": "#4a3222"
+        },
+        {
+          "id": "A",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lA",
+          "type": "text",
+          "text": "A",
+          "x": 580,
+          "y": 660,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ab",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": -400,
+          "y2": 300,
+          "color": "#868e96"
+        },
+        {
+          "id": "ah",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#868e96"
+        },
+        {
+          "id": "ad",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 300,
+          "y2": 300,
+          "color": "#868e96"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 1000,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 300,
+          "y": 820,
+          "size": 54,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 495,
+          "y": 880,
+          "size": 54,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 750,
+          "y": 820,
+          "size": 54,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "② 最短",
+          "x": 540,
+          "y": 1130,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1130,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "第二条"
+          ],
+          "do": "pulse",
+          "obj": "ah"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1130
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny park lawn by the straight road. The penguin walks straight toward the road along the shortest path while the bunny girl claps beside the sidewalk",
+      "action": "The penguin walks in a perfectly straight line to the roadside, then turns and bows. The bunny girl claps and laughs.",
+      "lines": [
+        [
+          "柚",
+          "垂线段最短，它的长度就是距离！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们自己动手画垂线！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

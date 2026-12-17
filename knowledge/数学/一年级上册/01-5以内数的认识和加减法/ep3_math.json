@@ -1,0 +1,1429 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "5以内数的认识和加、减法",
+  "ep_title": "第几",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 5以内数的认识和加、减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright playground with a small slide; five colorful toy balls (red, yellow, blue, green, purple) sit in a neat row on a wooden bench; the penguin stands at the end of the row, the bunny girl beside the bench",
+      "action": "The penguin points at himself and then at the row of balls, confused; the bunny girl points along the row from left to right.",
+      "lines": [
+        [
+          "墨",
+          "排队滑滑梯，我排第几呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "先看方向，再从一开始数！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_left",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 190.0,
+          "y": 560,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "q1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 365.0,
+          "y": 560,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "q2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 540.0,
+          "y": 560,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "q3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 715.0,
+          "y": 560,
+          "color": "#51cf66"
+        },
+        {
+          "id": "q4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 890.0,
+          "y": 560,
+          "color": "#9775fa"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 190,
+          "y1": 330,
+          "x2": 890,
+          "y2": 330,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从左往右",
+          "x": 540,
+          "y": 260,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 190.0,
+          "y": 430,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 365.0,
+          "y": 430,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "3",
+          "x": 540.0,
+          "y": 430,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "蓝球：第3个",
+          "x": 540,
+          "y": 820,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "dl"
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "pulse",
+          "obj": "q0"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "pulse",
+          "obj": "q1"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "pulse",
+          "obj": "q2"
+        },
+        {
+          "at": [
+            1,
+            "排第三"
+          ],
+          "do": "set",
+          "obj": "q2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "排第三"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "第几"
+          ],
+          "do": "pulse",
+          "obj": "tg"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先定方向，从左往右数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一、二、三，蓝球排第三。"
+        ],
+        [
+          "墨",
+          "数到几，就是第几！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_right",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 190.0,
+          "y": 560,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "q1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 365.0,
+          "y": 560,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "q2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 540.0,
+          "y": 560,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "q3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 715.0,
+          "y": 560,
+          "color": "#51cf66"
+        },
+        {
+          "id": "q4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 890.0,
+          "y": 560,
+          "color": "#9775fa"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 890,
+          "y1": 330,
+          "x2": 190,
+          "y2": 330,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从右往左",
+          "x": 540,
+          "y": 260,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "1",
+          "x": 890.0,
+          "y": 430,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": "2",
+          "x": 715.0,
+          "y": 430,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "从右数：绿球第2个",
+          "x": 540,
+          "y": 860,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "从左数：绿球第4个",
+          "x": 540,
+          "y": 1010,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m0",
+          "type": "text",
+          "text": "1",
+          "x": 190.0,
+          "y": 690,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m1",
+          "type": "text",
+          "text": "2",
+          "x": 365.0,
+          "y": 690,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "text": "3",
+          "x": 540.0,
+          "y": 690,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m3",
+          "type": "text",
+          "text": "4",
+          "x": 715.0,
+          "y": 690,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从右往左"
+          ],
+          "do": "show",
+          "obj": "dl"
+        },
+        {
+          "at": [
+            0,
+            "从右往左"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "r0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "pulse",
+          "obj": "q4"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "pulse",
+          "obj": "q3"
+        },
+        {
+          "at": [
+            1,
+            "排第二"
+          ],
+          "do": "set",
+          "obj": "q3",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "排第二"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "从左边"
+          ],
+          "do": "show",
+          "obj": "m0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "从左边"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "delay": 0.25,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "从左边"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "delay": 0.5,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "从左边"
+          ],
+          "do": "show",
+          "obj": "m3",
+          "delay": 0.75,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "第四"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从右往左数，绿球呢？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "一、二，绿球排第二！",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "从左边数，它是第四。",
+          {
+            "ctx": "提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 190.0,
+          "y": 560,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "q1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 365.0,
+          "y": 560,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "q2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 540.0,
+          "y": 560,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "q3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 715.0,
+          "y": 560,
+          "color": "#51cf66"
+        },
+        {
+          "id": "q4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 890.0,
+          "y": 560,
+          "color": "#9775fa"
+        },
+        {
+          "id": "w0",
+          "type": "text",
+          "text": "0",
+          "x": 190.0,
+          "y": 420,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "text": "1",
+          "x": 365.0,
+          "y": 420,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "wt",
+          "type": "text",
+          "text": "黄球第1个？",
+          "x": 330,
+          "y": 800,
+          "size": 62,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 640,
+          "y": 800,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c0",
+          "type": "text",
+          "text": "1",
+          "x": 190.0,
+          "y": 700,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "2",
+          "x": 365.0,
+          "y": 700,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ct",
+          "type": "text",
+          "text": "黄球第2个",
+          "x": 330,
+          "y": 1000,
+          "size": 62,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 640,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零"
+          ],
+          "do": "show",
+          "obj": "w0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "一",
+            0
+          ],
+          "do": "show",
+          "obj": "w1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "排第一"
+          ],
+          "do": "show",
+          "obj": "wt"
+        },
+        {
+          "at": [
+            1,
+            "从一开始"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "一"
+          ],
+          "do": "show",
+          "obj": "c0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "二"
+          ],
+          "do": "show",
+          "obj": "c1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "排第二"
+          ],
+          "do": "show",
+          "obj": "ct"
+        },
+        {
+          "at": [
+            2,
+            "排第二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "排第二"
+          ],
+          "do": "set",
+          "obj": "q1",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零、一，黄球排第一！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，要从一开始数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "一、二，黄球排第二。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "st",
+          "type": "items",
+          "kind": "star",
+          "n": 5,
+          "cols": 1,
+          "gap": 165,
+          "size": 64,
+          "x": 600,
+          "y": 720
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 380,
+          "x2": 300,
+          "y2": 1060,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从上往下",
+          "x": 300,
+          "y": 300,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "第4颗",
+          "x": 820,
+          "y": 967.5,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 440,
+          "y": 390,
+          "size": 76,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 440,
+          "y": 555,
+          "size": 76,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "3",
+          "x": 440,
+          "y": 720,
+          "size": 76,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "4",
+          "x": 440,
+          "y": 885,
+          "size": 76,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从上往下"
+          ],
+          "do": "show",
+          "obj": "dl"
+        },
+        {
+          "at": [
+            0,
+            "从上往下"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "涂这颗"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "涂这颗"
+          ],
+          "do": "show",
+          "obj": "tg"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从上往下数，涂第四颗。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一、二、三、四，涂这颗！",
+          {
+            "ctx": "认真数"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05b_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "st",
+          "type": "items",
+          "kind": "star",
+          "n": 5,
+          "cols": 1,
+          "gap": 165,
+          "size": 64,
+          "x": 600,
+          "y": 720,
+          "shaded": [
+            3
+          ]
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 1060,
+          "x2": 300,
+          "y2": 380,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从下往上",
+          "x": 300,
+          "y": 1120,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "第2颗",
+          "x": 820,
+          "y": 967.5,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t4",
+          "type": "text",
+          "text": "从上数第4颗",
+          "x": 835,
+          "y": 560,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 440,
+          "y": 1050,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 440,
+          "y": 885,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从下往上"
+          ],
+          "do": "show",
+          "obj": "dl"
+        },
+        {
+          "at": [
+            0,
+            "从下往上"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "还是这颗"
+          ],
+          "do": "pulse",
+          "obj": "st"
+        },
+        {
+          "at": [
+            1,
+            "第二颗"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "换成从下往上数呢？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "一、二，还是这颗，是第二颗！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 66,
+          "lines": [
+            "先定方向，",
+            "从1开始数，",
+            "数到几，就是第几。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "方向"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "开始"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "数到几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先定方向，从一开始数，数到几就是第几。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 62,
+          "x": 190.0,
+          "y": 620
+        },
+        {
+          "id": "k1",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 62,
+          "x": 365.0,
+          "y": 620
+        },
+        {
+          "id": "k2",
+          "type": "items",
+          "kind": "star",
+          "n": 1,
+          "cols": 1,
+          "size": 62,
+          "x": 540.0,
+          "y": 620
+        },
+        {
+          "id": "k3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 62,
+          "x": 715.0,
+          "y": 620
+        },
+        {
+          "id": "k4",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 62,
+          "x": 890.0,
+          "y": 620
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 190,
+          "y1": 480,
+          "x2": 890,
+          "y2": 480,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从左数",
+          "x": 540,
+          "y": 410,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "星星",
+          "x": 540,
+          "y": 900,
+          "size": 110,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "pulse",
+          "obj": "k0"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "pulse",
+          "obj": "k1"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "pulse",
+          "obj": "k2"
+        },
+        {
+          "at": [
+            1,
+            "是星星"
+          ],
+          "do": "set",
+          "obj": "k2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是星星"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "是星星"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：从左数，第三个是什么？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "一、二、三，是星星！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright playground with the small slide; the bunny girl and the penguin stand in a short line at the bottom of the slide ladder",
+      "action": "The bunny girl counts with her finger and lets the penguin go first; the penguin waves happily to the camera.",
+      "lines": [
+        [
+          "柚",
+          "先定方向，再从一开始数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，几个和第几！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

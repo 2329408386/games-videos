@@ -1,0 +1,998 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "认识分数",
+  "ep_title": "几分之一",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 认识分数",
+  "bgm": "playful",
+  "bgm_volume": 0.14,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny kitchen. On a wooden table lies one round pepperoni pizza cut into two pieces of clearly different size: one big piece and one much smaller piece. The penguin stands proudly holding a pizza cutter; the bunny girl looks at the uneven pieces with her paw on her chin",
+      "action": "The penguin proudly points at the pizza and talks cheerfully. Then the bunny girl shakes her head and points at the big piece and the small piece in turn.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，披萨我切好啦，咱俩一人一半！",
+          {
+            "ctx": "得意洋洋、有点小骄傲"
+          }
+        ],
+        [
+          "柚",
+          "等等，你这两块一大一小，可不能叫一半哦。",
+          {
+            "ctx": "温柔又认真地提醒好朋友"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_unequal",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pz",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 540,
+          "y": 720,
+          "r": 300,
+          "cuts": [
+            0,
+            125
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 400,
+          "size": 130,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pz"
+        },
+        {
+          "at": [
+            0,
+            "大的"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            1
+          ],
+          "hold": 1.2
+        },
+        {
+          "at": [
+            0,
+            "小的"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            0
+          ],
+          "hold": 1.2
+        },
+        {
+          "at": [
+            0,
+            "不公平"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看，大的这块比小的大好多，不公平！",
+          {
+            "ctx": "指着披萨，有点着急地说"
+          }
+        ],
+        [
+          "墨",
+          "那要怎么切，才能一样大呢？",
+          {
+            "ctx": "挠着头，疑惑地问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_half",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pz",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 540,
+          "y": 700,
+          "r": 300,
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平均分",
+          "x": 540,
+          "y": 1130,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 2,
+          "x": 860,
+          "y": 700,
+          "size": 170,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pz"
+        },
+        {
+          "at": [
+            0,
+            "同样多"
+          ],
+          "do": "split",
+          "obj": "pz",
+          "n": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "两份"
+          ],
+          "do": "sep",
+          "obj": "pz",
+          "v": 16
+        },
+        {
+          "at": [
+            1,
+            "每份"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "每份"
+          ],
+          "do": "move",
+          "obj": "pz",
+          "x": 380,
+          "s": 0.82
+        },
+        {
+          "at": [
+            1,
+            "二分之一"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一半"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每份分得同样多，就叫平均分。",
+          {
+            "ctx": "像小老师一样耐心、清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "把一个披萨平均分成两份，每份是它的二分之一。",
+          {
+            "ctx": "耐心讲解，在“二分之一”上加重"
+          }
+        ],
+        [
+          "墨",
+          "原来，一半就是二分之一呀！",
+          {
+            "ctx": "恍然大悟、很惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_write",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pie",
+          "type": "pie",
+          "x": 540,
+          "y": 400,
+          "r": 130,
+          "n": 2,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 2,
+          "x": 450,
+          "y": 900,
+          "size": 210,
+          "build": true,
+          "labels": {
+            "num": "分子",
+            "line": "分数线",
+            "den": "分母"
+          }
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pie"
+        },
+        {
+          "at": [
+            0,
+            "短横线"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "line"
+        },
+        {
+          "at": [
+            0,
+            "分数线"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_line",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "写2"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "den"
+        },
+        {
+          "at": [
+            1,
+            "两份"
+          ],
+          "do": "pulse",
+          "obj": "pie",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "分母"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_den",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "写1"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "num"
+        },
+        {
+          "at": [
+            2,
+            "一份"
+          ],
+          "do": "pulse",
+          "obj": "pie",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "分子"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_num",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "分母"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            3,
+            "分子"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            3,
+            "分子"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            3,
+            "end"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_num",
+          "v": 0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二分之一这样写：先写中间的短横线，叫分数线。",
+          {
+            "ctx": "耐心、清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再在下面写2，表示平均分成两份，叫分母。",
+          {
+            "ctx": "耐心、清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "最后在上面写1，表示取其中的一份，叫分子。",
+          {
+            "ctx": "耐心、清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "分母在下面，分子在上面，我记住啦！",
+          {
+            "ctx": "开心、恍然大悟"
+          }
+        ]
+      ],
+      "say": {
+        "1": "再在下面写二，表示平均分成两份，叫分母。",
+        "2": "最后在上面写一，表示取其中的一份，叫分子。"
+      }
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sq",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 520,
+          "h": 520,
+          "hidden": true
+        },
+        {
+          "id": "f4",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 540,
+          "y": 1110,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "pz",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 540,
+          "y": 640,
+          "r": 280,
+          "hidden": true,
+          "seed": 3
+        },
+        {
+          "id": "f8",
+          "type": "frac",
+          "num": 1,
+          "den": 8,
+          "x": 540,
+          "y": 1110,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1110,
+          "size": 130,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sq"
+        },
+        {
+          "at": [
+            0,
+            "平均分成"
+          ],
+          "do": "split",
+          "obj": "sq",
+          "rows": 2,
+          "cols": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "涂上"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "show",
+          "obj": "f4",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "hide",
+          "obj": "sq"
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "hide",
+          "obj": "f4"
+        },
+        {
+          "at": [
+            2,
+            "披萨"
+          ],
+          "do": "show",
+          "obj": "pz"
+        },
+        {
+          "at": [
+            2,
+            "八份"
+          ],
+          "do": "split",
+          "obj": "pz",
+          "n": 8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "每份"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            2,
+            "八分之一"
+          ],
+          "do": "show",
+          "obj": "f8"
+        },
+        {
+          "at": [
+            3
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "换一张正方形纸，对折再对折，平均分成四份。"
+        ],
+        [
+          "柚",
+          "涂上其中一份，就是这张纸的四分之一。"
+        ],
+        [
+          "墨",
+          "那把披萨平均分成八份，每份就是它的八分之一！",
+          {
+            "ctx": "抢着回答，很兴奋"
+          }
+        ],
+        [
+          "柚",
+          "完全正确！",
+          {
+            "ctx": "开心地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sq",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 520,
+          "h": 520,
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 540,
+          "y": 1110,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 1110,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sq"
+        },
+        {
+          "at": [
+            0,
+            "四份"
+          ],
+          "do": "split",
+          "obj": "sq",
+          "parts": [
+            [
+              0,
+              0,
+              0.5,
+              1
+            ],
+            [
+              0.5,
+              0,
+              1,
+              0.5
+            ],
+            [
+              0.5,
+              0.5,
+              0.75,
+              1
+            ],
+            [
+              0.75,
+              0.5,
+              1,
+              1
+            ]
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "涂上"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            3
+          ]
+        },
+        {
+          "at": [
+            0,
+            "四分之一"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "大小不一样"
+          ],
+          "do": "pulse",
+          "obj": "sq",
+          "parts": [
+            0
+          ],
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "大小不一样"
+          ],
+          "delay": 0.5,
+          "do": "pulse",
+          "obj": "sq",
+          "parts": [
+            3
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "不能"
+          ],
+          "do": "pulse",
+          "obj": "f",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "看我的！我也分成了四份，涂上一份，这是四分之一！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦！你这四份大小不一样，没有平均分。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "没有平均分，就不能用四分之一来表示。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先平均分",
+            "② 平均分成几份",
+            "③ 每份就是它的几分之一"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先平均分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分成几份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "每份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住啦：先平均分，分成几份，每份就是它的几分之一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "pie",
+          "type": "pie",
+          "x": 540,
+          "y": 680,
+          "r": 270,
+          "n": 3,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 1,
+          "den": 3,
+          "x": 540,
+          "y": 1110,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1110,
+          "size": 130,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "pie"
+        },
+        {
+          "at": [
+            1,
+            "三份"
+          ],
+          "do": "pulse",
+          "obj": "pie",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "一份"
+          ],
+          "do": "pulse",
+          "obj": "pie",
+          "parts": [
+            0
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：涂色部分是这个圆的几分之一？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "平均分成三份，涂了一份，是三分之一！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy sunny kitchen. On the wooden table lies one round pepperoni pizza cut straight down the middle into exactly two equal half-circles, nothing else on the table, no plates, no extra slices. Behind the table the bunny girl and the penguin stand side by side, clapping happily and smiling",
+      "action": "The bunny girl points at the two equal halves and talks happily, then the penguin cheers and flaps his flippers.",
+      "lines": [
+        [
+          "柚",
+          "这回平均分了，咱俩每人都是二分之一！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下次，我们来认识几分之几！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

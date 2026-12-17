@@ -1,0 +1,960 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "小数乘小数",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school garden with a small rectangular flower bed edged by wooden boards. The penguin holds a tape measure stretched along the long side, the bunny girl kneels at the short side holding a notebook",
+      "action": "The penguin stretches the tape measure and talks curiously; the bunny girl looks up from her notebook and smiles.",
+      "lines": [
+        [
+          "墨",
+          "花坛长二点四米，宽零点八米，面积怎么算？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "长乘宽，这回是小数乘小数啦！",
+          {
+            "ctx": "爽快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "2.4 × 0.8 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 72,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 600,
+          "a": "2.4",
+          "b": "0.8",
+          "res": "1.92",
+          "fs": 110,
+          "cw": 96
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先算 24 × 8 = 192",
+          "x": 540,
+          "y": 1000,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十四乘八"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "一百九十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百九十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.2,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百九十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.4,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "还是先不看小数点，按二十四乘八来算。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "四八三十二，二八十六加三，得一百九十二！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_dot",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 560,
+          "a": "2.4",
+          "b": "0.8",
+          "res": "1.92",
+          "fs": 110,
+          "cw": 96
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "1 位",
+          "x": 860,
+          "y": 440,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b1",
+          "type": "text",
+          "text": "1 位",
+          "x": 860,
+          "y": 560,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "1 位 + 1 位 = 2 位",
+          "x": 540,
+          "y": 960,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 760,
+          "y1": 830,
+          "x2": 560,
+          "y2": 830,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "面积 1.92 平方米",
+          "x": 540,
+          "y": 1110,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.24,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一位"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "合起来"
+          ],
+          "do": "show",
+          "obj": "b1"
+        },
+        {
+          "at": [
+            0,
+            "两位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "从右往左"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "一点九二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "平方米"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个因数各有一位小数，合起来一共两位。",
+          {
+            "ctx": "强调“一共”"
+          }
+        ],
+        [
+          "柚",
+          "从右往左数两位，点上小数点，是一点九二平方米。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 650,
+          "lines": [
+            "2.4 [r]×10[/] → 24",
+            "0.8 [r]×10[/] → 8",
+            "积 [r]×100[/] → 192",
+            "192 [b]÷100[/] → 1.92"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "都乘十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "都乘十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "delay": 0.4,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "除以一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个因数都乘十，积就乘了一百。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "那就把一百九十二再除以一百，对吧？",
+          {
+            "ctx": "举一反三"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "lmul",
+          "x": 470,
+          "y": 360,
+          "a": "2.35",
+          "b": "1.2",
+          "rows": [
+            {
+              "t": "470",
+              "shift": 0
+            },
+            {
+              "t": "235",
+              "shift": 1
+            }
+          ],
+          "res": "2.820",
+          "fs": 96,
+          "cw": 84,
+          "noteW": 0
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "= 2.82",
+          "x": 860,
+          "y": 795,
+          "size": 76,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "末尾的 0 去掉",
+          "x": 540,
+          "y": 1060,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二点三五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "一点二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "两千八百二十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两千八百二十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "去掉"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "去掉"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二点三五乘一点二，按整数算得两千八百二十。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "因数一共三位小数，点出来是二点八二零。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "末尾的零可以去掉，就是二点八二！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 560,
+          "a": "0.25",
+          "b": "0.3",
+          "res": "0.075",
+          "fs": 110,
+          "cw": 96
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "0.75",
+          "x": 540,
+          "y": 940,
+          "size": 90,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 940,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "位数不够，前面用 0 补足",
+          "x": 540,
+          "y": 1100,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 690,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三位"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "补足"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "零点零七五"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "零点零七五"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "补零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "补零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "零点零七五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "零点零七五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点二五乘零点三，七十五，那就是零点七五！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，一共要三位小数，位数不够前面用零补足。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "七十五前面补零，积是零点零七五。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先按整数乘法算出积",
+            "② 因数一共几位小数，积就几位",
+            "③ 位数不够，前面用 0 补足",
+            "④ 积末尾的 0 要去掉"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "几位小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "补足"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "去掉"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：按整数乘，因数一共几位小数，积就几位；不够用零补足，末尾的零去掉。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 560,
+          "a": "1.5",
+          "b": "0.4",
+          "res": "0.60",
+          "fs": 110,
+          "cw": 96,
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "= 0.6",
+          "x": 540,
+          "y": 940,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 940,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零点六零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零点六零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "去掉零"
+          ],
+          "do": "show",
+          "obj": "eq"
+        },
+        {
+          "at": [
+            1,
+            "去掉零"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一点五乘零点四，等于多少？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "十五乘四得六十，点两位是零点六零，去掉零是零点六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 940
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same school garden. The bunny girl and the penguin plant small flowers in the rectangular flower bed, both smiling at the camera",
+      "action": "The penguin pats the soil happily and talks, then the bunny girl nods and smiles.",
+      "lines": [
+        [
+          "墨",
+          "小数位数一共几位，积就几位，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看看积会怎样变化。",
+          {
+            "ctx": "温柔地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

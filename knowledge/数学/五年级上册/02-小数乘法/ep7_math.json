@@ -1,0 +1,721 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "小数四则混合运算和运算定律",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom with a big chalkboard (nothing readable on it). The penguin stands at the board holding a piece of chalk and scratching his head, the bunny girl stands beside him holding a textbook",
+      "action": "The penguin scratches his head and talks; the bunny girl opens the textbook and smiles encouragingly.",
+      "lines": [
+        [
+          "墨",
+          "小数的混合运算，先算哪一步呀？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "和整数的运算顺序一模一样！",
+          {
+            "ctx": "爽快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_order",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "3.6 + [b]2.4 × 1.5[/]",
+            "= 3.6 + 3.6",
+            "= [g]7.2[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先乘除，后加减",
+          "x": 540,
+          "y": 900,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "先乘"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            0,
+            "得三点六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七点二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三点六加二点四乘一点五，先乘后加，二点四乘一点五得三点六。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "三点六加三点六，等于七点二！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 480,
+          "y": 450,
+          "lines": [
+            "3.6 + 2.4 = 6",
+            "6 × 1.5 = 9"
+          ],
+          "fs": 72,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 450,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "3.6 + 2.4 × 1.5 = 7.2",
+          "x": 470,
+          "y": 700,
+          "size": 70,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 700,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "没有括号，不能先算加法",
+          "x": 540,
+          "y": 900,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "括号"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "七点二"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "七点二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我从左往右算：三点六加二点四得六，六乘一点五是九！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，没有括号，要先算乘法，结果是七点二。",
+          {
+            "ctx": "温和纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_law",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "乘法交换律、结合律",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "0.25 × 3.7 × 4",
+            "= [r]0.25 × 4[/] × 3.7",
+            "= 1 × 3.7",
+            "= [g]3.7[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "交换"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三点七",
+            1
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "整数的运算定律，对小数同样适用。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "零点二五乘三点七乘四，交换一下，零点二五乘四等于一，结果是三点七！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_dist",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "乘法分配律",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "4.8 × 0.25 + 5.2 × 0.25",
+            "= [r](4.8 + 5.2)[/] × 0.25",
+            "= 10 × 0.25",
+            "= [g]2.5[/]"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "提出来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "凑成十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这题两个乘法都有零点二五，用乘法分配律把它提出来。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "四点八加五点二凑成十，十乘零点二五等于二点五！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_see",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "1.25 × 8.8",
+            "= 1.25 × [b](8 + 0.8)[/]",
+            "= 1.25 × 8 + 1.25 × 0.8",
+            "= 10 + 1 = [g]11[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "看 → 想 → 做",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "看"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            0,
+            "八加零点八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "分配律"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一点二五乘八点八，先看再想：八点八可以拆成八加零点八。",
+          {
+            "ctx": "启发"
+          }
+        ],
+        [
+          "墨",
+          "再用分配律做：十加一，等于十一！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "小数四则运算顺序和整数一样",
+            "整数的运算定律对小数同样适用",
+            "简便计算：一看、二想、三做"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顺序"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "运算定律"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一看"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：小数的运算顺序和整数一样，运算定律同样适用；简便计算要一看、二想、三做。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "0.4 × 1.25 × 2.5 × 8",
+          "x": 540,
+          "y": 470,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "= (0.4 × 2.5) × (1.25 × 8)",
+          "x": 540,
+          "y": 620,
+          "size": 60,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "= 1 × 10 = 10",
+          "x": 540,
+          "y": 820,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 820,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "零点四乘二点五"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于十"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "等于十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：零点四乘一点二五乘二点五乘八，怎样算简便？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "零点四乘二点五得一，一点二五乘八得十，一乘十等于十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom. The penguin puts down the chalk and gives a high five to the bunny girl, both smiling at the camera",
+      "action": "The penguin and the bunny girl high-five; the penguin talks happily, then the bunny girl nods.",
+      "lines": [
+        [
+          "墨",
+          "先看再想，简便算法一下就找到了！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学减法性质和除法性质。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

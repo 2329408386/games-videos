@@ -1,0 +1,905 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "数量间的加减关系",
+  "ep_title": "选择有用的信息",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 数量间的加减关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A colorful party room with red and yellow balloons floating near the ceiling and a few shiny star decorations on the wall; the penguin holds a balloon string, the bunny girl holds a small card",
+      "action": "The penguin looks at the balloons and the stars, scratching his head; the bunny girl smiles and points at the card as if reading a question.",
+      "lines": [
+        [
+          "墨",
+          "这道题有好多数，都要用吗？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "不一定，要先看问题！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "items",
+          "kind": "ball",
+          "n": 9,
+          "cols": 9,
+          "size": 38,
+          "gap": 92,
+          "x": 560,
+          "y": 490,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "y",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 6,
+          "size": 38,
+          "gap": 92,
+          "x": 422,
+          "y": 650,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "s",
+          "type": "items",
+          "kind": "star",
+          "n": 4,
+          "cols": 4,
+          "size": 40,
+          "gap": 92,
+          "x": 357,
+          "y": 810
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "红气球 9 个",
+          "x": 250,
+          "y": 410,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "ly",
+          "type": "text",
+          "text": "黄气球 6 个",
+          "x": 250,
+          "y": 570,
+          "size": 48,
+          "color": "#e8a400"
+        },
+        {
+          "id": "ls",
+          "type": "text",
+          "text": "星星 4 颗",
+          "x": 235,
+          "y": 730,
+          "size": 48,
+          "color": "#f08c00"
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "气球一共有几个？",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 420,
+          "y": 950,
+          "lines": [
+            "9 + 6 + 4 = 19"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 950,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 1070,
+          "lines": [
+            "9 + 6 = [r]15[/]（个）"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 1070,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "全加起来"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不是气球"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不是气球"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            2,
+            "红气球"
+          ],
+          "do": "pulse",
+          "obj": "r"
+        },
+        {
+          "at": [
+            2,
+            "黄气球"
+          ],
+          "do": "pulse",
+          "obj": "y"
+        },
+        {
+          "at": [
+            3,
+            "九加六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "十五个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "气球一共几个？全加起来，十九个！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "星星不是气球，不用管它。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "只用红气球和黄气球，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "九加六，十五个！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "items",
+          "kind": "ball",
+          "n": 9,
+          "cols": 9,
+          "size": 38,
+          "gap": 92,
+          "x": 560,
+          "y": 490,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "y",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 6,
+          "size": 38,
+          "gap": 92,
+          "x": 422,
+          "y": 650,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "s",
+          "type": "items",
+          "kind": "star",
+          "n": 4,
+          "cols": 4,
+          "size": 40,
+          "gap": 92,
+          "x": 357,
+          "y": 810
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "红气球 9 个",
+          "x": 250,
+          "y": 410,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "ly",
+          "type": "text",
+          "text": "黄气球 6 个",
+          "x": 250,
+          "y": 570,
+          "size": 48,
+          "color": "#e8a400"
+        },
+        {
+          "id": "ls",
+          "type": "text",
+          "text": "星星 4 颗",
+          "x": 235,
+          "y": 730,
+          "size": 48,
+          "color": "#f08c00"
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "红气球比黄气球多几个？",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "9 − 6 = [r]3[/]（个）"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.1,
+          "do": "set",
+          "obj": "s",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "只看红气球"
+          ],
+          "do": "pulse",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "黄气球"
+          ],
+          "do": "pulse",
+          "obj": "y"
+        },
+        {
+          "at": [
+            2,
+            "九减六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "多三个"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "换个问题：红气球比黄气球多几个？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "只看红气球和黄气球，",
+          {
+            "ctx": "提示"
+          }
+        ],
+        [
+          "墨",
+          "九减六，多三个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_other",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "items",
+          "kind": "ball",
+          "n": 9,
+          "cols": 9,
+          "size": 38,
+          "gap": 92,
+          "x": 560,
+          "y": 490,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "y",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 6,
+          "size": 38,
+          "gap": 92,
+          "x": 422,
+          "y": 650,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "s",
+          "type": "items",
+          "kind": "star",
+          "n": 4,
+          "cols": 4,
+          "size": 40,
+          "gap": 92,
+          "x": 357,
+          "y": 810
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "红气球 9 个",
+          "x": 250,
+          "y": 410,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "ly",
+          "type": "text",
+          "text": "黄气球 6 个",
+          "x": 250,
+          "y": 570,
+          "size": 48,
+          "color": "#e8a400"
+        },
+        {
+          "id": "ls",
+          "type": "text",
+          "text": "星星 4 颗",
+          "x": 235,
+          "y": 730,
+          "size": 48,
+          "color": "#f08c00"
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "星星和红气球一共有几个？",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "4 + 9 = [r]13[/]（个）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "问题变了，要用的数也变了",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "星星和红气球"
+          ],
+          "do": "pulse",
+          "obj": "s"
+        },
+        {
+          "at": [
+            0,
+            "星星和红气球"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "黄气球不用管"
+          ],
+          "do": "set",
+          "obj": "y",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "四加九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "问题变了"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要是问星星和红气球一共几个呢？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "黄气球不用管，四加九得十三！",
+          {
+            "ctx": "自信"
+          }
+        ],
+        [
+          "柚",
+          "问题变了，要用的数也变了。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04b_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "还剩几个萝卜？",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "小兔拔了 10 个萝卜，",
+            "小猴摘了 8 个桃，",
+            "小兔吃了 3 个萝卜。"
+          ],
+          "fs": 62,
+          "lh": 110
+        },
+        {
+          "id": "x",
+          "type": "text",
+          "text": "桃子不用管",
+          "x": 540,
+          "y": 810,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "10 − 3 = [r]7[/]（个）"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "桃子"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十减三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七个"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：问的是萝卜还剩几个。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "桃子和萝卜没关系，不用管！",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "十减三，还剩七个萝卜！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 70,
+          "lines": [
+            "先看问题问什么",
+            "挑出有用的数",
+            "不需要的数，不用管它"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先看问题"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "有用的数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不用管它"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先看问题问什么，挑出有用的数，",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "不需要的数，不用管它！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 870,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "小明有 12 支铅笔、8 块橡皮，",
+            "送给同学 5 支铅笔，",
+            "还剩几支铅笔？"
+          ],
+          "fs": 58
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "12 − 5 = 7（支）",
+          "x": 540,
+          "y": 870,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 870,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "8 块橡皮不用管",
+          "x": 540,
+          "y": 1000,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "七支"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "七支"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "橡皮不用管"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：小明送走五支铅笔，还剩几支铅笔？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "橡皮不用管，十二减五，还剩七支！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same colorful party room; red and yellow balloons and shiny stars decorate the room; the bunny girl and the penguin each hold a bunch of balloons and dance happily",
+      "action": "They spin around with the balloons, laugh and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "先看问题，再挑有用的数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "加减关系，我们都学会啦！",
+          {
+            "ctx": "自豪"
+          }
+        ]
+      ]
+    }
+  ]
+}

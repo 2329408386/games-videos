@@ -1,0 +1,998 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "分数减法和1减几分之几",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny kitchen. On a wooden table lies one whole round strawberry cake on a cake stand, cut into eight equal slices, with three slices moved onto a small plate in front of the penguin. The penguin holds a fork with cream on his beak, the bunny girl stands beside the cake stand",
+      "action": "The penguin points at the remaining cake and asks curiously. Then the bunny girl nods and answers with a cheerful smile.",
+      "lines": [
+        [
+          "墨",
+          "一整个蛋糕，我吃了八分之三，还剩多少？",
+          {
+            "ctx": "好奇，嘴里还带着奶油"
+          }
+        ],
+        [
+          "柚",
+          "这要用分数减法，我们一起来算！",
+          {
+            "ctx": "亲切又有兴致"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_sub",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "同分母分数相减，分母不变，分子相减。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "七分之五减七分之二，等于七分之三。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "还剩三份！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 770,
+          "h": 200,
+          "cols": 7,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 5,
+          "den": 7,
+          "x": 220,
+          "y": 900,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "−",
+          "x": 360,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 2,
+          "den": 7,
+          "x": 500,
+          "y": 900,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 640,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": 3,
+          "den": 7,
+          "x": 800,
+          "y": 900,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "分母不变"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "分母不变"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "分子相减"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "分子相减"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "减七分之二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_num",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "减七分之二"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "减七分之二"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "减七分之二"
+          ],
+          "do": "unshade",
+          "obj": "bar",
+          "parts": [
+            3,
+            4
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": [
+            1,
+            "七分之三"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三份"
+          ],
+          "do": "pulse",
+          "obj": "bar",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "03_one",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一减八分之三，先把一看成八分之八。",
+          {
+            "ctx": "清楚地讲解，在“八分之八”上加重"
+          }
+        ],
+        [
+          "柚",
+          "八分之八减八分之三，等于八分之五。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一能变成分数！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "pe",
+          "type": "pie",
+          "x": 540,
+          "y": 440,
+          "r": 170,
+          "n": 8,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "id": "one",
+          "type": "text",
+          "text": "1",
+          "x": 200,
+          "y": 780,
+          "size": 130
+        },
+        {
+          "id": "m1",
+          "type": "text",
+          "text": "−",
+          "x": 310,
+          "y": 780,
+          "size": 100
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 420,
+          "y": 780,
+          "size": 110
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "=",
+          "x": 530,
+          "y": 780,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "frac",
+          "num": 8,
+          "den": 8,
+          "x": 650,
+          "y": 780,
+          "size": 110,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "text": "−",
+          "x": 760,
+          "y": 780,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 870,
+          "y": 780,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "=",
+          "x": 530,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": 5,
+          "den": 8,
+          "x": 650,
+          "y": 1060,
+          "size": 110,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一看成"
+          ],
+          "do": "pulse",
+          "obj": "pe",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "八分之八"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            0,
+            "八分之八"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "减八分之三"
+          ],
+          "do": "show",
+          "obj": "m2"
+        },
+        {
+          "at": [
+            1,
+            "减八分之三"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "减八分之三"
+          ],
+          "do": "unshade",
+          "obj": "pe",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            1,
+            "八分之五"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "分数"
+          ],
+          "do": "pulse",
+          "obj": "pe",
+          "parts": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "一减五分之二，我把一看成五分之一来减！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，一要看成五分之五，减完等于五分之三。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "one",
+          "type": "text",
+          "text": "1",
+          "x": 380,
+          "y": 520,
+          "size": 130
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 500,
+          "y": 520,
+          "size": 100
+        },
+        {
+          "id": "w",
+          "type": "frac",
+          "num": 1,
+          "den": 5,
+          "x": 640,
+          "y": 520,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "frac",
+          "num": 5,
+          "den": 5,
+          "x": 640,
+          "y": 520,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 5,
+          "den": 5,
+          "x": 220,
+          "y": 870,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "−",
+          "x": 360,
+          "y": 870,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 2,
+          "den": 5,
+          "x": 500,
+          "y": 870,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "=",
+          "x": 640,
+          "y": 870,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": 3,
+          "den": 5,
+          "x": 790,
+          "y": 870,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 1140,
+          "w": 600,
+          "h": 110,
+          "cols": 5,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五分之一"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五分之五"
+          ],
+          "do": "hide",
+          "obj": "w",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "五分之五"
+          ],
+          "do": "hide",
+          "obj": "no",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "五分之五"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五分之五"
+          ],
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            1,
+            "减完"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "减完"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "减完"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "减完"
+          ],
+          "do": "unshade",
+          "obj": "bar",
+          "parts": [
+            3,
+            4
+          ]
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            1,
+            "五分之三"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：同分母相减，分母不变，分子相减；一减几分之几，先把一变成分数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "同分母相减：分母不变，分子相减",
+            "1 减几分之几：",
+            "先把 1 化成分子分母都相同的分数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分子相减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一减几分之几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "变成分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 870,
+      "lines": [
+        [
+          "柚",
+          "考考你：一减七分之二，等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "一是七分之七，减去两份，是七分之五！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 280,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "one",
+          "type": "text",
+          "text": "1",
+          "x": 300,
+          "y": 540,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "−",
+          "x": 410,
+          "y": 540,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 2,
+          "den": 7,
+          "x": 540,
+          "y": 540,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 680,
+          "y": 540,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "qm",
+          "type": "text",
+          "text": "?",
+          "x": 800,
+          "y": 540,
+          "size": 110,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": 5,
+          "den": 7,
+          "x": 540,
+          "y": 870,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 870,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 1130,
+          "w": 700,
+          "h": 100,
+          "cols": 7,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "one"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "七分之七"
+          ],
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            1,
+            "减去两份"
+          ],
+          "do": "unshade",
+          "obj": "bar",
+          "parts": [
+            5,
+            6
+          ],
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "七分之五"
+          ],
+          "do": "hide",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "七分之五"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "七分之五"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy sunny kitchen. On the cake stand the strawberry cake with some slices missing, the remaining slices neatly together. The bunny girl and the penguin stand behind the table, smiling and holding little forks",
+      "action": "The bunny girl points at the remaining cake and talks happily, then the penguin nods and raises his fork with a cheer.",
+      "lines": [
+        [
+          "柚",
+          "一可以看成分子分母相同的分数！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们把一些东西看作一个整体！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

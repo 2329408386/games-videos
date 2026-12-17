@@ -1,0 +1,742 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "1–6 表内除法",
+  "ep_title": "用乘法口诀求商",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 1–6 表内除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom table with a basket of twelve red apples and four small white plates in a row. The penguin holds an apple and counts on his flippers, looking confused; the bunny girl sits beside him smiling",
+      "action": "The penguin counts on his flippers slowly and asks for help; then the bunny girl raises one finger with a bright idea.",
+      "lines": [
+        [
+          "墨",
+          "十二个苹果平均放四盘，每盘几个？我数晕了。",
+          {
+            "ctx": "数得头晕，有点苦恼"
+          }
+        ],
+        [
+          "柚",
+          "别数啦，求商有好几种方法！",
+          {
+            "ctx": "轻快、有办法"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_way1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "12 ÷ 4 = ?",
+          "x": 540,
+          "y": 320,
+          "size": 100
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 680,
+          "n": 12,
+          "cols": 3,
+          "kind": "apple",
+          "size": 40,
+          "gap": 110,
+          "group": 3
+        },
+        {
+          "id": "lab",
+          "type": "text",
+          "text": "每份3个",
+          "x": 860,
+          "y": 680,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "chip",
+          "type": "text",
+          "text": "方法一：平均分",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "chip"
+        },
+        {
+          "at": [
+            0,
+            "动手平均分"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "show",
+          "obj": "lab",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "text",
+          "obj": "q",
+          "text": "12 ÷ 4 = 3"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "方法一：动手平均分，分成四份，每份三个。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_way2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "12 ÷ 4 = ?",
+          "x": 540,
+          "y": 320,
+          "size": 100
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "fs": 100,
+          "lines": [
+            "4 × [r]?[/] = 12",
+            "12 ÷ 4 = [r]3[/]"
+          ],
+          "lh": 190,
+          "build": true
+        },
+        {
+          "id": "chip",
+          "type": "text",
+          "text": "方法二：想乘法算式",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "chip"
+        },
+        {
+          "at": [
+            0,
+            "四乘几"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "4 × [r]3[/] = 12",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "商是三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "方法二：想一想，四乘几等于十二？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "柚",
+          "四乘三等于十二，所以商是三。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_way3",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "12 ÷ 4 = ?",
+          "x": 540,
+          "y": 320,
+          "size": 100
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "fs": 110,
+          "lines": [
+            "[o]三四十二[/]",
+            "12 ÷ 4 = [r]3[/]"
+          ],
+          "lh": 200,
+          "build": true
+        },
+        {
+          "id": "chip",
+          "type": "text",
+          "text": "方法三：想乘法口诀",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "chip"
+        },
+        {
+          "at": [
+            0,
+            "三四十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商就是三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "口诀"
+          ],
+          "do": "pulse",
+          "obj": "chip"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "方法三最快：想口诀，三四十二，",
+          {
+            "ctx": "轻快"
+          }
+        ],
+        [
+          "柚",
+          "商就是三！",
+          {
+            "ctx": "肯定"
+          }
+        ],
+        [
+          "墨",
+          "用口诀真快！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 96,
+          "lines": [
+            "24 ÷ 6 = ?",
+            "6 × [r]?[/] = 24",
+            "[o]四六二十四[/]",
+            "24 ÷ 6 = [r]4[/]"
+          ],
+          "lh": 170,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六和几"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四六二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四六二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "6 × [r]4[/] = 24",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "商是四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那二十四除以六呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "想六和几相乘得二十四：四六二十四，商是四。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "18 ÷ 3 = ?",
+          "x": 540,
+          "y": 320,
+          "size": 100
+        },
+        {
+          "id": "k",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "fs": 100,
+          "lines": [
+            "[o]三六十八[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 100,
+          "lines": [
+            "18 ÷ 3 = [r]3[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 720,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "fs": 100,
+          "lines": [
+            "18 ÷ 3 = [g]6[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 950,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三六十八"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商是三"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "是除数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "六才是商"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "六才是商"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十八除以三，三六十八，商是三！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "三是除数呀，口诀里另一个数六才是商。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 700,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "用乘法口诀求商：",
+            "想除数和几相乘",
+            "等于被除数"
+          ],
+          "fs": 66,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用口诀求商"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除数和几相乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于被除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：用口诀求商，就想除数和几相乘等于被除数。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 110,
+          "lines": [
+            "30 ÷ 5 = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 96,
+          "lines": [
+            "[o]五六三十[/]",
+            "30 ÷ 5 = [r]6[/]"
+          ],
+          "lh": 170,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 945,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "五六三十"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "商是六"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十除以五等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五六三十，商是六！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom table. Four small white plates in a row, each holding three red apples. The bunny girl and the penguin sit behind the plates, each holding up an apple happily",
+      "action": "The two friends tap their apples together and laugh; the bunny girl talks to the camera, then the penguin waves.",
+      "lines": [
+        [
+          "柚",
+          "求商时想口诀，又快又准！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们解决平均分的问题！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

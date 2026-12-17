@@ -1,0 +1,891 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "分数和小数的互化",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen; on the counter there are two identical cakes, one cut into four equal slices with three slices on a plate, and another plate with one cake piece of similar size; the penguin points back and forth between them, the bunny girl wears an apron",
+      "action": "The penguin looks back and forth between the two plates and scratches his head, then the bunny girl smiles and lifts one finger.",
+      "lines": [
+        [
+          "墨",
+          "四分之三块蛋糕和零点七五块，哪个多？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "把分数化成小数，一比就知道啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 290,
+          "lines": [
+            "{3/4} = 3 ÷ 4"
+          ],
+          "fs": 80,
+          "lh": 170
+        },
+        {
+          "id": "v",
+          "x": 470,
+          "y": 560,
+          "type": "vdiv",
+          "a": "3.00",
+          "b": "4",
+          "q": "0.75",
+          "rows": [
+            {
+              "t": "28",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "20",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "20",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "padA": 2
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 830,
+          "y": 820,
+          "lines": [
+            "{3/4} = [r]0.75[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "点上小数点"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "za",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "再添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "再添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "除尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            3,
+            "零点七五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "分数化小数，就用分子除以分母：三除以四。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "不够除商零，点上小数点，添零再除，商七余二。"
+        ],
+        [
+          "柚",
+          "再添零，商五，正好除尽。"
+        ],
+        [
+          "墨",
+          "原来四分之三就是零点七五，一样多！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_round",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "{1/3} = 1 ÷ 3 = 0.333……"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "除不尽：按“四舍五入”法保留几位小数",
+          "x": 540,
+          "y": 680,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "{1/3} ≈ 0.33　（保留两位小数）"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四舍五入"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零点三三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三分之一，一除以三，怎么一直除不尽？",
+          {
+            "ctx": "着急"
+          }
+        ],
+        [
+          "柚",
+          "除不尽时，按四舍五入保留两位小数，约等于零点三三。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_back",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "小数化分数",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "0.75 = {75/100} = [r]{3/4}[/]",
+            "0.4 = {4/10} = [r]{2/5}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 280
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百分之七十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十分之四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，零点七五是一百分之七十五，约分得四分之三。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "零点四是十分之四，约分得五分之二！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_table",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "常用分数和小数，要记熟",
+          "x": 540,
+          "y": 280,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "{1/2} = 0.5　{1/4} = 0.25　{3/4} = 0.75",
+            "{1/5} = 0.2　{2/5} = 0.4　{3/5} = 0.6",
+            "{4/5} = 0.8　{1/8} = 0.125　{3/8} = 0.375",
+            "{5/8} = 0.625　{7/8} = 0.875",
+            "{1/25} = 0.04　{2/25} = 0.08",
+            "{3/25} = 0.12　{4/25} = 0.16　{1/3} ≈ 0.33"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 148
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "二十五分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十五分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l5",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这些常用的要记熟：二分之一是零点五，五分之一是零点二。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "八分之一是零点一二五，二十五分之一是零点零四！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 430,
+          "lines": [
+            "{2/5} = 2.5"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 430,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "{2/5} = 2 ÷ 5 = [g]0.4[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 760,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "分子 ÷ 分母",
+          "x": 540,
+          "y": 1020,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二点五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二除以五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "分子除以分母"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五分之二，就是二点五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，是分子除以分母，二除以五等于零点四。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "分数化小数：用分子除以分母",
+            "除不尽时，根据需要",
+            "按“四舍五入”法保留几位小数",
+            "常用的分数和小数要记熟"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分子除以分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四舍五入"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "记熟"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数化小数，用分子除以分母；除不尽时，按四舍五入保留几位小数；常用的要记熟。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "{7/8} = ?"
+          ],
+          "fs": 120,
+          "lh": 250,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "7 ÷ 8 = [r]0.875[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "七除以八"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点八七五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八分之七化成小数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "七除以八，等于零点八七五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen; the bunny girl and the penguin each hold a plate with the same size piece of cake and smile at each other",
+      "action": "The bunny girl raises her plate and speaks, then the penguin nods and cheers.",
+      "lines": [
+        [
+          "柚",
+          "分数化小数，就用分子除以分母！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看看哪些分数能化成有限小数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

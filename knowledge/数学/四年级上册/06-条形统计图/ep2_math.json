@@ -1,0 +1,821 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "条形统计图",
+  "ep_title": "单式和复式条形统计图",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom with two rows of desks. The penguin holds two clipboards, one in each flipper, looking back and forth between them; the bunny girl stands beside a blank easel board holding colored markers",
+      "action": "The penguin lifts both clipboards and asks a question, puzzled. The bunny girl smiles and holds up two markers of different colors.",
+      "lines": [
+        [
+          "墨",
+          "一班和二班都做了调查，能画在一张图上吗？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "当然能，这就要用复式条形统计图啦！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_single",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "title": "小组最喜欢的运动项目统计图",
+          "build": true,
+          "fs": 44
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "单式：只表示一组数据",
+          "x": 540,
+          "y": 1185,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "单式"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一种颜色"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这是单式条形统计图，只表示一组数据。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "直条只有一种颜色，不需要图例。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_double",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#4dabf7",
+              "vals": [
+                12,
+                8,
+                10,
+                6
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#ff8787",
+              "vals": [
+                10,
+                12,
+                14,
+                4
+              ]
+            }
+          ],
+          "max": 18,
+          "step": 2,
+          "unit": "人数（人）",
+          "title": "四年级两个班最喜欢的运动统计图",
+          "build": true,
+          "fs": 44
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "复式：同时表示两组数据，要有图例",
+          "x": 540,
+          "y": 1185,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.75
+        },
+        {
+          "at": [
+            1,
+            "两种颜色"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "图例"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "leg",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "图例"
+          ],
+          "do": "show",
+          "obj": "tag"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "同时比较一班和二班，就用复式条形统计图。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两组数据用两种颜色，一定要标明图例。",
+          {
+            "ctx": "在“图例”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#4dabf7",
+              "vals": [
+                12,
+                8,
+                10,
+                6
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#ff8787",
+              "vals": [
+                10,
+                12,
+                14,
+                4
+              ]
+            }
+          ],
+          "max": 18,
+          "step": 2,
+          "unit": "人数（人）",
+          "title": "四年级两个班最喜欢的运动统计图",
+          "fs": 44,
+          "leg": 1,
+          "v": 1
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "蓝色"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "跳绳"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "篮球"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "篮球"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "看图例：蓝色是一班，红色是二班。",
+          {
+            "ctx": "认真地看"
+          }
+        ],
+        [
+          "柚",
+          "跳绳二班多，篮球一班多，两个班一比就清楚。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#4dabf7",
+              "vals": [
+                12,
+                8,
+                10,
+                6
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#ff8787",
+              "vals": [
+                10,
+                12,
+                14,
+                4
+              ]
+            }
+          ],
+          "max": 18,
+          "step": 2,
+          "unit": "人数（人）",
+          "fs": 44,
+          "v": 0
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "哪个颜色是哪个班？",
+          "x": 560,
+          "y": 340,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 340,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "没有图例"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "没有图例"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "补上图例"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "补上图例"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "补上图例"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "leg",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我也画了一张复式统计图，好看吧！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "可是没有图例，分不清哪种颜色是哪个班。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "墨",
+          "那我赶紧补上图例！",
+          {
+            "ctx": "不好意思地挠头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "单式条形统计图：",
+            "只表示一组数据，不需要图例",
+            "复式条形统计图：",
+            "同时表示两组或多组数据，要标明图例"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "单式"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一组数据"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "标明图例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：单式表示一组数据，复式同时表示两组或多组数据，要标明图例。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 980,
+          "w": 720,
+          "h": 500,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#4dabf7",
+              "vals": [
+                12,
+                8,
+                10,
+                6
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#ff8787",
+              "vals": [
+                10,
+                12,
+                14,
+                4
+              ]
+            }
+          ],
+          "max": 18,
+          "step": 2,
+          "unit": "人数（人）",
+          "fs": 44,
+          "leg": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "14 人",
+          "x": 540,
+          "y": 1135,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1135,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十四人"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十四人"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十四人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：喜欢跳绳的，二班有几人？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "红色直条是二班，有十四人！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1135
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. On the easel board hangs a simple colorful bar chart drawing with pairs of blue and red bars, no text. The bunny girl and the penguin stand in front of it smiling at the camera",
+      "action": "The penguin points proudly at the chart and talks, then the bunny girl claps happily.",
+      "lines": [
+        [
+          "墨",
+          "两个班画在一张图上，比较起来真方便！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们自己动手画条形统计图。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

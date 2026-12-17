@@ -1,0 +1,1146 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "生活中的运动现象",
+  "ep_title": "轴对称图形",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 生活中的运动现象",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom craft corner. On the wooden table lie sheets of green paper and child-safe scissors. The penguin proudly holds up an unfolded green paper-cut pine tree whose left and right sides are exactly the same, with a soft fold crease down its middle; the bunny girl leans in beside him, smiling",
+      "action": "The penguin opens the folded paper to reveal the tree and talks excitedly. Then the bunny girl smiles and traces the fold crease down the middle of the paper tree with her paw.",
+      "lines": [
+        [
+          "墨",
+          "柚柚快看，我把纸对折一剪，打开是一棵小树！",
+          {
+            "ctx": "得意洋洋、很兴奋"
+          }
+        ],
+        [
+          "柚",
+          "左右两边一模一样，这就是轴对称图形哦。",
+          {
+            "ctx": "温柔、笑眯眯地揭晓"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_fold",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把这棵小树，沿着中间这条直线对折。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "折痕两侧的图形，能够完全重合。",
+          {
+            "ctx": "清楚地强调“完全重合”"
+          }
+        ],
+        [
+          "柚",
+          "这样的图形，就叫轴对称图形。",
+          {
+            "ctx": "耐心讲解，加重“轴对称图形”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对折看看",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 220,
+          "y": 380,
+          "cols": 8,
+          "rows": 8,
+          "u": 80,
+          "axis": {
+            "x": 4
+          },
+          "ax": 0
+        },
+        {
+          "id": "pl",
+          "type": "poly",
+          "x": 540,
+          "y": 460,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              -160,
+              160
+            ],
+            [
+              -80,
+              160
+            ],
+            [
+              -240,
+              320
+            ],
+            [
+              -80,
+              320
+            ],
+            [
+              -80,
+              480
+            ],
+            [
+              0,
+              480
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pr",
+          "type": "poly",
+          "x": 540,
+          "y": 460,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              160,
+              160
+            ],
+            [
+              80,
+              160
+            ],
+            [
+              240,
+              320
+            ],
+            [
+              80,
+              320
+            ],
+            [
+              80,
+              480
+            ],
+            [
+              0,
+              480
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "轴对称图形",
+          "x": 540,
+          "y": 1110,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "直线"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "对折"
+          ],
+          "do": "set",
+          "obj": "pr",
+          "prop": "sx",
+          "v": -1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "完全重合"
+          ],
+          "do": "pulse",
+          "obj": "pl",
+          "hold": 1.0,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "这样的图形"
+          ],
+          "do": "set",
+          "obj": "pr",
+          "prop": "sx",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "轴对称图形"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_axis",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "折痕所在的这条直线，叫作对称轴。",
+          {
+            "ctx": "耐心讲解，加重“对称轴”"
+          }
+        ],
+        [
+          "柚",
+          "对称轴用虚线画，两头稍微长出来一点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "原来折痕就是对称轴，我记住啦！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对称轴",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 220,
+          "y": 380,
+          "cols": 8,
+          "rows": 8,
+          "u": 80,
+          "axis": {
+            "x": 4
+          },
+          "ax": 0
+        },
+        {
+          "id": "pl",
+          "type": "poly",
+          "x": 540,
+          "y": 460,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              -160,
+              160
+            ],
+            [
+              -80,
+              160
+            ],
+            [
+              -240,
+              320
+            ],
+            [
+              -80,
+              320
+            ],
+            [
+              -80,
+              480
+            ],
+            [
+              0,
+              480
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pr",
+          "type": "poly",
+          "x": 540,
+          "y": 460,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              160,
+              160
+            ],
+            [
+              80,
+              160
+            ],
+            [
+              240,
+              320
+            ],
+            [
+              80,
+              320
+            ],
+            [
+              80,
+              480
+            ],
+            [
+              0,
+              480
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "axl",
+          "type": "text",
+          "text": "对称轴",
+          "x": 690,
+          "y": 1100,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 650,
+          "y1": 1060,
+          "x2": 556,
+          "y2": 1000,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "这条直线"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "对称轴"
+          ],
+          "do": "show",
+          "obj": "axl",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "对称轴"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "虚线"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ax",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "虚线"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ax",
+          "v": 1,
+          "dur": 1.2,
+          "delay": 0.1
+        },
+        {
+          "at": [
+            2,
+            "对称轴"
+          ],
+          "do": "pulse",
+          "obj": "axl",
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "04_judge",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再来看看，这三个图形哪些是轴对称图形？",
+          {
+            "ctx": "像出题一样，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "这个三角形和丁字形，对折都能完全重合！",
+          {
+            "ctx": "抢着回答，很自信"
+          }
+        ],
+        [
+          "柚",
+          "对！这个平行四边形，怎么折都不能完全重合。",
+          {
+            "ctx": "肯定，再耐心解释"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "哪些是轴对称图形？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g1",
+          "type": "grid",
+          "x": 120,
+          "y": 430,
+          "cols": 4,
+          "rows": 5,
+          "u": 60,
+          "axis": {
+            "x": 2
+          }
+        },
+        {
+          "id": "g2",
+          "type": "grid",
+          "x": 420,
+          "y": 430,
+          "cols": 4,
+          "rows": 5,
+          "u": 60
+        },
+        {
+          "id": "g3",
+          "type": "grid",
+          "x": 720,
+          "y": 430,
+          "cols": 4,
+          "rows": 5,
+          "u": 60,
+          "axis": {
+            "x": 2
+          }
+        },
+        {
+          "id": "p1",
+          "type": "poly",
+          "x": 240,
+          "y": 430,
+          "pts": [
+            [
+              0,
+              30.0
+            ],
+            [
+              90.0,
+              270.0
+            ],
+            [
+              -90.0,
+              270.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "p2",
+          "type": "poly",
+          "x": 420,
+          "y": 430,
+          "pts": [
+            [
+              90.0,
+              60
+            ],
+            [
+              210.0,
+              60
+            ],
+            [
+              150.0,
+              240
+            ],
+            [
+              30.0,
+              240
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "p3",
+          "type": "poly",
+          "x": 720,
+          "y": 430,
+          "pts": [
+            [
+              30.0,
+              30.0
+            ],
+            [
+              210.0,
+              30.0
+            ],
+            [
+              210.0,
+              90.0
+            ],
+            [
+              150.0,
+              90.0
+            ],
+            [
+              150.0,
+              270.0
+            ],
+            [
+              90.0,
+              270.0
+            ],
+            [
+              90.0,
+              90.0
+            ],
+            [
+              30.0,
+              90.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "ok1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 240,
+          "y": 830,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "no2",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 830,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok3",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 830,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "三个图形"
+          ],
+          "do": "pulse",
+          "obj": "p1",
+          "hold": 0.5
+        },
+        {
+          "at": [
+            0,
+            "三个图形"
+          ],
+          "do": "pulse",
+          "obj": "p2",
+          "hold": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三个图形"
+          ],
+          "do": "pulse",
+          "obj": "p3",
+          "hold": 0.5,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "三角形"
+          ],
+          "do": "set",
+          "obj": "g1",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "三角形"
+          ],
+          "do": "show",
+          "obj": "ok1",
+          "delay": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "丁字形"
+          ],
+          "do": "set",
+          "obj": "g3",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "丁字形"
+          ],
+          "do": "show",
+          "obj": "ok3",
+          "delay": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "平行四边形"
+          ],
+          "do": "pulse",
+          "obj": "p2",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "不能"
+          ],
+          "do": "show",
+          "obj": "no2",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个图形从中间分开，两边一样大，是轴对称图形！",
+          {
+            "ctx": "大大咧咧、很得意"
+          }
+        ],
+        [
+          "柚",
+          "对折看看：两边没有完全重合，不是哦。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "对折后完全重合，才是轴对称图形。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "是轴对称图形吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 270,
+          "y": 450,
+          "cols": 6,
+          "rows": 4,
+          "u": 90,
+          "axis": {
+            "x": 3
+          }
+        },
+        {
+          "id": "pl",
+          "type": "poly",
+          "x": 540,
+          "y": 450,
+          "pts": [
+            [
+              -90,
+              90
+            ],
+            [
+              0,
+              90
+            ],
+            [
+              0,
+              270
+            ],
+            [
+              -180,
+              270
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "pr",
+          "type": "poly",
+          "x": 540,
+          "y": 450,
+          "pts": [
+            [
+              0,
+              90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              90,
+              270
+            ],
+            [
+              0,
+              270
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1000,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "没有完全重合",
+          "x": 540,
+          "y": 1130,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "中间"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "对折看看"
+          ],
+          "do": "set",
+          "obj": "pr",
+          "prop": "sx",
+          "v": -1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "没有完全重合"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "没有完全重合"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "完全重合"
+          ],
+          "do": "pulse",
+          "obj": "pr",
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：对折后两侧完全重合，就是轴对称图形，折痕所在的直线是对称轴。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 60,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "对折后两侧完全重合",
+            "→ 轴对称图形",
+            "折痕所在直线 → 对称轴"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "完全重合"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "轴对称图形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对称轴"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 990,
+      "lines": [
+        [
+          "柚",
+          "考考你：这个小房子是轴对称图形吗？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "是！沿着中间对折，两边能完全重合！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 330,
+          "y": 390,
+          "cols": 6,
+          "rows": 6,
+          "u": 70,
+          "axis": {
+            "x": 3
+          }
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 330,
+          "y": 390,
+          "pts": [
+            [
+              210,
+              35.0
+            ],
+            [
+              385.0,
+              175.0
+            ],
+            [
+              350,
+              175.0
+            ],
+            [
+              350,
+              385.0
+            ],
+            [
+              70,
+              385.0
+            ],
+            [
+              70,
+              175.0
+            ],
+            [
+              35.0,
+              175.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "是轴对称图形",
+          "x": 520,
+          "y": 990,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 990,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "中间"
+          ],
+          "do": "pulse",
+          "obj": "h",
+          "hold": 0.5
+        },
+        {
+          "at": [
+            1,
+            "中间"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "完全重合"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "完全重合"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom craft corner. On the wooden table lie several green and red paper cut-outs: a pine tree, a heart and a little house, each perfectly symmetrical. The bunny girl and the penguin stand behind the table, smiling happily",
+      "action": "The penguin holds up the paper heart and folds it in half to show both halves match. The bunny girl claps happily and talks.",
+      "lines": [
+        [
+          "墨",
+          "我再剪一个对称的小房子，送给你！",
+          {
+            "ctx": "开心、热情"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们一起来认识平移！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

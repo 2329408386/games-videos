@@ -1,0 +1,754 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数乘法",
+  "ep_title": "分数乘分数",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny school garden with a rectangular vegetable plot divided by small wooden boards; the penguin holds a little shovel and a seed packet, the bunny girl kneels at the edge of the plot holding a watering can",
+      "action": "The penguin points at half of the plot and then scratches his head; the bunny girl smiles and draws a line in the soil with a stick.",
+      "lines": [
+        [
+          "墨",
+          "菜地的一半种菜，其中三分之一种番茄。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "番茄占整块地的几分之几？我们画图看看！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_half",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 580,
+          "w": 640,
+          "h": 420,
+          "rows": 1,
+          "cols": 2
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "{1/2} × {1/3} = [r]{1/6}[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "二分之一"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "color": "#ffc078"
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "split",
+          "obj": "r",
+          "rows": 3,
+          "cols": 2
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            2,
+            4
+          ],
+          "color": "#ffc078",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "color": "#e03131",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            2,
+            "六分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一块地，先涂出它的二分之一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再把这一半平均分成三份，取一份，就是它的三分之一。"
+        ],
+        [
+          "墨",
+          "整块地被分成六份，番茄占六分之一！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 750,
+          "h": 420,
+          "rows": 1,
+          "cols": 5
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "{4/5} × {2/3} = {4×2/5×3} = [r]{8/15}[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "五分之四"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#ffc078"
+        },
+        {
+          "at": [
+            1,
+            "三分之二"
+          ],
+          "do": "split",
+          "obj": "r",
+          "rows": 3,
+          "cols": 5
+        },
+        {
+          "at": [
+            1,
+            "三分之二"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "color": "#ffc078",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十五份里的八份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "color": "#e03131"
+        },
+        {
+          "at": [
+            2,
+            "分子乘分子"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看五分之四的三分之二：先涂五分之四。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再取它的三分之二，是十五份里的八份。"
+        ],
+        [
+          "墨",
+          "分子乘分子，分母乘分母，十五分之八！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_reduce",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "{5/6} × {3/10} = {5×3/6×10}",
+            "[o]5 和 10 约分，3 和 6 约分[/]",
+            "= {1×1/2×2} = [r]{1/4}[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分之三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五和十约"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六分之五乘十分之三，能约分先约分。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "五和十约，三和六约，得四分之一。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "{3/4} × {2/3} = {3×2/4} = {6/4}"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 480,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 690,
+          "lines": [
+            "分母也要相乘"
+          ],
+          "fs": 56,
+          "build": true,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 500,
+          "y": 900,
+          "lines": [
+            "{3/4} × {2/3} = {3×2/4×3} = {6/12} = [g]{1/2}[/]"
+          ],
+          "fs": 60,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分母不变"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分母也要相乘"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二分之六"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二分之一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四分之三乘三分之二，分子相乘，分母不变！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，分母也要相乘，是十二分之六，约分得二分之一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "{7/8} × {4/21} = {7×4/8×21}",
+            "[o]7 和 21 约分，4 和 8 约分[/]",
+            "= {1×1/2×3} = [r]{1/6}[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十一分之四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七和二十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八分之七乘二十一分之四，我先约分！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "七和二十一约，四和八约，等于六分之一。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "分数 × 分数：",
+            "分子相乘的积做分子",
+            "分母相乘的积做分母",
+            "能约分的先约分，再计算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分数乘分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子乘分子"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分母乘分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先约分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数乘分数，分子乘分子，分母乘分母，能约分的先约分。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "{2/3} × {9/10} = ？"
+          ],
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "= {2×9/3×10} = [r]{3/5}[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "先约分"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五分之三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三分之二乘十分之九等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "先约分，等于五分之三！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny school garden; the vegetable plot now has a small corner of young tomato plants with tiny red tomatoes; the bunny girl waters them and the penguin crouches beside them smiling",
+      "action": "The penguin gently touches a little tomato and grins, the bunny girl waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "分子乘分子，分母乘分母！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，小数乘分数怎么算！",
+          {
+            "ctx": "好奇地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

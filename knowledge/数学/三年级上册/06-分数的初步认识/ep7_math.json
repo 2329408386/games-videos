@@ -1,0 +1,630 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "求一个数的几分之几",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny orchard picnic spot. On a checkered picnic blanket sits a woven basket full of shiny red apples. The penguin holds an empty little bag and looks at the basket hopefully, the bunny girl kneels beside the basket smiling",
+      "action": "The penguin holds up his empty bag and asks eagerly. Then the bunny girl taps the apple basket and answers with a confident smile.",
+      "lines": [
+        [
+          "墨",
+          "一共十二个苹果，妈妈说给我四分之三，是几个？",
+          {
+            "ctx": "期待又着急"
+          }
+        ],
+        [
+          "柚",
+          "先平均分，再取份数，我们一起算！",
+          {
+            "ctx": "亲切又自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_div",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "十二个苹果平均分成四份，每份三个。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "十二除以四等于三。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一份是三个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 12,
+          "cols": 6,
+          "gap": 140,
+          "size": 52,
+          "group": 3,
+          "x": 540,
+          "y": 540,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "fs": 76,
+          "lines": [
+            "12 ÷ 4 = [r]3[/]（个）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ap"
+        },
+        {
+          "at": [
+            0,
+            "四份"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "每份三个"
+          ],
+          "do": "shade",
+          "obj": "ap",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            1,
+            "除以"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "取其中三份，就是三个三。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三乘三等于九，十二的四分之三是九。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "我能分到九个苹果！",
+          {
+            "ctx": "欢呼"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 12,
+          "cols": 6,
+          "gap": 140,
+          "size": 52,
+          "group": 3,
+          "x": 540,
+          "y": 540,
+          "shaded": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "fs": 76,
+          "lines": [
+            "12 ÷ 4 = 3（个）",
+            "3 × 3 = [r]9[/]（个）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ap",
+          "prop": "gk",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "ap",
+          "parts": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "at": [
+            0,
+            "三个三"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "九个"
+          ],
+          "do": "pulse",
+          "obj": "ap",
+          "hold": 0.8
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "十二的四分之三，就是十二除以三再乘四！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，要除以分成的份数四，再乘取的份数三。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "f",
+          "type": "frac",
+          "num": 3,
+          "den": 4,
+          "x": 420,
+          "y": 430,
+          "size": 150,
+          "labels": {
+            "num": "取的份数",
+            "den": "分成的份数"
+          }
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "fs": 72,
+          "lines": [
+            "12 ÷ 3 × 4 = 16"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 780,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 72,
+          "lines": [
+            "12 ÷ [b]4[/] × [o]3[/] = [r]9[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1000,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分成的份数"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_den"
+        },
+        {
+          "at": [
+            1,
+            "份数四"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "取的份数"
+          ],
+          "do": "draw",
+          "obj": "f",
+          "part": "lab_num"
+        },
+        {
+          "at": [
+            1,
+            "份数三"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "份数三"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "份数三"
+          ],
+          "delay": 0.5,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：一个数的几分之几，等于这个数除以分成的份数，再乘所取的份数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "一个数的几分之几 =",
+            "这个数 ÷ 分成的份数",
+            "× 所取的份数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几分之几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1060,
+      "lines": [
+        [
+          "柚",
+          "考考你：十个球的五分之二是几个？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "十除以五得二，再乘二，是四个！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "items",
+          "kind": "ball",
+          "n": 10,
+          "cols": 6,
+          "gap": 140,
+          "size": 50,
+          "group": 2,
+          "x": 540,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "fs": 72,
+          "lines": [
+            "10 ÷ 5 × 2 = [r]4[/]（个）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4 个",
+          "x": 540,
+          "y": 1060,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": [
+            1,
+            "除以五"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "再乘二"
+          ],
+          "do": "shade",
+          "obj": "bl",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "at": [
+            1,
+            "再乘二"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "四个"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "四个"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same sunny orchard picnic spot. On the checkered picnic blanket the woven apple basket, now with only a few red apples left inside. The penguin happily hugs his little bag full of red apples, the bunny girl claps her paws and smiles",
+      "action": "The bunny girl claps and talks happily, then the penguin lifts his bag of apples high and cheers.",
+      "lines": [
+        [
+          "柚",
+          "先除以份数，再乘取的份数！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "分数单元学完啦，我全都会了！",
+          {
+            "ctx": "骄傲又开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

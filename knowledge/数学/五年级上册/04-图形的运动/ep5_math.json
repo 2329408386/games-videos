@@ -1,0 +1,1136 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "图形的运动",
+  "ep_title": "旋转的三要素和特点",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 图形的运动",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom corner with a big round wall clock and a colorful paper pinwheel in a pencil cup on a shelf. The penguin blows at the pinwheel, the bunny girl points up at the wall clock",
+      "action": "The pinwheel spins as the penguin blows on it, the bunny girl points at the clock hand turning and smiles.",
+      "lines": [
+        [
+          "墨",
+          "风车转呀转，钟表的指针也在转！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "这些都是旋转，旋转有三个要素哦！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_clock",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "旋转三要素",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 700,
+          "r": 230,
+          "h": 9,
+          "m": 0
+        },
+        {
+          "id": "o",
+          "type": "text",
+          "text": "旋转中心",
+          "x": 790,
+          "y": 560,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "oa",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 700,
+          "y1": 590,
+          "x2": 570,
+          "y2": 690,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "顺时针",
+          "x": 860,
+          "y": 830,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "text",
+          "text": "90°",
+          "x": 860,
+          "y": 900,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "中心 · 方向 · 角度",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从十二走到三"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "m",
+          "v": 15,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "中心点"
+          ],
+          "do": "show",
+          "obj": "o",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "中心点"
+          ],
+          "do": "show",
+          "obj": "oa"
+        },
+        {
+          "at": [
+            1,
+            "顺时针"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九十度"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三要素"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "钟面上的分针，从十二走到三。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "它绕着中心点，按顺时针方向，转了九十度。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "中心、方向、角度，就是旋转三要素！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_cw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "顺时针旋转90°",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70
+        },
+        {
+          "id": "o",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "●",
+          "x": 470,
+          "y": 720,
+          "size": 40,
+          "color": "#e03131"
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "旋转中心",
+          "x": 350,
+          "y": 780,
+          "size": 42,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l",
+          "type": "text",
+          "text": "绕红点 顺时针 90°",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "红点"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "顺时针"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "spin",
+          "v": 90,
+          "dur": 1.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "九十度"
+          ],
+          "do": "show",
+          "obj": "l",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "旋转中心"
+          ],
+          "do": "show",
+          "obj": "cl",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一动不动"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三角形绕着这个红点，顺时针旋转九十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "红点就是旋转中心，它自己一动不动！",
+          {
+            "ctx": "认真观察"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ccw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "逆时针旋转90°",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70
+        },
+        {
+          "id": "o",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "cw",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "none",
+          "color": "#ced4da",
+          "spin": 90
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "●",
+          "x": 470,
+          "y": 720,
+          "size": 40,
+          "color": "#e03131"
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "旋转中心",
+          "x": 350,
+          "y": 780,
+          "size": 42,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l",
+          "type": "text",
+          "text": "绕红点 逆时针 90°",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cl"
+        },
+        {
+          "at": [
+            0,
+            "逆时针"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "spin",
+          "v": -90,
+          "dur": 1.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "九十度"
+          ],
+          "do": "show",
+          "obj": "l",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "完全不一样"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "同一个三角形，逆时针旋转九十度呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "转到左边去了，和刚才完全不一样！",
+          {
+            "ctx": "惊奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trait",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "旋转的特点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70
+        },
+        {
+          "id": "o",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c",
+          "spin": 90
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "●",
+          "x": 470,
+          "y": 720,
+          "size": 40,
+          "color": "#e03131"
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "旋转中心",
+          "x": 350,
+          "y": 780,
+          "size": 42,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "text": "形状、大小：不变",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "text": "位置、方向：改变",
+          "x": 540,
+          "y": 1160,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cl"
+        },
+        {
+          "at": [
+            0,
+            "都不变"
+          ],
+          "do": "pulse",
+          "obj": "t",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "都不变"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "位置和方向"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "朝右"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "方向会变"
+          ],
+          "do": "pulse",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "旋转后，图形的形状和大小都不变。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "变的是位置和方向，你看三角形尖尖朝右了。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "平移方向不变，旋转方向会变！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "说清三要素",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70
+        },
+        {
+          "id": "o",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "●",
+          "x": 470,
+          "y": 720,
+          "size": 40,
+          "color": "#e03131"
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "旋转中心",
+          "x": 350,
+          "y": 780,
+          "size": 42,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c",
+          "spin": 90,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "poly",
+          "x": 470,
+          "y": 720,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -210
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44",
+          "spin": -90,
+          "hidden": true
+        },
+        {
+          "id": "qq1",
+          "type": "text",
+          "text": "？",
+          "x": 760,
+          "y": 900,
+          "size": 90,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "qq2",
+          "type": "text",
+          "text": "？",
+          "x": 300,
+          "y": 560,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "中心 · 方向 · 角度",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "哪个点"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "哪个点"
+          ],
+          "do": "show",
+          "obj": "cl"
+        },
+        {
+          "at": [
+            1,
+            "顺时针"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "顺时针"
+          ],
+          "do": "show",
+          "obj": "qq1"
+        },
+        {
+          "at": [
+            1,
+            "逆时针"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "逆时针"
+          ],
+          "do": "show",
+          "obj": "qq2"
+        },
+        {
+          "at": [
+            2,
+            "说清楚"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把三角形旋转九十度，画好了！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "绕哪个点？顺时针还是逆时针？",
+          {
+            "ctx": "温和地追问"
+          }
+        ],
+        [
+          "柚",
+          "旋转中心、方向、角度，三个都要说清楚。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "三要素：旋转中心、方向、角度",
+            "形状、大小不变",
+            "位置和方向改变"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三要素"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "改变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：旋转三要素是中心、方向、角度。旋转后形状大小不变，位置和方向改变。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：分针从十二走到六，顺时针旋转了多少度？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "半圈，旋转了一百八十度！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 700,
+          "r": 220,
+          "h": 3,
+          "m": 0
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "顺时针旋转180°",
+          "x": 480,
+          "y": 1100,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 818,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "半圈"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "m",
+          "v": 30,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom corner; the penguin holds the colorful paper pinwheel high, the bunny girl stands beside the big round wall clock",
+      "action": "The pinwheel spins in the breeze, both friends spin around once happily and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "旋转要说清中心、方向和角度！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "图形的运动，我们都学会啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

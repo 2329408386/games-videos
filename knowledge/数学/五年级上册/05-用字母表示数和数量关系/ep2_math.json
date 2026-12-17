@@ -1,0 +1,864 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "用字母表示数和数量关系",
+  "ep_title": "乘号的省略和简写规则",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 用字母表示数和数量关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom with a big chalkboard (nothing readable on it). The penguin stands on a small stool writing with chalk, looking tired with his flipper, the bunny girl stands beside him holding an eraser",
+      "action": "The penguin stops writing and complains; the bunny girl laughs and lifts the eraser.",
+      "lines": [
+        [
+          "墨",
+          "乘号写来写去，好麻烦！能不能少写点？",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "有些乘号可以省略，但要守规矩！",
+          {
+            "ctx": "俏皮"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_num",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "a × 3 = [r]3a[/]",
+            "x × 5 = [r]5x[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "数字和字母相乘：省略乘号，数字写在前",
+          "x": 540,
+          "y": 900,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "省略"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "前面"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "五 x"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "数字和字母相乘，乘号可以省略，数字写在字母前面。",
+          {
+            "ctx": "讲规则"
+          }
+        ],
+        [
+          "墨",
+          "a 乘三写成三 a，x 乘五写成五 x！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ll",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "a × b = [r]ab[/]",
+            "m × n = [r]mn[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "字母和字母相乘：乘号也可以省略",
+          "x": 540,
+          "y": 900,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "ab"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "字母和字母"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "mn"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "字母和字母相乘，乘号也能省略：a 乘 b 写成 ab。",
+          {
+            "ctx": "讲规则"
+          }
+        ],
+        [
+          "墨",
+          "m 乘 n 就写成 mn！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_keep",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "a + 3",
+            "a − 3",
+            "a ÷ 3"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "a3 ？",
+          "x": 860,
+          "y": 420,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 540,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "加号、减号、除号不能省略",
+          "x": 540,
+          "y": 940,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "a 三"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不能"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "减号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "除号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "都不能"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那 a 加三，能不能写成 a 三？",
+          {
+            "ctx": "试探"
+          }
+        ],
+        [
+          "柚",
+          "不能！加号、减号、除号都不能省略。",
+          {
+            "ctx": "坚定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_sq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 440,
+          "lines": [
+            "a × a = [r]a²[/]",
+            "读作：a 的平方"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 830,
+          "lines": [
+            "2a = a + a",
+            "a² = a × a"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "不一样！",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "a 的平方"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "小二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "a 加 a"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "a 乘 a",
+            0
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "不一样"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "a 乘 a 写作 a 的平方，在 a 的右上角写个小二。",
+          {
+            "ctx": "讲规则"
+          }
+        ],
+        [
+          "墨",
+          "那二 a 和 a 的平方，是一样的吗？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "不一样：二 a 是 a 加 a，a 的平方是 a 乘 a。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e",
+          "type": "text",
+          "text": "a × 4 = ？",
+          "x": 540,
+          "y": 340,
+          "size": 90
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "a4",
+          "x": 380,
+          "y": 560,
+          "size": 110,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 380,
+          "y": 700,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "4a",
+          "x": 700,
+          "y": 560,
+          "size": 110,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 700,
+          "y": 700,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "1 × a = a",
+          "x": 540,
+          "y": 900,
+          "size": 80,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "1 和字母相乘，1 也省略",
+          "x": 540,
+          "y": 1080,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "四 a"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "四 a"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一乘 a"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            2,
+            "直接"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "a 乘四，我写成 a 四！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，数字要写在字母前面，是四 a。",
+          {
+            "ctx": "温和纠正"
+          }
+        ],
+        [
+          "柚",
+          "还有，一乘 a 直接写成 a。",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "x × 7 = ？",
+            "m × n = ？",
+            "y × y = ？",
+            "b ÷ 4 = ？"
+          ],
+          "fs": 84
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "七 x"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "x × 7 = [r]7x[/]",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "mn"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "m × n = [r]mn[/]",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "y 的平方"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t2",
+          "v": "y × y = [r]y²[/]",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不能省"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t3",
+          "v": "b ÷ 4 = [b]b ÷ 4[/]",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "试试看：x 乘七、m 乘 n、y 乘 y、b 除以四。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "七 x、mn、y 的平方，b 除以四的除号不能省！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 48,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "数字和字母相乘：省略乘号，数字写前面",
+            "字母和字母相乘：乘号可以省略",
+            "a × a 写作 a²",
+            "加号、减号、除号不能省略"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "数字写前面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "字母和字母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "a 的平方"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不能省"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：数字和字母相乘，数字写前面；字母和字母相乘，乘号也能省；",
+          {
+            "ctx": "认真总结"
+          }
+        ],
+        [
+          "柚",
+          "a 乘 a 写成 a 的平方；加减除号不能省。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：a = 3 时",
+          "x": 540,
+          "y": 280,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "2a = ？　a² = ？",
+          "x": 540,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "2a = 6　a² = 9",
+          "x": 540,
+          "y": 800,
+          "size": 96,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 800,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "九"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "不一样"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：a 等于三时，二 a 和 a 的平方各是多少？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "二 a 是二乘三得六，a 的平方是三乘三得九，不一样！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same classroom. The penguin happily wipes part of the chalkboard with the eraser, the bunny girl gives him a thumbs up, both smiling at the camera",
+      "action": "The penguin wipes the board and talks happily, then the bunny girl gives a thumbs up.",
+      "lines": [
+        [
+          "墨",
+          "该省的省，不该省的不省，我记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们用字母写数量关系和公式。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

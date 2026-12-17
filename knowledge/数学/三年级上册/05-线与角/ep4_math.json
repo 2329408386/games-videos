@@ -1,0 +1,690 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "角的大小",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom craft table. The penguin holds a homemade angle toy made of two very long cardboard strips joined at one end with a round paper fastener, opened only a little. The bunny girl holds a similar toy made of two short cardboard strips, opened very wide",
+      "action": "The penguin lifts his long-strip angle toy proudly and boasts. Then the bunny girl smiles and opens her short-strip angle toy even wider.",
+      "lines": [
+        [
+          "墨",
+          "我的角边这么长，肯定比你的角大！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "角的大小，可不看边有多长哦。",
+          {
+            "ctx": "温柔又神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_len",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把这个角的两条边画长一些。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两条边叉开的大小没变，角的大小也没变。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "原来和边的长短没关系！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 300,
+          "y": 900,
+          "rot": 0,
+          "deg": 40,
+          "len": 240,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "边变长",
+          "x": 540,
+          "y": 330,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "fs": 64,
+          "lines": [
+            "角的大小 [r]不变[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "fill",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ag"
+        },
+        {
+          "at": [
+            0,
+            "画长"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "len",
+          "v": 560,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "画长"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "叉开"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "arc",
+          "v": 0,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "叉开"
+          ],
+          "delay": 0.3,
+          "do": "set",
+          "obj": "ag",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "角的大小"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_open",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "两条边叉开得越大，角就越大。",
+          {
+            "ctx": "耐心讲解，在“越大”上加重"
+          }
+        ],
+        [
+          "柚",
+          "叉开得越小，角就越小。",
+          {
+            "ctx": "耐心讲解，在“越小”上加重"
+          }
+        ],
+        [
+          "墨",
+          "角的大小，要看张口！",
+          {
+            "ctx": "开心地总结"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 300,
+          "y": 920,
+          "rot": 0,
+          "deg": 35,
+          "len": 440
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "叉开越大，角越大",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "叉开越小，角越小",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "fill",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "越大"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "deg",
+          "v": 80,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "越大"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "越小"
+          ],
+          "do": "hide",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "越小"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "越小"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "deg",
+          "v": 20,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "张口"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "deg",
+          "v": 50,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "左边的角边长，所以左边的角大！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对，右边叉开得更大，它才大。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "角的大小和边的长短无关。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "l",
+          "type": "angle",
+          "x": 110,
+          "y": 840,
+          "rot": 0,
+          "deg": 30,
+          "len": 400,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 640,
+          "y": 840,
+          "rot": 0,
+          "deg": 80,
+          "len": 200,
+          "hidden": true
+        },
+        {
+          "id": "tl",
+          "type": "text",
+          "text": "左",
+          "x": 310,
+          "y": 930,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "text",
+          "text": "右",
+          "x": 700,
+          "y": 930,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 300,
+          "y": 420,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 420,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 58,
+          "lines": [
+            "角的大小与[r]边的长短无关[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "l"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tl"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "tr"
+        },
+        {
+          "at": [
+            0,
+            "左边的角大"
+          ],
+          "do": "set",
+          "obj": "l",
+          "prop": "fill",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "叉开"
+          ],
+          "do": "set",
+          "obj": "l",
+          "prop": "fill",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "叉开"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "fill",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "它才大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "无关"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：角的大小，与边的长短无关，与叉开的大小有关。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "角的大小",
+          "build": true,
+          "lines": [
+            "与边的长短无关",
+            "与两条边叉开的大小有关"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "无关"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "有关"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100,
+      "lines": [
+        [
+          "柚",
+          "考考你：这两个角，哪一个更大？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "第二个叉开得更大，第二个角大！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：哪个角大？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 110,
+          "y": 820,
+          "rot": 0,
+          "deg": 40,
+          "len": 380,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 640,
+          "y": 820,
+          "rot": 0,
+          "deg": 65,
+          "len": 230,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 300,
+          "y": 910,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 740,
+          "y": 910,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "② 更大",
+          "x": 540,
+          "y": 1100,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 1100,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": [
+            1,
+            "叉开"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "fill",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "第二个角大"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "第二个角大"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright classroom craft table. The bunny girl and the penguin each hold a homemade angle toy made of cardboard strips joined with a round paper fastener, both toys opened wide, both characters smiling",
+      "action": "The bunny girl opens and closes her angle toy and talks happily, then the penguin opens his toy wide and cheers.",
+      "lines": [
+        [
+          "柚",
+          "比角的大小，就看叉开得多大！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们学用尺子画角！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

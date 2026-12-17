@@ -1,0 +1,743 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "认识直角",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom library corner. A big square picture book with a plain cover lies on a low wooden table. The penguin touches one square corner of the book with the tip of his flipper, looking curious; the bunny girl sits next to him holding a plastic set square triangle ruler",
+      "action": "The penguin taps the square corner of the book and asks curiously. Then the bunny girl lifts the set square and answers with a warm smile.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，书本的角怎么都方方正正的？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "因为它们都是直角，今天就来认识它！",
+          {
+            "ctx": "亲切又开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_what",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "像书角这样的角，叫作直角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "直角也有一个顶点和两条边。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "旁边还有个小方框！",
+          {
+            "ctx": "发现新东西，很惊喜"
+          }
+        ],
+        [
+          "柚",
+          "那是直角符号。",
+          {
+            "ctx": "肯定地点头"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "直角",
+          "x": 540,
+          "y": 320,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 330,
+          "y": 900,
+          "rot": 0,
+          "deg": 90,
+          "len": 460,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "sym",
+          "type": "text",
+          "text": "直角符号",
+          "x": 620,
+          "y": 1060,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 520,
+          "y1": 1010,
+          "x2": 400,
+          "y2": 880,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "arc",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ag"
+        },
+        {
+          "at": [
+            0,
+            "直角"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "顶点"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "小方框"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "lab",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "小方框"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "直角符号"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            3,
+            "直角符号"
+          ],
+          "do": "show",
+          "obj": "sym",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_equal",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "直角的边有长有短，方向也不一样。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "但所有的直角，大小都相等。",
+          {
+            "ctx": "清楚地强调，在“都相等”上加重"
+          }
+        ],
+        [
+          "墨",
+          "用三角尺一比，真的一样大！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "所有的直角都相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 150,
+          "y": 660,
+          "rot": 0,
+          "deg": 90,
+          "len": 240,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "angle",
+          "x": 640,
+          "y": 660,
+          "rot": 25,
+          "deg": 90,
+          "len": 220,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "angle",
+          "x": 380,
+          "y": 1110,
+          "rot": -15,
+          "deg": 90,
+          "len": 300,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "ta",
+          "type": "tri",
+          "x": 150,
+          "y": 660,
+          "size": 170,
+          "rot": 0,
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "tri",
+          "x": 640,
+          "y": 660,
+          "size": 170,
+          "rot": -25,
+          "hidden": true
+        },
+        {
+          "id": "tc",
+          "type": "tri",
+          "x": 380,
+          "y": 1110,
+          "size": 170,
+          "rot": 15,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "都相等"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三角尺"
+          ],
+          "do": "show",
+          "obj": "ta",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三角尺"
+          ],
+          "delay": 0.5,
+          "do": "show",
+          "obj": "tb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三角尺"
+          ],
+          "delay": 1.0,
+          "do": "show",
+          "obj": "tc",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "左边直角的边更长，它肯定更大！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对，直角都一样大，和边长没关系。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "l",
+          "type": "angle",
+          "x": 120,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 380,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 640,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 200,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "tl",
+          "type": "tri",
+          "x": 120,
+          "y": 880,
+          "size": 180,
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 640,
+          "y": 880,
+          "size": 180,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 360,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "直角都一样大",
+          "x": 540,
+          "y": 1060,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "l"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一样大"
+          ],
+          "do": "show",
+          "obj": "tl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一样大"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "tr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "没关系"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：直角有一个顶点两条边，所有的直角大小都相等。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "直角有一个顶点、两条边",
+            "所有的直角大小都相等"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两条边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100,
+      "lines": [
+        [
+          "柚",
+          "考考你：哪一个角是直角？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "用三角尺一比，第二个是直角！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：哪个是直角？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 90,
+          "y": 820,
+          "rot": 0,
+          "deg": 60,
+          "len": 240,
+          "arc": false,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 400,
+          "y": 820,
+          "rot": 0,
+          "deg": 90,
+          "len": 240,
+          "right": true,
+          "arc": false,
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "angle",
+          "x": 750,
+          "y": 820,
+          "rot": 0,
+          "deg": 120,
+          "len": 240,
+          "arc": false,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 190,
+          "y": 910,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 500,
+          "y": 910,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 790,
+          "y": 910,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 400,
+          "y": 820,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "② 是直角",
+          "x": 540,
+          "y": 1100,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1100,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "a3"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": [
+            1,
+            "三角尺"
+          ],
+          "do": "show",
+          "obj": "tr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "第二个"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是直角"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "是直角"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom library corner. The bunny girl holds up a plastic set square triangle ruler and fits its square corner neatly against the square corner of a big picture book on the low wooden table; the penguin stands beside her smiling",
+      "action": "The bunny girl shows how the set square fits the book corner and talks happily, then the penguin points around at the corners of the table and cheers.",
+      "lines": [
+        [
+          "柚",
+          "书角、桌角，到处都有直角！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们用三角尺画直角！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

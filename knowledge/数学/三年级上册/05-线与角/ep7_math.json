@@ -1,0 +1,827 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "用三角尺画直角",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A tidy study desk by a sunny window. A blank sheet of white paper, a pencil and a transparent plastic set square triangle ruler lie on the desk. The penguin holds the pencil and frowns at a slightly crooked pencil corner drawn on the paper; the bunny girl picks up the set square",
+      "action": "The penguin points at his crooked drawing and sighs. Then the bunny girl holds up the set square, showing its square corner, and smiles encouragingly.",
+      "lines": [
+        [
+          "墨",
+          "我想画一个直角，可总是画歪了。",
+          {
+            "ctx": "有点沮丧"
+          }
+        ],
+        [
+          "柚",
+          "用三角尺上的直角来画，保准画得正！",
+          {
+            "ctx": "自信又鼓励"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_step1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第一步，先画一个点作顶点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "再从这个点画一条射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "这一步和画角一样！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第一步",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "tv",
+          "type": "text",
+          "text": "顶点",
+          "x": 250,
+          "y": 990,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "一个点"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "show",
+          "obj": "tv"
+        },
+        {
+          "at": [
+            1,
+            "射线"
+          ],
+          "do": "set",
+          "obj": "r1",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "射线"
+          ],
+          "delay": 0.9,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "03_step2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第二步，三角尺的直角顶点对准这个点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一条直角边和射线重合。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "沿着另一条直角边画射线。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第二步",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": -500,
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 520,
+          "y": 800,
+          "size": 360,
+          "hidden": true
+        },
+        {
+          "id": "tv",
+          "type": "text",
+          "text": "顶点",
+          "x": 250,
+          "y": 990,
+          "size": 52,
+          "color": "#e03131"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "直角边和射线重合",
+          "x": 560,
+          "y": 1060,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三角尺"
+          ],
+          "do": "show",
+          "obj": "tr"
+        },
+        {
+          "at": [
+            0,
+            "对准"
+          ],
+          "do": "move",
+          "obj": "tr",
+          "x": 330,
+          "y": 920,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "重合"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "画射线"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            2,
+            "画射线"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            2,
+            "画射线"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "画射线"
+          ],
+          "delay": 0.9,
+          "do": "set",
+          "obj": "r2",
+          "prop": "ext",
+          "v": 0.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "04_step3",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第三步，拿开三角尺，标上直角符号。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "画好啦，一个标准的直角！",
+          {
+            "ctx": "开心又骄傲"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第三步",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 330,
+          "y": 920,
+          "rot": 0,
+          "deg": 90,
+          "len": 500,
+          "right": true,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": -500
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 330,
+          "y": 920,
+          "size": 360
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "直角",
+          "x": 700,
+          "y": 620,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r2",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": [
+            0,
+            "拿开"
+          ],
+          "do": "hide",
+          "obj": "tr"
+        },
+        {
+          "at": [
+            0,
+            "直角符号"
+          ],
+          "do": "show",
+          "obj": "ag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "直角"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我把三角尺的尖角对准顶点画。",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，要用直角顶点对准，才能画出直角。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0
+        },
+        {
+          "id": "tw",
+          "type": "tri",
+          "x": 690,
+          "y": 920,
+          "size": 360,
+          "rot": -90,
+          "hidden": true
+        },
+        {
+          "id": "bad",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 920,
+          "x1": 0,
+          "y1": 0,
+          "x2": 400,
+          "y2": -400,
+          "color": "#adb5bd",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 380,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 330,
+          "y": 920,
+          "size": 360,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "直角顶点对准",
+          "x": 540,
+          "y": 1080,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": [
+            0,
+            "尖角"
+          ],
+          "do": "show",
+          "obj": "tw"
+        },
+        {
+          "at": [
+            0,
+            "顶点画"
+          ],
+          "do": "show",
+          "obj": "bad"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "直角顶点"
+          ],
+          "do": "hide",
+          "obj": "tw"
+        },
+        {
+          "at": [
+            1,
+            "直角顶点"
+          ],
+          "do": "hide",
+          "obj": "bad"
+        },
+        {
+          "at": [
+            1,
+            "直角顶点"
+          ],
+          "do": "show",
+          "obj": "tr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "对准"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：先画点和射线，再对齐直角边画，最后标符号。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "用三角尺画直角",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "① 画一个点，再画一条射线",
+            "② 直角顶点对齐，沿直角边画",
+            "③ 标上直角符号"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "射线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "直角边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "标符号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100,
+      "lines": [
+        [
+          "柚",
+          "考考你：三角尺的哪个角要对准顶点？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "直角那个角！这样才能画出直角！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：哪个角对准顶点？",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 250,
+          "y": 900,
+          "x1": 0,
+          "y1": 0,
+          "x2": 360,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 600,
+          "y": 760,
+          "size": 300,
+          "rot": 30,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "tri",
+          "x": 250,
+          "y": 900,
+          "size": 300,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "直角顶点",
+          "x": 540,
+          "y": 1100,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1100,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "tr"
+        },
+        {
+          "at": [
+            1,
+            "直角那个角"
+          ],
+          "do": "hide",
+          "obj": "tr",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "直角那个角"
+          ],
+          "delay": 0.25,
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "直角那个角"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "画出直角"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same tidy study desk by a sunny window. On the white paper a neat pencil drawing of an upright L shape made of two straight lines meeting at a perfect square corner. The bunny girl holds the transparent set square, the penguin holds the pencil, both smiling",
+      "action": "The bunny girl points at the neat square corner and talks happily, then the penguin raises the pencil proudly and cheers.",
+      "lines": [
+        [
+          "柚",
+          "三步画直角，又正又准！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "我要用三角尺把直角画满一整页！",
+          {
+            "ctx": "兴奋又可爱"
+          }
+        ]
+      ]
+    }
+  ]
+}

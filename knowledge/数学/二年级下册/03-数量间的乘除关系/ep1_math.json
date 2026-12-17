@@ -1,0 +1,842 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "数量间的乘除关系",
+  "ep_title": "乘法的意义：几个几的和",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 数量间的乘除关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny picnic blanket in a green park; three small white plates in a row on the blanket, each plate holding a little pile of red strawberries; the penguin kneels by the plates, the bunny girl sits beside him",
+      "action": "The penguin points at the plates one by one, puzzled; the bunny girl smiles and raises one finger with an idea.",
+      "lines": [
+        [
+          "墨",
+          "三个盘子，每盘五个草莓，一共有多少个呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们先加一加，再看看有没有更快的办法！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_add",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p0",
+          "type": "pie",
+          "x": 230,
+          "y": 520,
+          "r": 135,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 5,
+          "cols": 3,
+          "size": 30,
+          "gap": 74,
+          "x": 230,
+          "y": 520,
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "5个",
+          "x": 230,
+          "y": 700,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 540,
+          "y": 520,
+          "r": 135,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 5,
+          "cols": 3,
+          "size": 30,
+          "gap": 74,
+          "x": 540,
+          "y": 520,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "5个",
+          "x": 540,
+          "y": 700,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 850,
+          "y": 520,
+          "r": 135,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 5,
+          "cols": 3,
+          "size": 30,
+          "gap": 74,
+          "x": 850,
+          "y": 520,
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "5个",
+          "x": 850,
+          "y": 700,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "5 + 5 + 5 = [r]15[/]"
+          ],
+          "fs": 90,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.1,
+          "do": "show",
+          "obj": "p0"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": 0.35,
+          "do": "show",
+          "obj": "p1"
+        },
+        {
+          "at": 0.55,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "p2"
+        },
+        {
+          "at": 0.8,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            0,
+            "每盘五个"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "每盘五个"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "每盘五个"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三盘"
+          ],
+          "do": "pulse",
+          "obj": "p0"
+        },
+        {
+          "at": [
+            0,
+            "三盘"
+          ],
+          "do": "pulse",
+          "obj": "p1",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "三盘"
+          ],
+          "do": "pulse",
+          "obj": "p2",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "五加五加五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每盘五个，一共有三盘。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "五加五加五，等于十五个！",
+          {
+            "ctx": "认真数"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "5 + 5 + 5"
+          ],
+          "fs": 80
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "3 个 5 相加",
+          "x": 540,
+          "y": 470,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "3 × 5 = [r]15[/]",
+            "5 × 3 = [r]15[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三个五相加"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十五"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三个五相加，可以用乘法来算。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "写成三乘五，或者五乘三。"
+        ],
+        [
+          "墨",
+          "结果都是十五，好快呀！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "[b]3[/] × [o]5[/] = 15"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "t",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "5 + 5 + 5"
+          ],
+          "fs": 90
+        },
+        {
+          "id": "d5",
+          "type": "text",
+          "text": "5：相同的加数",
+          "x": 540,
+          "y": 840,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d3",
+          "type": "text",
+          "text": "3：相同加数的个数",
+          "x": 540,
+          "y": 1030,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同的加数"
+          ],
+          "do": "show",
+          "obj": "d5",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相同的加数"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "三个五"
+          ],
+          "do": "show",
+          "obj": "d3",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这里的五，是相同的加数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三表示有三个五，是相同加数的个数。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "5 + 5 + [r]4[/]"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "x",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "3 × 5 ？"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 850,
+          "y": 620,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "加数不相同，不能直接用乘法",
+          "x": 540,
+          "y": 900,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三乘五"
+          ],
+          "do": "set",
+          "obj": "x",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "加数不相同"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "加数不相同"
+          ],
+          "do": "pulse",
+          "obj": "w"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五加五加四，也能写成三乘五吧？",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不行哦，加数不相同，不能直接用乘法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s",
+          "type": "items",
+          "kind": "star",
+          "n": 8,
+          "cols": 4,
+          "size": 58,
+          "gap": 150,
+          "x": 540,
+          "y": 450,
+          "group": 2
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "2 + 2 + 2 + 2 = 8",
+            "4 × 2 = [r]8[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "每堆两颗"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那四堆星星，每堆两颗呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "四个二相加，就是四乘二，等于八。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "几个相同的数连续相加，",
+            "可以用乘法简便计算。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "连续相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "简便计算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：几个相同的数连续相加，可以用乘法简便计算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 940,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "6 + 6 + 6 = ？"
+          ],
+          "fs": 96,
+          "hidden": true
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "text": "写成乘法",
+          "x": 540,
+          "y": 680,
+          "size": 60,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "3 × 6 = [r]18[/]",
+            "6 × 3 = [r]18[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 940,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "p2"
+        },
+        {
+          "at": [
+            1,
+            "三乘六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六乘三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六加六加六，写成乘法是什么？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三乘六或六乘三，都等于十八！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny picnic blanket in the park; the three plates of strawberries; the bunny girl and the penguin sit together, each holding a strawberry",
+      "action": "The penguin happily eats a strawberry, the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "柚",
+          "相同的数连加，用乘法又快又准！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学几倍是多少！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

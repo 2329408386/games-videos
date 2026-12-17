@@ -1,0 +1,1021 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内的加法和减法",
+  "ep_title": "万以内的减法",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内的加法和减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A small cozy bookshop with wooden shelves full of colorful books; the bunny girl stands behind a little shop counter, the penguin carries a stack of books toward the door with a happy customer smile",
+      "action": "The penguin waves goodbye with his books; the bunny girl looks at the shelves, then takes out a small notebook to calculate.",
+      "lines": [
+        [
+          "墨",
+          "书店有五百二十三本书，卖出二百六十八本。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "还剩多少本？我们列竖式减一减！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "523 − 268 = ？",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 660,
+          "a": "523",
+          "b": "268",
+          "res": "255",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 0,
+          "s": 1.25
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "不够减，从前一位退 1，本位加 10 再减",
+          "x": 540,
+          "y": 1060,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同数位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三减八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三减八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从十位退一"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            3,
+            "十一减六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "十一减六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            4,
+            "四减二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            4,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            4,
+            "二百五十五"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "相同数位对齐，从个位减起。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三减八不够减，从十位退一，十三减八得五。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "十位只剩一，不够减六，",
+          {
+            "ctx": "认真想"
+          }
+        ],
+        [
+          "墨",
+          "再从百位退一，十一减六得五！"
+        ],
+        [
+          "柚",
+          "百位退一剩四，四减二得二，还剩二百五十五本。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_noborrow",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "4865 − 2341 = ？",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 660,
+          "a": "4865",
+          "b": "2341",
+          "res": "2524",
+          "op": "-",
+          "carries": {},
+          "line": 0,
+          "s": 1.25
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "算到哪一位，就写在哪一位下面",
+          "x": 540,
+          "y": 1060,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不退位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.5
+        },
+        {
+          "at": [
+            1,
+            "写在哪一位下面"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "不退位的减法，也是从个位减起吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "对，算到哪一位，就写在哪一位下面。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "vadd",
+          "x": 290,
+          "y": 580,
+          "a": "742",
+          "b": "358",
+          "res": "494",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.0
+        },
+        {
+          "id": "r",
+          "type": "vadd",
+          "x": 790,
+          "y": 580,
+          "a": "742",
+          "b": "358",
+          "res": "384",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 0,
+          "s": 1.0
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "退位后，前一位要减去 1",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七百四十二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "七百四十二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "七百四十二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "退位后"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "要减去一"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "要减去一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.55
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三百八十四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七百四十二减三百五十八，等于四百九十四！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "退位后前一位要减去一，正确是三百八十四。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "503 − 178 = ？",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 660,
+          "a": "503",
+          "b": "178",
+          "res": "325",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 0,
+          "s": 1.25
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十位是零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十位是零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从百位退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "给个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "十三减八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "九减七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "end"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五百零三减一百七十八，十位是零怎么办？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "先从百位退一，十位变成十。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "十位再退一给个位，十位剩九。"
+        ],
+        [
+          "墨",
+          "十三减八得五，九减七得二，四减一得三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "相同数位对齐，从个位减起；",
+            "哪一位不够减，从前一位退 1，",
+            "本位加 10 再减；",
+            "前一位别忘了减去退的 1。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同数位对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不够减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加十再减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "别忘了"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：相同数位对齐，从个位减起；不够减就退一，本位加十再减，前一位别忘了减去一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 844,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 640,
+          "a": "612",
+          "b": "347",
+          "res": "265",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 0,
+          "s": 1.25
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百六十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二百六十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "二百六十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二百六十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "二百六十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六百一十二减三百四十七等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "两次退位，等于二百六十五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy bookshop; the shelves have a few gaps where books were sold; the bunny girl and the penguin stand behind the counter smiling, the penguin holding a small notebook",
+      "action": "The penguin shows the notebook to the camera proudly, the bunny girl gives a thumbs up and waves.",
+      "lines": [
+        [
+          "柚",
+          "不够减就退一，前一位记得减一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学怎样验算减法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

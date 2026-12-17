@@ -1,0 +1,1132 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数除法",
+  "ep_title": "商0和添0再除",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen counter with three empty glass jars in a row and a big paper bag of colorful candies. The penguin holds the candy bag and looks at the jars with a confused face; the bunny girl stands next to him holding a small spoon",
+      "action": "The penguin lifts the candy bag and frowns at the three jars, then the bunny girl smiles and taps the first jar with her spoon.",
+      "lines": [
+        [
+          "墨",
+          "二点一六千克糖平均装三罐，二比三还小，不够商呀！",
+          {
+            "ctx": "犯难"
+          }
+        ],
+        [
+          "柚",
+          "整数部分不够除，就商零，点上小数点！",
+          {
+            "ctx": "笑着提示"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "2.16 ÷ 3 = ?",
+          "x": 540,
+          "y": 300,
+          "size": 72,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 560,
+          "type": "vdiv",
+          "a": "2.16",
+          "b": "3",
+          "q": "0.72",
+          "rows": [
+            {
+              "t": "21",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "6",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "6",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1160,
+          "lines": [
+            "2.16 ÷ 3 = [r]0.72[/]（千克）"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "二除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "落下六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "落下六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            0,
+            "点上"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "零点七二"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二除以三不够商，个位上商零，点上小数点。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再看二十一，商七；落下六，商二。"
+        ],
+        [
+          "墨",
+          "商是零点七二，每罐零点七二千克！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_addzero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "7.4 ÷ 4 = ?",
+          "x": 540,
+          "y": 270,
+          "size": 66,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 470,
+          "type": "vdiv",
+          "a": "7.40",
+          "b": "4",
+          "q": "1.85",
+          "rows": [
+            {
+              "t": "4",
+              "col": 2,
+              "line": true
+            },
+            {
+              "t": "34",
+              "col": 1,
+              "down": 1
+            },
+            {
+              "t": "32",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "20",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "20",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "padA": 1,
+          "fs": 90,
+          "cw": 84
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "小数末尾添0，大小不变：7.4 = 7.40",
+          "x": 540,
+          "y": 1190,
+          "size": 48,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            0,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "商八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "商八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "商八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "末尾添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "za",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大小不变"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            2,
+            "落下零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "落下零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r4",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L4",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r5",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            3,
+            "一点八五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七点四除以四，商一，落下四，商八，还余二！",
+          {
+            "ctx": "着急"
+          }
+        ],
+        [
+          "柚",
+          "有余数，就在被除数末尾添零，大小不变。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "落下零，二十除以四，商五。"
+        ],
+        [
+          "墨",
+          "点上小数点，商是一点八五！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_both",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "再来一题：1.2 ÷ 8",
+          "x": 540,
+          "y": 280,
+          "size": 64,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 500,
+          "type": "vdiv",
+          "a": "1.20",
+          "b": "8",
+          "q": "0.15",
+          "rows": [
+            {
+              "t": "8",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "40",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "40",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "padA": 1,
+          "fs": 90,
+          "cw": 84
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1170,
+          "lines": [
+            "1.2 ÷ 8 = [r]0.15[/]"
+          ],
+          "fs": 66,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            0,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "za",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "零点一五"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一不够除，商零点小数点；十二除以八，商一，余四。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "对，余四就添零，四十除以八，商五。",
+          {
+            "ctx": "鼓励"
+          }
+        ],
+        [
+          "墨",
+          "两招都用上，等于零点一五！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "7.4 ÷ 4 = 1.8……2"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 640,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "7.4 ÷ 4 = [r]1.85[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1030,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "余二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "一点八五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一点八五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我写成一点八，余二，不就行了？",
+          {
+            "ctx": "偷懒"
+          }
+        ],
+        [
+          "柚",
+          "不对，小数除法有余数，要添零继续除。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "一直除到没有余数，商是一点八五。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "整数部分不够除：",
+            "商0，点上小数点",
+            "有余数：添0再除"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不够除"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "点上"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：整数部分不够除，商零，点上小数点；有余数，添零再除。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "0.3 ÷ 6 = ?"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "0.3 ÷ 6 = [r]0.05[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "零点零五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点零五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：零点三除以六，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "商零，再商零，添零再除，零点零五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen counter; three glass jars are now filled with colorful candies. The bunny girl and the penguin stand behind the jars, smiling",
+      "action": "The penguin happily hugs one candy jar, then the bunny girl gives a thumbs up and talks.",
+      "lines": [
+        [
+          "柚",
+          "不够除就商零，有余数就添零再除！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学除数是小数的除法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1061 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "数量间的加减关系",
+  "ep_title": "求总数用加法",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 数量间的加减关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny farmyard with a wooden fence and green grass; a group of fluffy yellow chicks pecking on the grass and a few more chicks running in through the gate; the bunny girl and the penguin crouch by the fence watching",
+      "action": "More little chicks hop in through the gate to join the others; the penguin points at them excitedly, the bunny girl smiles.",
+      "lines": [
+        [
+          "墨",
+          "院子里有八只小鸡，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "又跑来五只，一共几只？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_draw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "chick",
+          "n": 8,
+          "cols": 4,
+          "size": 50,
+          "gap": 115,
+          "x": 300,
+          "y": 580
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "chick",
+          "n": 5,
+          "cols": 3,
+          "size": 50,
+          "gap": 115,
+          "x": 800,
+          "y": 580,
+          "hidden": true
+        },
+        {
+          "id": "br",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 110,
+          "y1": 770,
+          "x2": 970,
+          "y2": 770,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bra",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 110,
+          "y1": 742,
+          "x2": 110,
+          "y2": 770,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "brb",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 970,
+          "y1": 742,
+          "x2": 970,
+          "y2": 770,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "brt",
+          "type": "text",
+          "text": "? 只",
+          "x": 540.0,
+          "y": 822,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "8 只",
+          "x": 300,
+          "y": 420,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "5 只",
+          "x": 800,
+          "y": 420,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "8 + 5 = [r]13[/]（只）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "求总数，用加法",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "原来八只"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "又来五只"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "又来五只"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            2,
+            "一共几只"
+          ],
+          "do": "show",
+          "obj": "br"
+        },
+        {
+          "at": [
+            2,
+            "一共几只"
+          ],
+          "do": "show",
+          "obj": "bra"
+        },
+        {
+          "at": [
+            2,
+            "一共几只"
+          ],
+          "do": "show",
+          "obj": "brb"
+        },
+        {
+          "at": [
+            2,
+            "一共几只"
+          ],
+          "do": "show",
+          "obj": "brt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "用加法"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "八加五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "十三只"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "画个图，看得更清楚。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "原来八只，又来五只。"
+        ],
+        [
+          "墨",
+          "问一共几只，就是合起来！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "求总数用加法，八加五，十三只。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 540,
+          "y": 400,
+          "top": "13",
+          "parts": [
+            "8",
+            "5"
+          ],
+          "up": true,
+          "w": 380,
+          "h": 220,
+          "fs": 110,
+          "tk": 0,
+          "k": 1,
+          "p0": 0,
+          "p1": 0
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "部分数",
+          "x": 350,
+          "y": 290,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "部分数",
+          "x": 730,
+          "y": 290,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "总数",
+          "x": 540,
+          "y": 760,
+          "size": 56,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "部分数 + 部分数 = 总数"
+          ],
+          "fs": 78,
+          "build": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "合起来，用加法",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八和五"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八和五"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两个部分"
+          ],
+          "do": "show",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            0,
+            "两个部分"
+          ],
+          "do": "show",
+          "obj": "pb"
+        },
+        {
+          "at": [
+            1,
+            "合起来"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "tk",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "总数"
+          ],
+          "do": "show",
+          "obj": "tt"
+        },
+        {
+          "at": [
+            2,
+            "部分数加部分数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "show",
+          "obj": "h"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "八和五，是两个部分。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "合起来的十三，是总数。"
+        ],
+        [
+          "墨",
+          "部分数加部分数，等于总数！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "一共几朵？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "红花 30 朵，黄花 25 朵",
+          "x": 540,
+          "y": 440,
+          "size": 54
+        },
+        {
+          "id": "r1",
+          "type": "poly",
+          "x": 340,
+          "y": 590,
+          "pts": [
+            [
+              -240.0,
+              -40.0
+            ],
+            [
+              240.0,
+              -40.0
+            ],
+            [
+              240.0,
+              40.0
+            ],
+            [
+              -240.0,
+              40.0
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "v1",
+          "type": "text",
+          "text": "30",
+          "x": 340,
+          "y": 590,
+          "size": 60,
+          "color": "#e03131"
+        },
+        {
+          "id": "r2",
+          "type": "poly",
+          "x": 780,
+          "y": 590,
+          "pts": [
+            [
+              -200.0,
+              -40.0
+            ],
+            [
+              200.0,
+              -40.0
+            ],
+            [
+              200.0,
+              40.0
+            ],
+            [
+              -200.0,
+              40.0
+            ]
+          ],
+          "fill": "#ffec99",
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "v2",
+          "type": "text",
+          "text": "25",
+          "x": 780,
+          "y": 590,
+          "size": 60,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "br",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 100,
+          "y1": 680,
+          "x2": 980,
+          "y2": 680,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bra",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 100,
+          "y1": 652,
+          "x2": 100,
+          "y2": 680,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "brb",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 980,
+          "y1": 652,
+          "x2": 980,
+          "y2": 680,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "brt",
+          "type": "text",
+          "text": "? 朵",
+          "x": 540.0,
+          "y": 732,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "30 + 25 = [r]55[/]（朵）"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三十朵"
+          ],
+          "do": "pulse",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二十五朵"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            0,
+            "二十五朵"
+          ],
+          "do": "show",
+          "obj": "v2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一共几朵"
+          ],
+          "do": "show",
+          "obj": "br"
+        },
+        {
+          "at": [
+            1,
+            "一共几朵"
+          ],
+          "do": "show",
+          "obj": "bra"
+        },
+        {
+          "at": [
+            1,
+            "一共几朵"
+          ],
+          "do": "show",
+          "obj": "brb"
+        },
+        {
+          "at": [
+            1,
+            "一共几朵"
+          ],
+          "do": "show",
+          "obj": "brt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三十加二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十五朵"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "红花三十朵，黄花二十五朵。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "一共几朵？也是求总数。",
+          {
+            "ctx": "提示"
+          }
+        ],
+        [
+          "墨",
+          "三十加二十五，五十五朵！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "又来了 4 只，一共几只？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "bunny",
+          "n": 9,
+          "cols": 9,
+          "size": 40,
+          "gap": 100,
+          "x": 540,
+          "y": 540
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "bunny",
+          "n": 4,
+          "cols": 4,
+          "size": 40,
+          "gap": 100,
+          "x": 540,
+          "y": 700,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 400,
+          "y": 900,
+          "lines": [
+            "9 − 4 = 5"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 720,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 450,
+          "y": 1040,
+          "lines": [
+            "9 + 4 = [r]13[/]（只）"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 1040,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "又来了四只"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九减四"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "合起来"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            3,
+            "十三只"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "十三只"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "九只兔子，又来了四只。",
+          {
+            "ctx": "讲故事"
+          }
+        ],
+        [
+          "墨",
+          "一个大数一个小数，九减四！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "又来了，是合起来呀！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "用加法，九加四，十三只。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 70,
+          "lines": [
+            "知道两部分，求总数",
+            "用加法",
+            "部分数 + 部分数 = 总数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两部分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用加法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "部分数加部分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：知道两部分，求总数，用加法。",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "部分数加部分数，等于总数！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 870,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "树上有 16 只鸟，",
+            "又飞来 7 只，",
+            "一共几只？"
+          ],
+          "fs": 72
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "16 + 7 = 23（只）",
+          "x": 540,
+          "y": 870,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 870,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "二十三只"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二十三只"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：树上十六只鸟，又飞来七只，一共几只？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "求总数用加法，十六加七，二十三只！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny farmyard; all the fluffy yellow chicks gather together around a small bowl of grain; the bunny girl and the penguin sprinkle grain for them",
+      "action": "The chicks peck happily; the two friends look at each other, smile and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "合起来求总数，就用加法！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学用减法求另一部分！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

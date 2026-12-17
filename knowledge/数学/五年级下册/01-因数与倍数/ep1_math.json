@@ -1,0 +1,773 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "因数与倍数",
+  "ep_title": "因数和倍数的意义",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 因数与倍数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright cozy classroom; the bunny girl and the penguin stand at a wooden table covered with twelve small square wooden tiles; the penguin has neatly arranged the tiles into three equal rows",
+      "action": "The penguin points proudly at the rows of tiles and speaks, then the bunny girl leans in with a knowing smile and answers.",
+      "lines": [
+        [
+          "墨",
+          "十二块方砖，我摆成了三排，每排正好四块！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "这里面就藏着因数和倍数的秘密呢。",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_eq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 420,
+          "w": 440,
+          "h": 330,
+          "cols": 4,
+          "rows": 3,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "12 ÷ 3 = 4"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "nr",
+          "type": "text",
+          "text": "商是整数，没有余数",
+          "x": 540,
+          "y": 830,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "[b]3[/] 和 [b]4[/] 是 [r]12[/] 的[o]因数[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "lines": [
+            "[r]12[/] 是 [b]3[/] 和 [b]4[/] 的[o]倍数[/]"
+          ],
+          "fs": 66,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "十二除以三等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "没有余数"
+          ],
+          "do": "show",
+          "obj": "nr",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "因数"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "倍数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二除以三等于四，商是整数，没有余数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "我们就说，三和四是十二的因数。"
+        ],
+        [
+          "墨",
+          "那十二就是三和四的倍数喽？",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_dep",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "12 是倍数，3 是因数"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 530,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "因数和倍数相互依存",
+          "x": 540,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "3 是 12 的因数",
+            "12 是 3 的倍数"
+          ],
+          "fs": 72,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二是倍数"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不能单独说"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "相互依存"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三是十二的因数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "十二是三的倍数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我知道了，十二是倍数，三是因数！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "不能单独说！因数和倍数是相互依存的。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "要说三是十二的因数，十二是三的倍数。"
+        ]
+      ]
+    },
+    {
+      "id": "04_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "candy",
+          "n": 18,
+          "cols": 6,
+          "group": 3,
+          "gk": 0,
+          "size": 40,
+          "gap": 112,
+          "x": 540,
+          "y": 410
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 690,
+          "lines": [
+            "18 ÷ 6 = 3"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 890,
+          "lines": [
+            "[b]6[/] 和 [b]3[/] 是 [r]18[/] 的因数"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "[r]18[/] 是 [b]6[/] 和 [b]3[/] 的倍数"
+          ],
+          "fs": 66,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十八除以六"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "等于三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八的因数"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八是六和三的倍数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我也来一个：十八除以六等于三。",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "对，六和三是十八的因数，十八是六和三的倍数。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "7 ÷ 2 = 3 …… [r]1[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "有余数",
+          "x": 540,
+          "y": 610,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "x",
+          "type": "math",
+          "x": 540,
+          "y": 830,
+          "lines": [
+            "不能说 2 是 7 的因数"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 990,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七除以二等于三余一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "有余数"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不能说"
+          ],
+          "do": "set",
+          "obj": "x",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七除以二等于三余一，二是七的因数吗？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "不是！有余数，就不能说二是七的因数。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "整数除法中，商是整数且没有余数",
+            "除数和商是被除数的因数",
+            "被除数是除数和商的倍数",
+            "因数和倍数相互依存"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "因数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "倍数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "相互依存"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：整数除法里，商是整数且没有余数，",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "除数和商是被除数的因数，被除数是除数和商的倍数。"
+        ],
+        [
+          "墨",
+          "而且它们相互依存！",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "35 ÷ 5 = 7"
+          ],
+          "fs": 96,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "[b]5[/] 和 [b]7[/] 是 [r]35[/] 的因数",
+            "[r]35[/] 是 [b]5[/] 和 [b]7[/] 的倍数"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "三十五的因数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "倍数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十五除以五等于七，谁是谁的因数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五和七是三十五的因数，三十五是五和七的倍数！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "A bright cozy classroom; the bunny girl and the penguin stand at a wooden table with the twelve square tiles; both friends give a high five over the tiles",
+      "action": "The two friends cheer and wave happily at the camera, the bunny girl speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "因数和倍数，一定要说清谁是谁的！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来找一个数的因数和倍数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

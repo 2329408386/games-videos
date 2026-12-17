@@ -1,0 +1,1002 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "等体积的圆柱和圆锥",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A juice stand on a sunny table; a tall clear cone-shaped glass and a short clear cylinder-shaped glass are both filled with orange juice; the penguin holds the tall cone glass, the bunny girl holds the short cylinder glass",
+      "action": "The penguin compares the two glasses, tilting his head in surprise; the bunny girl lifts her short glass and smiles knowingly.",
+      "lines": [
+        [
+          "墨",
+          "这两杯果汁一样多，可是一个高一个矮！",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "体积相等的圆柱和圆锥，藏着三倍的秘密！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_sameH",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "体积相等，高也相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 730.0,
+          "size": 160,
+          "hr": 1.625,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 740,
+          "y": 730.0,
+          "size": 277.12812921102034,
+          "hr": 0.938194187433142,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "lt",
+          "type": "poly",
+          "x": 160,
+          "y": 600,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              760,
+              0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "hidden": false
+        },
+        {
+          "id": "sa",
+          "type": "text",
+          "text": "S",
+          "x": 300,
+          "y": 930,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "sc",
+          "type": "text",
+          "text": "3S",
+          "x": 740,
+          "y": 930,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "圆锥底面积是圆柱的 3 倍",
+          "x": 540,
+          "y": 1090,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "高也"
+          ],
+          "do": "pulse",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            1,
+            "底面积"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "底面积"
+          ],
+          "do": "show",
+          "obj": "sa",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三倍"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三倍"
+          ],
+          "do": "show",
+          "obj": "sc",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三倍"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "体积相等、高也相等的圆柱和圆锥，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "圆锥的底面积是圆柱的三倍。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "为什么是 3 倍？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "V柱 = S柱 × h",
+            "V锥 = {1/3} × S锥 × h",
+            "体积相等 → [r]S锥 = 3 × S柱[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "为什么"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "体积才一样"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "为什么是三倍呢？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "圆锥要乘三分之一，底面就得大三倍，体积才一样。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_sameS",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "体积相等，底面积也相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 805.0,
+          "size": 220,
+          "hr": 0.5,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 740,
+          "y": 695.0,
+          "size": 220,
+          "hr": 1.5,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ha",
+          "type": "poly",
+          "x": 440,
+          "y": 750,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              110
+            ]
+          ],
+          "fill": "none",
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "hat",
+          "type": "text",
+          "text": "h",
+          "x": 475,
+          "y": 805.0,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "hk",
+          "type": "poly",
+          "x": 880,
+          "y": 530,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              330
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "hidden": false
+        },
+        {
+          "id": "hkt",
+          "type": "text",
+          "text": "3h",
+          "x": 935,
+          "y": 695.0,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "圆锥的高是圆柱的 3 倍",
+          "x": 540,
+          "y": 1090,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底面积"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "底面积"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三倍"
+          ],
+          "do": "show",
+          "obj": "hkt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三倍"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要是体积和底面积都相等呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "那圆锥的高就是圆柱的三倍！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：体积、高相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 730.0,
+          "size": 160,
+          "hr": 1.625,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 740,
+          "y": 730.0,
+          "size": 277.12812921102034,
+          "hr": 0.938194187433142,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "sa",
+          "type": "text",
+          "text": "12cm²",
+          "x": 300,
+          "y": 930,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "sc",
+          "type": "text",
+          "text": "?",
+          "x": 740,
+          "y": 930,
+          "size": 56,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "lines": [
+            "S锥 = 12 × 3 = [r]36[/]（cm²）"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十二乘三"
+          ],
+          "do": "text",
+          "obj": "sc",
+          "text": "36cm²",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "体积和高相等，圆柱底面积十二平方厘米，圆锥呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "十二乘三，三十六平方厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：体积、底面积相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 805.0,
+          "size": 220,
+          "hr": 0.5,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 740,
+          "y": 695.0,
+          "size": 220,
+          "hr": 1.5,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ha",
+          "type": "text",
+          "text": "6dm",
+          "x": 300,
+          "y": 665,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 450,
+          "y": 990,
+          "lines": [
+            "h锥 = 6 ÷ 3 = 2"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 780,
+          "y": 990,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "lines": [
+            "h锥 = 6 × 3 = [r]18[/]（dm）"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二分米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "反啦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "高三倍"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "圆柱高六分米，那圆锥高二分米！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "反啦，圆锥要高三倍，是十八分米。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex3",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例三：反过来",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 805.0,
+          "size": 220,
+          "hr": 0.5,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 740,
+          "y": 695.0,
+          "size": 220,
+          "hr": 1.5,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "hk",
+          "type": "text",
+          "text": "9dm",
+          "x": 860,
+          "y": 490,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "ha",
+          "type": "text",
+          "text": "?",
+          "x": 300,
+          "y": 665,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "lines": [
+            "h柱 = 9 ÷ 3 = [r]3[/]（dm）"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "九除以三"
+          ],
+          "do": "text",
+          "obj": "ha",
+          "text": "3dm",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三分米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，圆锥高九分米，等体积、等底面积的圆柱呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "九除以三，圆柱高三分米！",
+          {
+            "ctx": "思考后回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "体积、高相等：S锥 = 3 × S柱",
+            "体积、底面积相等：h锥 = 3 × h柱",
+            "圆柱的底面积或高是圆锥的 1/3"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底面积是"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高是"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三分之一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：体积和高相等，圆锥底面积是圆柱的三倍；体积和底面积相等，圆锥的高是圆柱的三倍，反过来就是三分之一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：体积和高都相等，圆锥底面积二十七平方厘米，圆柱呢？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "二十七除以三，九平方厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 670.0,
+          "size": 160,
+          "hr": 1.625,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 740,
+          "y": 670.0,
+          "size": 277.12812921102034,
+          "hr": 0.938194187433142,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "sc",
+          "type": "text",
+          "text": "27cm²",
+          "x": 740,
+          "y": 870,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "sa",
+          "type": "text",
+          "text": "?",
+          "x": 300,
+          "y": 870,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "S柱 = 27 ÷ 3 = 9（cm²）",
+          "x": 480,
+          "y": 1100,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 927,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "九平方厘米"
+          ],
+          "do": "text",
+          "obj": "sa",
+          "text": "9cm²"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same juice stand; the tall cone glass and the short cylinder glass stand side by side, the penguin and the bunny girl each hold up three fingers",
+      "action": "The penguin and the bunny girl clink their juice glasses, take a sip, laugh, and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "体积相等，一个乘三，一个除以三！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，把石头放进水里算体积！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

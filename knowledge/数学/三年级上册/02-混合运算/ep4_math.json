@@ -1,0 +1,643 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "混合运算",
+  "ep_title": "添括号结果不变",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 混合运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom corner. Next to a small easel with a completely blank green chalkboard (nothing written on it) the penguin holds up two curved wooden bracket-shaped toy pieces, one in each flipper, looking curious; the bunny girl stands beside him smiling mysteriously",
+      "action": "The penguin waves the two curved pieces and asks curiously; then the bunny girl leans in with a secretive smile and answers.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，给算式加上括号，结果一定会变吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "不一定，这里面藏着一个小秘密！",
+          {
+            "ctx": "神秘、俏皮"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_addsub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 650,
+          "lines": [
+            "42 − 38 + 27 = 31",
+            "42 − ([r]38 − 27[/])",
+            "= 42 − 11",
+            "= 31"
+          ],
+          "fs": 88,
+          "hidden": false,
+          "lh": 128
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "加号变成减号",
+          "x": 540,
+          "y": 1130,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "加上括号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "变成减号"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "四十二减十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四十二减三十八加二十七，等于三十一。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "加上括号，里面的加号要变成减号。",
+          {
+            "ctx": "耐心讲解，强调“变成减号”"
+          }
+        ],
+        [
+          "墨",
+          "四十二减十一，也等于三十一！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_muldiv",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 650,
+          "lines": [
+            "48 ÷ 6 × 2 = 16",
+            "48 ÷ ([r]6 ÷ 2[/])",
+            "= 48 ÷ 3",
+            "= 16"
+          ],
+          "fs": 88,
+          "hidden": false,
+          "lh": 128
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "乘号变成除号",
+          "x": 540,
+          "y": 1130,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "加上括号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "变成除号"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那四十八除以六乘二呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "加上括号，乘号变成除号，四十八除以三，还是十六。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "42 − (38 [r]+[/] 27)",
+            "= 42 − 65 ？"
+          ],
+          "fs": 88,
+          "hidden": false,
+          "lh": 128
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 534,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "42 − (38 [g]−[/] 27)",
+            "= 31"
+          ],
+          "fs": 88,
+          "hidden": true,
+          "lh": 128
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 965,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "六十五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "结果才不变"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "结果才不变"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我加上括号，里面还写加号，行不行？",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不行哦！四十二减六十五，都不够减了。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "括号里的符号要跟着变，结果才不变。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "只有加、减法或只有乘、除法",
+            "加上括号后，括号里的",
+            "运算符号和运算顺序变了",
+            "但结果不变"
+          ],
+          "fs": 58,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "只有加减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加上括号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "顺序变了"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "结果不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：只有加减或只有乘除，加上括号后，括号里的符号和顺序变了，结果不变。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 920,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "100 − 40 + 20 = 80",
+            "100 − (40 ◯ 20)"
+          ],
+          "fs": 84,
+          "hidden": false,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 920,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "加上括号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "100 − (40 [r]−[/] 20) = 80",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "八十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一百减四十加二十，加上括号，圈里该填什么号？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "填减号！一百减二十，还是八十。",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright classroom corner next to a small easel with a completely blank green chalkboard (nothing written on it). The penguin holds the two curved wooden bracket-shaped toy pieces up happily; the bunny girl gives a thumbs up and smiles",
+      "action": "The penguin happily waves the curved pieces and talks; then the bunny girl gives a thumbs up to the camera and talks.",
+      "lines": [
+        [
+          "墨",
+          "符号跟着变，结果就不变，真神奇！",
+          {
+            "ctx": "惊喜、开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来学一个巧算的好办法！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

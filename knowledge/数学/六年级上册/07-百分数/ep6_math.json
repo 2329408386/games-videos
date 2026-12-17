@@ -1,0 +1,696 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "百分数",
+  "ep_title": "折扣",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 百分数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright cozy clothing shop; colorful jackets hang on a rack, a big red sale banner with no writing hangs above; the penguin holds up a blue jacket excitedly, the bunny girl stands beside him holding a small shopping bag",
+      "action": "The penguin holds the jacket up and asks excitedly, then the bunny girl shakes her head gently with a smile.",
+      "lines": [
+        [
+          "墨",
+          "这件衣服打八折，是便宜了百分之八十吗？",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "不是哦，八折是按原价的百分之八十卖！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "u",
+          "type": "text",
+          "text": "原价",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 440,
+          "w": 900,
+          "h": 140,
+          "cols": 10,
+          "rows": 1
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "现价：8 份",
+          "x": 400,
+          "y": 580,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "便宜：2 份",
+          "x": 860,
+          "y": 580,
+          "size": 44,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "八折 = {8/10} = [r]80%[/]",
+            "八五折 = [r]85%[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十份"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "八份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "八份"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "八份"
+          ],
+          "do": "show",
+          "obj": "b",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "百分之八十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八五折"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把原价平均分成十份，八折就是只付其中八份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "八折是十分之八，也就是百分之八十；八五折是百分之八十五。"
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "原价 200 元，打八折",
+          "x": 540,
+          "y": 300,
+          "size": 58,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "现价 = 200 × 80% = [r]160[/]（元）",
+            "便宜 = 200 × (1 − 80%) = [g]40[/]（元）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "或：200 − 160 = 40（元）",
+          "x": 540,
+          "y": 960,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘百分之八十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "便宜"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十元"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "原价两百元，现价就是两百乘百分之八十，一百六十元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "便宜了两百乘一减百分之八十，是四十元！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "八折 → 便宜 80%",
+            "200 × 80% = 160（元）便宜？"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 640,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "八折 → 付原价的 80%",
+            "便宜的是 [r]20%[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 140,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "便宜了"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百六十元"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "付的"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "百分之二十"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之二十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我还以为八折是便宜了一百六十元呢！",
+          {
+            "ctx": "不好意思"
+          }
+        ],
+        [
+          "柚",
+          "不对，八折是付的钱占百分之八十，只便宜了百分之二十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_back",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 430,
+          "lines": [
+            "现价 90 元，打九折，原价？",
+            "90 ÷ 90% = [r]100[/]（元）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "原价 150 元，现价 120 元，打几折？",
+            "120 ÷ 150 = 80% → [r]八折[/]"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九十元"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百元"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百五十元"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "就是八折"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "打九折卖九十元，原价是九十除以百分之九十，一百元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "一百五十元卖一百二十元，相除是百分之八十，就是八折！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "几折就是十分之几，百分之几十",
+            "现价 = 原价 × 折扣",
+            "原价 = 现价 ÷ 折扣",
+            "便宜的钱 = 原价 × (1 − 折扣)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几折"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "现价"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "原价等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：几折就是百分之几十；现价等于原价乘折扣，原价等于现价除以折扣。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "原价 50 元，打六折，现价？",
+          "x": 540,
+          "y": 540,
+          "size": 66,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "50 × 60% = [r]30[/]（元）"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "乘百分之六十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：原价五十元的书包打六折，现价多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五十乘百分之六十，是三十元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy clothing shop; the penguin happily wears the new blue jacket and spins around, the bunny girl claps with her shopping bag",
+      "action": "The penguin spins around showing the jacket, the bunny girl claps and speaks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "几折就是百分之几十，买东西会算账啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们去银行学利息！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

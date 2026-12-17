@@ -1,0 +1,778 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "因数与倍数",
+  "ep_title": "5的倍数的特征",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 因数与倍数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny classroom; the penguin holds up both flippers and counts on them, the bunny girl sits at a desk with a notebook",
+      "action": "The penguin counts five by five while waving his flippers, then the bunny girl looks up from her notebook and asks.",
+      "lines": [
+        [
+          "墨",
+          "五个五个地数：五、十、十五、二十……",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "五的倍数，个位有什么特点呢？",
+          {
+            "ctx": "引导"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_five",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 460,
+          "rows": [
+            [
+              "5",
+              "10",
+              "15",
+              "20",
+              "25"
+            ],
+            [
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          ],
+          "cw": 150,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff",
+          "build": true
+        },
+        {
+          "id": "g",
+          "type": "text",
+          "text": "个位：0 或 5",
+          "x": 540,
+          "y": 730,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "个位上是 [r]0[/] 或 [r]5[/] 的数",
+            "都是 5 的倍数"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 105
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "排一排"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "排一排"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不是零就是五"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "个位上"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "都是五的倍数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把五的倍数排一排，看个位。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "个位不是零就是五！",
+          {
+            "ctx": "发现"
+          }
+        ],
+        [
+          "柚",
+          "对，个位上是零或五的数，都是五的倍数。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_both",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "2 的倍数，个位：[r]0[/]、2、4、6、8"
+          ],
+          "fs": 62
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "5 的倍数，个位：[r]0[/]、5"
+          ],
+          "fs": 62
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "同时是 2 和 5 的倍数：个位是 0",
+          "x": 540,
+          "y": 780,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "10、20、30、40 ……",
+          "x": 540,
+          "y": 960,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二的倍数"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            0,
+            "五的倍数"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "只有零"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "个位上是零"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "既是二的倍数又是五的倍数，个位必须是几？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "两边都有的只有零！",
+          {
+            "ctx": "发现"
+          }
+        ],
+        [
+          "柚",
+          "所以同时是二和五的倍数，个位上是零。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_min",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "同时是 2 和 5 的倍数",
+          "x": 540,
+          "y": 360,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "最小的两位数：[r]10[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "最小的三位数：[r]100[/]"
+          ],
+          "fs": 72,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "同时是二和五的倍数，最小的两位数是几？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "是十！最小的三位数是一百。",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "2[r]5[/] 是 2 和 5 的倍数"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 540,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "25 只是 5 的倍数",
+            "个位不是 0，不是 2 的倍数"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 110,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "只是"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "只是五的倍数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "个位不是零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十五个位是五，是二和五的倍数！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "它只是五的倍数，个位不是零，就不是二的倍数。",
+          {
+            "ctx": "耐心纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "rows": [
+            [
+              "35",
+              "60",
+              "82",
+              "105"
+            ]
+          ],
+          "cw": 190,
+          "rh": 130,
+          "fs": 70,
+          "head": "#ffffff"
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "5 的倍数：35、60、105",
+          "x": 540,
+          "y": 680,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "text",
+          "text": "同时是 2 和 5 的倍数：60",
+          "x": 540,
+          "y": 860,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "哪些"
+          ],
+          "do": "pulse",
+          "obj": "t",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "三十五、六十、一百零五"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三十五、六十、一百零五"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十五、六十、一百零五"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三十五、六十、一百零五"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop",
+          "delay": 1
+        },
+        {
+          "at": [
+            1,
+            "只有六十"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十五、六十、八十二、一百零五，哪些是五的倍数？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "三十五、六十、一百零五；同时是二和五的倍数只有六十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "个位上是 0 或 5 的数是 5 的倍数",
+            "同时是 2 和 5 的倍数：个位是 0",
+            "最小两位数 10，最小三位数 100"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五的倍数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同时是二和五"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：个位是零或五，是五的倍数；个位是零，同时是二和五的倍数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "37[r]□[/] 同时是 2 和 5 的倍数",
+            "□ 里填几？"
+          ],
+          "fs": 66,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "37[r]0[/]"
+          ],
+          "fs": 120,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 760,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "填零"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三百七十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三百七十几同时是二和五的倍数，个位填几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "填零！三百七十。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom; the penguin and the bunny girl hold up both hands with all fingers spread, laughing",
+      "action": "The two friends cheer and wave happily at the camera, the bunny girl speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "看个位，零和五最好认！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，三的倍数可就不看个位啦！",
+          {
+            "ctx": "神秘地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

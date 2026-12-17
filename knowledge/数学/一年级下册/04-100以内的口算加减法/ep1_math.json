@@ -1,0 +1,995 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100 以内的口算加减法",
+  "ep_title": "整十数加减和两位数加一位数",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100 以内的口算加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny apple orchard with green trees full of red apples; two wooden baskets of apples on the grass; the penguin holds one basket, the bunny girl holds the other basket",
+      "action": "The penguin lifts his basket proudly, the bunny girl puts her basket next to his and tilts her head, thinking.",
+      "lines": [
+        [
+          "墨",
+          "我摘了三十个苹果！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "我摘了二十个，一共几个呢？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_tens",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "30 + 20 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 3,
+          "cols": 3,
+          "size": 85,
+          "gap": 136.0,
+          "x": 300.0,
+          "y": 560
+        },
+        {
+          "id": "bb",
+          "type": "items",
+          "kind": "bundle",
+          "n": 2,
+          "cols": 2,
+          "size": 85,
+          "gap": 136.0,
+          "x": 800.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "3 个十",
+          "x": 300,
+          "y": 770,
+          "size": 66,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "2 个十",
+          "x": 800,
+          "y": 770,
+          "size": 66,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "+",
+          "x": 560,
+          "y": 560,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "3 个十 + 2 个十 = 5 个十",
+            "30 + 20 = [r]50[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三个十"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "show",
+          "obj": "pl"
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "show",
+          "obj": "bb"
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "五十"
+          ],
+          "do": "pulse",
+          "obj": "q"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十是三个十。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十是两个十。"
+        ],
+        [
+          "墨",
+          "合起来是五个十！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "对，五个十就是五十。",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "32 + 5 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 3,
+          "cols": 3,
+          "size": 80,
+          "gap": 128.0,
+          "x": 257.0,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 2,
+          "cols": 2,
+          "size": 80,
+          "gap": 40,
+          "x": 539.0,
+          "y": 560
+        },
+        {
+          "id": "bs",
+          "type": "items",
+          "kind": "stick",
+          "n": 5,
+          "cols": 5,
+          "size": 80,
+          "gap": 40,
+          "x": 840.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "+",
+          "x": 680,
+          "y": 560,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "2 + 5 = 7",
+            "30 + 7 = [r]37[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "个位和个位相加",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加五"
+          ],
+          "do": "show",
+          "obj": "pl"
+        },
+        {
+          "at": [
+            0,
+            "加五"
+          ],
+          "do": "show",
+          "obj": "bs",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二加五"
+          ],
+          "do": "pulse",
+          "obj": "as"
+        },
+        {
+          "at": [
+            1,
+            "二加五"
+          ],
+          "do": "pulse",
+          "obj": "bs"
+        },
+        {
+          "at": [
+            1,
+            "等于七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三十加七"
+          ],
+          "do": "pulse",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            2,
+            "三十七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "个位"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十二加五呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "先算二加五，等于七。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "再算三十加七，是三十七。"
+        ],
+        [
+          "墨",
+          "原来是个位和个位相加！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "32 + 20 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 520,
+          "lines": [
+            "32 + 20 = 34"
+          ],
+          "fs": 100,
+          "build": false,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 470,
+          "y": 850,
+          "lines": [
+            "30 + 20 = 50",
+            "50 + 2 = [r]52[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 930,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "二十是两个十，要和十位相加",
+          "x": 540,
+          "y": 1110,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三十四"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "得五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "五十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "五十二"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十二加二十，等于三十四！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，二十是两个十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "三十加二十得五十，"
+        ],
+        [
+          "柚",
+          "五十再加二，是五十二。"
+        ]
+      ]
+    },
+    {
+      "id": "05_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "70 − 40 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 7,
+          "cols": 7,
+          "size": 80,
+          "gap": 128,
+          "x": 540,
+          "y": 560
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "7 个十 − 4 个十 = 3 个十",
+            "70 − 40 = [r]30[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "减四个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "减四个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "减四个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "减四个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "减四个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "减法也一样，七十减四十，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "七个十减四个十，剩三十。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "54 + 3 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 5,
+          "cols": 5,
+          "size": 62,
+          "gap": 99.2,
+          "x": 324.8,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 4,
+          "cols": 4,
+          "size": 62,
+          "gap": 36,
+          "x": 696.8,
+          "y": 560
+        },
+        {
+          "id": "bs",
+          "type": "items",
+          "kind": "stick",
+          "n": 3,
+          "cols": 3,
+          "size": 62,
+          "gap": 36,
+          "x": 900.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "4 + 3 = 7",
+            "50 + 7 = [r]57[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "+",
+          "x": 815,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五十四加三"
+          ],
+          "do": "show",
+          "obj": "bs",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五十四加三"
+          ],
+          "do": "show",
+          "obj": "pl"
+        },
+        {
+          "at": [
+            1,
+            "得七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五十七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十四加三，我会算！",
+          {
+            "ctx": "自信"
+          }
+        ],
+        [
+          "墨",
+          "四加三得七，是五十七！"
+        ],
+        [
+          "柚",
+          "真棒，算对啦！",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 72,
+          "lines": [
+            "相同数位相加减",
+            "个位和个位算",
+            "十位和十位算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同数位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：相同数位相加减，个位和个位算，十位和十位算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "41 + 30 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "71",
+          "x": 540,
+          "y": 800,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 800,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "七十一"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "七十一"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四十一加三十等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十加三十是七十，再加一，七十一！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny apple orchard; the two baskets of apples are side by side on a picnic cloth; the bunny girl and the penguin sit on the grass eating apples happily",
+      "action": "They each take a bite of a red apple, smile and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "相同数位相加减，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学进位加法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

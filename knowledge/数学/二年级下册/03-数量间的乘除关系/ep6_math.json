@@ -1,0 +1,1072 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "数量间的乘除关系",
+  "ep_title": "解决实际问题：用乘法还是除法",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 数量间的乘除关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright kitchen counter with several cardboard egg cartons and a big basket of white eggs; the penguin holds one egg carefully in both flippers, the bunny girl stands next to the basket",
+      "action": "The penguin looks puzzled at the cartons and the basket; the bunny girl points at the cartons and smiles knowingly.",
+      "lines": [
+        [
+          "墨",
+          "这么多鸡蛋，用乘法还是除法呀？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "别急，看题里的关键词就知道啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "每盒 6 个，4 盒一共多少个？",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "bx0",
+          "type": "rect",
+          "x": 300,
+          "y": 460,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg0",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 300,
+          "y": 460,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx1",
+          "type": "rect",
+          "x": 780,
+          "y": 460,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg1",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 780,
+          "y": 460,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx2",
+          "type": "rect",
+          "x": 300,
+          "y": 700,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg2",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 300,
+          "y": 700,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx3",
+          "type": "rect",
+          "x": 780,
+          "y": 700,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg3",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 780,
+          "y": 700,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "6 × 4 = [r]24[/]（个）"
+          ],
+          "fs": 96,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "bx0"
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "eg0",
+          "delay": 0.15
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "bx1",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "eg1",
+          "delay": 0.44999999999999996
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "bx2",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "eg2",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "bx3",
+          "delay": 0.8999999999999999
+        },
+        {
+          "at": [
+            0,
+            "每盒六个"
+          ],
+          "do": "show",
+          "obj": "eg3",
+          "delay": 1.0499999999999998
+        },
+        {
+          "at": [
+            1,
+            "每盒"
+          ],
+          "do": "pulse",
+          "obj": "q"
+        },
+        {
+          "at": [
+            2,
+            "六乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每盒六个，四盒一共多少个？",
+          {
+            "ctx": "清楚地读题"
+          }
+        ],
+        [
+          "柚",
+          "有每盒，还有一共，就是求四个六。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "用乘法，六乘四等于二十四个！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "24 个鸡蛋，平均放进 4 个盒子",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "pile",
+          "type": "items",
+          "kind": "ball",
+          "n": 24,
+          "cols": 8,
+          "size": 30,
+          "gap": 86,
+          "x": 540,
+          "y": 520,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx0",
+          "type": "rect",
+          "x": 300,
+          "y": 500,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg0",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 300,
+          "y": 500,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx1",
+          "type": "rect",
+          "x": 780,
+          "y": 500,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg1",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 780,
+          "y": 500,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx2",
+          "type": "rect",
+          "x": 300,
+          "y": 740,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg2",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 300,
+          "y": 740,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "bx3",
+          "type": "rect",
+          "x": 780,
+          "y": 740,
+          "w": 300,
+          "h": 200,
+          "rows": 2,
+          "cols": 3,
+          "hidden": true
+        },
+        {
+          "id": "eg3",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 34,
+          "gap": 100,
+          "x": 780,
+          "y": 740,
+          "hidden": true,
+          "color": "#fff3bf"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "24 ÷ 4 = [r]6[/]（个）"
+          ],
+          "fs": 96,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "hide",
+          "obj": "pile"
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "bx0",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "eg0",
+          "delay": 0.35
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "bx1",
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "eg1",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "bx2",
+          "delay": 0.7
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "eg2",
+          "delay": 0.85
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "bx3",
+          "delay": 0.95
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "eg3",
+          "delay": 1.1
+        },
+        {
+          "at": [
+            2,
+            "二十四除以四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十四个鸡蛋，平均放进四个盒子。",
+          {
+            "ctx": "清楚地读题"
+          }
+        ],
+        [
+          "柚",
+          "看到平均分，就用除法。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "二十四除以四，每盒六个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_keys",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "cw": [
+            420,
+            420
+          ],
+          "rh": 120,
+          "fs": 52,
+          "build": true,
+          "rows": [
+            [
+              "用乘法",
+              "用除法"
+            ],
+            [
+              "每……一共……",
+              "平均分成几份"
+            ],
+            [
+              "几个几",
+              "每几个一份"
+            ],
+            [
+              "几倍是多少",
+              "是几倍"
+            ]
+          ],
+          "color": [
+            [
+              "#d0ebff",
+              "#ffe8cc"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一共"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几个几"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平均分成"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "几个一份"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c2_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "是几倍"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看到每、一共、几个几，多半用乘法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "看到平均分成、每几个一份、是几倍，就用除法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "24 个鸡蛋，每盒 6 个，能装几盒？",
+          "x": 540,
+          "y": 330,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "6 × 24 ？"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 520,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "求 24 里面有几个 6",
+          "x": 540,
+          "y": 720,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "24 ÷ 6 = [g]4[/]（盒）"
+          ],
+          "fs": 92,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一定用乘法"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "能装几盒"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "用除法"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "用除法"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "题里有每盒，一定用乘法！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不一定哦，每盒六个，能装几盒，要用除法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "每排 5 棵树，种了 3 排",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "tr",
+          "type": "items",
+          "kind": "tree",
+          "n": 15,
+          "cols": 5,
+          "size": 46,
+          "gap": 140,
+          "x": 540,
+          "y": 560,
+          "group": 5
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "5 × 3 = [r]15[/]（棵）"
+          ],
+          "fs": 96,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三排"
+          ],
+          "do": "set",
+          "obj": "tr",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "每排五棵树，种了三排，一共几棵？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "求三个五是多少，五乘三等于十五棵。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "求几个几是多少，用乘法；",
+            "平均分、求有几个几，",
+            "用除法。",
+            "先读懂题，再选方法。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用乘法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平均分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用除法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先读懂题"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求几个几是多少，用乘法；平均分、求有几个几，用除法。先读懂题，再选方法。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "20 个苹果，平均分给 5 人，",
+            "每人几个？"
+          ],
+          "fs": 68,
+          "lh": 105,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "20 ÷ 5 = [r]4[/]（个）"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二十除以五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "每人四个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十个苹果，平均分给五人，每人几个？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "平均分用除法，二十除以五，每人四个！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright kitchen counter; the egg cartons are now neatly closed and stacked; the bunny girl and the penguin stand together wearing little aprons, smiling",
+      "action": "The penguin gives a big thumbs up, the bunny girl high-fives him and they wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "读懂关键词，乘除不出错！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看看零和一有什么本领！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

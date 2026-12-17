@@ -1,0 +1,880 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "积不变性质",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom corner with a big poster board covered in colorful paper rectangles of different shapes. The penguin holds a long thin paper strip, the bunny girl holds a short wide paper rectangle",
+      "action": "The penguin and the bunny girl compare their paper rectangles side by side; the penguin talks in surprise, the bunny girl answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "我的纸条又细又长，你的又短又宽，面积竟然一样？",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "这就是积不变的秘密，我们来看看。",
+          {
+            "ctx": "神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_demo",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "25 × 4 = 100",
+            "[r]50[/] × [b]2[/] = 100"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 230
+        },
+        {
+          "id": "pla",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 495.0,
+          "x2": 330,
+          "y2": 625.0,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "plt",
+          "type": "text",
+          "text": "×2",
+          "x": 405,
+          "y": 560,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "pra",
+          "type": "arrow",
+          "x1": 640,
+          "y1": 495.0,
+          "x2": 640,
+          "y2": 625.0,
+          "hidden": true,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "prt",
+          "type": "text",
+          "text": "÷2",
+          "x": 560,
+          "y": 560,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "积不变",
+          "x": 880,
+          "y": 560,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "一个乘几，另一个除以几",
+          "x": 540,
+          "y": 1000,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "p",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "乘二"
+          ],
+          "do": "show",
+          "obj": "pla"
+        },
+        {
+          "at": [
+            0,
+            "乘二"
+          ],
+          "do": "show",
+          "obj": "plt"
+        },
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "show",
+          "obj": "pra"
+        },
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "show",
+          "obj": "prt"
+        },
+        {
+          "at": [
+            1,
+            "还是一百"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "同一个数"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十五乘四得一百。二十五乘二，四除以二，变成五十乘二。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "五十乘二，还是一百！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "一个因数乘一个数，另一个除以同一个数，积不变。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "一个因数 [r]×2[/] → 积 [r]×2[/]",
+            "另一个因数 [b]÷2[/] → 积 [b]÷2[/]",
+            "积 [r]×2[/] 再 [b]÷2[/] → [g]不变[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "0 除外：0 不能做除数",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "积就乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "又除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一来一回"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零除外"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "为什么？一个乘二，积就乘二；另一个除以二，积又除以二，一来一回，积不变。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "这个数要零除外，因为零不能做除数！",
+          {
+            "ctx": "认真补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "3.2 × 0.5 = [g]1.6[/]",
+            "0.32 × 5 = [g]1.6[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "la",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 520,
+          "x2": 300,
+          "y2": 600,
+          "hidden": true,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "÷10",
+          "x": 220,
+          "y": 560,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ra",
+          "type": "arrow",
+          "x1": 590,
+          "y1": 520,
+          "x2": 590,
+          "y2": 600,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "rt",
+          "type": "text",
+          "text": "×10",
+          "x": 670,
+          "y": 560,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "积不变",
+          "x": 540,
+          "y": 920,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三点二乘零点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零点三二乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "除以十"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            1,
+            "除以十"
+          ],
+          "do": "show",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            1,
+            "零点五乘十"
+          ],
+          "do": "show",
+          "obj": "ra"
+        },
+        {
+          "at": [
+            1,
+            "零点五乘十"
+          ],
+          "do": "show",
+          "obj": "rt"
+        },
+        {
+          "at": [
+            1,
+            "一点六"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三点二乘零点五，和零点三二乘五，积相等吗？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "三点二除以十，零点五乘十，积不变，都是一点六！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "2.5 × 4 = 10",
+          "x": 540,
+          "y": 420,
+          "size": 80
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "25 × 40 = 1000",
+          "x": 540,
+          "y": 640,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 640,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "都乘 10 → 积乘 100",
+          "x": 540,
+          "y": 830,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "一个乘，另一个除以同一个数",
+          "x": 540,
+          "y": 1030,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "都乘十"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一百"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "一个乘"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二点五乘四，两个因数都乘十，积也不变吧？",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，两个都乘十，积就乘了一百。必须一个乘、一个除以同一个数。",
+          {
+            "ctx": "耐心纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "18 × 0.5",
+            "= [b]9[/] × [r]1[/]",
+            "= 9"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "18 ÷2　0.5 ×2",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "积不变，口算更快",
+          "x": 540,
+          "y": 1100,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十八除以二"
+          ],
+          "do": "show",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            0,
+            "九乘一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "口算"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十八乘零点五：十八除以二，零点五乘二，变成九乘一。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "等于九！用积不变，口算更快！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "积不变性质",
+          "build": true,
+          "lines": [
+            "一个因数乘一个数，",
+            "另一个因数除以同一个数（0 除外），",
+            "积不变"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘一个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零除外"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "积不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个因数乘一个数，另一个除以同一个数，零除外，积不变。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "2.4 × 5 = 12",
+          "x": 540,
+          "y": 460,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "0.24 × 50 = ？",
+          "x": 540,
+          "y": 640,
+          "size": 84,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "12",
+          "x": 540,
+          "y": 860,
+          "size": 110,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 860,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "k"
+        },
+        {
+          "at": [
+            0,
+            "零点二四"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "还是十二"
+          ],
+          "do": "text",
+          "obj": "a",
+          "text": "0.24 × 50 = 12"
+        },
+        {
+          "at": [
+            1,
+            "还是十二"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "还是十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二点四乘五得十二，零点二四乘五十呢？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "一个除以十，一个乘十，积不变，还是十二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom corner. The penguin and the bunny girl pin their two paper rectangles side by side on the poster board, both smiling at the camera",
+      "action": "The penguin presses his paper strip onto the board and talks happily, then the bunny girl nods.",
+      "lines": [
+        [
+          "墨",
+          "一个乘，一个除，积就不变！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来比一比积和因数的大小。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

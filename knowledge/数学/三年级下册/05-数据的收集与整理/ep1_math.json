@@ -1,0 +1,1082 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "数据的收集与整理",
+  "ep_title": "记录方法：画“√”和画“正”字",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 数据的收集与整理",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom before a spring outing. On the teacher's desk sit three small baskets: one with red apples, one with yellow bananas, one with oranges. The penguin holds a clipboard and a pencil and scratches his head; the bunny girl stands beside the desk smiling",
+      "action": "The penguin lifts his clipboard and asks with a puzzled face. Then the bunny girl smiles and draws a little check mark in the air with her finger.",
+      "lines": [
+        [
+          "墨",
+          "班里投票选春游带的水果，我该怎么记呀？",
+          {
+            "ctx": "着急又好奇"
+          }
+        ],
+        [
+          "柚",
+          "可以画对号，也可以画正字，又快又清楚！",
+          {
+            "ctx": "胸有成竹、轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_tick",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "小组投票，每有一个人选，就画一个对号。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "苹果、香蕉、橘子，我边听边画！",
+          {
+            "ctx": "认真又兴奋"
+          }
+        ],
+        [
+          "柚",
+          "数一数：苹果四票，香蕉两票，橘子三票。",
+          {
+            "ctx": "清楚地数"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "方法一：画“√”",
+          "x": 540,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 720,
+          "rows": [
+            [
+              "水果",
+              "记录",
+              "票数"
+            ],
+            [
+              "苹果",
+              "",
+              ""
+            ],
+            [
+              "香蕉",
+              "",
+              ""
+            ],
+            [
+              "橘子",
+              "",
+              ""
+            ]
+          ],
+          "cw": [
+            220,
+            440,
+            200
+          ],
+          "rh": 110,
+          "fs": 58
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            0,
+            "画一个对号"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对号"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "√",
+          "dur": 0,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "苹果"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "√√",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "香蕉"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_1",
+          "v": "√",
+          "dur": 0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "橘子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t3_1",
+          "v": "√",
+          "dur": 0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "边听"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "√√√",
+          "dur": 0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "边画"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t3_1",
+          "v": "√√",
+          "dur": 0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_1",
+          "v": "√√",
+          "dur": 0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "√√√√",
+          "dur": 0,
+          "delay": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t3_1",
+          "v": "√√√",
+          "dur": 0,
+          "delay": 0.8,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "苹果四票"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "苹果四票"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "4",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "香蕉"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "香蕉"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "两票"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_2",
+          "v": "2",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "橘子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "橘子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "三票"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t3_2",
+          "v": "3",
+          "dur": 0,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "03_zheng",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "人多的时候，画正字记录更快。",
+          {
+            "ctx": "轻快地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一票画一笔：一、二、三、四、五，五笔正好一个正字。",
+          {
+            "ctx": "一笔一笔慢慢数"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "方法二：画“正”字",
+          "x": 540,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "z",
+          "type": "text",
+          "text": "一",
+          "x": 540,
+          "y": 640,
+          "size": 360,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "1 票",
+          "x": 540,
+          "y": 940,
+          "size": 80,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "一个“正”字 = 5 票",
+          "x": 540,
+          "y": 1110,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1,
+            "一、"
+          ],
+          "do": "show",
+          "obj": "z",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一、"
+          ],
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            1,
+            "二、"
+          ],
+          "do": "text",
+          "obj": "z",
+          "text": "丅",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二、"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "2 票"
+        },
+        {
+          "at": [
+            1,
+            "三、"
+          ],
+          "do": "text",
+          "obj": "z",
+          "text": "下",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三、"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "3 票"
+        },
+        {
+          "at": [
+            1,
+            "四、"
+          ],
+          "do": "text",
+          "obj": "z",
+          "text": "止",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四、"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "4 票"
+        },
+        {
+          "at": [
+            1,
+            "五，"
+          ],
+          "do": "text",
+          "obj": "z",
+          "text": "正",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "五，"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "5 票"
+        },
+        {
+          "at": [
+            1,
+            "一个正字"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一个正字"
+          ],
+          "do": "pulse",
+          "obj": "z"
+        }
+      ]
+    },
+    {
+      "id": "04_count",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "全班投票用正字记，一个正字就是五票。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "苹果两个正字加两笔，五加五加二，十二票。",
+          {
+            "ctx": "清楚地算"
+          }
+        ],
+        [
+          "墨",
+          "橘子三个正字加一笔，是十六票！",
+          {
+            "ctx": "抢着回答，开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "rows": [
+            [
+              "水果",
+              "记录",
+              "票数"
+            ],
+            [
+              "苹果",
+              "正正丅",
+              ""
+            ],
+            [
+              "香蕉",
+              "正下",
+              ""
+            ],
+            [
+              "橘子",
+              "正正正一",
+              ""
+            ]
+          ],
+          "cw": [
+            220,
+            440,
+            200
+          ],
+          "rh": 110,
+          "fs": 58,
+          "build": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "5 + 5 + 2 = [r]12[/]（票）"
+          ],
+          "x": 540,
+          "y": 1020,
+          "fs": 72,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": 0.4,
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": 0.6,
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "苹果"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五加五加二"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "十二票"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "12",
+          "dur": 0,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "橘子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "橘子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "加一笔"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "5 + 5 + 5 + 1 = [r]16[/]（票）",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十六票"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t3_2",
+          "v": "16",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "香蕉一个正字一个下字，那就是两票吧？",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，正字是五票，下字三笔是三票，一共八票。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "z1",
+          "type": "text",
+          "text": "正",
+          "x": 420,
+          "y": 520,
+          "size": 240,
+          "color": "#e8590c"
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "text": "下",
+          "x": 680,
+          "y": 520,
+          "size": 240,
+          "color": "#e8590c"
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "5 票",
+          "x": 420,
+          "y": 730,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "3 票",
+          "x": 680,
+          "y": 730,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "lines": [
+            "1 + 1 = 2（票）"
+          ],
+          "x": 540,
+          "y": 900,
+          "fs": 70,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "lines": [
+            "5 + 3 = [r]8[/]（票）"
+          ],
+          "x": 540,
+          "y": 1080,
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1080,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两票"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五票"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "正字"
+          ],
+          "do": "pulse",
+          "obj": "z1"
+        },
+        {
+          "at": [
+            1,
+            "三笔"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "下字"
+          ],
+          "do": "pulse",
+          "obj": "z2"
+        },
+        {
+          "at": [
+            1,
+            "八票"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "八票"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：记录数据可以画对号，也可以画正字，一笔一票，一个正字是五票。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "记录方法：",
+            "① 画“√”：一个“√”记 1",
+            "② 画“正”字：一笔记 1",
+            "一个“正”字是 5"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "记录数据"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "画对号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "画正字"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五票"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1020,
+      "lines": [
+        [
+          "柚",
+          "考考你：正正正下，一共是多少票？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三个正字十五票，再加三，是十八票！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "z",
+          "type": "text",
+          "text": "正正正下",
+          "x": 540,
+          "y": 560,
+          "size": 170,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "5 + 5 + 5 + 3 = 18（票）"
+          ],
+          "x": 540,
+          "y": 800,
+          "fs": 70,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "18 票",
+          "x": 540,
+          "y": 1020,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1020,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "z"
+        },
+        {
+          "at": [
+            1,
+            "十五票"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "十八票"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八票"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. On the teacher's desk the basket of oranges is now the fullest and in front. The penguin hugs a big orange happily, the bunny girl stands beside him smiling at the camera",
+      "action": "The penguin lifts the orange high and cheers, then the bunny girl waves at the camera and talks warmly.",
+      "lines": [
+        [
+          "墨",
+          "橘子票数最多，春游就带橘子啦！",
+          {
+            "ctx": "开心地欢呼"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们把数据整理成统计表。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

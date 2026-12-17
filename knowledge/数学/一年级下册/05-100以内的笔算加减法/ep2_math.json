@@ -1,0 +1,896 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100 以内的笔算加减法",
+  "ep_title": "进位加法竖式",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100 以内的笔算加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny school garden where small green saplings are being planted in neat rows; the penguin holds a little shovel next to a sapling, the bunny girl carries a watering can",
+      "action": "The penguin pats the soil around a new sapling, the bunny girl waters it, then they look at the rows of saplings and count.",
+      "lines": [
+        [
+          "墨",
+          "一班种了二十八棵树，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "二班种了十三棵，一共几棵？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_carry",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "28 + 13 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "28",
+          "b": "13",
+          "res": "41",
+          "op": "+",
+          "carries": {
+            "1": "1"
+          },
+          "line": 1,
+          "s": 1.4
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "个位满十，向十位进 1",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八加三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八加三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "写一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "进一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "进一"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            2,
+            "二加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "二加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "二加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "二加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "进位的一"
+          ],
+          "do": "pulse",
+          "obj": "v"
+        },
+        {
+          "at": [
+            2,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "四十一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "四十一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "四十一"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "个位八加三得十一，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "个位写一，向十位进一。"
+        ],
+        [
+          "墨",
+          "十位二加一，再加进位的一，得四！",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "一共四十一棵。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "47 + 25 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "vadd",
+          "x": 290,
+          "y": 640,
+          "a": "47",
+          "b": "25",
+          "res": "62",
+          "op": "+",
+          "carries": {},
+          "line": 1,
+          "s": 1.15
+        },
+        {
+          "id": "r",
+          "type": "vadd",
+          "x": 790,
+          "y": 640,
+          "a": "47",
+          "b": "25",
+          "res": "72",
+          "op": "+",
+          "carries": {
+            "1": "1"
+          },
+          "line": 0,
+          "s": 1.15
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "别忘了加进位的 1",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四十七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "六十二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "忘加了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "忘加了"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "进一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "得七"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "七十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十七加二十五，等于六十二！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "进位的一忘加了！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "七加五得十二，进一，"
+        ],
+        [
+          "柚",
+          "十位四加二加一得七，是七十二。"
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "36 + 8 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "36",
+          "b": "8",
+          "res": "44",
+          "op": "+",
+          "carries": {
+            "1": "1"
+          },
+          "line": 1,
+          "s": 1.4
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "8 要和个位对齐",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "写在哪"
+          ],
+          "do": "pulse",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "个位下面"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "个位下面"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "进一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "四十四"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十六加八，八写在哪？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "八要写在个位下面。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "六加八得十四，进一，"
+        ],
+        [
+          "墨",
+          "十位三加一得四，四十四！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "65 + 19 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "65",
+          "b": "19",
+          "res": "84",
+          "op": "+",
+          "carries": {
+            "1": "1"
+          },
+          "line": 1,
+          "s": 1.4
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "八十四"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六十五加十九，五加九得十四，进一！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "六加一再加一得八，八十四！"
+        ],
+        [
+          "柚",
+          "进位的一没忘，真棒！",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 66,
+          "lines": [
+            "相同数位对齐，从个位加起",
+            "个位满十，向十位进 1",
+            "十位别忘加进位的 1"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "满十"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "别忘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：数位对齐，从个位加起；",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "柚",
+          "个位满十进一，十位别忘加进位的一。"
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 892,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 620,
+          "a": "59",
+          "b": "27",
+          "res": "86",
+          "op": "+",
+          "carries": {
+            "1": "1"
+          },
+          "line": 1,
+          "s": 1.3
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 892,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "写六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "写六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "八十六"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五十九加二十七等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "九加七得十六，写六进一，五加二加一得八，八十六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny school garden; neat rows of small green saplings stand in the soil; the bunny girl and the penguin stand at the end of the rows holding their watering can and shovel proudly",
+      "action": "A gentle breeze moves the little leaves; they smile, high-five and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "满十进一，别忘加上它！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学减法竖式！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

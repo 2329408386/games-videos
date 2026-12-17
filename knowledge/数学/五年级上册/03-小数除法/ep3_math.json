@@ -1,0 +1,1305 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数除法",
+  "ep_title": "除数是小数的除法",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom with a big green chalkboard; the penguin stands in front of the chalkboard holding a piece of chalk with a stuck, confused face; the bunny girl stands beside him holding a pointer stick",
+      "action": "The penguin taps the chalk on the board and sighs, then the bunny girl smiles and raises her pointer stick with confidence.",
+      "lines": [
+        [
+          "墨",
+          "三点八四除以一点二，除数是小数，竖式不会写！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "先把除数变成整数，就会算了！",
+          {
+            "ctx": "笑眯眯、有把握"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_move",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a1",
+          "type": "math",
+          "x": 380,
+          "y": 420,
+          "lines": [
+            "3.84"
+          ],
+          "fs": 96
+        },
+        {
+          "id": "op1",
+          "type": "math",
+          "x": 550,
+          "y": 420,
+          "lines": [
+            "÷"
+          ],
+          "fs": 96
+        },
+        {
+          "id": "b1",
+          "type": "math",
+          "x": 720,
+          "y": 420,
+          "lines": [
+            "1.2"
+          ],
+          "fs": 96
+        },
+        {
+          "id": "ra",
+          "type": "arrow",
+          "x1": 380,
+          "y1": 490,
+          "x2": 380,
+          "y2": 685,
+          "k": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "rb",
+          "type": "arrow",
+          "x1": 720,
+          "y1": 490,
+          "x2": 720,
+          "y2": 685,
+          "k": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "×10",
+          "x": 270,
+          "y": 590.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "×10",
+          "x": 830,
+          "y": 590.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "math",
+          "x": 380,
+          "y": 760,
+          "lines": [
+            "38.4"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "op2",
+          "type": "math",
+          "x": 550,
+          "y": 760,
+          "lines": [
+            "÷"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "b2",
+          "type": "math",
+          "x": 720,
+          "y": 760,
+          "lines": [
+            "12"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "同时扩大到原来的10倍，商不变",
+          "x": 540,
+          "y": 1020,
+          "size": 52,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一点二"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "p",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "向右移动一位"
+          ],
+          "do": "show",
+          "obj": "rb",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "向右移动一位"
+          ],
+          "do": "set",
+          "obj": "rb",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "向右移动一位"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            0,
+            "变成十二"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "同时"
+          ],
+          "do": "show",
+          "obj": "ra",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "同时"
+          ],
+          "do": "set",
+          "obj": "ra",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "同时"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            1,
+            "三十八点四"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十八点四"
+          ],
+          "do": "set",
+          "obj": "op2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "除数一点二，小数点向右移动一位，变成十二。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "被除数也要同时移动一位，变成三十八点四。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_vdiv",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "3.84 ÷ 1.2 = 38.4 ÷ 12",
+          "x": 540,
+          "y": 290,
+          "size": 62,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 560,
+          "type": "vdiv",
+          "a": "38.4",
+          "b": "12",
+          "q": "3.2",
+          "rows": [
+            {
+              "t": "36",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1170,
+          "lines": [
+            "3.84 ÷ 1.2 = [r]3.2[/]"
+          ],
+          "fs": 68,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "落下四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            2,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三点二"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两个数都乘十，商不变！再按整数除法算。",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "三十八除以十二商三，落下四，二十四除以十二商二。"
+        ],
+        [
+          "墨",
+          "商的小数点对齐，等于三点二！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_pad",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a1",
+          "type": "math",
+          "x": 380,
+          "y": 420,
+          "lines": [
+            "1.8"
+          ],
+          "fs": 96
+        },
+        {
+          "id": "op1",
+          "type": "math",
+          "x": 550,
+          "y": 420,
+          "lines": [
+            "÷"
+          ],
+          "fs": 96
+        },
+        {
+          "id": "b1",
+          "type": "math",
+          "x": 720,
+          "y": 420,
+          "lines": [
+            "0.45"
+          ],
+          "fs": 96
+        },
+        {
+          "id": "ra",
+          "type": "arrow",
+          "x1": 380,
+          "y1": 490,
+          "x2": 380,
+          "y2": 685,
+          "k": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "rb",
+          "type": "arrow",
+          "x1": 720,
+          "y1": 490,
+          "x2": 720,
+          "y2": 685,
+          "k": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "×100",
+          "x": 270,
+          "y": 590.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "×100",
+          "x": 830,
+          "y": 590.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "math",
+          "x": 380,
+          "y": 760,
+          "lines": [
+            "18[o]0[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "op2",
+          "type": "math",
+          "x": 550,
+          "y": 760,
+          "lines": [
+            "÷"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "b2",
+          "type": "math",
+          "x": 720,
+          "y": 760,
+          "lines": [
+            "45"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "res",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "180 ÷ 45 = [r]4[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            1,
+            "移两位"
+          ],
+          "do": "show",
+          "obj": "rb",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "移两位"
+          ],
+          "do": "set",
+          "obj": "rb",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "移两位"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            1,
+            "移两位"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "show",
+          "obj": "ra",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "ra",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "op2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "res",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一点八除以零点四五，被除数只有一位小数呀！",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "除数移两位，被除数位数不够，就添零再移。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "变成一百八十除以四十五，等于四。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "3.84 ÷ 1.2  →  3.84 ÷ 12"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 630,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "3.84 ÷ 1.2  →  38.4 ÷ 12"
+          ],
+          "fs": 70,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1010,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "只把除数"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "位数一样"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "位数一样"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我只把除数变成十二！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，那样商就变小了。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "被除数和除数要同时移动，位数一样。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "0.756 ÷ 0.18 = [o]75.6 ÷ 18[/]"
+          ],
+          "fs": 60,
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 620,
+          "type": "vdiv",
+          "a": "75.6",
+          "b": "18",
+          "q": "4.2",
+          "rows": [
+            {
+              "t": "72",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "36",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "36",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "fs": 90,
+          "cw": 84
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1170,
+          "lines": [
+            "0.756 ÷ 0.18 = [r]4.2[/]"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "七十五点六"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            2,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "三十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "三十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            2,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            2,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            2,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            3,
+            "四点二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "四点二"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点七五六除以零点一八呢？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "都向右移两位，变成七十五点六除以十八。",
+          {
+            "ctx": "提示"
+          }
+        ],
+        [
+          "墨",
+          "七十五除以十八商四，三十六除以十八商二。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "等于四点二！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "① 同时移动小数点，",
+            "使除数变成整数",
+            "② 被除数位数不够，添0再移",
+            "③ 按除数是整数的除法计算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "同时"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "变成整数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "添零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "按除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：同时移动小数点，使除数变成整数；位数不够添零再移，再按除数是整数的除法算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "2.52 ÷ 0.6 = ?"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "25.2 ÷ 6 = [r]4.2[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二十五点二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四点二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二点五二除以零点六，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "变成二十五点二除以六，等于四点二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the green chalkboard; the penguin proudly holds up his chalk, the bunny girl claps her paws beside him",
+      "action": "The bunny girl claps and speaks, then the penguin bows proudly and cheers.",
+      "lines": [
+        [
+          "柚",
+          "除数是小数，先让它变成整数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们找商的变化规律！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,937 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内数的认识",
+  "ep_title": "认识算盘",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A grandpa's study with a wooden desk; an old wooden Chinese abacus with round dark beads lies on the desk; the penguin holds the abacus up and shakes it, the bunny girl stands beside the desk smiling",
+      "action": "The penguin shakes the abacus curiously and the beads clatter; the bunny girl laughs and gently takes it to lay it flat on the desk.",
+      "lines": [
+        [
+          "墨",
+          "这是什么呀？一摇就哗啦啦地响！",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "这是算盘，我国古代的计算工具！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_parts",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "showVal": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "框"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "nm",
+          "v": 1,
+          "dur": 1.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "上珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc3",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "算盘有框、梁、档，每一档上都穿着珠子。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "梁上面是上珠，梁下面是下珠。"
+        ]
+      ]
+    },
+    {
+      "id": "03_value",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "showVal": false
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "1 颗下珠 = 1",
+          "x": 300,
+          "y": 1110,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "d5",
+          "type": "text",
+          "text": "1 颗上珠 = 5",
+          "x": 780,
+          "y": 1110,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "hc3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "下珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "表示一"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "上珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 5,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "表示五"
+          ],
+          "do": "show",
+          "obj": "d5",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "珠子拨到靠梁才算数，一颗下珠表示一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一颗上珠表示五。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_cols",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "showVal": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "千位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "每一档也有名字：从右边起是个位、十位、百位、千位！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_set",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "showVal": true,
+          "sv": 1
+        },
+        {
+          "id": "num",
+          "type": "text",
+          "text": "2635",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "sv",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "拨二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v0",
+          "v": 2,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "拨六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v1",
+          "v": 6,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "拨三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v2",
+          "v": 3,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "就是五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 5,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "num",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "拨二千六百三十五：千位拨二，百位拨六。",
+          {
+            "ctx": "一边拨一边讲"
+          }
+        ],
+        [
+          "柚",
+          "十位拨三，个位拨一颗上珠，就是五。"
+        ]
+      ]
+    },
+    {
+      "id": "06_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            3,
+            0,
+            7,
+            0
+          ],
+          "showVal": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "读作：[r]三千零七十[/]"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "千位三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "百位空"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十位七"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "个位空"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hc3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三千零七十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看算盘读数：千位三，百位空，十位七，个位空。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "空档表示零，读三千零七十！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "showVal": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "6 颗下珠？只有 4 颗！",
+          "x": 540,
+          "y": 1110,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "6 = 1 颗上珠 + 1 颗下珠",
+          "x": 540,
+          "y": 1110,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "hc3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "六颗下珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 4,
+          "dur": 0.8,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "只有四颗"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一颗上珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 5,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一颗上珠"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "就是六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 6,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "就是六"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "拨六要六颗下珠，可下珠只有四颗呀！",
+          {
+            "ctx": "着急"
+          }
+        ],
+        [
+          "柚",
+          "先拨一颗上珠是五，再拨一颗下珠，就是六。",
+          {
+            "ctx": "耐心地教"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "showVal": true
+        },
+        {
+          "id": "num",
+          "type": "text",
+          "text": "1008",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一颗下珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一颗上珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 5,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三颗下珠"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "v3",
+          "v": 8,
+          "dur": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "num",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来拨一千零八：千位拨一颗下珠。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "个位拨八，一颗上珠和三颗下珠！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "算盘：框、梁、档、上珠、下珠",
+            "一颗下珠表示 1",
+            "一颗上珠表示 5",
+            "珠子靠梁才算数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "下珠"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "表示一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "表示五"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "靠梁"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：算盘有框、梁、档、上珠、下珠；一颗下珠表示一，一颗上珠表示五，靠梁才算数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 260,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "abacus",
+          "x": 560,
+          "y": 600,
+          "u": 145,
+          "cols": 4,
+          "vals": [
+            4,
+            2,
+            0,
+            9
+          ],
+          "showVal": true,
+          "sv": 0
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "[r]4209[/]  四千二百零九"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 1110,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "四千二百零九"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "sv",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四千二百零九"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四千二百零九"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：算盘上拨的是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "个位一颗上珠四颗下珠是九，四千二百零九！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "11_outro",
+      "type": "3d",
+      "scene": "The same grandpa's study; the wooden abacus lies flat on the desk, the penguin carefully pushes beads with one flipper while the bunny girl watches beside him",
+      "action": "The penguin pushes a bead up and cheers, the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "墨",
+          "上珠表示五，下珠表示一，我会拨算盘啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，学整百整千数的加减法！",
+          {
+            "ctx": "开心地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "加法模型和乘法模型",
+  "ep_title": "单价、数量和总价",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 加法模型和乘法模型",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A small bright toy and sports shop with shelves of colorful rubber balls and toys. The penguin stands at the wooden counter holding a few coins in his flipper with a confused face; the bunny girl stands next to him holding a shopping basket with one blue ball inside",
+      "action": "The penguin looks at the coins and then at the shelves and complains, then the bunny girl smiles and pats his shoulder.",
+      "lines": [
+        [
+          "墨",
+          "一个多少钱，买几个，一共花多少，好绕啊！",
+          {
+            "ctx": "晕头转向"
+          }
+        ],
+        [
+          "柚",
+          "分清单价、数量和总价，一点都不绕！",
+          {
+            "ctx": "笑眯眯、有把握"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_concept",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "ball",
+          "n": 5,
+          "cols": 5,
+          "gap": 160,
+          "size": 52,
+          "x": 540,
+          "y": 330
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            [
+              "单价",
+              "数量",
+              "总价"
+            ],
+            [
+              "12元/个",
+              "",
+              ""
+            ]
+          ],
+          "cw": 270,
+          "rh": 110,
+          "fs": 50,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ap"
+        },
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十二元"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "单价"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "单价"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.1
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.30000000000000004
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "s4",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "数量"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_1",
+          "v": "5个",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "数量"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "总价"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_2",
+          "v": "？",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "总价"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "多少钱"
+          ],
+          "do": "pulse",
+          "obj": "tb",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个皮球十二元，这叫单价。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "买五个，五就是数量。"
+        ],
+        [
+          "柚",
+          "一共花的钱，叫总价。"
+        ],
+        [
+          "墨",
+          "一共花多少钱呢？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "rows": [
+            [
+              "单价",
+              "数量",
+              "总价"
+            ],
+            [
+              "12元/个",
+              "5个",
+              "？"
+            ]
+          ],
+          "cw": 270,
+          "rh": 110,
+          "fs": 50
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "[o]总价[/] = 单价 × 数量",
+            "12 × 5 = 60（元）"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "总价等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "等于六十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六十元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_2",
+          "v": "60元",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "六十元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "就是"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "总价等于单价乘数量。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "柚",
+          "十二乘五等于六十，一共六十元。"
+        ],
+        [
+          "墨",
+          "五个十二元，就是六十元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_reverse",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 380,
+          "rows": [
+            [
+              "单价",
+              "数量",
+              "总价"
+            ],
+            [
+              "12元/个",
+              "5个",
+              "60元"
+            ]
+          ],
+          "cw": 270,
+          "rh": 110,
+          "fs": 50
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "[o]单价[/] = 总价 ÷ 数量",
+            "60 ÷ 5 = 12（元）",
+            "[o]数量[/] = 总价 ÷ 单价",
+            "60 ÷ 12 = 5（个）"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 118
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "单价等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "单价等于"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "数量等于"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "数量等于"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "数量等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "除以五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "除以十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，单价等于总价除以数量。"
+        ],
+        [
+          "柚",
+          "数量等于总价除以单价。"
+        ],
+        [
+          "墨",
+          "六十除以五得十二，除以十二得五！",
+          {
+            "ctx": "抢着算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_example",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "3个书包共255元，每个多少元？",
+          "x": 540,
+          "y": 290,
+          "size": 50,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 500,
+          "rows": [
+            [
+              "单价",
+              "数量",
+              "总价"
+            ],
+            [
+              "？",
+              "3个",
+              "255元"
+            ]
+          ],
+          "cw": 270,
+          "rh": 110,
+          "fs": 50
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "255 ÷ 3 = 85（元）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1030,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            1,
+            "求单价"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "八十五元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_0",
+          "v": "85元/个",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "八十五元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三个书包二百五十五元，一个多少钱？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "求单价，总价除以数量。",
+          {
+            "ctx": "提示"
+          }
+        ],
+        [
+          "墨",
+          "二百五十五除以三，等于八十五元！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "96元买笔记本，每本8元，能买几本？",
+          "x": 540,
+          "y": 290,
+          "size": 48,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 500,
+          "rows": [
+            [
+              "单价",
+              "数量",
+              "总价"
+            ],
+            [
+              "8元/本",
+              "？",
+              "96元"
+            ]
+          ],
+          "cw": 270,
+          "rh": 110,
+          "fs": 50
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 460,
+          "y": 800,
+          "lines": [
+            "96 × 8"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 800,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 460,
+          "y": 1010,
+          "lines": [
+            "96 ÷ 8 = 12（本）"
+          ],
+          "fs": 76,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1010,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            1,
+            "乘八"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "求数量"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "除以八"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "十二本"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_1",
+          "v": "12本",
+          "dur": 0
+        },
+        {
+          "at": [
+            3,
+            "十二本"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "九十六元买笔记本，每本八元，能买几本？"
+        ],
+        [
+          "墨",
+          "九十六乘八！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，求数量是总价除以单价。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "九十六除以八，能买十二本。"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "总价 = 单价 × 数量",
+            "单价 = 总价 ÷ 数量",
+            "数量 = 总价 ÷ 单价"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "单价乘数量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "单价等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "数量等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：总价等于单价乘数量，单价等于总价除以数量，数量等于总价除以单价。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "每个足球 45 元",
+            "买 6 个要多少钱？"
+          ],
+          "fs": 64,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "45 × 6 = 270（元）"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "四十五乘六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百七十元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：每个足球四十五元，买六个要多少钱？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "单价乘数量，四十五乘六，等于二百七十元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright toy and sports shop. The penguin happily hugs a bright blue rubber ball; the bunny girl holds the shopping basket, both standing at the counter smiling",
+      "action": "The bunny girl talks happily, then the penguin bounces the ball once and cheers.",
+      "lines": [
+        [
+          "柚",
+          "单价、数量、总价，知道两个就能求第三个！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学速度、时间和路程！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

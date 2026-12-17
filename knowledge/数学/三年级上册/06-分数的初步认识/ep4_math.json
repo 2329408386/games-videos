@@ -1,0 +1,906 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "同分母分数加法",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny kitchen. On a wooden table lies one round pepperoni pizza cut into eight equal slices, with several slices already missing from the pizza. The penguin and the bunny girl sit at the table, each holding one pizza slice and smiling, two small plates in front of them",
+      "action": "The penguin waves his pizza slice and talks cheerfully. Then the bunny girl points at the pizza with the missing slices and answers with a curious smile.",
+      "lines": [
+        [
+          "墨",
+          "披萨我吃了八分之三，你吃了八分之二。",
+          {
+            "ctx": "开心、心满意足"
+          }
+        ],
+        [
+          "柚",
+          "那我们一共吃了多少？用分数加法算一算！",
+          {
+            "ctx": "亲切又有兴致"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_meaning",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把我们吃的合在一起，就是加法。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "八分之三加八分之二，一共是八分之五。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "数一数，正好五块！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "pz",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 540,
+          "y": 600,
+          "r": 270,
+          "n": 8,
+          "seed": 4,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 220,
+          "y": 1060,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "+",
+          "x": 350,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 2,
+          "den": 8,
+          "x": 480,
+          "y": 1060,
+          "size": 120,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 610,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": 5,
+          "den": 8,
+          "x": 750,
+          "y": 1060,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pz"
+        },
+        {
+          "at": [
+            0,
+            "合在一起"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "八分之三"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            1,
+            "八分之三"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "加"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "八分之二"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            3,
+            4
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            1,
+            "八分之二"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "一共"
+          ],
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": [
+            1,
+            "八分之五"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "五块"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "平均分的份数没有变，所以分母八不变。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三份加两份是五份，分子相加。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "分母不变，分子相加！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 220,
+          "y": 560,
+          "size": 150,
+          "color": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "+",
+          "x": 360,
+          "y": 560,
+          "size": 110
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 2,
+          "den": 8,
+          "x": 500,
+          "y": 560,
+          "size": 150,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 640,
+          "y": 560,
+          "size": 110
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": "3+2",
+          "den": 8,
+          "x": 820,
+          "y": 560,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "frac",
+          "num": 5,
+          "den": 8,
+          "x": 820,
+          "y": 560,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "分母不变",
+          "x": 540,
+          "y": 900,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "分子相加",
+          "x": 540,
+          "y": 1060,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "num",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "份数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "份数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "分母八不变"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "不变"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三份"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "三份"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "三份"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "两份"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "两份"
+          ],
+          "do": "draw",
+          "obj": "c",
+          "part": "num"
+        },
+        {
+          "at": [
+            1,
+            "五份"
+          ],
+          "do": "hide",
+          "obj": "c",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "五份"
+          ],
+          "do": "show",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            1,
+            "分子相加"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "八分之三加八分之二，等于十六分之五！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，分母不能相加，平均分的份数没有变。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 220,
+          "y": 560,
+          "size": 150
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "+",
+          "x": 360,
+          "y": 560,
+          "size": 110
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 2,
+          "den": 8,
+          "x": 500,
+          "y": 560,
+          "size": 150
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 640,
+          "y": 560,
+          "size": 110
+        },
+        {
+          "id": "w",
+          "type": "frac",
+          "num": 5,
+          "den": 16,
+          "x": 820,
+          "y": 560,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 990,
+          "y": 560,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "=",
+          "x": 640,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "frac",
+          "num": 5,
+          "den": 8,
+          "x": 820,
+          "y": 1000,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 990,
+          "y": 1000,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十六分之五"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分母不能相加"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "份数"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            1,
+            "份数"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "没有变"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：同分母分数相加，分母不变，分子相加。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "同分母分数相加",
+          "build": true,
+          "lines": [
+            "分母不变",
+            "分子相加"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分母不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "lines": [
+        [
+          "柚",
+          "考考你：四分之一加四分之二，等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "分母不变，分子相加，等于四分之三！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 330,
+          "y": 600,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "+",
+          "x": 470,
+          "y": 600,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "frac",
+          "num": 2,
+          "den": 4,
+          "x": 610,
+          "y": 600,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "=",
+          "x": 750,
+          "y": 600,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "frac",
+          "num": 3,
+          "den": 4,
+          "x": 540,
+          "y": 900,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 1130,
+          "w": 600,
+          "h": 110,
+          "cols": 4,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "qm",
+          "type": "text",
+          "text": "?",
+          "x": 860,
+          "y": 600,
+          "size": 110,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "分母不变"
+          ],
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            1,
+            "分子相加"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "分子相加"
+          ],
+          "delay": 0.4,
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1,
+            2
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            1,
+            "四分之三"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "四分之三"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四分之三"
+          ],
+          "do": "hide",
+          "obj": "qm"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy sunny kitchen. On the wooden table the pepperoni pizza with several slices missing, two small plates with crumbs. The bunny girl and the penguin sit side by side, patting their full tummies and smiling",
+      "action": "The bunny girl raises a paw and talks happily, then the penguin gives a thumbs up with his flipper and laughs.",
+      "lines": [
+        [
+          "柚",
+          "同分母相加，分母不变，分子相加！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们学分数减法！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

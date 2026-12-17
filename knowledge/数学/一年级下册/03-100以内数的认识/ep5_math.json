@@ -1,0 +1,859 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100以内数的认识",
+  "ep_title": "两位数比较大小",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny orchard picnic spot with two woven baskets full of red apples, one beside the bunny girl and one beside the penguin, sitting on the grass",
+      "action": "The penguin hugs his basket and looks at the other basket competitively; the bunny girl smiles and gestures to compare the two baskets.",
+      "lines": [
+        [
+          "墨",
+          "我摘了四十六个，你摘了五十二个，",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "谁的多呢？我们比一比！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_tens",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "an",
+          "type": "text",
+          "text": "46",
+          "x": 150,
+          "y": 430,
+          "size": 90,
+          "color": "#e8590c"
+        },
+        {
+          "id": "aT",
+          "type": "items",
+          "kind": "bundle",
+          "n": 4,
+          "cols": 4,
+          "size": 54,
+          "gap": 90,
+          "x": 415,
+          "y": 430
+        },
+        {
+          "id": "aO",
+          "type": "items",
+          "kind": "stick",
+          "n": 6,
+          "cols": 6,
+          "size": 58,
+          "gap": 40,
+          "x": 760,
+          "y": 430
+        },
+        {
+          "id": "bn",
+          "type": "text",
+          "text": "52",
+          "x": 150,
+          "y": 720,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bT",
+          "type": "items",
+          "kind": "bundle",
+          "n": 5,
+          "cols": 5,
+          "size": 54,
+          "gap": 90,
+          "x": 460,
+          "y": 720
+        },
+        {
+          "id": "bO",
+          "type": "items",
+          "kind": "stick",
+          "n": 2,
+          "cols": 2,
+          "size": 58,
+          "gap": 40,
+          "x": 770,
+          "y": 720
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "52 [r]>[/] 46"
+          ],
+          "fs": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十位"
+          ],
+          "do": "pulse",
+          "obj": "aT"
+        },
+        {
+          "at": [
+            0,
+            "十位"
+          ],
+          "do": "pulse",
+          "obj": "bT",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            2,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四十六和五十二，先比十位。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "五个十比四个十多，"
+        ],
+        [
+          "墨",
+          "五十二大于四十六！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "an",
+          "type": "text",
+          "text": "38",
+          "x": 150,
+          "y": 430,
+          "size": 90,
+          "color": "#e8590c"
+        },
+        {
+          "id": "aT",
+          "type": "items",
+          "kind": "bundle",
+          "n": 3,
+          "cols": 3,
+          "size": 54,
+          "gap": 90,
+          "x": 370,
+          "y": 430
+        },
+        {
+          "id": "aO",
+          "type": "items",
+          "kind": "stick",
+          "n": 8,
+          "cols": 8,
+          "size": 58,
+          "gap": 40,
+          "x": 710,
+          "y": 430
+        },
+        {
+          "id": "bn",
+          "type": "text",
+          "text": "35",
+          "x": 150,
+          "y": 720,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bT",
+          "type": "items",
+          "kind": "bundle",
+          "n": 3,
+          "cols": 3,
+          "size": 54,
+          "gap": 90,
+          "x": 370,
+          "y": 720
+        },
+        {
+          "id": "bO",
+          "type": "items",
+          "kind": "stick",
+          "n": 5,
+          "cols": 5,
+          "size": 58,
+          "gap": 40,
+          "x": 650,
+          "y": 720
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "38 [r]>[/] 35"
+          ],
+          "fs": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十位一样"
+          ],
+          "do": "pulse",
+          "obj": "aT"
+        },
+        {
+          "at": [
+            0,
+            "十位一样"
+          ],
+          "do": "pulse",
+          "obj": "bT",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "pulse",
+          "obj": "aO"
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "pulse",
+          "obj": "bO",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            2,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十八和三十五，十位一样，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再比个位，八比五大，"
+        ],
+        [
+          "墨",
+          "三十八大于三十五！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_sign",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "52 [r]>[/] 46"
+          ],
+          "fs": 130
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "35 [r]<[/] 38"
+          ],
+          "fs": 130
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "开口朝大数",
+          "x": 540,
+          "y": 940,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "尖尖对小数",
+          "x": 540,
+          "y": 1090,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "开口"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "开口"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "尖尖"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "尖尖"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "写符号时记住：开口朝大数，",
+          {
+            "ctx": "有节奏地念"
+          }
+        ],
+        [
+          "墨",
+          "尖尖对着小数！",
+          {
+            "ctx": "跟着念"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "an",
+          "type": "text",
+          "text": "29",
+          "x": 150,
+          "y": 430,
+          "size": 90,
+          "color": "#e8590c"
+        },
+        {
+          "id": "aT",
+          "type": "items",
+          "kind": "bundle",
+          "n": 2,
+          "cols": 2,
+          "size": 54,
+          "gap": 90,
+          "x": 325,
+          "y": 430
+        },
+        {
+          "id": "aO",
+          "type": "items",
+          "kind": "stick",
+          "n": 9,
+          "cols": 9,
+          "size": 58,
+          "gap": 40,
+          "x": 640,
+          "y": 430
+        },
+        {
+          "id": "bn",
+          "type": "text",
+          "text": "31",
+          "x": 150,
+          "y": 720,
+          "size": 90,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bT",
+          "type": "items",
+          "kind": "bundle",
+          "n": 3,
+          "cols": 3,
+          "size": 54,
+          "gap": 90,
+          "x": 370,
+          "y": 720
+        },
+        {
+          "id": "bO",
+          "type": "items",
+          "kind": "stick",
+          "n": 1,
+          "cols": 1,
+          "size": 58,
+          "gap": 40,
+          "x": 570,
+          "y": 720
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "29 > 31 ？"
+          ],
+          "fs": 110,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 1000,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "29 [r]<[/] 31"
+          ],
+          "fs": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位是九"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "pulse",
+          "obj": "aT"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "pulse",
+          "obj": "bT",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            2,
+            "三比二大"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "三比二大"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "三十一大"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十九个位是九，比三十一大！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，要先比十位。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "三比二大，三十一大。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "100",
+          "x": 330,
+          "y": 480,
+          "size": 150,
+          "color": "#e8590c"
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "99",
+          "x": 760,
+          "y": 480,
+          "size": 150,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "三位数 > 两位数",
+          "x": 540,
+          "y": 720,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "100 [r]>[/] 99"
+          ],
+          "fs": 130,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三位数"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "三位数"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一百和九十九，谁大？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "位数不同，三位数比两位数大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一百大于九十九！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "两位数比大小：",
+            "先比十位，十位大的数就大；",
+            "十位相同，再比个位，",
+            "个位大的数就大。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先比十位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十位大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十位相同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先比十位，十位大的数就大；十位相同，再比个位，个位大的数就大。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "67 ○ 76"
+          ],
+          "fs": 140
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "67 [r]<[/] 76"
+          ],
+          "fs": 140,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六十七和七十六，谁大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "先比十位，六十七小于七十六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny orchard picnic spot with the two baskets of red apples; the bunny girl and the penguin sit together sharing apples",
+      "action": "The bunny girl gives the penguin some apples from her basket, both laugh and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "先比十位，再比个位，就不会错！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一单元，我们学口算加减法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

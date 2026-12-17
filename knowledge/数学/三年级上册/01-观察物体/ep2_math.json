@@ -1,0 +1,617 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "观察物体",
+  "ep_title": "最多看见三个面",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 观察物体",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny living room with a soft carpet. In the middle of the carpet sits one big closed brown cardboard box shaped like a perfect cube (plain, no printing), about as tall as the penguin. The penguin stands on tiptoe next to the box, stretching his neck to peek over it; the bunny girl stands a few steps away, watching with a curious smile",
+      "action": "The penguin hops around the box on tiptoe trying to see more of it and talks eagerly; the bunny girl raises one finger and asks him a question with a playful smile.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，我绕着大箱子转，一眼能看见几个面呢？",
+          {
+            "ctx": "好奇又兴奋"
+          }
+        ],
+        [
+          "柚",
+          "我们来数一数，最多能看见几个面！",
+          {
+            "ctx": "俏皮地卖关子"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_faces",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cube",
+          "x": 540,
+          "y": 620,
+          "size": 300,
+          "color": "#4dabf7",
+          "hidden": true
+        },
+        {
+          "id": "eF",
+          "type": "eye",
+          "x": 540,
+          "y": 940,
+          "dir": 270,
+          "len": 30,
+          "hidden": true
+        },
+        {
+          "id": "eR",
+          "type": "eye",
+          "x": 900,
+          "y": 300,
+          "dir": 135,
+          "len": 40,
+          "hidden": true
+        },
+        {
+          "id": "ctr",
+          "type": "text",
+          "text": "1个面",
+          "x": 540,
+          "y": 1120,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cb"
+        },
+        {
+          "at": [
+            0,
+            "正前方"
+          ],
+          "do": "show",
+          "obj": "eF"
+        },
+        {
+          "at": [
+            0,
+            "一个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一个面"
+          ],
+          "do": "show",
+          "obj": "ctr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "hide",
+          "obj": "eF"
+        },
+        {
+          "at": [
+            1,
+            "站高"
+          ],
+          "do": "show",
+          "obj": "eR"
+        },
+        {
+          "at": [
+            1,
+            "站高"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "旁边"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_side",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "text",
+          "obj": "ctr",
+          "text": "3个面",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "站在正前方看这个箱子，只能看见一个面。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "我站高一点、往旁边挪一挪，看见了三个面！",
+          {
+            "ctx": "开心地发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cube",
+          "x": 540,
+          "y": 620,
+          "size": 300,
+          "color": "#4dabf7",
+          "hidden": false
+        },
+        {
+          "id": "q4",
+          "type": "text",
+          "text": "4个面？",
+          "x": 540,
+          "y": 1000,
+          "size": 72,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "hid",
+          "type": "text",
+          "text": "后面、下面、左边 被挡住",
+          "x": 540,
+          "y": 1140,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_side",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "四个面"
+          ],
+          "do": "show",
+          "obj": "q4"
+        },
+        {
+          "at": [
+            1,
+            "看不到"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "后面"
+          ],
+          "do": "pulse",
+          "obj": "cb",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "挡住"
+          ],
+          "do": "show",
+          "obj": "hid"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我再踮踮脚，能不能看见四个面？",
+          {
+            "ctx": "不服气、很努力"
+          }
+        ],
+        [
+          "柚",
+          "看不到哦！后面、下面和左边，都被挡住了。",
+          {
+            "ctx": "温和地解释"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_cuboid",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cd",
+          "type": "solid",
+          "kind": "cuboid",
+          "x": 540,
+          "y": 620,
+          "size": 230,
+          "color": "#69db7c",
+          "hidden": true
+        },
+        {
+          "id": "ctr",
+          "type": "text",
+          "text": "3个面",
+          "x": 540,
+          "y": 1120,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cd"
+        },
+        {
+          "at": [
+            1,
+            "不同角度"
+          ],
+          "do": "set",
+          "obj": "cd",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不同角度"
+          ],
+          "do": "set",
+          "obj": "cd",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "不同角度"
+          ],
+          "do": "set",
+          "obj": "cd",
+          "prop": "hf_side",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "show",
+          "obj": "ctr",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那换成长方体呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "一样，从不同角度看，最多也只能看见三个面。",
+          {
+            "ctx": "肯定地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "从不同角度观察物体",
+            "每次最多能看见三个面"
+          ],
+          "fs": 64,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不同角度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三个面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：从不同角度观察物体，每次最多能看见三个面。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1120,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cube",
+          "x": 540,
+          "y": 640,
+          "size": 300,
+          "color": "#ff922b",
+          "hidden": true
+        },
+        {
+          "id": "six",
+          "type": "text",
+          "text": "一共 6 个面",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "最多看见 3 个面",
+          "x": 500,
+          "y": 1120,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 1120,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "cb"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "six"
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_side",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "三个面"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：正方体有六个面，每次最多能看见几个面？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "最多只能看见三个面！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same sunny living room. One big closed brown cardboard box shaped like a perfect cube (plain, no printing) sits on the carpet. The penguin stands on top of a small footstool beside the box, looking down at it, and the bunny girl stands next to him; both smile and give a thumbs up",
+      "action": "The penguin nods happily while looking at the box and talks; then the bunny girl turns to the camera and waves cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "踮脚也没用，最多就是三个面！",
+          {
+            "ctx": "开心地认输"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来看看正方体和球！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

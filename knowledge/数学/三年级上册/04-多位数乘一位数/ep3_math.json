@@ -1,0 +1,734 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "多位数乘一位数",
+  "ep_title": "笔算乘法（不进位）",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 多位数乘一位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A small neighborhood grocery store. Three cardboard boxes full of small milk bottles are stacked on the floor. The penguin stands on tiptoe peeking into the top box; the bunny girl stands beside him holding a small notebook and a pencil",
+      "action": "The penguin peeks into the box and asks a question with wide eyes. The bunny girl smiles and lifts her notebook and pencil, ready to write.",
+      "lines": [
+        [
+          "墨",
+          "每箱有二百一十二瓶牛奶，三箱有多少瓶？",
+          {
+            "ctx": "好奇、惊叹"
+          }
+        ],
+        [
+          "柚",
+          "数比较大，我们列竖式来算！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_align",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "212",
+          "b": "3",
+          "res": "636",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "列竖式，先写二百一十二，再把三写在下面。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "相同数位对齐，三要和个位对齐。",
+          {
+            "ctx": "在“对齐”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "212",
+          "b": "3",
+          "res": "636",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1050,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位乘起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "三乘二"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            0,
+            "三乘二"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "3 × 2 = 6"
+        },
+        {
+          "at": [
+            0,
+            "写在个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三乘一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "三乘一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "三乘一"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "3 × 1 = 3"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三乘二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            2,
+            "三乘二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            2,
+            "三乘二"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "3 × 2 = 6"
+        },
+        {
+          "at": [
+            2,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从个位乘起：三乘二得六，写在个位。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "三乘一得三，写在十位。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "三乘二得六，写在百位。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_result",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "212",
+          "b": "3",
+          "res": "636",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "fs": 84,
+          "lines": [
+            "212 × 3 = [o]636[/]（瓶）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "哪一位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "哪一位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "哪一位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "那一位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六百三十六"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一位数和哪一位相乘，积就写在那一位下面。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "三箱一共六百三十六瓶！",
+          {
+            "ctx": "开心地欢呼"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "vmul",
+          "a": "212",
+          "b": "3",
+          "res": "",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "bshift": 2,
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "212",
+          "b": "3",
+          "res": "",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "个位对齐"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "个位对齐"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "个位对齐"
+          ],
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "相同数位"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把三写在最前面，和百位对齐啦！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，一位数要和个位对齐，相同数位才能对齐。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 相同数位对齐",
+            "② 从个位乘起",
+            "③ 积写在对着的数位下面"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位乘起"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘到哪一位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：相同数位对齐，从个位乘起，乘到哪一位，积就写在哪一位下面。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "321",
+          "b": "3",
+          "res": "963",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "三、"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六、"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九，"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九百六十三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三百二十一乘三，用竖式算一算！",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "从个位乘起：三、六、九，是九百六十三！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same small grocery store. The bunny girl and the penguin sit on top of the three stacked milk boxes, each holding a small milk bottle, smiling and clinking the bottles together",
+      "action": "The two friends clink their milk bottles; the bunny girl talks happily, then the penguin sips his milk and cheers.",
+      "lines": [
+        [
+          "柚",
+          "数位对齐，从个位乘起，竖式就不会错！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，遇到进位怎么办？我们接着学！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

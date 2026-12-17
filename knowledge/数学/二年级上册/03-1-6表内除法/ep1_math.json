@@ -1,0 +1,1009 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "1–6 表内除法",
+  "ep_title": "认识平均分",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 1–6 表内除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny kitchen table with two small white plates. One plate holds four colorful wrapped candies, the other plate holds only two. The penguin sits behind the plate with four candies, smiling proudly; the bunny girl sits beside him looking at the two plates",
+      "action": "The penguin points at the plates and talks cheerfully. Then the bunny girl shakes her head gently and points at both plates in turn.",
+      "lines": [
+        [
+          "墨",
+          "六颗糖，我四颗，你两颗，好不好？",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不行哦，分东西要每份一样多才公平。",
+          {
+            "ctx": "温柔又认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_unequal",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pa",
+          "type": "pie",
+          "x": 300,
+          "y": 640,
+          "r": 170,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "pie",
+          "x": 780,
+          "y": 640,
+          "r": 170,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "ca",
+          "type": "items",
+          "x": 300,
+          "y": 600,
+          "n": 3,
+          "cols": 3,
+          "kind": "candy",
+          "size": 44,
+          "gap": 110,
+          "hidden": true
+        },
+        {
+          "id": "cm",
+          "type": "items",
+          "x": 300,
+          "y": 720,
+          "n": 1,
+          "cols": 1,
+          "kind": "candy",
+          "size": 44,
+          "gap": 100,
+          "hidden": true
+        },
+        {
+          "id": "cb",
+          "type": "items",
+          "x": 725,
+          "y": 600,
+          "n": 2,
+          "cols": 2,
+          "kind": "candy",
+          "size": 44,
+          "gap": 110,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "4颗",
+          "x": 300,
+          "y": 900,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "2颗",
+          "x": 780,
+          "y": 900,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "na",
+          "type": "text",
+          "text": "墨点儿",
+          "x": 300,
+          "y": 380,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#4dabf7",
+          "hidden": true
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "柚柚",
+          "x": 780,
+          "y": 380,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#ffb703",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1100,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pa"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pb"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "ca"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "cm"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "cb"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "na"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "nb"
+        },
+        {
+          "at": [
+            0,
+            "四颗"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两颗"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一盘多"
+          ],
+          "do": "pulse",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            1,
+            "一盘少"
+          ],
+          "do": "pulse",
+          "obj": "pb"
+        },
+        {
+          "at": [
+            1,
+            "不公平"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "柚柚你看，我这盘四颗，你那盘两颗。",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "一盘多一盘少，这样分不公平哦。",
+          {
+            "ctx": "摇摇头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_equal",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pa",
+          "type": "pie",
+          "x": 300,
+          "y": 640,
+          "r": 170,
+          "n": 1
+        },
+        {
+          "id": "pb",
+          "type": "pie",
+          "x": 780,
+          "y": 640,
+          "r": 170,
+          "n": 1
+        },
+        {
+          "id": "ca",
+          "type": "items",
+          "x": 300,
+          "y": 600,
+          "n": 3,
+          "cols": 3,
+          "kind": "candy",
+          "size": 44,
+          "gap": 110
+        },
+        {
+          "id": "cm",
+          "type": "items",
+          "x": 300,
+          "y": 720,
+          "n": 1,
+          "cols": 1,
+          "kind": "candy",
+          "size": 44,
+          "gap": 100
+        },
+        {
+          "id": "cb",
+          "type": "items",
+          "x": 725,
+          "y": 600,
+          "n": 2,
+          "cols": 2,
+          "kind": "candy",
+          "size": 44,
+          "gap": 110
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "4颗",
+          "x": 300,
+          "y": 900,
+          "size": 72,
+          "color": "#e8590c"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "2颗",
+          "x": 780,
+          "y": 900,
+          "size": 72,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平均分",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 1110,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拿一颗"
+          ],
+          "do": "move",
+          "obj": "cm",
+          "x": 890,
+          "y": 600,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "三颗"
+          ],
+          "do": "text",
+          "obj": "la",
+          "text": "3颗"
+        },
+        {
+          "at": [
+            1,
+            "三颗"
+          ],
+          "do": "text",
+          "obj": "lb",
+          "text": "3颗",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一样多"
+          ],
+          "do": "pulse",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            1,
+            "一样多"
+          ],
+          "do": "pulse",
+          "obj": "pb"
+        },
+        {
+          "at": [
+            2,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从你那盘拿一颗给我，",
+          {
+            "ctx": "轻快"
+          }
+        ],
+        [
+          "墨",
+          "现在每盘都是三颗，一样多啦！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "每份分得同样多，这就叫平均分。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 220,
+          "y": 640,
+          "r": 135,
+          "n": 1
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 540,
+          "y": 640,
+          "r": 135,
+          "n": 1
+        },
+        {
+          "id": "p3",
+          "type": "pie",
+          "x": 860,
+          "y": 640,
+          "r": 135,
+          "n": 1
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "x": 220,
+          "y": 640,
+          "n": 3,
+          "cols": 3,
+          "kind": "apple",
+          "size": 34,
+          "gap": 82
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "x": 540,
+          "y": 640,
+          "n": 3,
+          "cols": 3,
+          "kind": "apple",
+          "size": 34,
+          "gap": 82
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "x": 860,
+          "y": 640,
+          "n": 2,
+          "cols": 2,
+          "kind": "apple",
+          "size": 34,
+          "gap": 82
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "3个",
+          "x": 220,
+          "y": 850,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "3个",
+          "x": 540,
+          "y": 850,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "2个",
+          "x": 860,
+          "y": 850,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "8个苹果分3份",
+          "x": 540,
+          "y": 360,
+          "size": 64
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1070,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三个、三个"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三个、三个"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两个"
+          ],
+          "do": "show",
+          "obj": "l3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "只有两个"
+          ],
+          "do": "pulse",
+          "obj": "p3",
+          "hold": 1.5
+        },
+        {
+          "at": [
+            1,
+            "只有两个"
+          ],
+          "do": "pulse",
+          "obj": "l3",
+          "hold": 1.5
+        },
+        {
+          "at": [
+            1,
+            "不是平均分"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八个苹果，我分成三个、三个、两个，是平均分！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "最后一份只有两个，不一样多，不是平均分。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "9颗星星",
+          "x": 540,
+          "y": 330,
+          "size": 64
+        },
+        {
+          "id": "st",
+          "type": "items",
+          "x": 430,
+          "y": 700,
+          "n": 9,
+          "cols": 3,
+          "kind": "star",
+          "size": 56,
+          "gap": 140,
+          "group": 3
+        },
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "3颗",
+          "x": 820,
+          "y": 560,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": "3颗",
+          "x": 820,
+          "y": 700,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "3颗",
+          "x": 820,
+          "y": 840,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "是平均分",
+          "x": 540,
+          "y": 1080,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1080,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分成三份"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "每份三颗"
+          ],
+          "do": "show",
+          "obj": "r0"
+        },
+        {
+          "at": [
+            0,
+            "每份三颗"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "每份三颗"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "平均分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九颗星星，分成三份，每份三颗呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "每份都是三颗，一样多，这就是平均分！",
+          {
+            "ctx": "开心肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "lines": [
+            "把一些物品分成几份，",
+            "每份分得同样多，",
+            "叫平均分。"
+          ],
+          "fs": 64,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分成几份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同样多"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "叫平均分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：把一些物品分成几份，每份分得同样多，叫平均分。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1040,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "pa",
+          "type": "pie",
+          "x": 300,
+          "y": 650,
+          "r": 170,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "pie",
+          "x": 780,
+          "y": 650,
+          "r": 170,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "aa",
+          "type": "items",
+          "x": 300,
+          "y": 650,
+          "n": 5,
+          "cols": 3,
+          "kind": "apple",
+          "size": 40,
+          "gap": 105,
+          "hidden": true
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "x": 780,
+          "y": 650,
+          "n": 5,
+          "cols": 3,
+          "kind": "apple",
+          "size": 40,
+          "gap": 105,
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "10个苹果  每份5个",
+          "x": 540,
+          "y": 420,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "是平均分",
+          "x": 540,
+          "y": 1040,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "pa"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "pb"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "aa"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            0,
+            "十个苹果"
+          ],
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "是平均分"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "是平均分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十个苹果分成两份，每份五个，是平均分吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "每份都是五个，同样多，是平均分！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table. Two small white plates each hold three colorful wrapped candies, exactly the same. The bunny girl and the penguin sit side by side, each holding one candy up happily",
+      "action": "The two friends clink their candies together and laugh; the bunny girl talks to the camera, then the penguin waves.",
+      "lines": [
+        [
+          "柚",
+          "每份分得同样多，就是平均分！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学怎样平均分！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

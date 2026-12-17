@@ -1,0 +1,699 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数乘法",
+  "ep_title": "分数乘整数",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen table with a big round pizza cut into nine equal slices on a wooden board; the penguin holds a plate with two slices, the bunny girl holds a plate with two slices, and a third plate with two slices sits on the table",
+      "action": "The penguin looks at the three plates and counts them with his flipper; the bunny girl smiles and lifts her plate.",
+      "lines": [
+        [
+          "墨",
+          "我们三个各吃九分之二个披萨，一共吃了多少？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "三个九分之二相加，也可以用乘法算！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_add",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pz",
+          "type": "pie",
+          "x": 540,
+          "y": 560,
+          "r": 250,
+          "n": 9,
+          "fill": "pizza"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1040,
+          "lines": [
+            "{2/9} + {2/9} + {2/9} = {2+2+2/9} = {6/9}"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pz"
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            0,
+            1
+          ]
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            2,
+            3
+          ],
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            4,
+            5
+          ],
+          "delay": 1.2
+        },
+        {
+          "at": [
+            1,
+            "九分之六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每人两块，三个人一共涂出六块。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三个九分之二相加，等于九分之六。"
+        ]
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "lines": [
+            "求 3 个 {2/9} 的和"
+          ],
+          "fs": 56
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "{2/9} × 3",
+            "= {2×3/9}",
+            "= {6/9}",
+            "= [r]{2/3}[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九分之二乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "分子乘整数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "分母不变"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "约分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "求三个九分之二的和，用乘法：九分之二乘三。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "分子乘整数做分子，分母不变。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "九分之六再约分，等于三分之二！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_reduce",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{5/12} × 8 = {5×8/12}",
+            "[o]8 和 12 同时除以 4[/]",
+            "= {5×2/3} = [r]{10/3}[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二分之五乘八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "同时除以四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三分之十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "能约分的先约分：十二分之五乘八。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "八和分母十二先同时除以四。"
+        ],
+        [
+          "墨",
+          "变成五乘二除以三，等于三分之十！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "{2/9} × 3 = {2×3/9×3} = {6/27}"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "lines": [
+            "整数只和[o]分子[/]相乘，分母不变"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 500,
+          "y": 950,
+          "lines": [
+            "{2/9} × 3 = {2×3/9} = {6/9} = [g]{2/3}[/]"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 950,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分子分母都乘三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "只和分子相乘"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三分之二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三分之二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九分之二乘三，分子分母都乘三！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，整数只和分子相乘，分母不变，得三分之二。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{3/10} × 4 = {3×4/10}",
+            "[o]4 和 10 同时除以 2[/]",
+            "= {3×2/5} = [r]{6/5}[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分之三乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先约分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五分之六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那十分之三乘四呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "四和十先约分，三乘二除以五，得五分之六。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "分数 × 整数：求几个相同分数的和",
+            "分子乘整数做分子，分母不变",
+            "能约分的先约分，再计算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几个相同分数的和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分母不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先约分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数乘整数，求几个相同分数的和，分子乘整数，分母不变，能约分的先约分。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "{4/15} × 5 = ？"
+          ],
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "= {4×1/3} = [r]{4/3}[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "五和十五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三分之四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十五分之四乘五等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五和十五先约分，等于三分之四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table; the pizza board is nearly empty with only three slices left; the bunny girl and the penguin sit at the table with happy full faces",
+      "action": "The penguin pats his tummy and laughs, the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "柚",
+          "分数乘整数，分子乘整数，分母不变！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看看一个数乘分数是什么意思！",
+          {
+            "ctx": "好奇地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1147 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内数的认识",
+  "ep_title": "万以内数的读法",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy school library with tall wooden bookshelves full of colorful books; the penguin stands on a little step stool pulling out a thick book, the bunny girl stands beside him holding a small notebook",
+      "action": "The penguin points at the shelves with a puzzled face and tilts his head; the bunny girl smiles confidently and raises one finger.",
+      "lines": [
+        [
+          "墨",
+          "图书馆的书好多好多，这个大数我不会读！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "别急，读数有窍门，从最高位读起！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_basic",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "num",
+          "type": "text",
+          "text": "3425",
+          "x": 540,
+          "y": 340,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "3",
+              "4",
+              "2",
+              "5"
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "3425 读作：",
+            "[r]三千四百二十五[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三千"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三千四百二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三千四百二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从最高位读起，千位上是三，读三千。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再读四百、二十、五，合起来是三千四百二十五。"
+        ]
+      ]
+    },
+    {
+      "id": "03_mid0",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "num",
+          "type": "text",
+          "text": "4005",
+          "x": 540,
+          "y": 340,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "4",
+              "0",
+              "0",
+              "5"
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffc9c9",
+              "#ffc9c9",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "4005 读作：",
+            "四千[r]零[/]五"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "中间连续两个 0，只读一个“零”",
+          "x": 540,
+          "y": 1110,
+          "size": 48,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "只读一个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "只读一个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "连续"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四千零五，中间有两个零，只读一个零。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "中间连续几个零，也只读一个零！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_end0",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "num",
+          "type": "text",
+          "text": "5300",
+          "x": 540,
+          "y": 340,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "5",
+              "3",
+              "0",
+              "0"
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffc9c9",
+              "#ffc9c9"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "5300 读作：",
+            "[r]五千三百[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "末尾的 0，一个也不读",
+          "x": 540,
+          "y": 1110,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "末尾"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "末尾"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五千三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "五千三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "不管"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五千三百，末尾有两个零，都不读出来。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "末尾不管有几个零，都不用读！",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "num",
+          "type": "text",
+          "text": "6008",
+          "x": 540,
+          "y": 340,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "6",
+              "0",
+              "0",
+              "8"
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffc9c9",
+              "#ffc9c9",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 440,
+          "y": 860,
+          "lines": [
+            "六千零零八"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 440,
+          "y": 1050,
+          "lines": [
+            "六千[g]零[/]八"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 1050,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零零八"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "只读一个"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "只读一个"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六千零八"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六千零八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这个我会，读六千零零八！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，连续两个零只读一个，读六千零八。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "num",
+          "type": "text",
+          "text": "2050",
+          "x": 540,
+          "y": 340,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "2",
+              "0",
+              "5",
+              "0"
+            ]
+          ],
+          "cw": 190,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffc9c9",
+              "#ffffff",
+              "#ffc9c9"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "2050 读作：",
+            "二千[r]零[/]五十"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "中间的 0 读",
+          "x": 300,
+          "y": 1110,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "末尾的 0 不读",
+          "x": 780,
+          "y": 1110,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "中间"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "末尾"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "中间的零"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "末尾的不读"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二千零五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二千零五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看这个数，中间有零，末尾也有零。",
+          {
+            "ctx": "举例子"
+          }
+        ],
+        [
+          "墨",
+          "中间的零读一个，末尾的不读：二千零五十！",
+          {
+            "ctx": "开心地抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "num",
+          "type": "text",
+          "text": "907",
+          "x": 540,
+          "y": 340,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "9",
+              "0",
+              "7"
+            ]
+          ],
+          "cw": 210,
+          "rh": 110,
+          "fs": 58,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#ffffff",
+              "#ffc9c9",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "907 读作：",
+            "九百[r]零[/]七"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九百"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "九百零七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "九百零七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三位数也一样：九百、零、七，读九百零七。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "从最高位读起",
+            "中间有一个或连续几个 0",
+            "只读一个“零”",
+            "末尾的 0 都不读"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "连续几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "只读一个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都不读"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：从最高位读起，中间有一个或连续几个零，只读一个零，末尾的零都不读。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "7090",
+          "x": 540,
+          "y": 520,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "读作：七千零九十"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "七千零九十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七千零九十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这个数怎么读？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "中间的零读，末尾的零不读，七千零九十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same cozy school library; the penguin sits on a beanbag hugging a big book happily, the bunny girl sits next to him with an open book on her lap",
+      "action": "The penguin raises his flipper proudly, the bunny girl claps and smiles at the camera.",
+      "lines": [
+        [
+          "墨",
+          "原来读数这么简单，我全会读啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学万以内数怎么写！",
+          {
+            "ctx": "开心地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

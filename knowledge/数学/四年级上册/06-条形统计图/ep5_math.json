@@ -1,0 +1,854 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "条形统计图",
+  "ep_title": "算总和、平均数，提问题",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school sports field with a running track. The penguin holds a simple bar chart drawing of four plain red bars without any text; the bunny girl stands beside him holding a small calculator-free notebook and a pencil, both looking at the chart",
+      "action": "The penguin taps the chart and asks a question. The bunny girl smiles and writes in her notebook.",
+      "lines": [
+        [
+          "墨",
+          "统计图除了比大小，还能算点什么吗？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "能算总数、平均数，还能提问题呢！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_total",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 840,
+          "w": 720,
+          "h": 420,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 72,
+          "lines": [
+            "20 + 15 + 25 + 10 = [r]70[/]（人）"
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "二十加十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "七十人"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四个项目一共有多少人？把各项加起来。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "二十加十五加二十五加十，一共七十人！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_avg",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 840,
+          "w": 720,
+          "h": 420,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "al",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x1": 200,
+          "y1": 546.0,
+          "x2": 920,
+          "y2": 546.0,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "alt",
+          "type": "text",
+          "text": "平均 17.5",
+          "x": 880,
+          "y": 512.0,
+          "size": 36,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 80,
+          "lines": [
+            "70 ÷ 4 = [r]17.5[/]（人）"
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "除以四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "十七点五"
+          ],
+          "do": "show",
+          "obj": "al",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "十七点五"
+          ],
+          "do": "show",
+          "obj": "alt",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "平均每个项目有多少人？用总数除以项目数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "七十除以四，等于十七点五人。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 840,
+          "w": 720,
+          "h": 420,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "al",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x1": 200,
+          "y1": 546.0,
+          "x2": 920,
+          "y2": 546.0,
+          "color": "#7048e8"
+        },
+        {
+          "id": "alt",
+          "type": "text",
+          "text": "平均 17.5",
+          "x": 880,
+          "y": 512.0,
+          "size": 36,
+          "color": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "平均数 = 某一项？",
+          "x": 540,
+          "y": 1010,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 1010,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "17.5 不是哪一项的人数",
+          "x": 540,
+          "y": 1150,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "某一项"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "哪一项都不是"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平均水平"
+          ],
+          "do": "pulse",
+          "obj": "al",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "平均数一定是其中某一项的人数吧？",
+          {
+            "ctx": "得意地猜"
+          }
+        ],
+        [
+          "柚",
+          "不一定，十七点五哪一项都不是，它表示四项的平均水平。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ask",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 840,
+          "w": 720,
+          "h": 420,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "篮球和足球一共多少人？",
+          "x": 540,
+          "y": 1010,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1150,
+          "fs": 76,
+          "lines": [
+            "20 + 15 = [r]35[/]（人）"
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "提问题"
+          ],
+          "do": "show",
+          "obj": "qq"
+        },
+        {
+          "at": [
+            0,
+            "篮球"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "足球"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二十加十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十五人"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看图还能提问题：喜欢篮球和足球的一共多少人？",
+          {
+            "ctx": "俏皮地提问"
+          }
+        ],
+        [
+          "墨",
+          "二十加十五，一共三十五人！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 840,
+          "w": 720,
+          "h": 420,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "跳绳比篮球多几人？",
+          "x": 540,
+          "y": 1010,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1150,
+          "fs": 76,
+          "lines": [
+            "25 − 20 = [r]5[/]（人）"
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "提问"
+          ],
+          "do": "show",
+          "obj": "qq"
+        },
+        {
+          "at": [
+            0,
+            "跳绳"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "篮球"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "减二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "多五人"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我也来提问：喜欢跳绳的比篮球多几人？",
+          {
+            "ctx": "兴奋地举手"
+          }
+        ],
+        [
+          "柚",
+          "二十五减二十，多五人。",
+          {
+            "ctx": "开心地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "总和：把各项加起来",
+            "平均数：总和 ÷ 项目数",
+            "提问题：根据数据提问并解答"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平均数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "提问题"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：总和就是各项加起来，平均数是总和除以项目数，还能提问题来解答。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 900,
+          "w": 720,
+          "h": 440,
+          "cats": [
+            "苹果",
+            "香蕉",
+            "橙子",
+            "葡萄"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ffa94d",
+              "vals": [
+                12,
+                8,
+                16,
+                10
+              ]
+            }
+          ],
+          "max": 16,
+          "step": 2,
+          "unit": "人数（人）",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 64,
+          "lines": [
+            "12 + 8 + 16 + 10 = [r]46[/]（人）"
+          ],
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1185,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "四十六人"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十六人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四种水果，一共有多少人喜欢？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十二加八加十六加十，一共四十六人！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same school sports field with a running track. The bunny girl and the penguin jog happily side by side on the track, smiling at the camera",
+      "action": "The two friends jog and wave; the penguin talks cheerfully, then the bunny girl laughs.",
+      "lines": [
+        [
+          "墨",
+          "统计图里的学问真多，我全学会啦！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "以后看到统计图，记得读一读、算一算！",
+          {
+            "ctx": "温柔地总结"
+          }
+        ]
+      ]
+    }
+  ]
+}

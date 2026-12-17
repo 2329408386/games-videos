@@ -1,0 +1,764 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "用乘法和除法解决问题",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school field on tree planting day. Many small tree saplings and little shovels lie on the grass, and three spots are marked with small wooden stakes. The penguin holds a small shovel; the bunny girl holds a tiny sapling in a pot",
+      "action": "The penguin leans on his shovel and asks a question; the bunny girl holds up the sapling and answers thoughtfully.",
+      "lines": [
+        [
+          "墨",
+          "同学们分组去植树，每个植树点有几个人呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "这道题要先想好，先求什么，再求什么。",
+          {
+            "ctx": "认真、带点悬念"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "fs": 62,
+          "lines": [
+            "每组 [b]4[/] 人，分了 [b]6[/] 组，",
+            "平均分到 [b]3[/] 个植树点，",
+            "每个植树点几人？"
+          ],
+          "lh": 90
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "ball",
+          "n": 24,
+          "cols": 8,
+          "group": 4,
+          "gap": 96,
+          "size": 34,
+          "x": 540,
+          "y": 780,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "先求：一共多少人？",
+          "x": 540,
+          "y": 1080,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "每组四人"
+          ],
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            0,
+            "分了六组"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "每个点几人"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一共有多少人"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每组四人，分了六组，平均分到三个植树点，每个点几人？",
+          {
+            "ctx": "耐心读题"
+          }
+        ],
+        [
+          "柚",
+          "要求每个点几人，得先知道一共有多少人。",
+          {
+            "ctx": "在“一共”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_steps",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "fs": 72,
+          "lines": [
+            "① 一共多少人？",
+            "4 × 6 = [o]24[/]（人）",
+            "② 每个点几人？",
+            "24 ÷ 3 = [g]8[/]（人）"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0,
+          "lh": 130
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "分步列式",
+          "x": 540,
+          "y": 330,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": [
+            0,
+            "一共多少人"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二十四人"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "每个点几人"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得八人"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第一步，先求一共多少人：四乘六得二十四人。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "第二步，再求每个点几人：二十四除以三得八人。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_combine",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "分步列式",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "s",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 66,
+          "lines": [
+            "4 × 6 = 24（人）",
+            "24 ÷ 3 = 8（人）"
+          ],
+          "lh": 100
+        },
+        {
+          "id": "tg2",
+          "type": "text",
+          "text": "综合列式",
+          "x": 540,
+          "y": 780,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 72,
+          "lines": [
+            "4 × 6 ÷ 3",
+            "= 24 ÷ 3",
+            "= [g]8[/]（人）"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 105
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "合成一个算式"
+          ],
+          "do": "show",
+          "obj": "tg2"
+        },
+        {
+          "at": [
+            0,
+            "四乘六除以三"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两步也可以合成一个算式：四乘六除以三。",
+          {
+            "ctx": "清楚地讲"
+          }
+        ],
+        [
+          "柚",
+          "这叫综合列式，从左往右算，也得八人。",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 520,
+          "fs": 74,
+          "lines": [
+            "6 ÷ 3 = [r]2[/]（人）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "6 是组数，不是人数",
+          "x": 540,
+          "y": 680,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 500,
+          "y": 880,
+          "fs": 74,
+          "lines": [
+            "4 × 6 ÷ 3 = [g]8[/]（人）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 880,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "组数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不是人数"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "一共多少人"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "一共多少人"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我直接用六除以三，每个点两人！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "六是组数，不是人数，要先求出一共多少人。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "fs": 64,
+          "lines": [
+            "[b]3[/] 盒彩笔 [b]72[/] 元，",
+            "买 [b]5[/] 盒要多少元？"
+          ],
+          "lh": 95
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "fs": 66,
+          "lines": [
+            "72 ÷ 3 = [o]24[/]（元）",
+            "24 × 5 = [g]120[/]（元）",
+            "综合：72 ÷ 3 × 5 = [g]120[/]（元）"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二十四元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百二十元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三盒彩笔七十二元，买五盒要多少元？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "先求一盒多少元：七十二除以三得二十四元。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "再乘五，二十四乘五得一百二十元。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 找间接量：先求什么，再求什么",
+            "② 分步列式：一步一步算",
+            "③ 综合列式：合成一个算式"
+          ],
+          "fs": 54,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "间接量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分步列式"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "综合列式"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先找间接量，想好先求什么、再求什么，可以分步列式，也可以综合列式。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 60,
+          "lines": [
+            "每排 8 盆花，摆了 6 排，",
+            "平均分给 4 个班，每班几盆？"
+          ],
+          "hidden": true,
+          "lh": 90
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 500,
+          "y": 880,
+          "fs": 70,
+          "lines": [
+            "8 × 6 ÷ 4 = [o]12[/]（盆）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 880,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "每班十二盆"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "每班十二盆"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：每排八盆花，摆了六排，平均分给四个班，每班几盆？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "八乘六得四十八，再除以四，每班十二盆！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same school field. Rows of freshly planted small trees stand by the three wooden stakes. The bunny girl and the penguin water a little tree together with a small watering can, smiling",
+      "action": "The two friends water the little tree together; the bunny girl talks to the camera, then the penguin waves happily.",
+      "lines": [
+        [
+          "柚",
+          "先找间接量，乘法除法一起用，问题就解决啦！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "除数是一位数的除法，我们全学会啦！",
+          {
+            "ctx": "骄傲地欢呼"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "百分数（二）",
+  "ep_title": "税率和应纳税额",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 百分数（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy small family restaurant with wooden tables and warm lights; the bunny girl sits at the cashier counter next to a calculator and a notebook with no readable writing, the penguin wears a little apron and holds a tray, looking curious",
+      "action": "The penguin puts the tray down and leans on the counter asking; the bunny girl taps the calculator and explains with a warm smile.",
+      "lines": [
+        [
+          "墨",
+          "小饭店赚了钱，为什么还要交税呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "依法纳税是每个公民的义务，税款用来修路、建学校！",
+          {
+            "ctx": "认真又亲切"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "cw": [
+            300,
+            560
+          ],
+          "rh": 120,
+          "fs": 48,
+          "build": true,
+          "rows": [
+            [
+              "名称",
+              "意思"
+            ],
+            [
+              "应纳税额",
+              "缴纳的税款"
+            ],
+            [
+              "税率",
+              "应纳税额与收入的比率"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "税率 = 应纳税额 ÷ 收入 × 100%"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "应纳税额"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "各种收入"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "税率"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "缴纳的税款，叫作应纳税额。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "应纳税额与各种收入的比率，叫作税率。"
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "饭店一月营业额 30 万元，按 3% 缴税",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 440,
+          "y": 570,
+          "w": 340,
+          "h": 340,
+          "cols": 10,
+          "rows": 10
+        },
+        {
+          "id": "rl",
+          "type": "text",
+          "text": "3%",
+          "x": 780,
+          "y": 570,
+          "size": 72,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "应纳税额 = 总收入 × 税率",
+            "300000 × 3% = [r]9000[/]（元）"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之三"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "color": "#e03131"
+        },
+        {
+          "at": [
+            0,
+            "百分之三"
+          ],
+          "do": "show",
+          "obj": "rl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "总收入乘税率"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九千元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "饭店一月营业额三十万元，按百分之三缴税。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "柚",
+          "应纳税额等于总收入乘税率，三十万乘百分之三，是九千元。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "缴税 1500 元，税率 5%，收入多少？",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#4a3222"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "1500 × 5% = 75（元）"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 480,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "收入额 × 5% = 1500",
+            "收入额 = 1500 ÷ 5% = [g]30000[/]（元）"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1010,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘百分之五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "收入乘百分之五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三万元"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三万元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一千五百乘百分之五，收入七十五元！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，是收入乘百分之五才等于一千五百。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "所以收入额等于应纳税额除以税率，三万元。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "公司上月收入 80 万元，按 6% 缴税",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "800000 × 6% = [r]48000[/]（元）",
+            "= 4.8 万元"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "税后收入：800000 − 48000 = 752000（元）"
+          ],
+          "fs": 50,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘百分之六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四万八千元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "剩下"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八十万乘百分之六，要交四万八千元。",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "交完税剩下七十五万二千元。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "缴税 2.4 万元，税率 8%，收入多少？",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "收入额 = 应纳税额 ÷ 税率",
+            "24000 ÷ 8% = [r]300000[/]（元）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "验算：300000 × 8% = 24000"
+          ],
+          "fs": 56,
+          "build": true,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以税率"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十万元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：交税二点四万元，税率百分之八，就用除以税率。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "二万四千除以百分之八，三十万元，验算也对！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "缴纳的税款叫应纳税额",
+            "税率：应纳税额与收入的比率",
+            "应纳税额 = 总收入 × 税率",
+            "收入额 = 应纳税额 ÷ 税率"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "应纳税额"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比率"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘税率"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以税率"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：缴纳的税款叫应纳税额，它与收入的比率叫税率；应纳税额等于总收入乘税率，收入额等于应纳税额除以税率。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "收入 20000 元，税率 3%，应纳税额？",
+          "x": 540,
+          "y": 560,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "20000 × 3% = [r]600[/]（元）"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "乘百分之三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六百元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：收入两万元，税率百分之三，应纳税额是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "两万乘百分之三，六百元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy family restaurant at closing time; the penguin and the bunny girl wipe a table together, a new park and school can be seen through the window in the evening light",
+      "action": "The penguin points out the window at the school and park; the bunny girl nods and both smile at the camera.",
+      "lines": [
+        [
+          "柚",
+          "按时纳税，大家的城市越来越好！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们去银行存钱学利息！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

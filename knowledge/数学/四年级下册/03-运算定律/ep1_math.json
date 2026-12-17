@@ -1,0 +1,737 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "运算定律",
+  "ep_title": "加法交换律和结合律",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 运算定律",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy school library with wooden bookshelves. On a reading table there are two neat stacks of colorful books of different heights. The penguin swaps the positions of the two stacks with a curious face; the bunny girl sits at the table with a notebook, smiling",
+      "action": "The penguin swaps the two book stacks and asks curiously. Then the bunny girl taps her notebook and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，四十五加二十八，和二十八加四十五，一样吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "算一算就知道，这里面藏着规律！",
+          {
+            "ctx": "神秘、亲切"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_comm",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "45 + 28 = 73",
+            "28 + 45 = 73",
+            "[r]45 + 28 = 28 + 45[/]"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "加法交换律",
+          "x": 540,
+          "y": 900,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "a + b = b + a"
+          ],
+          "fs": 96,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": 0.6,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "交换加数的位置"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加法交换律"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "写成字母"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个数相加，交换加数的位置，和不变，这叫加法交换律。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "写成字母：a加b等于b加a！",
+          {
+            "ctx": "抢着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_check",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "156 + 237 = 393",
+            "验算：237 + 156 = [g]393[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "交换加数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三百九十三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "验算加法时，交换加数再算一遍，用的就是交换律。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "交换后再算，和还是三百九十三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_assoc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 275,
+          "y": 640,
+          "lines": [
+            "[r](35 + 27)[/] + 13",
+            "= 62 + 13",
+            "= [g]75[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 805,
+          "y": 640,
+          "lines": [
+            "35 + [r](27 + 13)[/]",
+            "= 35 + 40",
+            "= [g]75[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "加法结合律",
+          "x": 540,
+          "y": 920,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "(a + b) + c = a + (b + c)"
+          ],
+          "fs": 76,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "前两个数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "再加第三个数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再加第三个数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "后两个数"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再加第一个数"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "和不变"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "加法结合律"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "加法结合律"
+          ],
+          "do": "show",
+          "obj": "f",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三个数相加，先把前两个数相加，再加第三个数；",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "或者先把后两个数相加，再加第一个数，和不变。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "这就是加法结合律！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 480,
+          "y": 560,
+          "lines": [
+            "50 − 20 = 30",
+            "20 − 50 = 30 ?"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 630,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "减法不能随便交换位置",
+          "x": 540,
+          "y": 960,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二十减五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不能随便交换"
+          ],
+          "do": "show",
+          "obj": "tag"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "减法也能交换吧？五十减二十等于二十减五十！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，减法不能随便交换位置！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "46 + [r]38 + 62[/]",
+            "= 46 + (38 + 62)",
+            "= 46 + 100",
+            "= [g]146[/]"
+          ],
+          "fs": 90,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "凑成一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先算后两个数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百四十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十六加三十八加六十二，后两个数凑成一百！",
+          {
+            "ctx": "兴奋地发现"
+          }
+        ],
+        [
+          "柚",
+          "先算后两个数，再加四十六，得一百四十六。",
+          {
+            "ctx": "肯定地讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "加法交换律：a + b = b + a",
+            "加法结合律：",
+            "(a + b) + c = a + (b + c)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "交换"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先加前两个"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先加前两个"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：交换加数位置和不变；先加前两个或后两个，和也不变。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "(29 + 64) + 36 = 29 + (□ + □)"
+          ],
+          "fs": 72
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 480,
+          "y": 800,
+          "lines": [
+            "29 + ([r]64 + 36[/])"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 800,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "六十四加三十六"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "正好一百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：括号二十九加六十四，再加三十六，等于二十九加括号几加几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "六十四加三十六！先算它们，正好一百。",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy school library. The penguin and the bunny girl put the two stacks of colorful books neatly onto a bookshelf, then turn and smile at the camera",
+      "action": "The penguin puts a stack of books onto the shelf and talks happily; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "交换律、结合律，我都记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们用它们来简便计算。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

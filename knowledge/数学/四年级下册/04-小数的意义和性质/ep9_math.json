@@ -1,0 +1,632 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "求小数的近似数",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright school health room. A colorful giraffe-shaped height chart (with no numbers or marks) is painted on the wall. The penguin stands straight with his back against the height chart, stretching tall on tiptoe; the bunny girl holds a flat wooden board on top of his head, smiling",
+      "action": "The penguin stretches tall and talks proudly. Then the bunny girl lowers the board, laughs and explains.",
+      "lines": [
+        [
+          "墨",
+          "我身高一点二八六米，说起来好长呀！",
+          {
+            "ctx": "得意又有点苦恼"
+          }
+        ],
+        [
+          "柚",
+          "可以用四舍五入法，求它的近似数。",
+          {
+            "ctx": "笑着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_int",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "3.72",
+          "cw": 120,
+          "fs": 96,
+          "x": 540,
+          "y": 380
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "精确到个位 → 看十分位",
+          "x": 540,
+          "y": 580,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "3.72 [r]≈[/] 4",
+            "8.46 [r]≈[/] 8"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "看十分位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "约等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "约等于八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "保留整数，就是精确到个位，要看十分位。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三点七二的十分位是七，五入，约等于四。"
+        ],
+        [
+          "墨",
+          "八点四六的十分位是四，四舍，约等于八！",
+          {
+            "ctx": "举一反三"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_one",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "1.286",
+          "cw": 120,
+          "fs": 96,
+          "x": 540,
+          "y": 380
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "精确到十分位 → 看百分位",
+          "x": 540,
+          "y": 580,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "1.286 [r]≈[/] 1.3"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "看百分位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一点三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "保留一位小数，就是精确到十分位，看百分位。"
+        ],
+        [
+          "墨",
+          "百分位是八，五入，约等于一点三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_two",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "1.286",
+          "cw": 120,
+          "fs": 96,
+          "x": 540,
+          "y": 380
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "精确到百分位 → 看千分位",
+          "x": 540,
+          "y": 580,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "1.286 [r]≈[/] 1.29"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "看千分位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一点二九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "保留两位小数，就是精确到百分位，看千分位。"
+        ],
+        [
+          "墨",
+          "千分位是六，也五入，约等于一点二九。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 480,
+          "y": 400,
+          "lines": [
+            "2.95 ≈ 3 ？"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 400,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 480,
+          "y": 720,
+          "lines": [
+            "2.95 ≈ 3.[r]0[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 720,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "3.0：精确到十分位",
+          "x": 540,
+          "y": 960,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "约等于三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "三点零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三点零"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "十分位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二点九五保留一位小数，约等于三，零可以去掉！",
+          {
+            "ctx": "自以为聪明"
+          }
+        ],
+        [
+          "柚",
+          "不行！表示近似数时，小数末尾的零不能去掉。",
+          {
+            "ctx": "认真地纠正"
+          }
+        ],
+        [
+          "柚",
+          "要写成三点零，表示精确到十分位。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "保留整数 → 看十分位",
+            "保留一位小数 → 看百分位",
+            "保留两位小数 → 看千分位",
+            "近似数末尾的0不能去掉"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "保留整数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一位看"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两位看"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：保留整数看十分位，一位看百分位，两位看千分位，末尾的零不能去。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "5.047 保留两位小数"
+          ],
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 500,
+          "y": 900,
+          "lines": [
+            "5.047 [r]≈[/] 5.05"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "五点零五"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "五点零五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五点零四七保留两位小数，约等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "看千分位七，五入，约等于五点零五！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright school health room with the colorful giraffe height chart on the wall. The penguin and the bunny girl stand back to back in front of the chart comparing their heights, both smiling at the camera",
+      "action": "The two friends stand back to back and laugh, then the penguin talks and the bunny girl waves.",
+      "lines": [
+        [
+          "墨",
+          "我身高大约一点三米，好说多啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，把大数改写成用万或亿作单位的数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

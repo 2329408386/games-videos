@@ -1,0 +1,1113 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "20以内的退位减法",
+  "ep_title": "点数法",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 20以内的退位减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cheerful fruit corner in a classroom with a big woven basket full of shiny red apples on a low table; the penguin hugs a few apples in his arms, the bunny girl stands beside the basket",
+      "action": "The penguin eats one apple with a happy face, then looks at the basket and tilts his head; the bunny girl laughs and points at the basket.",
+      "lines": [
+        [
+          "墨",
+          "十三个苹果，吃掉九个，",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "还剩几个？我们来点一点！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_draw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "13 − 9 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "apple",
+          "n": 9,
+          "cols": 5,
+          "size": 40,
+          "gap": 105,
+          "x": 390.0,
+          "y": 680,
+          "hidden": true,
+          "group": 9
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "apple",
+          "n": 4,
+          "cols": 2,
+          "size": 40,
+          "gap": 105,
+          "x": 847.5,
+          "y": 680,
+          "hidden": true
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "画 13 个",
+          "x": 540,
+          "y": 860,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l9",
+          "type": "text",
+          "text": "圈出 9 个",
+          "x": 390.0,
+          "y": 860,
+          "size": 70,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十三个"
+          ],
+          "do": "show",
+          "obj": "A",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十三个"
+          ],
+          "do": "show",
+          "obj": "B"
+        },
+        {
+          "at": [
+            0,
+            "十三个"
+          ],
+          "do": "show",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            1,
+            "圈出"
+          ],
+          "do": "hide",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            1,
+            "圈出"
+          ],
+          "do": "set",
+          "obj": "A",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "九个"
+          ],
+          "do": "show",
+          "obj": "l9"
+        },
+        {
+          "at": [
+            1,
+            "减去九"
+          ],
+          "do": "pulse",
+          "obj": "A"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先画出十三个苹果。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再圈出九个，表示减去九。"
+        ]
+      ]
+    },
+    {
+      "id": "03_count",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "13 − 9 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "apple",
+          "n": 9,
+          "cols": 5,
+          "size": 40,
+          "gap": 105,
+          "x": 390.0,
+          "y": 680,
+          "group": 9,
+          "gk": 1
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "apple",
+          "n": 4,
+          "cols": 2,
+          "size": 40,
+          "gap": 105,
+          "x": 847.5,
+          "y": 680
+        },
+        {
+          "id": "l9",
+          "type": "text",
+          "text": "圈出 9 个",
+          "x": 390.0,
+          "y": 860,
+          "size": 70,
+          "color": "#7048e8"
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "text": "4",
+          "x": 847.5,
+          "y": 920,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "二"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "三"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "四"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "四"
+          ],
+          "do": "show",
+          "obj": "a4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "13 − 9 = [r]4[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "没圈到的，一、二、三、四！",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "所以，十三减九等于四。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "13 − 9 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "apple",
+          "n": 9,
+          "cols": 5,
+          "size": 40,
+          "gap": 105,
+          "x": 390.0,
+          "y": 680,
+          "group": 9,
+          "gk": 1
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "apple",
+          "n": 4,
+          "cols": 2,
+          "size": 40,
+          "gap": 105,
+          "x": 847.5,
+          "y": 680
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "9",
+          "x": 390.0,
+          "y": 920,
+          "size": 140,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540.0,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "数这里",
+          "x": 847.5,
+          "y": 900,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "圈里"
+          ],
+          "do": "pulse",
+          "obj": "A"
+        },
+        {
+          "at": [
+            0,
+            "九个"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "没圈到"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "没圈到"
+          ],
+          "do": "pulse",
+          "obj": "B"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我数圈里的，是九个！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，差是没圈到的那些。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "12 − 8 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "apple",
+          "n": 8,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 390.0,
+          "y": 680,
+          "hidden": true,
+          "group": 8
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "apple",
+          "n": 4,
+          "cols": 2,
+          "size": 40,
+          "gap": 105,
+          "x": 795.0,
+          "y": 680,
+          "hidden": true
+        },
+        {
+          "id": "an",
+          "type": "text",
+          "text": "4",
+          "x": 795.0,
+          "y": 920,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "画十二个"
+          ],
+          "do": "show",
+          "obj": "A",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "画十二个"
+          ],
+          "do": "show",
+          "obj": "B"
+        },
+        {
+          "at": [
+            1,
+            "圈出八个"
+          ],
+          "do": "set",
+          "obj": "A",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "四个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            2,
+            "四个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.18
+        },
+        {
+          "at": [
+            2,
+            "四个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.36
+        },
+        {
+          "at": [
+            2,
+            "四个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.54
+        },
+        {
+          "at": [
+            2,
+            "四个"
+          ],
+          "do": "show",
+          "obj": "an",
+          "sfx": "pop",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            3,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "12 − 8 = [r]4[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来算十二减八。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "画十二个，圈出八个，",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "没圈到的有四个！"
+        ],
+        [
+          "柚",
+          "十二减八等于四。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "15 − 7 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "apple",
+          "n": 7,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 285.0,
+          "y": 680,
+          "hidden": true,
+          "group": 7
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "apple",
+          "n": 8,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 795.0,
+          "y": 680,
+          "hidden": true
+        },
+        {
+          "id": "an",
+          "type": "text",
+          "text": "8",
+          "x": 795.0,
+          "y": 920,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五减七"
+          ],
+          "do": "show",
+          "obj": "A",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十五减七"
+          ],
+          "do": "show",
+          "obj": "B"
+        },
+        {
+          "at": [
+            0,
+            "圈出七个"
+          ],
+          "do": "set",
+          "obj": "A",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.18
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.36
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.54
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s4",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.72
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s5",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s6",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 1.08
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s7",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 1.26
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "show",
+          "obj": "an",
+          "sfx": "pop",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "等于八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "15 − 7 = [r]8[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十五减七呢？圈出七个，",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "没圈到的有八个，",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "十五减七等于八。"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "点数法：",
+            "画出被减数的个数，",
+            "圈出减数的个数，",
+            "没圈到的是几，差就是几。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "点数法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "画出"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "圈出"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "没圈到"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记点数法：画出被减数，圈出减数，没圈到的是几，差就是几。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "11 − 6 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "apple",
+          "n": 6,
+          "cols": 3,
+          "size": 40,
+          "gap": 105,
+          "x": 337.5,
+          "y": 640,
+          "group": 6
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "apple",
+          "n": 5,
+          "cols": 3,
+          "size": 40,
+          "gap": 105,
+          "x": 742.5,
+          "y": 640
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "11 − 6 = [r]5[/]"
+          ],
+          "fs": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "圈出"
+          ],
+          "do": "set",
+          "obj": "A",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "B",
+          "prop": "s4",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "等于五"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十一减六等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "圈出六个，剩五个，十一减六等于五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom fruit corner with the basket of red apples; the bunny girl and the penguin sit together, each holding an apple",
+      "action": "The two friends bite their apples happily, then the bunny girl waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "画一画，圈一圈，点一点，就算出来啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学更快的破十法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

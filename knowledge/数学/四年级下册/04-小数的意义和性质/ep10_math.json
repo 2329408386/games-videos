@@ -1,0 +1,718 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "改写成用“万”或“亿”作单位的数",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy school reading corner with bookshelves and a soft rug. The penguin sits in a small armchair holding open a big newspaper (only blurry gray blocks, no readable text) that almost covers him; the bunny girl leans over the armchair's side to look at the newspaper",
+      "action": "The penguin lowers the newspaper and talks, looking a bit overwhelmed. Then the bunny girl smiles and explains, raising one finger.",
+      "lines": [
+        [
+          "墨",
+          "报纸上写着三十五万六千，数字好长呀！",
+          {
+            "ctx": "有点头疼"
+          }
+        ],
+        [
+          "柚",
+          "可以改写成用万作单位的数，又短又清楚。",
+          {
+            "ctx": "亲切、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_wan",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "356000",
+          "cw": 120,
+          "fs": 90.0,
+          "x": 540,
+          "y": 420,
+          "lfs": 46,
+          "groups": [
+            [
+              0,
+              1,
+              "万级",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "pt",
+          "type": "text",
+          "text": "●",
+          "x": 420.0,
+          "y": 486.0,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "356000 = 35.6[o]000[/][b]万[/]",
+            "= [r]35.6[/][b]万[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "a",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "万位是五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "点上小数点"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "万字"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十五点六万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "等号"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十五万六千，万位是五，在它右边点上小数点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "后面加个万字，去掉末尾的零，就是三十五点六万。"
+        ],
+        [
+          "墨",
+          "大小没变，所以用等号连接！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_yi",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "1270000000",
+          "cw": 86,
+          "fs": 64.5,
+          "x": 540,
+          "y": 420,
+          "lfs": 46,
+          "groups": [
+            [
+              0,
+              1,
+              "亿级",
+              "#e8590c"
+            ]
+          ]
+        },
+        {
+          "id": "pt",
+          "type": "text",
+          "text": "●",
+          "x": 282.0,
+          "y": 467.3,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "1270000000 = 12.7[o]0000000[/][o]亿[/]",
+            "= [r]12.7[/][o]亿[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "a",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "亿位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "小数点"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "亿字"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二点七亿"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二亿七千万，在亿位右边点上小数点。"
+        ],
+        [
+          "墨",
+          "加个亿字，去掉末尾的零，是十二点七亿！",
+          {
+            "ctx": "开心地说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "4085600",
+          "cw": 110,
+          "fs": 82.5,
+          "x": 540,
+          "y": 420,
+          "lfs": 46
+        },
+        {
+          "id": "pt",
+          "type": "text",
+          "text": "●",
+          "x": 485.0,
+          "y": 480.5,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "4085600 = [r]408.56[/][b]万[/]"
+          ],
+          "fs": 84,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "万位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "小数点"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四百零八点五六万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四百零八万五千六百，我也来改写成用万作单位。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "万位右边点上小数点，是四百零八点五六万。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "523000",
+          "cw": 120,
+          "fs": 90.0,
+          "x": 540,
+          "y": 400,
+          "lfs": 46
+        },
+        {
+          "id": "pw",
+          "type": "text",
+          "text": "●",
+          "x": 300.0,
+          "y": 466.0,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "pt",
+          "type": "text",
+          "text": "●",
+          "x": 420.0,
+          "y": 466.0,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 720,
+          "lines": [
+            "523000 = 5.23万 ？"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 720,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 470,
+          "y": 960,
+          "lines": [
+            "523000 = [g]52.3[/][b]万[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "pw"
+        },
+        {
+          "at": [
+            0,
+            "五点二三万"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "万位右边"
+          ],
+          "do": "hide",
+          "obj": "pw"
+        },
+        {
+          "at": [
+            1,
+            "万位右边"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "万位右边"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十二点三万"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "五十二点三万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十二万三千，写成五点二三万！",
+          {
+            "ctx": "大声抢答"
+          }
+        ],
+        [
+          "柚",
+          "不对，小数点要点在万位右边，不是十万位右边。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "应该是五十二点三万。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "① 在万位或亿位右边点上小数点",
+            "② 去掉小数末尾的0",
+            "③ 在数的后面加“万”或“亿”"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "右边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "末尾的零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加万字"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：在万位或亿位右边点上小数点，去掉末尾的零，再加万字或亿字。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "3050000000",
+          "cw": 86,
+          "fs": 64.5,
+          "x": 540,
+          "y": 580,
+          "lfs": 46,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "3050000000 = [r]30.5[/][o]亿[/]"
+          ],
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "三十点五亿"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "三十点五亿"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十亿五千万，改写成用亿作单位的数。",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "亿位右边点上小数点，是三十点五亿！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy school reading corner. The penguin has folded the big newspaper and holds it under his flipper; the bunny girl and the penguin sit side by side on the soft rug, smiling at the camera",
+      "action": "The penguin taps the folded newspaper and talks happily, then the bunny girl gives a thumbs up.",
+      "lines": [
+        [
+          "墨",
+          "点个小数点，加个万字，长数一下变短啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "小数的意义和性质，我们都学完啦！",
+          {
+            "ctx": "开心满足地总结"
+          }
+        ]
+      ]
+    }
+  ]
+}

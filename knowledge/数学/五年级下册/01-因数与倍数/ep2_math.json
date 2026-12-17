@@ -1,0 +1,940 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "因数与倍数",
+  "ep_title": "一个数的因数和倍数",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 因数与倍数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright cozy classroom; the bunny girl and the penguin stand at a wooden table; a pile of eighteen round cookies and several small paper bags on the table; the penguin holds an empty paper bag",
+      "action": "The penguin looks from the cookies to the bags, scratching his head, and asks; the bunny girl answers cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "十八块饼干平均装袋，每袋装几块能正好装完？",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "这就是在找十八的因数呀！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_find",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "1 × 18 = 18",
+            "2 × 9 = 18",
+            "3 × 6 = 18"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "bx",
+          "type": "table",
+          "x": 540,
+          "y": 900,
+          "rows": [
+            [
+              "1",
+              "2",
+              "3",
+              "6",
+              "9",
+              "18"
+            ]
+          ],
+          "cw": 120,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "18 的因数",
+          "x": 540,
+          "y": 780,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一乘十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二乘九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三乘六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八的因数"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            1,
+            "一、二"
+          ],
+          "do": "show",
+          "obj": "bx",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "找因数要一对一对地找：一乘十八，二乘九，三乘六。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以十八的因数有一、二、三、六、九、十八！",
+          {
+            "ctx": "数着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_fmin",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "18 的因数",
+          "x": 540,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "bx",
+          "type": "table",
+          "x": 540,
+          "y": 470,
+          "rows": [
+            [
+              "1",
+              "2",
+              "3",
+              "6",
+              "9",
+              "18"
+            ]
+          ],
+          "cw": 120,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff"
+        },
+        {
+          "id": "mn",
+          "type": "text",
+          "text": "最小：1",
+          "x": 300,
+          "y": 640,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "mx",
+          "type": "text",
+          "text": "最大：它本身",
+          "x": 780,
+          "y": 640,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ct",
+          "type": "text",
+          "text": "因数的个数是有限的",
+          "x": 540,
+          "y": 900,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最小的因数是一"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "c0_0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "最小的因数是一"
+          ],
+          "do": "show",
+          "obj": "mn",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "它本身"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "c0_5",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "它本身"
+          ],
+          "do": "show",
+          "obj": "mx",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "有限"
+          ],
+          "do": "show",
+          "obj": "ct",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看，最小的因数是一，最大的因数是它本身。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "一个数的因数个数是有限的。"
+        ]
+      ]
+    },
+    {
+      "id": "04_mult",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "3 × 1 = 3",
+            "3 × 2 = 6",
+            "3 × 3 = 9",
+            "3 × 4 = 12",
+            "3 × 5 = 15"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 100
+        },
+        {
+          "id": "s",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "3 的倍数：3，6，9，12，15，[r]……[/]"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一、二、三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一、二、三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一、二、三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "写不完"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再找三的倍数：用三分别乘一、二、三……",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "三、六、九、十二、十五，越写越多，写不完！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_mmin",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "3 的倍数：[r]3[/]，6，9，12，15，……"
+          ],
+          "fs": 60
+        },
+        {
+          "id": "mn",
+          "type": "text",
+          "text": "最小：它本身",
+          "x": 540,
+          "y": 520,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "mx",
+          "type": "text",
+          "text": "没有最大的倍数",
+          "x": 540,
+          "y": 680,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ct",
+          "type": "text",
+          "text": "倍数的个数是无限的",
+          "x": 540,
+          "y": 880,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "el",
+          "type": "text",
+          "text": "用 …… 表示",
+          "x": 540,
+          "y": 1040,
+          "size": 54,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "它本身"
+          ],
+          "do": "show",
+          "obj": "mn",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "没有最大"
+          ],
+          "do": "show",
+          "obj": "mx",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "无限"
+          ],
+          "do": "show",
+          "obj": "ct",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "省略号"
+          ],
+          "do": "show",
+          "obj": "el"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数最小的倍数是它本身，没有最大的倍数。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "倍数的个数是无限的，所以要用省略号表示。"
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "3 的最大倍数：3 × 100 = 300"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 530,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "3 × 101 = [r]303[/]"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "倍数没有最大的",
+          "x": 540,
+          "y": 900,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三百"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "三百零三"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "没有最大的"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我知道三的最大倍数，是三乘一百，三百！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，三百零三也是三的倍数，倍数没有最大的。",
+          {
+            "ctx": "笑着纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q1",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "一个数的[o]最大因数[/]是 18，",
+            "这个数是 [r]18[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "q2",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "一个数的[b]最小倍数[/]是 18，",
+            "这个数是 [r]18[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最大因数"
+          ],
+          "do": "set",
+          "obj": "q1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是十八"
+          ],
+          "do": "set",
+          "obj": "q1",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "最小倍数"
+          ],
+          "do": "set",
+          "obj": "q2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "还是十八"
+          ],
+          "do": "set",
+          "obj": "q2",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数的最大因数是十八，这个数是几？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "是十八！最大因数就是它本身。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "那最小倍数是十八呢？",
+          {
+            "ctx": "追问"
+          }
+        ],
+        [
+          "墨",
+          "还是十八，最小倍数也是它本身！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "最小因数是 1，最大因数是它本身",
+            "因数的个数是有限的",
+            "最小倍数是它本身，没有最大倍数",
+            "倍数的个数是无限的"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "因数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最大是本身"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "倍数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "没有最大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：因数最小是一、最大是本身；倍数最小是本身，没有最大的。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "12 的因数有哪些？",
+          "x": 540,
+          "y": 480,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "table",
+          "x": 540,
+          "y": 760,
+          "rows": [
+            [
+              "1",
+              "2",
+              "3",
+              "4",
+              "6",
+              "12"
+            ]
+          ],
+          "cw": 120,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一、二"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "六个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十二的因数有哪些？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "一、二、三、四、六、十二，一共六个！",
+          {
+            "ctx": "数着手指"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright cozy classroom; the bunny girl and the penguin stand at a wooden table; the eighteen cookies are now packed into neat paper bags with the same number in each bag",
+      "action": "The two friends cheer and wave happily at the camera, the bunny girl speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "因数个数有限，倍数个数无限！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来找二的倍数的特征！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

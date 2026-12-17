@@ -1,0 +1,973 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "万以上数的认识",
+  "ep_title": "大数比大小",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 万以上数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school playground. The penguin holds two blank cards, one in each flipper, looking back and forth between them with dizzy swirly eyes; the bunny girl stands in front of him with her paws on her hips, smiling",
+      "action": "The penguin looks from one card to the other and complains, then the bunny girl answers cheerfully and holds up one finger, then two fingers.",
+      "lines": [
+        [
+          "墨",
+          "两个大数摆在一起，哪个大呢？我眼都花了。",
+          {
+            "ctx": "晕乎乎"
+          }
+        ],
+        [
+          "柚",
+          "比大小有方法：先数位数，再从最高位比起。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_digits",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "98000",
+          "cw": 100,
+          "x": 650.0,
+          "y": 450,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "120000",
+          "cw": 100,
+          "x": 600.0,
+          "y": 620,
+          "hidden": true
+        },
+        {
+          "id": "na",
+          "type": "text",
+          "text": "5位",
+          "x": 220,
+          "y": 450,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "6位",
+          "x": 220,
+          "y": 620,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 300,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "98000 [r]<[/] 120000"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "九比一大"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "九比一大"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "先数位数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "先数位数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五位数"
+          ],
+          "do": "show",
+          "obj": "na",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六位数"
+          ],
+          "do": "show",
+          "obj": "nb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "位数多"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "更大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九万八千和十二万，九比一大，九万八千大！",
+          {
+            "ctx": "抢着说，很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，先数位数：九万八千是五位数，十二万是六位数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "位数多的数就大，十二万更大。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "4580000",
+          "cw": 100,
+          "x": 540.0,
+          "y": 420
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "4620000",
+          "cw": 100,
+          "x": 540.0,
+          "y": 590
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "都是7位",
+          "x": 540,
+          "y": 290,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "5 [r]<[/] 6"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "4580000 [r]<[/] 4620000"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "七位数"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "下一位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "下一位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五比六小"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "小于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这两个数都是七位数，就从最高位比起。"
+        ],
+        [
+          "柚",
+          "最高位都是四，再比下一位，五比六小。",
+          {
+            "ctx": "放慢一点，强调“五比六小”"
+          }
+        ],
+        [
+          "墨",
+          "所以四百五十八万小于四百六十二万！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "302150000",
+          "cw": 90,
+          "x": 540.0,
+          "y": 420
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "302105000",
+          "cw": 90,
+          "x": 540.0,
+          "y": 590
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "302150000 [r]>[/] 302105000"
+          ],
+          "fs": 68,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1030,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前四位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "第五位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "第五位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五大"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "上面"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看这两个九位数，前四位都一样。"
+        ],
+        [
+          "柚",
+          "比第五位，一个是五，一个是零，五大。"
+        ],
+        [
+          "墨",
+          "那上面这个数大！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_sort",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "从大到小排一排",
+          "x": 540,
+          "y": 280,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "boxes",
+          "text": "1005000",
+          "cw": 90,
+          "x": 565.0,
+          "y": 420
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "999800",
+          "cw": 90,
+          "x": 610.0,
+          "y": 560
+        },
+        {
+          "id": "c",
+          "type": "boxes",
+          "text": "1050000",
+          "cw": 90,
+          "x": 565.0,
+          "y": 700
+        },
+        {
+          "id": "small",
+          "type": "text",
+          "text": "6位 最小",
+          "x": 180,
+          "y": 560,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "1050000 > 1005000 > 999800"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cap"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "六位"
+          ],
+          "do": "show",
+          "obj": "small",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "最小"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "零比五小"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            3,
+            "最大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来排一排，三个数从大到小！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "九十九万九千八百只有六位，最小。"
+        ],
+        [
+          "柚",
+          "另外两个都是七位，比到第三位，零比五小。",
+          {
+            "ctx": "提示"
+          }
+        ],
+        [
+          "墨",
+          "所以一百零五万最大！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "① 位数不同：位数多的数就大",
+            "② 位数相同：从最高位比起",
+            "③ 相同就比下一位，直到比出大小"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "位数多"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下一位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：位数不同，位数多的就大；位数相同，从最高位比起，相同再比下一位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "5090000 ○ 5900000"
+          ],
+          "fs": 78,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "5090000 [r]<[/] 5900000"
+          ],
+          "fs": 78,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1050,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "右边的大"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右边的大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这两个数，哪个大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "都是七位，第二位零比九小，右边的大！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground. The penguin holds one blank card high above his head proudly; the bunny girl stands beside him clapping and smiling",
+      "action": "The bunny girl talks happily, then the penguin jumps a little and cheers.",
+      "lines": [
+        [
+          "柚",
+          "先数位数，再从高位比，大数也能一眼比出来！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，把大数改写成用万、亿作单位的数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

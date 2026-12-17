@@ -1,0 +1,791 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数除法",
+  "ep_title": "倒数的认识",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; the penguin holds up two big paper cards, one in each flipper, looking at them with a curious face; the bunny girl stands beside him with a pointer stick, smiling",
+      "action": "The penguin lifts the two cards side by side and tilts his head, then the bunny girl taps both cards with her pointer stick and smiles.",
+      "lines": [
+        [
+          "墨",
+          "八分之三和三分之八，长得好像，是双胞胎吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "它们乘起来正好是一，叫作互为倒数！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "{3/8} × {8/3} = {24/24} = [r]1[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "tg",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "[o]{3/8}[/] 和 [o]{8/3}[/] 互为倒数"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "乘积是 1 的两个数互为倒数",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八分之三乘三分之八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积正好是一"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "互为倒数"
+          ],
+          "do": "set",
+          "obj": "tg",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘积是一"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "八分之三乘三分之八，分子分母一约，积正好是一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "乘积是一的两个数，互为倒数。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_frac",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "na",
+          "type": "text",
+          "text": "5",
+          "x": 540,
+          "y": 465,
+          "size": 150,
+          "color": "#4a3222"
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "7",
+          "x": 540,
+          "y": 655,
+          "size": 150,
+          "color": "#4a3222"
+        },
+        {
+          "id": "fl",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -80,
+              -5
+            ],
+            [
+              80,
+              -5
+            ],
+            [
+              80,
+              5
+            ],
+            [
+              -80,
+              5
+            ]
+          ],
+          "fill": "#4a3222",
+          "color": "#4a3222"
+        },
+        {
+          "id": "ia",
+          "type": "text",
+          "text": "分子",
+          "x": 330,
+          "y": 465,
+          "size": 48,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ib",
+          "type": "text",
+          "text": "分母",
+          "x": 330,
+          "y": 655,
+          "size": 48,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "{5/7} 的倒数是 [r]{7/5}[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "交换位置"
+          ],
+          "do": "move",
+          "obj": "na",
+          "y": 655,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            0,
+            "交换位置"
+          ],
+          "do": "move",
+          "obj": "nb",
+          "y": 465,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "五分之七"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "求一个分数的倒数，把分子分母交换位置。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "七分之五的倒数，就是五分之七！",
+          {
+            "ctx": "跟着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_int",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "5 = {5/1}",
+            "{5/1} 的倒数是 [r]{1/5}[/]",
+            "5 × {1/5} = 1"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 210
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一分之五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "乘五分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "整数五的倒数怎么找？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "把五看成一分之五，交换一下，倒数是五分之一。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "五乘五分之一，正好是一。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "1 × [g]1[/] = 1"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 400,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "1 的倒数是它本身",
+          "x": 540,
+          "y": 540,
+          "size": 56,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "0 × ? = 1"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 800,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "0 没有倒数",
+          "x": 540,
+          "y": 950,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一的倒数是一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零的倒数是零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一的倒数是它本身"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一的倒数是它本身"
+          ],
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": [
+            2,
+            "都得零"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "零没有倒数"
+          ],
+          "do": "show",
+          "obj": "tb",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我知道，一的倒数是一，零的倒数是零！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "前一半对，一的倒数是它本身。",
+          {
+            "ctx": "肯定"
+          }
+        ],
+        [
+          "柚",
+          "可零乘任何数都得零，零没有倒数！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "{2/9} → {9/2}",
+            "6 → {1/6}",
+            "{1/4} → [r]4[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "倒数也可能是整数",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九分之二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六的倒数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "整数"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九分之二的倒数是二分之九，六的倒数是六分之一。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "四分之一的倒数是四，倒数也可能是整数哦。",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "乘积是1的两个数互为倒数",
+            "分数：分子、分母交换位置",
+            "整数：整数作分母，分子为1",
+            "1的倒数是1，0没有倒数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "互为倒数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "交换分子分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子是一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零没有倒数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：乘积是一的两个数互为倒数；分数交换分子分母，整数作分母分子是一；零没有倒数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "{3/5} 的倒数是？"
+          ],
+          "fs": 96,
+          "lh": 200,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "[r]{5/3}[/]"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 220
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 860,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "三分之五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正好得一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五分之三的倒数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "是三分之五！乘起来正好得一。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom; the penguin proudly holds up his two paper cards crossed in an X, the bunny girl claps her paws beside him",
+      "action": "The bunny girl claps and speaks, then the penguin waves the two cards happily and cheers.",
+      "lines": [
+        [
+          "柚",
+          "倒数学会了，分数除法就有好帮手！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学分数除以整数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

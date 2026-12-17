@@ -1,0 +1,899 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数乘法",
+  "ep_title": "一个数乘分数的意义",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright kitchen with a woven basket full of twelve shiny red apples on the table; the penguin reaches toward the basket with a hopeful face, the bunny girl stands beside the table holding a small plate",
+      "action": "The penguin looks at the apples with big eyes and holds up his flipper; the bunny girl laughs and slides the plate toward him.",
+      "lines": [
+        [
+          "墨",
+          "这十二个苹果，我吃它的三分之一可以吗？",
+          {
+            "ctx": "眼巴巴地"
+          }
+        ],
+        [
+          "柚",
+          "可以！先算算十二的三分之一是几个。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_third",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 12,
+          "cols": 4,
+          "group": 4,
+          "gap": 150,
+          "size": 48,
+          "x": 540,
+          "y": 560
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1040,
+          "lines": [
+            "12 的 {1/3}：12 × {1/3} = 4（个）"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ap"
+        },
+        {
+          "at": [
+            0,
+            "平均分成三份"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一份"
+          ],
+          "do": "shade",
+          "obj": "ap",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "at": [
+            1,
+            "就是"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把十二个苹果平均分成三份。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一份是四个，就是十二的三分之一。"
+        ]
+      ]
+    },
+    {
+      "id": "03_twothirds",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 12,
+          "cols": 4,
+          "group": 4,
+          "gap": 150,
+          "size": 48,
+          "x": 540,
+          "y": 560,
+          "gk": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1040,
+          "lines": [
+            "12 的 {2/3}：12 × {2/3} = 8（个）"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ap"
+        },
+        {
+          "at": [
+            0,
+            "两份"
+          ],
+          "do": "shade",
+          "obj": "ap",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "at": [
+            0,
+            "两份"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二的三分之二呢？取这样的两份。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "八个！十二乘三分之二等于八。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "12 的 [b]3 倍[/]：12 × 3",
+            "12 的 [r]{2/3}[/]：12 × {2/3}"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "求一个数的几分之几是多少，用乘法",
+          "x": 540,
+          "y": 900,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几倍"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几分之几"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "用乘法"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "求一个数的几倍用乘法，那几分之几呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "求一个数的几分之几是多少，也用乘法。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rope",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 320,
+          "lines": [
+            "绳子长 15 米，用去它的 {3/5}"
+          ],
+          "fs": 52
+        },
+        {
+          "id": "rp",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 820,
+          "h": 130,
+          "cols": 5
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 500,
+          "x2": 140,
+          "y2": 500,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 500,
+          "x2": 940,
+          "y2": 500,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "15 米（单位“1”）",
+          "x": 540,
+          "y": 440,
+          "size": 44,
+          "color": "#7048e8",
+          "bg": "#f3f0ff",
+          "hidden": true
+        },
+        {
+          "id": "use",
+          "type": "text",
+          "text": "用去 ？米",
+          "x": 375,
+          "y": 740,
+          "size": 48,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "15 × {3/5} = 9（米）"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "rp"
+        },
+        {
+          "at": [
+            1,
+            "单位一"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            1,
+            "单位一"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "单位一"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "取三份"
+          ],
+          "do": "shade",
+          "obj": "rp",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            1,
+            "取三份"
+          ],
+          "do": "show",
+          "obj": "use"
+        },
+        {
+          "at": [
+            2,
+            "九米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "九米"
+          ],
+          "do": "text",
+          "obj": "use",
+          "text": "用去 9 米"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "绳子长十五米，用去它的五分之三。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "柚",
+          "把十五米看作单位一，平均分成五份，取三份。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "十五乘五分之三，用去九米！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "用去 {3/5} 米"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 480,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{3/5} 是用去的占全长的几分之几"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "15 × {3/5} = 9（米）"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 920,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五分之三米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "全长"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘十五米"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "乘十五米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "用去五分之三，就是用去五分之三米！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，五分之三是占全长的几分之几，要乘十五米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "一本书 120 页，看了它的 {1/4}"
+          ],
+          "fs": 52
+        },
+        {
+          "id": "bk",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 820,
+          "h": 130,
+          "cols": 4
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "120 页",
+          "x": 540,
+          "y": 460,
+          "size": 44,
+          "color": "#7048e8",
+          "bg": "#f3f0ff",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "120 × {1/4} = 30（页）"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bk"
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "shade",
+          "obj": "bk",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "三十页"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一本书一百二十页，看了它的四分之一呢？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "柚",
+          "一百二十乘四分之一，看了三十页。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "求一个数的几分之几是多少，用乘法",
+            "列式：这个数 × 几分之几",
+            "和“求一个数的几倍”一样用乘法"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用乘法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘几分之几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几倍"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求一个数的几分之几是多少，用乘法，就是这个数乘几分之几，和求几倍一样。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "40 名同学，{3/8} 是男生",
+            "男生有多少人？"
+          ],
+          "fs": 62,
+          "lh": 140,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "40 × {3/8} = 15（人）"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "四十乘"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十五人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四十名同学，八分之三是男生，男生有多少人？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十乘八分之三，十五人！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same bright kitchen; the basket now holds fewer apples, the penguin happily munches an apple and holds three more in his flippers, the bunny girl holds the basket",
+      "action": "The penguin bites the apple with a big smile, the bunny girl laughs and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "求一个数的几分之几，用乘法！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，分数乘分数怎么算？",
+          {
+            "ctx": "好奇地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

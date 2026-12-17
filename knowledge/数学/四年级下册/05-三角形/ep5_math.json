@@ -1,0 +1,1033 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "三角形",
+  "ep_title": "三角形按边分类",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 三角形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school craft table covered with colorful paper triangles of different shapes, a ruler and scissors on the table. The penguin and the bunny girl sit side by side",
+      "action": "The bunny girl lays a ruler along the edge of a paper triangle; the penguin holds up another paper triangle and looks curious.",
+      "lines": [
+        [
+          "墨",
+          "按角分完了，还能怎么给三角形分类？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "还可以按边来分！拿尺子量一量。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_iso",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "有两条边相等的，叫做等腰三角形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "相等的两条边叫腰，另一条边叫底。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "等腰三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 680,
+          "pts": [
+            [
+              0.0,
+              -170.0
+            ],
+            [
+              -255.0,
+              170.0
+            ],
+            [
+              255.0,
+              170.0
+            ]
+          ],
+          "sides": {
+            "0": "5cm",
+            "1": "6cm",
+            "2": "5cm"
+          },
+          "sl": 0
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "腰",
+          "x": 359.5,
+          "y": 656.4,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "底",
+          "x": 540.0,
+          "y": 908.0,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "腰",
+          "x": 720.5,
+          "y": 656.4,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "等腰三角形",
+          "x": 540,
+          "y": 1080,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "等腰三角形"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "腰"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "腰"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "腰"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "另一条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "另一条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "另一条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "底"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "03_equi",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "三条边都相等的，叫做等边三角形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "它的三个角也相等，都是六十度！",
+          {
+            "ctx": "惊奇"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "等边三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 680,
+          "pts": [
+            [
+              0.0,
+              -181.9
+            ],
+            [
+              -210.0,
+              181.9
+            ],
+            [
+              210.0,
+              181.9
+            ]
+          ],
+          "sides": {
+            "0": "4cm",
+            "1": "4cm",
+            "2": "4cm"
+          },
+          "sl": 0,
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "a0",
+          "type": "angle",
+          "x": 540.0,
+          "y": 498.1,
+          "rot": -120.0,
+          "deg": 59.99,
+          "len": 120,
+          "color": "#1c7ed6",
+          "vk": 0,
+          "hidden": true
+        },
+        {
+          "id": "d0",
+          "type": "text",
+          "text": "60°",
+          "x": 540.0,
+          "y": 593.1,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 330.0,
+          "y": 861.9,
+          "rot": -0.0,
+          "deg": 60.0,
+          "len": 120,
+          "color": "#1c7ed6",
+          "vk": 0,
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "60°",
+          "x": 412.3,
+          "y": 814.4,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 750.0,
+          "y": 861.9,
+          "rot": 120.0,
+          "deg": 60.0,
+          "len": 120,
+          "color": "#1c7ed6",
+          "vk": 0,
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "60°",
+          "x": 667.7,
+          "y": 814.4,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "等边三角形",
+          "x": 540,
+          "y": 1080,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等边三角形"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            1,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            1,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "六十度"
+          ],
+          "do": "show",
+          "obj": "d0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十度"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "六十度"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "delay": 0.4
+        }
+      ]
+    },
+    {
+      "id": "04_scal",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "三条边都不相等的，叫不等边三角形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "四厘米、五厘米、六厘米，各不一样！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "不等边三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 680,
+          "pts": [
+            [
+              -63.8,
+              -140.6
+            ],
+            [
+              -255.0,
+              140.6
+            ],
+            [
+              255.0,
+              140.6
+            ]
+          ],
+          "sides": {
+            "0": "4cm",
+            "1": "6cm",
+            "2": "5cm"
+          },
+          "sl": 0,
+          "fill": "#ffe8cc",
+          "color": "#e8590c"
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "不等边三角形",
+          "x": 540,
+          "y": 1080,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不等边三角形"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "各不一样"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        }
+      ]
+    },
+    {
+      "id": "05_rel",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "等边三角形和等腰三角形，没关系吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "有关系！等边三角形是特殊的等腰三角形。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "它们的关系",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "big",
+          "type": "pie",
+          "x": 540,
+          "y": 740,
+          "r": 320,
+          "n": 1
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "等腰三角形",
+          "x": 540,
+          "y": 540,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "sm",
+          "type": "pie",
+          "x": 540,
+          "y": 830,
+          "r": 150,
+          "n": 1,
+          "hidden": true
+        },
+        {
+          "id": "ts",
+          "type": "text",
+          "text": "等边三角形",
+          "x": 540,
+          "y": 830,
+          "size": 46,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "等边三角形"
+          ],
+          "do": "show",
+          "obj": "sm",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等边三角形"
+          ],
+          "do": "show",
+          "obj": "ts"
+        },
+        {
+          "at": [
+            1,
+            "特殊的"
+          ],
+          "do": "shade",
+          "obj": "sm",
+          "parts": [
+            0
+          ],
+          "color": "#d3f9d8"
+        },
+        {
+          "at": [
+            1,
+            "等腰三角形"
+          ],
+          "do": "pulse",
+          "obj": "sm",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_table",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "边长三、三、三厘米，是等边三角形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "四、四、六是等腰，三、四、五是不等边！",
+          {
+            "ctx": "认真地判断"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "分一分",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 720,
+          "cw": [
+            440,
+            400
+          ],
+          "rh": 130,
+          "fs": 52,
+          "rows": [
+            [
+              "三条边",
+              "类型"
+            ],
+            [
+              "3cm  3cm  3cm",
+              "？"
+            ],
+            [
+              "4cm  4cm  6cm",
+              "？"
+            ],
+            [
+              "3cm  4cm  5cm",
+              "？"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "边长"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "等边三角形"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_1",
+          "v": "等边三角形",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四、四、六"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四、四、六"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "等腰"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t2_1",
+          "v": "等腰三角形",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三、四、五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三、四、五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不等边"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t3_1",
+          "v": "不等边三角形",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：按边分，有等腰三角形、等边三角形和不等边三角形。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "两条边相等 → 等腰三角形",
+            "三条边都相等 → 等边三角形",
+            "三条边都不相等 → 不等边三角形",
+            "等边三角形三个角都是60°"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "等腰三角形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等边三角形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不等边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：等边三角形一条边五厘米，三条边一共多长？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三条边一样长，五乘三，一共十五厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              0.0,
+              -147.2
+            ],
+            [
+              -170.0,
+              147.2
+            ],
+            [
+              170.0,
+              147.2
+            ]
+          ],
+          "sides": {
+            "1": "5cm"
+          },
+          "sl": 1,
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "5×3=15(cm)",
+          "x": 540,
+          "y": 1040,
+          "size": 76,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 848.0,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1040
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same craft table, the paper triangles are sorted into three neat groups, the penguin holds up an equilateral paper triangle",
+      "action": "The penguin turns the triangle around proudly, the bunny girl claps and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "按边分，等腰、等边、不等边，记住啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，三个角加起来是多少度？",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

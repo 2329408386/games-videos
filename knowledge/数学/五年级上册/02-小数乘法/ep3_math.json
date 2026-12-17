@@ -1,0 +1,787 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "积的变化规律",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A fruit stall at a sunny market with baskets of red apples and a small hanging scale. The penguin holds a paper bag of apples, the bunny girl holds a bigger basket",
+      "action": "The penguin lifts his small bag and talks, then the bunny girl lifts her big basket and smiles knowingly.",
+      "lines": [
+        [
+          "墨",
+          "买的苹果多十倍，要付的钱也多十倍吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "对，这里藏着积的变化规律！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "25 × 4 = 100",
+            "25 × [r]40[/] = [r]1000[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 230
+        },
+        {
+          "id": "pla",
+          "type": "arrow",
+          "x1": 170,
+          "y1": 555.0,
+          "x2": 170,
+          "y2": 685.0,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "plt",
+          "type": "text",
+          "text": "×10",
+          "x": 245,
+          "y": 620,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "pra",
+          "type": "arrow",
+          "x1": 920,
+          "y1": 555.0,
+          "x2": 920,
+          "y2": 685.0,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "prt",
+          "type": "text",
+          "text": "×10",
+          "x": 840,
+          "y": 620,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "一个因数不变，另一个乘几，积就乘几",
+          "x": 540,
+          "y": 1000,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十五乘四"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "积也乘十"
+          ],
+          "do": "show",
+          "obj": "pla"
+        },
+        {
+          "at": [
+            1,
+            "积也乘十"
+          ],
+          "do": "show",
+          "obj": "plt"
+        },
+        {
+          "at": [
+            1,
+            "积也乘十"
+          ],
+          "do": "show",
+          "obj": "pra",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "积也乘十"
+          ],
+          "do": "show",
+          "obj": "prt",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "乘几"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十五乘四得一百，把四换成四十呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "四乘了十，积也乘十，变成一千！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "对，一个因数不变，另一个乘几，积就乘几。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "25 × 4 = 100",
+            "25 × [b]0.4[/] = [b]10[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 230
+        },
+        {
+          "id": "pla",
+          "type": "arrow",
+          "x1": 170,
+          "y1": 555.0,
+          "x2": 170,
+          "y2": 685.0,
+          "hidden": true,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "plt",
+          "type": "text",
+          "text": "÷10",
+          "x": 245,
+          "y": 620,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "pra",
+          "type": "arrow",
+          "x1": 920,
+          "y1": 555.0,
+          "x2": 920,
+          "y2": 685.0,
+          "hidden": true,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "prt",
+          "type": "text",
+          "text": "÷10",
+          "x": 840,
+          "y": 620,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "另一个因数除以几，积就除以几",
+          "x": 540,
+          "y": 1000,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "p",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零点四"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "积也除以十"
+          ],
+          "do": "show",
+          "obj": "pla"
+        },
+        {
+          "at": [
+            0,
+            "积也除以十"
+          ],
+          "do": "show",
+          "obj": "plt"
+        },
+        {
+          "at": [
+            0,
+            "积也除以十"
+          ],
+          "do": "show",
+          "obj": "pra",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "积也除以十"
+          ],
+          "do": "show",
+          "obj": "prt",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "除以几"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要是四变成零点四，就是除以十，积也除以十，是十。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "反过来也一样：另一个因数除以几，积就除以几！",
+          {
+            "ctx": "举一反三"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_use",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "36 × 12 = 432",
+          "x": 540,
+          "y": 300,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "3.6 × 12 = [r]43.2[/]",
+            "36 × 1.2 = [r]43.2[/]",
+            "0.36 × 12 = [r]4.32[/]"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "因数 ÷10，积 ÷10",
+          "x": 540,
+          "y": 1050,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三点六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "除以十"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "一点二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点三六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点三六"
+          ],
+          "do": "text",
+          "obj": "t",
+          "text": "因数 ÷100，积 ÷100"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "知道三十六乘十二得四百三十二，三点六乘十二呢？三十六除以十，积就是四十三点二。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "三十六乘一点二也是四十三点二，零点三六乘十二是四点三二！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "36 × 12 = 432",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "36 × 1.2 = 4320",
+          "x": 540,
+          "y": 620,
+          "size": 84,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 620,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "36 × 1.2 = 43.2",
+          "x": 540,
+          "y": 820,
+          "size": 84,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 820,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "因数怎么变，积就怎么变",
+          "x": 540,
+          "y": 1060,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "四十三点二"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "四十三点二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "怎么变"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十六乘一点二，因数变小了，积要乘十，是四千三百二十！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，因数除以十，积也除以十，是四十三点二。因数怎么变，积就怎么变。",
+          {
+            "ctx": "耐心纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "积的变化规律",
+          "build": true,
+          "lines": [
+            "一个因数不变：",
+            "另一个因数乘几，积就乘几",
+            "另一个因数除以几，积就除以几"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "积就乘几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "除以几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个因数不变，另一个因数乘几，积就乘几；除以几，积就除以几。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "125 × 8 = 1000",
+          "x": 540,
+          "y": 470,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "1.25 × 8 = ？",
+          "x": 540,
+          "y": 640,
+          "size": 84,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "10",
+          "x": 540,
+          "y": 860,
+          "size": 110,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 860,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "k"
+        },
+        {
+          "at": [
+            0,
+            "一点二五"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "是十"
+          ],
+          "do": "text",
+          "obj": "a",
+          "text": "1.25 × 8 = 10"
+        },
+        {
+          "at": [
+            1,
+            "是十"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "是十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一百二十五乘八得一千，一点二五乘八等于多少？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "因数除以一百，积也除以一百，是十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny fruit market. The bunny girl and the penguin walk away from the stall carrying a basket of apples together, smiling at the camera",
+      "action": "The penguin swings the basket happily and talks, then the bunny girl smiles and nods.",
+      "lines": [
+        [
+          "墨",
+          "因数怎么变，积就跟着怎么变！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看看怎样让积不变。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

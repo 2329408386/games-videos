@@ -1,0 +1,707 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "认识角",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy reading room with a big window. The bunny girl holds a colorful paper folding fan that is half open in a clear V shape. The penguin leans in close, pointing curiously at the pointed bottom tip where the fan sticks meet",
+      "action": "The penguin points at the tip of the half-open fan and asks curiously. Then the bunny girl opens the fan a little more and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，扇子打开时，下面尖尖的地方是什么？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "那里藏着一个角，我们一起来认识它！",
+          {
+            "ctx": "亲切、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_parts",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "从一个点出发，画两条笔直的线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这个点叫顶点，这两条线叫角的边。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一个顶点，两条边！",
+          {
+            "ctx": "开心地复述"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 330,
+          "y": 860,
+          "rot": 0,
+          "deg": 50,
+          "len": 520,
+          "arc": false,
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "角",
+          "x": 540,
+          "y": 330,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 64,
+          "lines": [
+            "[r]一个顶点[/]  [b]两条边[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "e1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "e2",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "vk",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ag"
+        },
+        {
+          "at": [
+            0,
+            "一个点"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "vk",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两条"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "笔直"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "顶点"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "角的边"
+          ],
+          "do": "show",
+          "obj": "nm"
+        },
+        {
+          "at": [
+            2,
+            "一个顶点"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_arc",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "我们习惯用一条弧线来表示角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两条边中间的部分，是角的内部。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "弧线画在里面，我知道啦！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 330,
+          "y": 860,
+          "rot": 0,
+          "deg": 50,
+          "len": 520
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "弧线",
+          "x": 520,
+          "y": 800,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "内部",
+          "x": 700,
+          "y": 720,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ag",
+          "prop": "arc",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "弧线"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "弧线"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "中间的部分"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "fill",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "内部"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "看，我画的两条线，也是一个角！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，这两条线没有连在同一个顶点上。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "角要有一个顶点，两条边。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 620,
+          "x1": 0,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "arrows": false,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 330,
+          "y": 620,
+          "x1": 60,
+          "y1": -50,
+          "x2": 330,
+          "y2": -290,
+          "arrows": false,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 380,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 380,
+          "y": 1060,
+          "rot": 0,
+          "deg": 40,
+          "len": 320,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 960,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "一个顶点"
+          ],
+          "do": "show",
+          "obj": "ag"
+        },
+        {
+          "at": [
+            2,
+            "两条边"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：角有一个顶点，两条边，用弧线来表示。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "角有一个顶点",
+            "角有两条边",
+            "用弧线表示角"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个顶点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两条边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "弧线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1150,
+      "lines": [
+        [
+          "柚",
+          "考考你：这三个图形里，哪个是角？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "第一个！一个顶点两条边，是角！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：哪个是角？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 150,
+          "y": 560,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 300,
+          "y": 600,
+          "rot": 0,
+          "deg": 28,
+          "len": 420,
+          "arc": false,
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 150,
+          "y": 790,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 840,
+          "x1": 0,
+          "y1": 0,
+          "x2": 420,
+          "y2": 0,
+          "arrows": false,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 840,
+          "x1": 70,
+          "y1": -25,
+          "x2": 410,
+          "y2": -160,
+          "arrows": false,
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 150,
+          "y": 1000,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "geo",
+          "kind": "segment",
+          "x": 510,
+          "y": 1000,
+          "x1": -210,
+          "y1": 0,
+          "x2": 210,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "① 是角",
+          "x": 540,
+          "y": 1150,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 1150,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "s3"
+        },
+        {
+          "at": [
+            1,
+            "第一个"
+          ],
+          "do": "set",
+          "obj": "a1",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个顶点"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "是角"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy reading room with a big window. The bunny girl holds the colorful paper folding fan half open in a clear V shape, the penguin stands next to her, both smiling at the camera",
+      "action": "The bunny girl points at the tip of the fan and talks happily, then the penguin claps his flippers and cheers.",
+      "lines": [
+        [
+          "柚",
+          "一个顶点两条边，这就是角！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次看看角的大小和什么有关！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

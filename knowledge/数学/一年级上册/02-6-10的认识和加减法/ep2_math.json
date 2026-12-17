@@ -1,0 +1,1526 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "6–10 的认识和加减法",
+  "ep_title": "比大小和第几个",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 6–10 的认识和加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy classroom reading corner; two small wooden toy trains on a rug, one with seven little cars and one with nine little cars; the penguin sits by the trains, the bunny girl kneels beside him",
+      "action": "The penguin compares the two toy trains with a puzzled face; the bunny girl smiles and holds up a finger with an idea.",
+      "lines": [
+        [
+          "墨",
+          "七和九，哪个大呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "看看数的顺序，就知道啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_order",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "rows": [
+            [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          "cw": 82,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 704,
+          "y1": 520,
+          "x2": 868,
+          "y2": 520,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "后面的数大",
+          "x": 540,
+          "y": 640,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "9",
+          "x": 375.1,
+          "y": 900,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": ">",
+          "x": 540.0,
+          "y": 900,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "7",
+          "x": 704.9,
+          "y": 900,
+          "size": 170,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_7",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "九"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_9",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "后面"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "后面的数"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "九"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "九排在七的后面。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "后面的数，比前面的大。"
+        ],
+        [
+          "墨",
+          "九大于七！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "rows": [
+            [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          "cw": 82,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff"
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "6",
+          "x": 322.4,
+          "y": 850,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "<",
+          "x": 487.3,
+          "y": 850,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "10",
+          "x": 704.9,
+          "y": 850,
+          "size": 170,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_6",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_10",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六在前面"
+          ],
+          "do": "pulse",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            1,
+            "六小于"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六和十呢？谁在前面？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "六在前面，六小于十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "rows": [
+            [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          ],
+          "cw": 82,
+          "rh": 110,
+          "fs": 60,
+          "head": "#ffffff"
+        },
+        {
+          "id": "w0",
+          "type": "text",
+          "text": "8",
+          "x": 324.5,
+          "y": 700,
+          "size": 150
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "text": "<",
+          "x": 470.0,
+          "y": 700,
+          "size": 150
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "text": "5",
+          "x": 615.5,
+          "y": 700,
+          "size": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 700,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "8",
+          "x": 324.5,
+          "y": 960,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ">",
+          "x": 470.0,
+          "y": 960,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "5",
+          "x": 615.5,
+          "y": 960,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "后面"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "后面"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_8",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五的"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八大于"
+          ],
+          "do": "show",
+          "obj": "r0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五",
+            1
+          ],
+          "do": "show",
+          "obj": "r2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五",
+            1
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八小于五！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "八在五的后面，八大于五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_seq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k0",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 127.0,
+          "y": 520
+        },
+        {
+          "id": "k1",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 245.0,
+          "y": 520
+        },
+        {
+          "id": "k2",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 363.0,
+          "y": 520
+        },
+        {
+          "id": "k3",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 481.0,
+          "y": 520
+        },
+        {
+          "id": "k4",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 599.0,
+          "y": 520
+        },
+        {
+          "id": "k5",
+          "type": "items",
+          "kind": "bunny",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 717.0,
+          "y": 520
+        },
+        {
+          "id": "k6",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 835.0,
+          "y": 520
+        },
+        {
+          "id": "k7",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 953.0,
+          "y": 520
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 127.0,
+          "y": 380,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 245.0,
+          "y": 380,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "3",
+          "x": 363.0,
+          "y": 380,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "4",
+          "x": 481.0,
+          "y": 380,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n4",
+          "type": "text",
+          "text": "5",
+          "x": 599.0,
+          "y": 380,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n5",
+          "type": "text",
+          "text": "6",
+          "x": 717.0,
+          "y": 380,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 110,
+          "y1": 660,
+          "x2": 970,
+          "y2": 660,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从左数",
+          "x": 540,
+          "y": 730,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "小兔排第6个",
+          "x": 540,
+          "y": 900,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "五"
+          ],
+          "do": "show",
+          "obj": "n4",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "六"
+          ],
+          "do": "show",
+          "obj": "n5",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "第六个"
+          ],
+          "do": "set",
+          "obj": "k5",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "第六个"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从左数，小兔排第几？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "一、二、三、四、五、六，第六个！",
+          {
+            "ctx": "认真数"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05b_seq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k0",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 127.0,
+          "y": 520
+        },
+        {
+          "id": "k1",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 245.0,
+          "y": 520
+        },
+        {
+          "id": "k2",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 363.0,
+          "y": 520
+        },
+        {
+          "id": "k3",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 481.0,
+          "y": 520
+        },
+        {
+          "id": "k4",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 599.0,
+          "y": 520
+        },
+        {
+          "id": "k5",
+          "type": "items",
+          "kind": "bunny",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 717.0,
+          "y": 520
+        },
+        {
+          "id": "k6",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 835.0,
+          "y": 520
+        },
+        {
+          "id": "k7",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 46,
+          "x": 953.0,
+          "y": 520
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 953.0,
+          "y": 380,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 835.0,
+          "y": 380,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "3",
+          "x": 717.0,
+          "y": 380,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 970,
+          "y1": 660,
+          "x2": 110,
+          "y2": 660,
+          "color": "#e8590c"
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "text": "从右数",
+          "x": 540,
+          "y": 730,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "从右数：小兔第3个",
+          "x": 540,
+          "y": 900,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t6",
+          "type": "text",
+          "text": "从左数：第6个",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "第三个"
+          ],
+          "do": "set",
+          "obj": "k5",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "第三个"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "方向不同"
+          ],
+          "do": "show",
+          "obj": "t6"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "换成从右数呢？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "一、二、三，小兔排第三个！",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "方向不同，第几也不同。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_seq2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "左边6只",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "f1",
+          "type": "poly",
+          "x": 422.0,
+          "y": 450,
+          "pts": [
+            [
+              -354.0,
+              -80.0
+            ],
+            [
+              354.0,
+              -80.0
+            ],
+            [
+              354.0,
+              80.0
+            ],
+            [
+              -354.0,
+              80.0
+            ]
+          ],
+          "fill": "#fff3bf",
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 127.0,
+          "y": 450
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 245.0,
+          "y": 450
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 363.0,
+          "y": 450
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 481.0,
+          "y": 450
+        },
+        {
+          "id": "a4",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 599.0,
+          "y": 450
+        },
+        {
+          "id": "a5",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 717.0,
+          "y": 450
+        },
+        {
+          "id": "a6",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 835.0,
+          "y": 450
+        },
+        {
+          "id": "a7",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 953.0,
+          "y": 450
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "左边第6只",
+          "x": 540,
+          "y": 680,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "f2",
+          "type": "poly",
+          "x": 717.0,
+          "y": 830,
+          "pts": [
+            [
+              -59.0,
+              -80.0
+            ],
+            [
+              59.0,
+              -80.0
+            ],
+            [
+              59.0,
+              80.0
+            ],
+            [
+              -59.0,
+              80.0
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b0",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 127.0,
+          "y": 830
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 245.0,
+          "y": 830
+        },
+        {
+          "id": "b2",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 363.0,
+          "y": 830
+        },
+        {
+          "id": "b3",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 481.0,
+          "y": 830
+        },
+        {
+          "id": "b4",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 599.0,
+          "y": 830
+        },
+        {
+          "id": "b5",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 717.0,
+          "y": 830
+        },
+        {
+          "id": "b6",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 835.0,
+          "y": 830
+        },
+        {
+          "id": "b7",
+          "type": "items",
+          "kind": "chick",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "x": 953.0,
+          "y": 830
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "圈六只"
+          ],
+          "do": "show",
+          "obj": "f1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "只圈一只"
+          ],
+          "do": "show",
+          "obj": "f2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "左边六只，要圈六只。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "左边第六只，只圈一只。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 64,
+          "lines": [
+            "后面的数总比前面的数大。",
+            "第几：表示物体的次序。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "后面的数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "第几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：后面的数总比前面的大，第几表示次序。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q0",
+          "type": "text",
+          "text": "8",
+          "x": 322.4,
+          "y": 560,
+          "size": 170
+        },
+        {
+          "id": "q1",
+          "type": "text",
+          "text": "○",
+          "x": 487.3,
+          "y": 560,
+          "size": 170
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "text": "10",
+          "x": 704.9,
+          "y": 560,
+          "size": 170
+        },
+        {
+          "id": "a0",
+          "type": "text",
+          "text": "8",
+          "x": 322.4,
+          "y": 900,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "<",
+          "x": 487.3,
+          "y": 900,
+          "size": 170,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "10",
+          "x": 704.9,
+          "y": 900,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "八"
+          ],
+          "do": "show",
+          "obj": "a0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十",
+            1
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十",
+            1
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八和十，谁大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十在后面，八小于十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom reading corner with the two toy trains on the rug; the bunny girl and the penguin sit together and push the trains",
+      "action": "The penguin pushes the longer train happily; the bunny girl laughs and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "后面的数，总比前面的大！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学分与合！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

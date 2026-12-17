@@ -1,0 +1,1026 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "生活中的运动现象",
+  "ep_title": "旋转以及平移和旋转的区别",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 生活中的运动现象",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny grassy park on a breezy day. The penguin holds a colorful paper pinwheel on a wooden stick and blows on it; the bunny girl stands next to him, smiling and pointing at the center pin of the pinwheel",
+      "action": "The penguin blows on the pinwheel and it spins quickly, he talks happily. Then the bunny girl points at the center of the spinning pinwheel and explains.",
+      "lines": [
+        [
+          "墨",
+          "我轻轻一吹，风车就呼呼地转起来啦！",
+          {
+            "ctx": "开心、兴奋"
+          }
+        ],
+        [
+          "柚",
+          "风车绕着中间这个点转，这就是旋转。",
+          {
+            "ctx": "温柔地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一个物体或图形绕着一个点运动，就是旋转。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "钟面上的指针，也在绕着中心旋转！",
+          {
+            "ctx": "恍然大悟、很开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "旋转",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "st",
+          "type": "poly",
+          "x": 330,
+          "y": 640,
+          "pts": [
+            [
+              -8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              420
+            ],
+            [
+              -8,
+              420
+            ]
+          ],
+          "fill": "#c08552",
+          "color": "#7f5539"
+        },
+        {
+          "id": "pw",
+          "type": "items",
+          "x": 330,
+          "y": 640,
+          "n": 1,
+          "kind": "pinwheel",
+          "size": 170
+        },
+        {
+          "id": "cd",
+          "type": "text",
+          "text": "●",
+          "x": 330,
+          "y": 640,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 780,
+          "y": 640,
+          "r": 170,
+          "h": 10,
+          "m": 0
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "绕着一个点转动",
+          "x": 540,
+          "y": 1060,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "绕着一个点"
+          ],
+          "do": "set",
+          "obj": "pw",
+          "prop": "spin",
+          "v": 720,
+          "dur": 3.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "一个点"
+          ],
+          "do": "pulse",
+          "obj": "cd",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "旋转"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "指针"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "m",
+          "v": 30,
+          "dur": 2.0
+        },
+        {
+          "at": [
+            1,
+            "指针"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "h",
+          "v": 10.5,
+          "dur": 2.0
+        }
+      ]
+    },
+    {
+      "id": "03_feature",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "小旗绕着这个点旋转，形状、大小都不变。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "可是它的方向和位置，都改变了。",
+          {
+            "ctx": "清楚地强调“方向和位置”"
+          }
+        ],
+        [
+          "墨",
+          "旗子原来朝上，转完朝右啦！",
+          {
+            "ctx": "惊奇地发现"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "旋转的特点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 300,
+          "y": 400,
+          "cols": 8,
+          "rows": 8,
+          "u": 60
+        },
+        {
+          "id": "f0",
+          "type": "poly",
+          "x": 480,
+          "y": 700,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -240
+            ],
+            [
+              120,
+              -180
+            ],
+            [
+              0,
+              -120
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "f",
+          "type": "poly",
+          "x": 480,
+          "y": 700,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -240
+            ],
+            [
+              120,
+              -180
+            ],
+            [
+              0,
+              -120
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "cd",
+          "type": "text",
+          "text": "●",
+          "x": 480,
+          "y": 700,
+          "size": 44,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "fs": 58,
+          "build": true,
+          "lines": [
+            "形状、大小：[g]不变[/]",
+            "方向、位置：[r]改变[/]"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "这个点"
+          ],
+          "do": "pulse",
+          "obj": "cd",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "旋转"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "spin",
+          "v": 90,
+          "dur": 1.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "不变"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "方向"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "朝上"
+          ],
+          "do": "pulse",
+          "obj": "f0",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "朝右"
+          ],
+          "do": "pulse",
+          "obj": "f",
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "04_diff",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "平移和旋转，到底有什么不一样？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "平移是沿直线移动，只改变位置。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "旋转是绕着点转动，方向和位置都改变。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "相同的是，形状和大小都不变。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平移 和 旋转",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "平移",
+          "x": 290,
+          "y": 420,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "旋转",
+          "x": 790,
+          "y": 420,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "sq",
+          "type": "rect",
+          "x": 200,
+          "y": 620,
+          "w": 120,
+          "h": 120,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 150,
+          "y1": 720,
+          "x2": 440,
+          "y2": 720,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "pw",
+          "type": "items",
+          "x": 790,
+          "y": 630,
+          "n": 1,
+          "kind": "pinwheel",
+          "size": 120
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "沿直线移动",
+          "x": 290,
+          "y": 830,
+          "size": 50,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "只改变位置",
+          "x": 290,
+          "y": 910,
+          "size": 50,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "绕着点转动",
+          "x": 790,
+          "y": 830,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "方向、位置都变",
+          "x": 790,
+          "y": 910,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "same",
+          "type": "text",
+          "text": "相同：形状、大小不变",
+          "x": 540,
+          "y": 1080,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1,
+            "沿直线"
+          ],
+          "do": "move",
+          "obj": "sq",
+          "x": 380,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "沿直线"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "沿直线"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.4
+        },
+        {
+          "at": [
+            1,
+            "沿直线"
+          ],
+          "do": "show",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            1,
+            "位置"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "绕着点"
+          ],
+          "do": "set",
+          "obj": "pw",
+          "prop": "spin",
+          "v": 360,
+          "dur": 2.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "绕着点"
+          ],
+          "do": "show",
+          "obj": "d2"
+        },
+        {
+          "at": [
+            2,
+            "方向"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "形状"
+          ],
+          "do": "show",
+          "obj": "same",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_life",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "电梯上上下下，推开抽屉，都是平移。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "那转动方向盘，也是平移吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，方向盘绕着中心转，是旋转。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "生活中的运动",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 700,
+          "rows": [
+            [
+              "现象",
+              "运动"
+            ],
+            [
+              "电梯上下",
+              ""
+            ],
+            [
+              "推开抽屉",
+              ""
+            ],
+            [
+              "转动方向盘",
+              ""
+            ]
+          ],
+          "cw": [
+            400,
+            300
+          ],
+          "rh": 110,
+          "fs": 54
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 945,
+          "y": 865,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "电梯"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_1",
+          "v": "平移",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "电梯"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "抽屉"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t2_1",
+          "v": "平移",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "抽屉"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "抽屉"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "方向盘"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "方向盘"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t3_1",
+          "v": "平移？",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "旋转"
+          ],
+          "do": "hide",
+          "obj": "no",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            2,
+            "旋转"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t3_1",
+          "v": "旋转",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：平移沿直线，只改变位置；旋转绕着点转，方向和位置都改变；形状大小都不变。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "平移：沿直线运动，只改变位置",
+            "旋转：绕点转动，方向、位置改变",
+            "形状、大小都不变"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平移"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "旋转"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "形状"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1010,
+      "lines": [
+        [
+          "柚",
+          "考考你：拉开教室的推拉窗，是平移还是旋转？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "窗户沿着直线滑过去，是平移！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "fr",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 640,
+          "h": 400,
+          "cols": 2
+        },
+        {
+          "id": "win",
+          "type": "rect",
+          "x": 700,
+          "y": 640,
+          "w": 300,
+          "h": 380,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "平移",
+          "x": 480,
+          "y": 1010,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 650,
+          "y": 1010,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.5,
+          "do": "move",
+          "obj": "win",
+          "x": 400,
+          "dur": 1.5,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "滑过去"
+          ],
+          "do": "move",
+          "obj": "win",
+          "x": 700,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny grassy park. Several colorful pinwheels on sticks are planted in the grass, spinning in the breeze. The bunny girl and the penguin stand among them, smiling happily",
+      "action": "The pinwheels spin in the wind. The penguin spins around happily with a pinwheel, then the bunny girl waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "风车转是旋转，小火车开是平移！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "柚",
+          "生活中的运动，你也去找一找吧！",
+          {
+            "ctx": "温柔地鼓励"
+          }
+        ]
+      ]
+    }
+  ]
+}

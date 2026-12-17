@@ -1,0 +1,798 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "百分数（二）",
+  "ep_title": "本金、利率和利息",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 百分数（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright friendly bank hall for families with a wooden counter and green plants; the penguin hugs a big round piggy bank, the bunny girl stands beside him holding a small savings booklet without readable writing",
+      "action": "The penguin shakes the piggy bank gently and asks; the bunny girl opens the booklet, smiles and points toward the counter.",
+      "lines": [
+        [
+          "墨",
+          "把压岁钱存进银行，取的时候会变多吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "会！银行会多给你一笔钱，叫作利息。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "cw": [
+            220,
+            640
+          ],
+          "rh": 130,
+          "fs": 48,
+          "build": true,
+          "rows": [
+            [
+              "名称",
+              "意思"
+            ],
+            [
+              "本金",
+              "存入银行的钱"
+            ],
+            [
+              "利息",
+              "取款时银行多支付的钱"
+            ],
+            [
+              "利率",
+              "利息与本金的比值"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "本金"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "利息"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "利率"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "存入银行的钱，叫作本金。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "取款时银行多支付的钱，叫作利息。"
+        ],
+        [
+          "柚",
+          "利息与本金的比值，叫作利率，通常按一年来算。"
+        ]
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "存 5000 元，定期两年，年利率 2.25%",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "p",
+          "type": "rect",
+          "x": 470,
+          "y": 450,
+          "w": 700,
+          "h": 100,
+          "cols": 1,
+          "rows": 1
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "本金 5000 元",
+          "x": 470,
+          "y": 450,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "y1",
+          "type": "rect",
+          "x": 870,
+          "y": 450,
+          "w": 70,
+          "h": 100,
+          "cols": 1,
+          "rows": 1,
+          "hidden": true
+        },
+        {
+          "id": "y2",
+          "type": "rect",
+          "x": 950,
+          "y": 450,
+          "w": 70,
+          "h": 100,
+          "cols": 1,
+          "rows": 1,
+          "hidden": true
+        },
+        {
+          "id": "yl",
+          "type": "text",
+          "text": "每年的利息",
+          "x": 910,
+          "y": 550,
+          "size": 38,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "利息 = 本金 × 利率 × 存期"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一年"
+          ],
+          "do": "show",
+          "obj": "y1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一年"
+          ],
+          "do": "shade",
+          "obj": "y1",
+          "parts": [
+            0
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "一年"
+          ],
+          "do": "show",
+          "obj": "yl"
+        },
+        {
+          "at": [
+            0,
+            "两年"
+          ],
+          "do": "show",
+          "obj": "y2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两年"
+          ],
+          "do": "shade",
+          "obj": "y2",
+          "parts": [
+            0
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "利息等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "存一年，得一年的利息；存两年，就得两年的利息。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以利息等于本金乘利率乘存期。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "存 5000 元，定期两年，年利率 2.25%",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "利息 = 5000 × 2.25% × 2",
+            "= [r]225[/]（元）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "t",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "取回：5000 + 225 = [r]5225[/]（元）"
+          ],
+          "fs": 62,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二百二十五元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五千二百二十五元"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五千乘百分之二点二五再乘二，利息是二百二十五元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "到期取回本金加利息，五千二百二十五元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "5000 × 2.25% = 112.5（元）"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 510,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "这只是一年的利息",
+          "x": 540,
+          "y": 620,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "5000 × 2.25% × [g]2[/] = [g]225[/]（元）"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百一十二点五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一年"
+          ],
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": [
+            1,
+            "乘存期"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘存期"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我算出来，利息是一百一十二点五元！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，那只是一年的，存两年要乘存期。",
+          {
+            "ctx": "温和地提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "存 2000 元，定期三年，年利率 2.75%",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "利息 = 2000 × 2.75% × 3 = [r]165[/]（元）",
+            "取回 = 2000 + 165 = [r]2165[/]（元）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二千一百六十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "再来一个：两千乘百分之二点七五乘三，利息一百六十五元。",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "到期一共取回二千一百六十五元。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "存入银行的钱叫本金",
+            "取款时多支付的钱叫利息",
+            "利息 = 本金 × 利率 × 存期",
+            "取回的钱 = 本金 + 利息"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "本金"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "利息"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘存期"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "本金加利息"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：存入的钱叫本金，多给的钱叫利息；利息等于本金乘利率乘存期，取回的钱是本金加利息。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "存 1000 元，定期一年，年利率 1.5%",
+            "到期一共取回多少？"
+          ],
+          "fs": 56,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "1000 × 1.5% × 1 = 15（元）",
+            "1000 + 15 = [r]1015[/]（元）"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "利息十五元"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千零一十五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千零一十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：存一千元一年，年利率百分之一点五，一共取回多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "利息十五元，一共取回一千零一十五元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright bank hall; the penguin happily holds his savings booklet up high, the bunny girl stands beside him giving a thumbs up, the piggy bank on the counter",
+      "action": "The penguin hugs the savings booklet and does a little happy dance; the bunny girl laughs and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "利息等于本金乘利率乘存期，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，反过来求利率和存期！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

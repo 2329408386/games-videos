@@ -1,0 +1,960 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内数的认识",
+  "ep_title": "最大最小的几位数",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny classroom table with a few big blank wooden number cards lying face down; the penguin holds up three cards proudly, the bunny girl sits across the table with her chin on her hand, thinking",
+      "action": "The penguin waves his three cards excitedly; the bunny girl tilts her head, smiles and shakes one finger playfully.",
+      "lines": [
+        [
+          "柚",
+          "考考你，最大的三位数是多少？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "这个简单，是九百！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 400,
+          "y": 420,
+          "lines": [
+            "900"
+          ],
+          "fs": 120,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 720,
+          "y": 420,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 650,
+          "lines": [
+            "901  >  900"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 480,
+          "y": 900,
+          "lines": [
+            "最大的三位数：[g]999[/]"
+          ],
+          "fs": 78,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            0,
+            "九百零一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九百九十九"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "九百九十九"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "不对哦，九百零一就比九百大。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "每一位都是九，九百九十九才最大。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_three",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "三位数",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "rows": [
+            [
+              "",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "最小",
+              " ",
+              " ",
+              " "
+            ],
+            [
+              "最大",
+              " ",
+              " ",
+              " "
+            ]
+          ],
+          "cw": [
+            180,
+            190,
+            190,
+            190
+          ],
+          "rh": 110,
+          "fs": 58
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "最小 [b]100[/]，最大 [r]999[/]"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百位是一"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "1",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "其余是零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "0",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "其余是零"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_3",
+          "v": "0",
+          "dur": 0.2,
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "都是九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_1",
+          "v": "9",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "都是九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_2",
+          "v": "9",
+          "dur": 0.2,
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "都是九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_3",
+          "v": "9",
+          "dur": 0.2,
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "最小的三位数，百位是一，其余是零：一百。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "最大的三位数，每一位都是九。"
+        ]
+      ]
+    },
+    {
+      "id": "04_four",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "四位数",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "rows": [
+            [
+              "",
+              "千位",
+              "百位",
+              "十位",
+              "个位"
+            ],
+            [
+              "最小",
+              " ",
+              " ",
+              " ",
+              " "
+            ],
+            [
+              "最大",
+              " ",
+              " ",
+              " ",
+              " "
+            ]
+          ],
+          "cw": [
+            170,
+            170,
+            170,
+            170,
+            170
+          ],
+          "rh": 110,
+          "fs": 58
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "最小 [b]1000[/]，最大 [r]9999[/]"
+          ],
+          "fs": 72,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一千"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "1",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "0",
+          "dur": 0.2,
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_3",
+          "v": "0",
+          "dur": 0.2,
+          "delay": 0.6000000000000001,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_4",
+          "v": "0",
+          "dur": 0.2,
+          "delay": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九千九百九十九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_1",
+          "v": "9",
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九千九百九十九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_2",
+          "v": "9",
+          "dur": 0.2,
+          "delay": 0.25,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九千九百九十九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_3",
+          "v": "9",
+          "dur": 0.2,
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九千九百九十九"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_4",
+          "v": "9",
+          "dur": 0.2,
+          "delay": 0.75,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我会了！那四位数呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "最小是一千，最大是九千九百九十九。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_all",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            [
+              "",
+              "最小",
+              "最大"
+            ],
+            [
+              "两位数",
+              "10",
+              "99"
+            ],
+            [
+              "三位数",
+              "100",
+              "999"
+            ],
+            [
+              "四位数",
+              "1000",
+              "9999"
+            ],
+            [
+              "五位数",
+              "10000",
+              "99999"
+            ]
+          ],
+          "cw": [
+            240,
+            300,
+            300
+          ],
+          "rh": 120,
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两位数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两位数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "两位数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "五位数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一万"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c4_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "九万"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c4_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两位数最小是十，最大是九十九。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "五位数最小是一万，最大是九万九千九百九十九。"
+        ]
+      ]
+    },
+    {
+      "id": "06_link",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "[r]99[/] + 1 = [b]100[/]",
+            "[r]999[/] + 1 = [b]1000[/]",
+            "[r]9999[/] + 1 = [b]10000[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "最大的几位数 + 1 = 最小的多一位的数",
+          "x": 540,
+          "y": 960,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九十九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "多一位"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我发现：九百九十九添上一，就是一千！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "九十九添一是一百，九千九百九十九添一是一万。"
+        ],
+        [
+          "柚",
+          "最大的几位数添一，就是最小的多一位的数。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "最小：最高位是 1，其余是 0",
+            "最大：每一位都是 9",
+            "10、99、100、999",
+            "1000、9999、10000、99999"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高位是一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都是九"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都是九"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：最小的几位数，最高位是一，其余是零；最大的几位数，每一位都是九。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "最小的五位数是多少？",
+          "x": 540,
+          "y": 520,
+          "size": 70,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "[r]10000[/]（一万）"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1010,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一万"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：最小的五位数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "最高位是一，其余是零，一万！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom table; the wooden number cards are now neatly lined up in a long row; the penguin and the bunny girl sit behind them smiling",
+      "action": "The penguin stretches his flippers wide to show something very big, the bunny girl laughs and claps.",
+      "lines": [
+        [
+          "墨",
+          "最大的几位数，每位都是九，我记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们一起认识算盘！",
+          {
+            "ctx": "开心地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

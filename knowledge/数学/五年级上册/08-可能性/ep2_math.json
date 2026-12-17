@@ -1,0 +1,1270 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "可能性",
+  "ep_title": "可能性的大小",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 可能性",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy classroom game corner; two closed cardboard boxes with round holes on top sit side by side on a small table. The penguin stands between the boxes looking from one to the other; the bunny girl stands nearby smiling",
+      "action": "The penguin looks back and forth between the two boxes with a puzzled face, then the bunny girl points at the boxes and smiles.",
+      "lines": [
+        [
+          "墨",
+          "我想摸到红球，从哪个盒子摸更容易？",
+          {
+            "ctx": "犹豫"
+          }
+        ],
+        [
+          "柚",
+          "比一比红球多不多，就知道啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 480,
+          "pts": [
+            [
+              -460.0,
+              -110.0
+            ],
+            [
+              460.0,
+              -110.0
+            ],
+            [
+              460.0,
+              110.0
+            ],
+            [
+              -460.0,
+              110.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "b0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 172.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 277.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 382.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 487.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 592.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_5",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 697.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_6",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 802.5,
+          "y": 480.0
+        },
+        {
+          "id": "b1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#fcc419",
+          "x": 907.5,
+          "y": 480.0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "lines": [
+            "红球多 → 可能性[r]大[/]",
+            "黄球少 → 可能性[o]小[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七个红球"
+          ],
+          "do": "pulse",
+          "obj": "bx",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "一个黄球"
+          ],
+          "do": "pulse",
+          "obj": "b1_0",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "可能性大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "可能性小"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这个盒子有七个红球、一个黄球。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "红球多，摸到红球的可能性大。"
+        ],
+        [
+          "墨",
+          "黄球少，可能性小！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_exp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "摸 20 次（每次放回）",
+          "x": 540,
+          "y": 300,
+          "size": 58,
+          "color": "#4a3222"
+        },
+        {
+          "id": "bc",
+          "type": "bars",
+          "x": 290,
+          "y": 1080,
+          "w": 560,
+          "h": 560,
+          "cats": [
+            "红球",
+            "黄球"
+          ],
+          "series": [
+            {
+              "name": "次数",
+              "color": "#ff8787",
+              "vals": [
+                17,
+                3
+              ]
+            }
+          ],
+          "max": 20,
+          "step": 5,
+          "unit": "次数",
+          "build": true,
+          "fs": 44
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bc",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "红球十七次"
+          ],
+          "do": "set",
+          "obj": "bc",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "黄球只有三次"
+          ],
+          "do": "set",
+          "obj": "bc",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "黄球只有三次"
+          ],
+          "do": "set",
+          "obj": "bc",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "可能性越大"
+          ],
+          "do": "set",
+          "obj": "bc",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我摸了二十次，红球十七次，黄球只有三次。",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "数量越多，摸到的可能性越大。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 480,
+          "pts": [
+            [
+              -460.0,
+              -110.0
+            ],
+            [
+              460.0,
+              -110.0
+            ],
+            [
+              460.0,
+              110.0
+            ],
+            [
+              -460.0,
+              110.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "b0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 172.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 277.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 382.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 487.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 592.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_5",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 697.5,
+          "y": 480.0
+        },
+        {
+          "id": "b0_6",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#e03131",
+          "x": 802.5,
+          "y": 480.0
+        },
+        {
+          "id": "b1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "color": "#fcc419",
+          "x": 907.5,
+          "y": 480.0
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "红球多 → 一定摸到红球？",
+          "x": 540,
+          "y": 780,
+          "size": 58,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 780,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "可能性大 ≠ 一定",
+          "x": 540,
+          "y": 960,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一定"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不等于一定"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "不等于一定"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "摸到黄球"
+          ],
+          "do": "pulse",
+          "obj": "b1_0",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "红球多，所以一定能摸到红球！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，可能性大不等于一定，也可能摸到黄球。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_spin",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pz",
+          "type": "pie",
+          "x": 540,
+          "y": 640,
+          "r": 300,
+          "n": 8
+        },
+        {
+          "id": "ptr",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 640,
+          "x2": 540,
+          "y2": 420,
+          "color": "#4a3222"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "红色五格"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "color": "#e03131",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "黄色两格"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            5,
+            6
+          ],
+          "color": "#fcc419",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "蓝色一格"
+          ],
+          "do": "shade",
+          "obj": "pz",
+          "parts": [
+            7
+          ],
+          "color": "#4dabf7",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "红色最多"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "蓝色最少"
+          ],
+          "do": "pulse",
+          "obj": "pz",
+          "parts": [
+            7
+          ],
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "转盘上红色五格，黄色两格，蓝色一格。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "红色最多可能性最大，蓝色最少可能性最小！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ba",
+          "type": "poly",
+          "x": 290,
+          "y": 560,
+          "pts": [
+            [
+              -220.0,
+              -125.0
+            ],
+            [
+              220.0,
+              -125.0
+            ],
+            [
+              220.0,
+              125.0
+            ],
+            [
+              -220.0,
+              125.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "bb",
+          "type": "poly",
+          "x": 790,
+          "y": 560,
+          "pts": [
+            [
+              -220.0,
+              -125.0
+            ],
+            [
+              220.0,
+              -125.0
+            ],
+            [
+              220.0,
+              125.0
+            ],
+            [
+              -220.0,
+              125.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "a0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#e03131",
+          "x": 134.0,
+          "y": 560.0
+        },
+        {
+          "id": "a0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#e03131",
+          "x": 212.0,
+          "y": 560.0
+        },
+        {
+          "id": "a0_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#e03131",
+          "x": 290.0,
+          "y": 560.0
+        },
+        {
+          "id": "a1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 368.0,
+          "y": 560.0
+        },
+        {
+          "id": "a1_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 446.0,
+          "y": 560.0
+        },
+        {
+          "id": "c0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#e03131",
+          "x": 661.0,
+          "y": 517.0
+        },
+        {
+          "id": "c0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#e03131",
+          "x": 747.0,
+          "y": 517.0
+        },
+        {
+          "id": "c1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 833.0,
+          "y": 517.0
+        },
+        {
+          "id": "c1_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 919.0,
+          "y": 517.0
+        },
+        {
+          "id": "c1_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 661.0,
+          "y": 603.0
+        },
+        {
+          "id": "c1_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 747.0,
+          "y": 603.0
+        },
+        {
+          "id": "c1_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 833.0,
+          "y": 603.0
+        },
+        {
+          "id": "c1_5",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 32,
+          "color": "#fcc419",
+          "x": 919.0,
+          "y": 603.0
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "甲盒",
+          "x": 290,
+          "y": 380,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "乙盒",
+          "x": 790,
+          "y": 380,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "想摸红球 → 选甲盒",
+          "x": 540,
+          "y": 900,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "甲盒"
+          ],
+          "do": "pulse",
+          "obj": "ba",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "乙盒"
+          ],
+          "do": "pulse",
+          "obj": "bb",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "选甲盒"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "选甲盒"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "甲盒红球多黄球少，乙盒黄球多红球少。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "想摸到红球，选甲盒！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "可能性的大小与数量的多少有关",
+            "数量越多，可能性越大",
+            "数量越少，可能性越小"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "有关"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "越大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "越小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：可能性的大小与数量多少有关，越多可能性越大，越少可能性越小。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 540,
+          "pts": [
+            [
+              -450.0,
+              -100.0
+            ],
+            [
+              450.0,
+              -100.0
+            ],
+            [
+              450.0,
+              100.0
+            ],
+            [
+              -450.0,
+              100.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "b0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#e03131",
+          "x": 172.0,
+          "y": 540.0
+        },
+        {
+          "id": "b0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#e03131",
+          "x": 264.0,
+          "y": 540.0
+        },
+        {
+          "id": "b1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 356.0,
+          "y": 540.0
+        },
+        {
+          "id": "b1_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 448.0,
+          "y": 540.0
+        },
+        {
+          "id": "b1_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 540.0,
+          "y": 540.0
+        },
+        {
+          "id": "b1_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 632.0,
+          "y": 540.0
+        },
+        {
+          "id": "b1_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 724.0,
+          "y": 540.0
+        },
+        {
+          "id": "b1_5",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 816.0,
+          "y": 540.0
+        },
+        {
+          "id": "b2_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#4dabf7",
+          "x": 908.0,
+          "y": 540.0
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "黄球",
+          "x": 540,
+          "y": 900,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "黄球最多"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "可能性最大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：两个红球、六个黄球、一个蓝球，摸到哪种可能性最大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "黄球最多，摸到黄球的可能性最大！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom game corner; the penguin happily holds up a red ball he just drew out of a box, the bunny girl claps beside him",
+      "action": "The penguin raises the red ball proudly, then the bunny girl claps and talks to the camera.",
+      "lines": [
+        [
+          "柚",
+          "数量越多，可能性越大！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们看看游戏公平不公平！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

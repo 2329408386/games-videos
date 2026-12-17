@@ -1,0 +1,1015 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "多位数乘两位数",
+  "ep_title": "乘数中间有0的乘法",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 多位数乘两位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny orchard with many long straight rows of young fruit trees on green grass. The penguin stands at the end of a row, shading his eyes with one flipper and looking far down the rows; the bunny girl stands beside him holding a small notebook",
+      "action": "The penguin looks down the long rows of trees and asks a question. The bunny girl opens her notebook and answers cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "果园每行种二百零三棵树，有三十四行，一共几棵？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "二百零三中间有个零，我们列竖式仔细算。",
+          {
+            "ctx": "认真、亲切"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_ones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "lmul",
+          "x": 520,
+          "y": 420,
+          "a": "203",
+          "b": "34",
+          "rows": [
+            {
+              "t": "812",
+              "note": "4×203"
+            },
+            {
+              "t": "609",
+              "shift": 1,
+              "note": "30×203"
+            }
+          ],
+          "fs": 110,
+          "cw": 96,
+          "res": "6902",
+          "hb0": 1
+        },
+        {
+          "id": "cal",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1090,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四乘三"
+          ],
+          "do": "show",
+          "obj": "cal"
+        },
+        {
+          "at": [
+            0,
+            "四乘三"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "4 × 3 = 12　写2进1"
+        },
+        {
+          "at": [
+            0,
+            "写二进一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p0",
+          "v": 0.33,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四乘零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四乘零"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "4 × 0 = 0　0 + 1 = 1"
+        },
+        {
+          "at": [
+            1,
+            "写一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p0",
+          "v": 0.66,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "四乘二"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "4 × 2 = 8"
+        },
+        {
+          "at": [
+            2,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "n0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "4 × 203 = 812"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先用四去乘：四乘三得十二，写二进一。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "四乘零得零，加上进的一，这一位写一。",
+          {
+            "ctx": "在“写一”上加重"
+          }
+        ],
+        [
+          "柚",
+          "四乘二得八，第一行是八百一十二。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_tens",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "lmul",
+          "x": 520,
+          "y": 420,
+          "a": "203",
+          "b": "34",
+          "rows": [
+            {
+              "t": "812",
+              "note": "4×203"
+            },
+            {
+              "t": "609",
+              "shift": 1,
+              "note": "30×203"
+            }
+          ],
+          "fs": 110,
+          "cw": 96,
+          "res": "6902",
+          "hb0": 1
+        },
+        {
+          "id": "cal",
+          "type": "text",
+          "text": "4 × 203 = 812",
+          "x": 540,
+          "y": 1090,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "p0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "n0",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "三去乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三去乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "零也要乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "六百零九"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "30 × 203 = 6090"
+        },
+        {
+          "at": [
+            0,
+            "六百零九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p1",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六百零九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "n1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "line2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "加起来"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "812 + 6090 = 6902"
+        },
+        {
+          "at": [
+            1,
+            "六千九百零二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "r",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再用三去乘，中间的零也要乘，得六百零九。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "末尾对齐十位，加起来是六千九百零二。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "lmul",
+          "x": 540,
+          "y": 430,
+          "a": "203",
+          "b": "4",
+          "rows": [
+            {
+              "t": "802"
+            }
+          ],
+          "fs": 120,
+          "cw": 104,
+          "noteW": 0,
+          "ha1": 1
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 700,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "lmul",
+          "x": 540,
+          "y": 430,
+          "a": "203",
+          "b": "4",
+          "rows": [
+            {
+              "t": "812"
+            }
+          ],
+          "fs": 120,
+          "cw": 104,
+          "hidden": true,
+          "noteW": 0,
+          "ha1": 1
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "4 × 0 = 0　0 + 1 = 1",
+          "x": 540,
+          "y": 900,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 700,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "进上来的数要加上",
+          "x": 540,
+          "y": 1090,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "p0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "p0",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "进上来的一"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "八百一十二"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "delay": 0.6
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四乘零得零，这一位我就写零，是八百零二！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，四乘零得零，还要加上进上来的一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "这一位写一，正确的是八百一十二。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "lmul",
+          "x": 520,
+          "y": 420,
+          "a": "105",
+          "b": "23",
+          "rows": [
+            {
+              "t": "315",
+              "note": "3×105"
+            },
+            {
+              "t": "210",
+              "shift": 1,
+              "note": "20×105"
+            }
+          ],
+          "fs": 110,
+          "cw": 96,
+          "res": "2415",
+          "hidden": true
+        },
+        {
+          "id": "cal",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1090,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "三乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三百一十五"
+          ],
+          "do": "show",
+          "obj": "cal"
+        },
+        {
+          "at": [
+            1,
+            "三百一十五"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "3 × 105 = 315"
+        },
+        {
+          "at": [
+            1,
+            "三百一十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三百一十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "n0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二百一十"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "20 × 105 = 2100"
+        },
+        {
+          "at": [
+            1,
+            "二百一十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百一十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "n1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "line2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "加起来"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "315 + 2100 = 2415"
+        },
+        {
+          "at": [
+            2,
+            "两千四百一十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "r",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：一百零五乘二十三。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "柚",
+          "三乘一百零五得三百一十五，二乘一百零五得二百一十。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "二百一十对齐十位，加起来是两千四百一十五！",
+          {
+            "ctx": "抢着回答，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 56,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 用乘数每一位上的数依次去乘",
+            "② 中间的0也要乘",
+            "③ 别忘了加进位",
+            "④ 把两次乘得的积相加"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "每一位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零也要乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "进位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：每一位都要乘，中间的零也要乘，别忘加进位，最后两次的积相加。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "lmul",
+          "x": 540,
+          "y": 420,
+          "a": "302",
+          "b": "21",
+          "rows": [
+            {
+              "t": "302"
+            },
+            {
+              "t": "604",
+              "shift": 1
+            }
+          ],
+          "fs": 100,
+          "cw": 90,
+          "res": "6342",
+          "hidden": true,
+          "noteW": 0
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "三百零二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六百零四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六千三百四十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "line2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六千三百四十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "r",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "六千三百四十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三百零二乘二十一，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三百零二加上对齐十位的六百零四，是六千三百四十二！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny orchard with rows of young fruit trees. The bunny girl and the penguin stand under a tree, smiling at the camera; the penguin gives a happy salute",
+      "action": "The penguin salutes and talks cheerfully, then the bunny girl laughs and gives a thumbs-up.",
+      "lines": [
+        [
+          "墨",
+          "中间的零也要乘，进位也要加，我记住啦！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学乘数末尾有零的简便算法。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

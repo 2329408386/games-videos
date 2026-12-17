@@ -1,0 +1,859 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "万以上数的认识",
+  "ep_title": "四舍五入求近似数",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 万以上数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "The stands of a huge sports stadium full of cheering fans in the distance, colorful flags waving. The penguin sits in the front row holding a tablet and looking at it with a puzzled face; the bunny girl sits next to him wearing a striped cheering scarf, smiling",
+      "action": "The penguin turns to the bunny girl and asks with a puzzled face, then the bunny girl answers cheerfully and waves her scarf.",
+      "lines": [
+        [
+          "墨",
+          "新闻说今天观众约三十九万人，为什么说约呀？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "因为这是用四舍五入求出的近似数，咱们来学学！",
+          {
+            "ctx": "热情"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "386400",
+          "cw": 100,
+          "x": 540,
+          "y": 420,
+          "groups": [
+            [
+              2,
+              5,
+              "尾数",
+              "#868e96"
+            ],
+            [
+              0,
+              1,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "6 > 5 → [r]入[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "386400 [r]≈[/] 39万"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "近似数用“≈”",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "尾数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "大于五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "进一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三十九万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "约等号"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十八万六千四百，省略万位后面的尾数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "看尾数最高位，也就是千位上的六。"
+        ],
+        [
+          "柚",
+          "六大于五，就向万位进一，约是三十九万。",
+          {
+            "ctx": "强调“进一”"
+          }
+        ],
+        [
+          "墨",
+          "近似数要用约等号！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_she",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "1742800",
+          "cw": 100,
+          "x": 540,
+          "y": 420,
+          "groups": [
+            [
+              3,
+              6,
+              "尾数",
+              "#868e96"
+            ],
+            [
+              0,
+              2,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "g0": 1,
+          "g1": 1
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "2 < 5 → [b]舍[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "1742800 [r]≈[/] 174万"
+          ],
+          "fs": 88,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "千位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二小于五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "舍去"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百七十四万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看一百七十四万二千八百，千位是二。"
+        ],
+        [
+          "柚",
+          "二小于五，尾数直接舍去，约是一百七十四万。",
+          {
+            "ctx": "干脆利落"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_yi",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "2565000000",
+          "cw": 82,
+          "x": 540,
+          "y": 420,
+          "groups": [
+            [
+              2,
+              9,
+              "尾数",
+              "#868e96"
+            ],
+            [
+              0,
+              1,
+              "亿级",
+              "#e8590c"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "6 > 5 → [r]入[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "2565000000 [r]≈[/] 26亿"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "尾数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "千万位"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "要入"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二十六亿"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "亿字"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "亿字"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "省略亿位后面的尾数，就看千万位。"
+        ],
+        [
+          "墨",
+          "千万位是六，要入！约是二十六亿。",
+          {
+            "ctx": "抢着答"
+          }
+        ],
+        [
+          "柚",
+          "对，四舍五入后写上亿字。",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "495300",
+          "cw": 100,
+          "x": 540,
+          "y": 400,
+          "groups": [
+            [
+              2,
+              5,
+              "尾数",
+              "#868e96"
+            ],
+            [
+              0,
+              1,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "g0": 1,
+          "g1": 1
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 440,
+          "y": 640,
+          "lines": [
+            "≈ 49万"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 730,
+          "y": 640,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 830,
+          "lines": [
+            "5 = 5 → [r]入[/]"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 440,
+          "y": 1020,
+          "lines": [
+            "≈ 50万"
+          ],
+          "fs": 84,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 730,
+          "y": 1020,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "千位是五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "舍"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "等于五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "进一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "五十万"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "五十万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十九万五千三百，千位是五，不大于五，舍！",
+          {
+            "ctx": "很肯定"
+          }
+        ],
+        [
+          "柚",
+          "不对，等于五也要入。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "四十九万进一，约是五十万。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "① 看尾数最高位上的数",
+            "② 小于5就舍；等于或大于5就入",
+            "③ 再加“万”或“亿”，用“≈”"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "就入"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "约等号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：看尾数最高位，小于五就舍，等于或大于五就入，再加万或亿，用约等号。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "8065000",
+          "cw": 100,
+          "x": 540,
+          "y": 520,
+          "groups": [],
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "省略万位后面的尾数",
+          "x": 540,
+          "y": 680,
+          "size": 48,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "8065000 [r]≈[/] 807万"
+          ],
+          "fs": 88,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "千位是五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八百零七万"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八百零七万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：省略万位后面的尾数，约是多少万？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "千位是五，要入，约是八百零七万！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same stadium stands at sunset, fans cheering in the distance. The penguin and the bunny girl stand up from their seats, waving cheering scarves together and laughing",
+      "action": "The bunny girl talks happily while waving her scarf, then the penguin jumps and cheers.",
+      "lines": [
+        [
+          "柚",
+          "四舍还是五入，看尾数最高位就知道！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "万以上数的认识，我们全学会啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

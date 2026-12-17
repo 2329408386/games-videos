@@ -1,0 +1,953 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "用字母表示数和数量关系",
+  "ep_title": "用字母表示数量关系和公式",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 用字母表示数和数量关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A quiet tree-lined bike path in a park on a sunny day. The penguin rides a small bicycle slowly, the bunny girl walks beside him holding a stopwatch",
+      "action": "The penguin rides past and talks cheerfully; the bunny girl clicks the stopwatch and smiles.",
+      "lines": [
+        [
+          "墨",
+          "我骑车的路程，能不能也用字母来写？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "当然能，好多公式都能用字母写！",
+          {
+            "ctx": "爽快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_s",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "路程 = 速度 × 时间",
+            "s = v × t",
+            "s = [r]vt[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "s 路程　v 速度　t 时间",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "路程等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "用字母"
+          ],
+          "do": "show",
+          "obj": "k"
+        },
+        {
+          "at": [
+            0,
+            "s 等于 v 乘 t"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "vt"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "路程等于速度乘时间，用字母写：s 等于 v 乘 t。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "乘号省略，就是 s 等于 vt！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_vt",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "s = vt",
+            "v = s ÷ t",
+            "t = s ÷ v"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "除号不能省略",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "v 等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "t 等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "除号"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，速度 v 等于 s 除以 t，",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "时间 t 等于 s 除以 v，除号可不能省！",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_price",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "总价 = 单价 × 数量",
+            "一支笔 a 元，买 5 支：",
+            "a × 5 = [r]5a[/]（元）"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总价"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "买五支"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "五 a"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "还有总价等于单价乘数量。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "一支笔 a 元，买五支要多少元？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "a 乘五，写成五 a 元！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_sqr",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 300,
+          "y": 620,
+          "pts": [
+            [
+              -150.0,
+              -150.0
+            ],
+            [
+              150.0,
+              -150.0
+            ],
+            [
+              150.0,
+              150.0
+            ],
+            [
+              -150.0,
+              150.0
+            ]
+          ],
+          "sides": {
+            "2": "a",
+            "1": "a"
+          },
+          "right": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fill": "#d0ebff",
+          "sl": 0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 760,
+          "y": 620,
+          "lines": [
+            "C = 4a",
+            "S = a²"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "C 周长　S 面积",
+          "x": 540,
+          "y": 1000,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "边长"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "周长"
+          ],
+          "do": "show",
+          "obj": "k"
+        },
+        {
+          "at": [
+            0,
+            "四 a"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "a 的平方"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "正方形边长是 a，周长 C 等于四 a，",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "面积 S 等于 a 乘 a，写成 a 的平方！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rect",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 260,
+          "y": 620,
+          "pts": [
+            [
+              -160.0,
+              -110.0
+            ],
+            [
+              160.0,
+              -110.0
+            ],
+            [
+              160.0,
+              110.0
+            ],
+            [
+              -160.0,
+              110.0
+            ]
+          ],
+          "sides": {
+            "2": "a",
+            "1": "b"
+          },
+          "right": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fill": "#d3f9d8",
+          "sl": 0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 790,
+          "y": 620,
+          "lines": [
+            "C = (a + b) × 2",
+            "S = ab"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "ab"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "长方形长 a、宽 b，周长是 a 加 b 的和乘二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "面积是 a 乘 b，写成 ab！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "065_buy",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "一本书 x 元，买 3 本：[r]3x[/] 元",
+            "付 50 元，找回：[g]50 − 3x[/] 元"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "含字母的式子也能表示数量关系",
+          "x": 540,
+          "y": 900,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三 x"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五十减三 x"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五十减三 x"
+          ],
+          "do": "show",
+          "obj": "t",
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一本书 x 元，买三本是三 x 元；付了五十元，找回多少？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "找回五十减三 x 元！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 520,
+          "pts": [
+            [
+              -130.0,
+              -130.0
+            ],
+            [
+              130.0,
+              -130.0
+            ],
+            [
+              130.0,
+              130.0
+            ],
+            [
+              -130.0,
+              130.0
+            ]
+          ],
+          "sides": {
+            "2": "a",
+            "1": "a"
+          },
+          "right": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fill": "#d0ebff",
+          "sl": 0
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "S = 4a",
+          "x": 360,
+          "y": 840,
+          "size": 90,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 360,
+          "y": 970,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "S = a²",
+          "x": 720,
+          "y": 840,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 970,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "4a 是周长",
+          "x": 540,
+          "y": 1100,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "周长"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "a 的平方"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "a 的平方"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "正方形的面积是四 a！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，四 a 是周长；面积是 a 的平方。",
+          {
+            "ctx": "温和纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 48,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "s = vt　v = s ÷ t　t = s ÷ v",
+            "总价 = 单价 × 数量",
+            "正方形：C = 4a　S = a²",
+            "长方形：C = (a + b) × 2　S = ab"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "路程"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "总价"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：路程、速度、时间，总价、单价、数量，还有正方形、长方形的周长和面积，都能用字母写。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 280,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "速度 v，时间 t，路程 s = ？",
+          "x": 540,
+          "y": 480,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "s = vt",
+          "x": 540,
+          "y": 760,
+          "size": 120,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 760,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "vt"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "vt"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：速度是 v，时间是 t，路程 s 怎么写？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "s 等于 vt，乘号省略啦！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same tree-lined bike path in the park. The penguin stops his bicycle beside the bunny girl, they both wave at the camera with big smiles",
+      "action": "The penguin rings the bicycle bell and talks happily, then the bunny girl waves.",
+      "lines": [
+        [
+          "墨",
+          "用字母写公式，又短又清楚！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们把数代进去，求式子的值。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

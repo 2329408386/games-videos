@@ -1,0 +1,1662 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "长方体和正方体",
+  "ep_title": "表面积的实际问题",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 长方体和正方体",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom corner with an empty rectangular glass fish tank with no lid on a low cabinet, a small fishing net and a bag of pebbles beside it. The penguin points at the glass tank, the bunny girl stands next to it",
+      "action": "The penguin taps the glass side of the tank and looks inside the open top, the bunny girl holds up one finger as if making a point.",
+      "lines": [
+        [
+          "墨",
+          "做这个鱼缸要多少玻璃？算六个面！",
+          {
+            "ctx": "大大咧咧"
+          }
+        ],
+        [
+          "柚",
+          "等等，鱼缸上面是空的，没有盖哦！",
+          {
+            "ctx": "笑着提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_tank",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "鱼缸：5 个面",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -134.0,
+              111.4
+            ],
+            [
+              226.0,
+              111.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -226.0,
+              188.6
+            ],
+            [
+              -134.0,
+              111.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -134.0,
+              111.4
+            ],
+            [
+              -134.0,
+              -188.6
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -226.0,
+              188.6
+            ],
+            [
+              134.0,
+              188.6
+            ],
+            [
+              134.0,
+              -111.4
+            ],
+            [
+              -226.0,
+              -111.4
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -226.0,
+              -111.4
+            ],
+            [
+              134.0,
+              -111.4
+            ],
+            [
+              226.0,
+              -188.6
+            ],
+            [
+              -134.0,
+              -188.6
+            ]
+          ],
+          "fill": "#ffffff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              134.0,
+              188.6
+            ],
+            [
+              226.0,
+              111.4
+            ],
+            [
+              226.0,
+              -188.6
+            ],
+            [
+              134.0,
+              -111.4
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "dL",
+          "type": "text",
+          "text": "6dm",
+          "x": 494.0,
+          "y": 822.3,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "4dm",
+          "x": 777.5,
+          "y": 765.3,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "dH",
+          "type": "text",
+          "text": "5dm",
+          "x": 254.2,
+          "y": 628.6,
+          "size": 46,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "no",
+          "type": "text",
+          "text": "没有上面",
+          "x": 870,
+          "y": 421.4,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1005,
+          "lines": [
+            "下：6 × 4 = 24",
+            "前后：6 × 5 × 2 = 60",
+            "左右：4 × 5 × 2 = 40",
+            "24 + 60 + 40 = 124（dm²）"
+          ],
+          "fs": 50,
+          "build": true,
+          "lh": 76
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有上面"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五个面"
+          ],
+          "do": "pulse",
+          "obj": "bft"
+        },
+        {
+          "at": [
+            2,
+            "下面"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "前后"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "一百二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "鱼缸长六分米，宽四分米，高五分米，没有上面。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "那就算下面、前后、左右，五个面！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "下面六乘四是二十四，前后六乘五乘二是六十，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "左右四乘五乘二是四十，共一百二十四。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_alt",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "另一种想法",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -134.0,
+              111.4
+            ],
+            [
+              226.0,
+              111.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -226.0,
+              188.6
+            ],
+            [
+              -134.0,
+              111.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -134.0,
+              111.4
+            ],
+            [
+              -134.0,
+              -188.6
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -226.0,
+              188.6
+            ],
+            [
+              134.0,
+              188.6
+            ],
+            [
+              134.0,
+              -111.4
+            ],
+            [
+              -226.0,
+              -111.4
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -226.0,
+              -111.4
+            ],
+            [
+              134.0,
+              -111.4
+            ],
+            [
+              226.0,
+              -188.6
+            ],
+            [
+              -134.0,
+              -188.6
+            ]
+          ],
+          "fill": "#ffffff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              134.0,
+              188.6
+            ],
+            [
+              226.0,
+              111.4
+            ],
+            [
+              226.0,
+              -188.6
+            ],
+            [
+              134.0,
+              -111.4
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "dL",
+          "type": "text",
+          "text": "6dm",
+          "x": 494.0,
+          "y": 822.3,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "4dm",
+          "x": 777.5,
+          "y": 765.3,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "dH",
+          "type": "text",
+          "text": "5dm",
+          "x": 254.2,
+          "y": 628.6,
+          "size": 46,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "六个面：(24 + 30 + 20) × 2 = 148",
+            "减去上面：148 − 24 = 124（dm²）"
+          ],
+          "fs": 52,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "也可以先算六个面，再减去上面吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "可以！一百四十八减二十四，也是一百二十四。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_pipe",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "通风管：4 个面",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -55.8,
+              233.9
+            ],
+            [
+              94.2,
+              233.9
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -94.2,
+              266.1
+            ],
+            [
+              -55.8,
+              233.9
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -55.8,
+              233.9
+            ],
+            [
+              -55.8,
+              -266.1
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -94.2,
+              266.1
+            ],
+            [
+              55.8,
+              266.1
+            ],
+            [
+              55.8,
+              -233.9
+            ],
+            [
+              -94.2,
+              -233.9
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -94.2,
+              -233.9
+            ],
+            [
+              55.8,
+              -233.9
+            ],
+            [
+              94.2,
+              -266.1
+            ],
+            [
+              -55.8,
+              -266.1
+            ]
+          ],
+          "fill": "#ffffff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              55.8,
+              266.1
+            ],
+            [
+              94.2,
+              233.9
+            ],
+            [
+              94.2,
+              -266.1
+            ],
+            [
+              55.8,
+              -233.9
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "dL",
+          "type": "text",
+          "text": "3dm",
+          "x": 520.8,
+          "y": 949.8,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "2dm",
+          "x": 672.5,
+          "y": 915.3,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "dH",
+          "type": "text",
+          "text": "10dm",
+          "x": 372.2,
+          "y": 656.1,
+          "size": 46,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "上下是空的",
+          "x": 800,
+          "y": 420,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "lines": [
+            "(3 × 10 + 2 × 10) × 2 = 100（dm²）"
+          ],
+          "fs": 52,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "空的"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四个侧面"
+          ],
+          "do": "pulse",
+          "obj": "bft"
+        },
+        {
+          "at": [
+            0,
+            "四个侧面"
+          ],
+          "do": "pulse",
+          "obj": "brt",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "通风管、烟囱，上下都是空的，只算四个侧面。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "三乘十加二乘十，再乘二，一百平方分米！",
+          {
+            "ctx": "认真算完"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "游泳池贴瓷砖",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -242.5,
+              31.8
+            ],
+            [
+              357.5,
+              31.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -357.5,
+              128.2
+            ],
+            [
+              -242.5,
+              31.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -242.5,
+              31.8
+            ],
+            [
+              -242.5,
+              -128.2
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -357.5,
+              128.2
+            ],
+            [
+              242.5,
+              128.2
+            ],
+            [
+              242.5,
+              -31.8
+            ],
+            [
+              -357.5,
+              -31.8
+            ]
+          ],
+          "fill": "#99e9f2",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -357.5,
+              -31.8
+            ],
+            [
+              242.5,
+              -31.8
+            ],
+            [
+              357.5,
+              -128.2
+            ],
+            [
+              -242.5,
+              -128.2
+            ]
+          ],
+          "fill": "#ffffff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              242.5,
+              128.2
+            ],
+            [
+              357.5,
+              31.8
+            ],
+            [
+              357.5,
+              -128.2
+            ],
+            [
+              242.5,
+              -31.8
+            ]
+          ],
+          "fill": "#66d9e8",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "6 个面",
+          "x": 400,
+          "y": 1000,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 580,
+          "y": 1000,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "底面 + 四周 = 5 个面",
+          "x": 540,
+          "y": 1120,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "没有上面"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五个面"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "游泳池贴瓷砖，六个面全都要贴！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "游泳池没有上面，只贴底面和四周，五个面。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_land",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "占地面积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -152.1,
+              109.8
+            ],
+            [
+              247.9,
+              109.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -247.9,
+              190.2
+            ],
+            [
+              -152.1,
+              109.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -152.1,
+              109.8
+            ],
+            [
+              -152.1,
+              -190.2
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -247.9,
+              190.2
+            ],
+            [
+              152.1,
+              190.2
+            ],
+            [
+              152.1,
+              -109.8
+            ],
+            [
+              -247.9,
+              -109.8
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -247.9,
+              -109.8
+            ],
+            [
+              152.1,
+              -109.8
+            ],
+            [
+              247.9,
+              -190.2
+            ],
+            [
+              -152.1,
+              -190.2
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              152.1,
+              190.2
+            ],
+            [
+              247.9,
+              109.8
+            ],
+            [
+              247.9,
+              -190.2
+            ],
+            [
+              152.1,
+              -109.8
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "dL",
+          "type": "text",
+          "text": "8dm",
+          "x": 492.1,
+          "y": 793.9,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "5dm",
+          "x": 797.5,
+          "y": 735.3,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "dH",
+          "type": "text",
+          "text": "6dm",
+          "x": 232.3,
+          "y": 600.2,
+          "size": 46,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "hb",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -247.9,
+              190.2
+            ],
+            [
+              152.1,
+              190.2
+            ],
+            [
+              247.9,
+              109.8
+            ],
+            [
+              -152.1,
+              109.8
+            ]
+          ],
+          "fill": "#ffe066",
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "占地面积 = 长 × 宽",
+            "8 × 5 = 40（dm²）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底面"
+          ],
+          "do": "show",
+          "obj": "hb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "长乘宽"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "占地面积就是底面的面积，长乘宽。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "长八分米宽五分米的柜子，占地四十平方分米！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "6 个面：油箱、罐头盒",
+            "5 个面：鱼缸、水池、抽屉",
+            "4 个面：烟囱、通风管",
+            "占地面积 = 长 × 宽"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几个面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "鱼缸"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "烟囱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "长乘宽"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先想清楚算几个面，鱼缸五个面，烟囱四个面，占地面积是长乘宽。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：棱长三分米的无盖正方体纸盒，要用多少纸？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "五个面，三乘三乘五，四十五平方分米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -86.4,
+              95.0
+            ],
+            [
+              193.6,
+              95.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -193.6,
+              185.0
+            ],
+            [
+              -86.4,
+              95.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -86.4,
+              95.0
+            ],
+            [
+              -86.4,
+              -185.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -193.6,
+              185.0
+            ],
+            [
+              86.4,
+              185.0
+            ],
+            [
+              86.4,
+              -95.0
+            ],
+            [
+              -193.6,
+              -95.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -193.6,
+              -95.0
+            ],
+            [
+              86.4,
+              -95.0
+            ],
+            [
+              193.6,
+              -185.0
+            ],
+            [
+              -86.4,
+              -185.0
+            ]
+          ],
+          "fill": "#ffffff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              86.4,
+              185.0
+            ],
+            [
+              193.6,
+              95.0
+            ],
+            [
+              193.6,
+              -185.0
+            ],
+            [
+              86.4,
+              -95.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "l",
+          "type": "text",
+          "text": "3dm",
+          "x": 486.4,
+          "y": 855.0,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3 × 3 × 5 = 45（dm²）",
+          "x": 480,
+          "y": 1100,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 927,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "99_outro",
+      "type": "3d",
+      "scene": "The same classroom corner; the glass fish tank is now filled with clear water, pebbles and two small orange goldfish",
+      "action": "The goldfish swim around, the penguin and the bunny girl press their faces close to the glass happily, then wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "先想清楚要算几个面，再动手算！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次来认识体积和体积单位！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

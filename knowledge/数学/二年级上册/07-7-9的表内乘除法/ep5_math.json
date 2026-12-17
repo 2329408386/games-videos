@@ -1,0 +1,751 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "7–9 的表内乘、除法",
+  "ep_title": "用除法解决问题",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 7–9 的表内乘、除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny picnic on green grass. On a checkered picnic blanket there is one big wicker basket full of red apples and a row of small empty white plates. The penguin holds one red apple and looks at the plates, thinking hard; the bunny girl sits beside him smiling, one paw raised like a little teacher",
+      "action": "The penguin looks from the apple basket to the empty plates and tilts his head. Then the bunny girl smiles and raises one paw.",
+      "lines": [
+        [
+          "墨",
+          "四十五个苹果，平均放进九个盘子，每盘几个？",
+          {
+            "ctx": "认真地发愁"
+          }
+        ],
+        [
+          "柚",
+          "这要用除法来算，我们来看看！",
+          {
+            "ctx": "自信满满"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_share",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "平均分成 9 份",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "apple",
+          "n": 45,
+          "cols": 5,
+          "group": 5,
+          "gap": 64,
+          "size": 23,
+          "x": 540,
+          "y": 640,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 90,
+          "lines": [
+            "45 ÷ 9 = 5（个）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            0,
+            "九份"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "九份"
+          ],
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": [
+            1,
+            "五九四十五"
+          ],
+          "do": "pulse",
+          "obj": "it",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "放五个"
+          ],
+          "do": "shade",
+          "obj": "it",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "at": [
+            2,
+            "等于五"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四十五个苹果平均分成九份，每份几个？",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "想五九四十五，每盘放五个。"
+        ],
+        [
+          "墨",
+          "四十五除以九等于五！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_contain",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "9 个装一袋",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "apple",
+          "n": 45,
+          "cols": 9,
+          "group": 9,
+          "gap": 82,
+          "size": 28,
+          "x": 540,
+          "y": 600,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 90,
+          "lines": [
+            "45 ÷ 9 = 5（袋）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            0,
+            "九个装一袋"
+          ],
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": [
+            0,
+            "九个装一袋"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "几个九"
+          ],
+          "do": "pulse",
+          "obj": "it",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "等于五"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那九个装一袋呢？",
+          {
+            "ctx": "好奇地追问"
+          }
+        ],
+        [
+          "柚",
+          "求四十五里有几个九，用除法。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四十五除以九等于五，能装五袋。"
+        ]
+      ]
+    },
+    {
+      "id": "04_meaning",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "fs": 120,
+          "lines": [
+            "45 ÷ 9 = 5"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "fs": 78,
+          "lines": [
+            "把 45 平均分成 9 份，",
+            "每份是 [r]5[/]"
+          ],
+          "lh": 110,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 78,
+          "lines": [
+            "45 里有 [r]5[/] 个 9"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "两种意思"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "平均分成九份"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "每份是五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五个九"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这个算式，有两种意思。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "柚",
+          "把四十五平均分成九份，每份是五；"
+        ],
+        [
+          "柚",
+          "还表示四十五里有五个九。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_cookie",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "ball",
+          "n": 24,
+          "cols": 8,
+          "group": 8,
+          "gap": 100,
+          "size": 34,
+          "x": 540,
+          "y": 520,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "fs": 90,
+          "lines": [
+            "24 ÷ 8 = 3（盒）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "kj",
+          "type": "text",
+          "text": "三八二十四",
+          "x": 540,
+          "y": 1080,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            0,
+            "每八块"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "三八二十四"
+          ],
+          "do": "show",
+          "obj": "kj",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "装三盒"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十四块饼干，每八块装一盒，能装几盒？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "求二十四里有几个八，三八二十四，装三盒。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 500,
+          "y": 600,
+          "fs": 72,
+          "lines": [
+            "求有几个几 → 除法",
+            "平均分求每份 → 乘法"
+          ],
+          "lh": 200,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 820,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 700,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "平均分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "也用除法"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "也用除法"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "平均分求每份 → [g]除法[/]"
+        },
+        {
+          "at": [
+            1,
+            "也用除法"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "求有几个几用除法，平均分就用乘法吧？",
+          {
+            "ctx": "自作聪明"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，平均分求每份是多少，也用除法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "求一个数里有几个几：用除法",
+            "平均分，求每份是多少：用除法"
+          ],
+          "fs": 54,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "有几个几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平均分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求一个数里有几个几，和平均分求每份是多少，都用除法。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 70,
+          "lines": [
+            "56 颗糖平均分给 7 人，",
+            "每人几颗？"
+          ],
+          "lh": 100,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 470,
+          "y": 880,
+          "fs": 96,
+          "lines": [
+            "56 ÷ 7 = [r]8[/]（颗）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 880,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "七八五十六"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "每人八颗"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五十六颗糖，平均分给七个小朋友，每人几颗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五十六除以七，想七八五十六，每人八颗！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny picnic on green grass. Now each small white plate on the checkered blanket holds the same small pile of red apples. The bunny girl and the penguin sit behind the plates, clapping and laughing happily",
+      "action": "The bunny girl and the penguin clap happily over the plates of apples, then wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "几个几，平均分，都用除法算！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "我学会啦，口诀真好用！",
+          {
+            "ctx": "开心地欢呼"
+          }
+        ]
+      ]
+    }
+  ]
+}

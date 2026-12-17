@@ -1,0 +1,870 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "曹冲称象的故事",
+  "ep_title": "公斤斤和两",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 曹冲称象的故事",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy little toy grocery stall with a basket of red apples, a small sack of rice, a tiny tin of tea leaves and an old-fashioned toy kitchen scale with no numbers. The penguin stands behind the stall holding a red apple in each flipper, looking puzzled; the bunny girl stands in front of the stall smiling",
+      "action": "The penguin holds up the apples and asks with a puzzled face; then the bunny girl smiles and answers cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，买菜时常听到几斤几两，这是什么单位？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "这是生活中常用的质量单位，我们来认识一下！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_units",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "公斤　斤　两",
+          "x": 540,
+          "y": 330,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "10公斤大米",
+            "2斤苹果",
+            "2两茶叶"
+          ],
+          "fs": 80,
+          "hidden": false,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "十公斤大米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两斤苹果"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二两茶叶"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "除了克和千克，生活中还有公斤、斤、两。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "比如十公斤大米、两斤苹果、二两茶叶。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_kg",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "公斤 · 千克 · 斤 · 克",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "1公斤 = 1千克",
+            "1公斤 = 2斤",
+            "1斤 = 500克"
+          ],
+          "fs": 84,
+          "hidden": false,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "一千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两斤"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五百克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一公斤就是一千克，一公斤等于两斤。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "那一斤就是五百克！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_liang",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "j",
+          "type": "text",
+          "text": "1斤",
+          "x": 540,
+          "y": 400,
+          "size": 72,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 860,
+          "h": 140,
+          "cols": 10,
+          "hidden": false
+        },
+        {
+          "id": "l10",
+          "type": "text",
+          "text": "1斤 = 10两",
+          "x": 540,
+          "y": 760,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "2两茶叶，比1斤轻多啦",
+          "x": 540,
+          "y": 960,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "j"
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            0
+          ],
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            1
+          ],
+          "delay": 0.1
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            2
+          ],
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            3
+          ],
+          "delay": 0.30000000000000004
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            4
+          ],
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            5
+          ],
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            6
+          ],
+          "delay": 0.6000000000000001
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            7
+          ],
+          "delay": 0.7000000000000001
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            8
+          ],
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            9
+          ],
+          "delay": 0.9
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "show",
+          "obj": "l10",
+          "delay": 1.0,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二两"
+          ],
+          "do": "unshade",
+          "obj": "g",
+          "parts": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "at": [
+            1,
+            "轻多啦"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一斤，又等于十两。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以二两茶叶，比一斤轻多啦！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "1公斤 = 1斤 ？",
+          "x": 540,
+          "y": 420,
+          "size": 84,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 420,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "1公斤 = 2斤",
+          "x": 540,
+          "y": 620,
+          "size": 84,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 620,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 540,
+          "y": 880,
+          "w": 700,
+          "h": 150,
+          "cols": 2,
+          "shaded": [
+            0,
+            1
+          ],
+          "hidden": true
+        },
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "1斤 = 500克",
+          "x": 365,
+          "y": 880,
+          "size": 46,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "1斤 = 500克",
+          "x": 715,
+          "y": 880,
+          "size": 46,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "1公斤 = 1000克",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两斤"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "两斤"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五百克"
+          ],
+          "do": "show",
+          "obj": "g"
+        },
+        {
+          "at": [
+            1,
+            "五百克"
+          ],
+          "do": "show",
+          "obj": "h1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "五百克"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五百克"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "delay": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一公斤等于一斤，对吧？",
+          {
+            "ctx": "随口猜"
+          }
+        ],
+        [
+          "柚",
+          "不对哦！一公斤等于两斤，一斤是五百克。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "1公斤 = 1千克",
+            "1公斤 = 2斤",
+            "1斤 = 10两",
+            "1斤 = 500克"
+          ],
+          "fs": 64,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一千克"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两斤"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十两"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五百克"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：一公斤等于一千克，等于两斤；一斤等于十两，也等于五百克。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "3公斤 = ？斤",
+            "3公斤 = [r]6[/]斤"
+          ],
+          "fs": 96,
+          "hidden": false,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "六斤"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六斤"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六斤"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三公斤苹果，是几斤？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "一公斤两斤，三公斤就是六斤！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "A cozy little toy grocery stall with a basket of red apples, a small sack of rice, a tiny tin of tea leaves and an old-fashioned toy kitchen scale with no numbers. The penguin happily puts red apples on the toy scale while the bunny girl claps beside him, both smiling",
+      "action": "The penguin places an apple on the toy scale and talks proudly; then the bunny girl claps and smiles at the camera.",
+      "lines": [
+        [
+          "墨",
+          "以后买菜，几斤几两我都懂啦！",
+          {
+            "ctx": "自豪、开心"
+          }
+        ],
+        [
+          "柚",
+          "这些质量单位，我们都认识啦！",
+          {
+            "ctx": "开心地收尾"
+          }
+        ]
+      ]
+    }
+  ]
+}

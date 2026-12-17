@@ -1,0 +1,1128 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "数据的收集与整理",
+  "ep_title": "统计表和复式统计表",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 数据的收集与整理",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom reading corner with two small bookshelves full of colorful books. The penguin holds one sheet of paper in each flipper and looks back and forth between them with dizzy eyes; the bunny girl stands beside a bookshelf smiling",
+      "action": "The penguin waves the two papers and complains, confused. Then the bunny girl puts her paws together as if merging two things into one and talks confidently.",
+      "lines": [
+        [
+          "墨",
+          "一班和二班的图书角都统计了，两张表看得我眼花！",
+          {
+            "ctx": "苦恼又好笑"
+          }
+        ],
+        [
+          "柚",
+          "把两张表合成一张复式统计表，一眼就能比较。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_table",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把统计的数据填在表格里，这样的表格叫统计表。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "比一堆正字整齐多啦！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "一班图书角藏书统计表",
+          "x": 540,
+          "y": 470,
+          "size": 56,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "rows": [
+            [
+              "种类",
+              "故事书",
+              "科技书",
+              "漫画书"
+            ],
+            [
+              "本数",
+              "25",
+              "18",
+              "12"
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 120,
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "统计表",
+          "x": 540,
+          "y": 940,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tt"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "统计表"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "整齐"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "03_two",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "二班也做了一张。两张表的种类一样，班级不同。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "要比较两个班，得来回看两张表。",
+          {
+            "ctx": "有点麻烦的语气"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tt1",
+          "type": "text",
+          "text": "一班图书角藏书统计表",
+          "x": 540,
+          "y": 330,
+          "size": 48,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "table",
+          "x": 540,
+          "y": 480,
+          "rows": [
+            [
+              "种类",
+              "故事书",
+              "科技书",
+              "漫画书"
+            ],
+            [
+              "本数",
+              "25",
+              "18",
+              "12"
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 100,
+          "fs": 50
+        },
+        {
+          "id": "tt2",
+          "type": "text",
+          "text": "二班图书角藏书统计表",
+          "x": 540,
+          "y": 720,
+          "size": 48,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "table",
+          "x": 540,
+          "y": 870,
+          "rows": [
+            [
+              "种类",
+              "故事书",
+              "科技书",
+              "漫画书"
+            ],
+            [
+              "本数",
+              "20",
+              "24",
+              "15"
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 100,
+          "fs": 50,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tt1"
+        },
+        {
+          "at": [
+            0,
+            "二班"
+          ],
+          "do": "show",
+          "obj": "tt2"
+        },
+        {
+          "at": [
+            0,
+            "二班"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "种类"
+          ],
+          "do": "set",
+          "obj": "t1",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "种类"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "来回"
+          ],
+          "do": "set",
+          "obj": "t1",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "来回"
+          ],
+          "do": "set",
+          "obj": "t1",
+          "prop": "h0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "来回"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "h0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "两张表"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "04_steps",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第一步，确定名称，把两张表的名称合起来。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "第二步，确定行数、列数和表头。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "第三步，把两张表的数据填进相应的格子里。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "sg",
+          "type": "text",
+          "text": "① 确定名称",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "一班、二班图书角藏书统计表",
+          "x": 540,
+          "y": 480,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 740,
+          "rows": [
+            [
+              "种类\n班级",
+              "故事书",
+              "科技书",
+              "漫画书"
+            ],
+            [
+              "一班",
+              "",
+              "",
+              ""
+            ],
+            [
+              "二班",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 120,
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sg"
+        },
+        {
+          "at": [
+            0,
+            "合起来"
+          ],
+          "do": "show",
+          "obj": "tt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "第二步"
+          ],
+          "do": "text",
+          "obj": "sg",
+          "text": "② 确定行数、列数和表头"
+        },
+        {
+          "at": [
+            1,
+            "行数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "行数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "表头"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "表头"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h0",
+          "v": 0,
+          "dur": 0.3,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            2,
+            "第三步"
+          ],
+          "do": "text",
+          "obj": "sg",
+          "text": "③ 把数据填入相应栏中"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "25",
+          "dur": 0,
+          "delay": 0.0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "18",
+          "dur": 0,
+          "delay": 0.25,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_3",
+          "v": "12",
+          "dur": 0,
+          "delay": 0.5,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_1",
+          "v": "20",
+          "dur": 0,
+          "delay": 0.75,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_2",
+          "v": "24",
+          "dur": 0,
+          "delay": 1.0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t2_3",
+          "v": "15",
+          "dur": 0,
+          "delay": 1.25,
+          "sfx": "tick"
+        }
+      ]
+    },
+    {
+      "id": "05_read",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "一眼就看出来：故事书一班多，科技书二班多！",
+          {
+            "ctx": "恍然大悟、开心"
+          }
+        ],
+        [
+          "柚",
+          "合在一张表里，比较起来真方便。",
+          {
+            "ctx": "满意地点头"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "一班、二班图书角藏书统计表",
+          "x": 540,
+          "y": 480,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 740,
+          "rows": [
+            [
+              "种类\n班级",
+              "故事书",
+              "科技书",
+              "漫画书"
+            ],
+            [
+              "一班",
+              "25",
+              "18",
+              "12"
+            ],
+            [
+              "二班",
+              "20",
+              "24",
+              "15"
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 120,
+          "fs": 56
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "复式统计表",
+          "x": 540,
+          "y": 1050,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "故事书"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "故事书"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c2_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c2_1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c2_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一张表"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我也做了一张，名称就写一班藏书统计表！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "名称要把两张表合起来，写一班、二班才对。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "一班图书角藏书统计表",
+          "x": 540,
+          "y": 400,
+          "size": 54,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 400,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "一班、二班图书角藏书统计表",
+          "x": 540,
+          "y": 560,
+          "size": 54,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 1000,
+          "y": 560,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 820,
+          "rows": [
+            [
+              "种类\n班级",
+              "故事书",
+              "科技书",
+              "漫画书"
+            ],
+            [
+              "一班",
+              "25",
+              "18",
+              "12"
+            ],
+            [
+              "二班",
+              "20",
+              "24",
+              "15"
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 120,
+          "fs": 56
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "名称"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一班、二班"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "才对"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：做复式统计表，先定名称，再定行列和表头，最后填数据。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "两个有联系的统计表合成一张",
+            "① 确定名称（把名称合并）",
+            "② 确定行数、列数及表头",
+            "③ 把数据填入相应栏中"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "复式统计表"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "名称"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "表头"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "填数据"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1030,
+      "lines": [
+        [
+          "柚",
+          "考考你：喜欢踢毽子的女生有几人？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "找女生这一行、踢毽子这一列，九人！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "三年级最喜欢的运动统计表",
+          "x": 540,
+          "y": 450,
+          "size": 50
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "rows": [
+            [
+              "项目\n性别",
+              "跳绳",
+              "踢毽子",
+              "篮球"
+            ],
+            [
+              "男生",
+              "8",
+              "5",
+              "12"
+            ],
+            [
+              "女生",
+              "11",
+              "9",
+              "4"
+            ]
+          ],
+          "cw": [
+            200,
+            220,
+            220,
+            220
+          ],
+          "rh": 110,
+          "fs": 54
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "9 人",
+          "x": 540,
+          "y": 1030,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 1030,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "女生"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "踢毽子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "踢毽子"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c2_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九人"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom reading corner. The bunny girl and the penguin sit on cushions in front of the bookshelves, each holding an open picture book, smiling at the camera",
+      "action": "The penguin holds up his book and talks happily, then the bunny girl nods and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "两个班合成一张表，比较起来真方便！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学数据的分段整理。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1292 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "平均数和条形统计图",
+  "ep_title": "复式条形统计图",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 平均数和条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. The penguin holds two separate paper charts with colorful bars, one in each flipper, looking back and forth between them, confused; the bunny girl stands beside an empty easel board holding an orange marker and a blue marker",
+      "action": "The penguin lifts the two charts and turns his head left and right, puzzled. Then the bunny girl smiles and puts the two charts together side by side on the easel.",
+      "lines": [
+        [
+          "墨",
+          "两个班的成绩画成两张图，比起来好费劲！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "合成一张复式条形统计图，就清楚啦！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_merge",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一班一张图，二班一张图，这是两个单式条形统计图。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "把它们合并起来，就得到一个复式条形统计图。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "两种颜色的直条，一组一组排在一起！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "单式 → 复式",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "bars",
+          "x": 140,
+          "y": 880,
+          "w": 300,
+          "h": 300,
+          "cats": [
+            "数学",
+            "语文",
+            "英语"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                95,
+                92,
+                72
+              ]
+            }
+          ],
+          "max": 100,
+          "step": 20,
+          "unit": "分",
+          "xname": "",
+          "fs": 34,
+          "title": "一班成绩",
+          "v": 1
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 620,
+          "y": 880,
+          "w": 300,
+          "h": 300,
+          "cats": [
+            "数学",
+            "语文",
+            "英语"
+          ],
+          "series": [
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 100,
+          "step": 20,
+          "unit": "分",
+          "xname": "",
+          "fs": 34,
+          "title": "二班成绩",
+          "v": 1
+        },
+        {
+          "id": "m",
+          "type": "bars",
+          "x": 220,
+          "y": 1000,
+          "w": 700,
+          "h": 420,
+          "cats": [
+            "数学",
+            "语文",
+            "英语"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                95,
+                92,
+                72
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 120,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 40,
+          "build": true
+        },
+        {
+          "id": "tA",
+          "type": "text",
+          "text": "单式",
+          "x": 290,
+          "y": 1010,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tB",
+          "type": "text",
+          "text": "单式",
+          "x": 770,
+          "y": 1010,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "一班"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            0,
+            "二班"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            0,
+            "单式"
+          ],
+          "do": "show",
+          "obj": "tA",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "单式"
+          ],
+          "do": "show",
+          "obj": "tB",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "合并"
+          ],
+          "do": "hide",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "合并"
+          ],
+          "do": "hide",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "合并"
+          ],
+          "do": "hide",
+          "obj": "tA"
+        },
+        {
+          "at": [
+            1,
+            "合并"
+          ],
+          "do": "hide",
+          "obj": "tB"
+        },
+        {
+          "at": [
+            1,
+            "合并"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.25
+        },
+        {
+          "at": [
+            1,
+            "复式"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            2,
+            "一组一组"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "03_legend",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "复式条形统计图要有图例，说明哪种颜色表示哪个班。",
+          {
+            "ctx": "强调“图例”"
+          }
+        ],
+        [
+          "柚",
+          "一格表示二十分，直条越长，成绩越高。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "图例和单位长度",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "bars",
+          "x": 220,
+          "y": 1000,
+          "w": 700,
+          "h": 420,
+          "cats": [
+            "数学",
+            "语文",
+            "英语"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                95,
+                92,
+                72
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 120,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 40,
+          "v": 1
+        },
+        {
+          "id": "lg",
+          "type": "text",
+          "text": "图例 →",
+          "x": 590,
+          "y": 545,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "u1",
+          "type": "text",
+          "text": "1 格表示 20 分",
+          "x": 380,
+          "y": 1130,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ub",
+          "type": "rect",
+          "x": 240,
+          "y": 965,
+          "w": 24,
+          "h": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "图例"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "leg",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "图例"
+          ],
+          "do": "show",
+          "obj": "lg"
+        },
+        {
+          "at": [
+            1,
+            "一格"
+          ],
+          "do": "show",
+          "obj": "ub"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "ub",
+          "parts": [
+            0
+          ],
+          "color": "#e03131",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            1,
+            "一格"
+          ],
+          "do": "show",
+          "obj": "u1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "越长"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 0.6
+        }
+      ]
+    },
+    {
+      "id": "04_compare",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "看图例，橙色是一班，蓝色是二班。",
+          {
+            "ctx": "认真地看"
+          }
+        ],
+        [
+          "柚",
+          "英语二班高，数学一班高，比较起来一目了然。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "一比就清楚",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "bars",
+          "x": 220,
+          "y": 1000,
+          "w": 700,
+          "h": 420,
+          "cats": [
+            "数学",
+            "语文",
+            "英语"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                95,
+                92,
+                72
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 120,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 40,
+          "v": 1,
+          "leg": 1
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "英语：二班高",
+          "x": 320,
+          "y": 1130,
+          "size": 46,
+          "color": "#4dabf7",
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "数学：一班高",
+          "x": 760,
+          "y": 1130,
+          "size": 46,
+          "color": "#ff922b",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "橙色"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 0.5
+        },
+        {
+          "at": [
+            1,
+            "英语"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "英语"
+          ],
+          "do": "show",
+          "obj": "c1"
+        },
+        {
+          "at": [
+            1,
+            "数学"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hl2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "数学"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "数学"
+          ],
+          "do": "show",
+          "obj": "c2"
+        }
+      ]
+    },
+    {
+      "id": "05_horiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "复式条形统计图有纵向的，也有横向的。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "横向的直条从左往右画，读法一样。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "纵向和横向",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "mv",
+          "type": "bars",
+          "x": 220,
+          "y": 1000,
+          "w": 700,
+          "h": 420,
+          "cats": [
+            "数学",
+            "语文",
+            "英语"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                95,
+                92,
+                72
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 120,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 40,
+          "v": 1,
+          "leg": 1
+        },
+        {
+          "id": "hz",
+          "type": "bars",
+          "x": 230,
+          "y": 1060,
+          "w": 640,
+          "h": 560,
+          "horiz": true,
+          "cats": [
+            "英语",
+            "语文",
+            "数学"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                72,
+                92,
+                95
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 100,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 38,
+          "build": true,
+          "leg": 1
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "纵向",
+          "x": 540,
+          "y": 1130,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "横向",
+          "x": 540,
+          "y": 1170,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "纵向"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "横向"
+          ],
+          "do": "hide",
+          "obj": "mv"
+        },
+        {
+          "at": [
+            0,
+            "横向"
+          ],
+          "do": "hide",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            0,
+            "横向"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "读法一样"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "读法一样"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "语文二班考得好，九十二分！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "看反啦！橙色才是一班，一班九十二，二班八十四。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "墨点儿读图",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "hz",
+          "type": "bars",
+          "x": 230,
+          "y": 1000,
+          "w": 640,
+          "h": 520,
+          "horiz": true,
+          "cats": [
+            "英语",
+            "语文",
+            "数学"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                72,
+                92,
+                95
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 100,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 38,
+          "build": false,
+          "leg": 1,
+          "v": 1
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 1160,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "语文：二班 92 分？",
+          "x": 480,
+          "y": 1160,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "语文：一班 92，二班 84",
+          "x": 540,
+          "y": 1160,
+          "size": 50,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "语文"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "hl1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "九十二分"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "看反啦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "橙色"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "橙色"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "橙色"
+          ],
+          "do": "pulse",
+          "obj": "hz",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "二班八十四"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：复式条形统计图用直条长短表示数量多少，便于比较两组数据，要有图例。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "复式条形统计图：",
+            "用直条的长短表示数量的多少",
+            "便于比较两组数据的多少",
+            "要有图例；有横向和纵向两种"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "复式条形统计图"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "直条长短"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "便于比较"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "图例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：哪一科两个班的成绩相差最多？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "英语！八十八减七十二，相差十六分。",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "hz",
+          "type": "bars",
+          "x": 230,
+          "y": 980,
+          "w": 640,
+          "h": 500,
+          "horiz": true,
+          "cats": [
+            "英语",
+            "语文",
+            "数学"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                72,
+                92,
+                95
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#4dabf7",
+              "vals": [
+                88,
+                84,
+                88
+              ]
+            }
+          ],
+          "max": 100,
+          "step": 20,
+          "unit": "成绩/分",
+          "xname": "科目",
+          "fs": 38,
+          "build": false,
+          "leg": 1,
+          "v": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "英语，相差 16 分",
+          "x": 540,
+          "y": 1120,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1120,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "英语"
+          ],
+          "do": "set",
+          "obj": "hz",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十六分"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1120
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. On the easel board hangs one big simple chart drawing with pairs of orange and blue bars side by side, no text. The bunny girl and the penguin stand in front of it smiling at the camera",
+      "action": "The penguin points proudly at the pairs of bars and talks, then the bunny girl claps happily and waves.",
+      "lines": [
+        [
+          "墨",
+          "两组数据放一张图，比较起来真方便！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们动手画横向复式条形统计图！",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

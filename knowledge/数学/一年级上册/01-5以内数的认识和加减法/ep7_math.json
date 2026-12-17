@@ -1,0 +1,1212 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "5以内数的认识和加、减法",
+  "ep_title": "认识0",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 5以内数的认识和加、减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen table; a white plate with crumbs but no cookies left on it; the penguin holds the last bite of a cookie, the bunny girl looks at the empty plate",
+      "action": "The penguin finishes the cookie and pats his tummy; the bunny girl points at the empty plate and makes a round O shape with her hands.",
+      "lines": [
+        [
+          "墨",
+          "盘子里的饼干，都吃完啦！",
+          {
+            "ctx": "满足"
+          }
+        ],
+        [
+          "柚",
+          "一个也没有，可以用零表示。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pl",
+          "type": "pie",
+          "x": 540,
+          "y": 520,
+          "r": 230,
+          "n": 1
+        },
+        {
+          "id": "c0",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "x": 410.0,
+          "y": 520
+        },
+        {
+          "id": "c1",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "x": 540.0,
+          "y": 520
+        },
+        {
+          "id": "c2",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 50,
+          "x": 670.0,
+          "y": 520
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "3",
+          "x": 540,
+          "y": 880,
+          "size": 190,
+          "color": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两颗"
+          ],
+          "do": "hide",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            0,
+            "两颗"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "2"
+        },
+        {
+          "at": [
+            0,
+            "一颗"
+          ],
+          "do": "hide",
+          "obj": "c1"
+        },
+        {
+          "at": [
+            0,
+            "一颗"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "1"
+        },
+        {
+          "at": [
+            1,
+            "一颗也没有"
+          ],
+          "do": "hide",
+          "obj": "c0"
+        },
+        {
+          "at": [
+            1,
+            "就是零"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "0",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "就是零"
+          ],
+          "do": "pulse",
+          "obj": "pl"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三颗、两颗、一颗……",
+          {
+            "ctx": "一边吃一边数"
+          }
+        ],
+        [
+          "柚",
+          "一颗也没有了，就是零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_start",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "nl",
+          "type": "numline",
+          "x": 540,
+          "y": 620,
+          "from": 0,
+          "to": 5,
+          "u": 150,
+          "fs": 64,
+          "jumps": [
+            {
+              "a": 0,
+              "b": 1
+            },
+            {
+              "a": 1,
+              "b": 2
+            },
+            {
+              "a": 2,
+              "b": 3
+            }
+          ]
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "起点",
+          "x": 165.0,
+          "y": 820,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bn",
+          "type": "items",
+          "kind": "bunny",
+          "n": 1,
+          "cols": 1,
+          "size": 56,
+          "x": 165.0,
+          "y": 470
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "起点"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "起点"
+          ],
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "j0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "move",
+          "obj": "bn",
+          "x": 315.0,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "j1",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "move",
+          "obj": "bn",
+          "x": 465.0,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "j2",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "move",
+          "obj": "bn",
+          "x": 615.0,
+          "dur": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "零还可以表示起点。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "小兔从零出发，跳一、二、三。",
+          {
+            "ctx": "活泼"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_add0",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 300,
+          "y": 480,
+          "r": 170,
+          "n": 1
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 780,
+          "y": 480,
+          "r": 170,
+          "n": 1
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 205.0,
+          "y": 480
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 480
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 395.0,
+          "y": 480
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "3",
+          "x": 249.0,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "+",
+          "x": 394.5,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "0",
+          "x": 540.0,
+          "y": 850,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 685.5,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 831.0,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零个"
+          ],
+          "do": "pulse",
+          "obj": "p2"
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加上"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零个"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "show",
+          "obj": "e3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于三"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "ding",
+          "delay": 0.35
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三个苹果，加上零个。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "还是三个！三加零等于三。",
+          {
+            "ctx": "发现了"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_sub0",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 270.0,
+          "y": 480
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 450.0,
+          "y": 480
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 630.0,
+          "y": 480
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "x": 810.0,
+          "y": 480
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "4",
+          "x": 249.0,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "−",
+          "x": 394.5,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "0",
+          "x": 540.0,
+          "y": 850,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 685.5,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "4",
+          "x": 831.0,
+          "y": 850,
+          "size": 150,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个也不"
+          ],
+          "do": "pulse",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            0,
+            "一个也不"
+          ],
+          "do": "pulse",
+          "obj": "a1",
+          "delay": 0.1
+        },
+        {
+          "at": [
+            0,
+            "一个也不"
+          ],
+          "do": "pulse",
+          "obj": "a2",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "一个也不"
+          ],
+          "do": "pulse",
+          "obj": "a3",
+          "delay": 0.30000000000000004
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还是"
+          ],
+          "do": "show",
+          "obj": "e3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四",
+            1
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四个苹果，一个也不拿走。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "四减零，还是四！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 72,
+          "x": 430.0,
+          "y": 460
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 72,
+          "x": 650.0,
+          "y": 460
+        },
+        {
+          "id": "x0",
+          "type": "mark",
+          "kind": "no",
+          "x": 430.0,
+          "y": 460,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "x1",
+          "type": "mark",
+          "kind": "no",
+          "x": 650.0,
+          "y": 460,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "2",
+          "x": 249.0,
+          "y": 780,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "−",
+          "x": 394.5,
+          "y": 780,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "2",
+          "x": 540.0,
+          "y": 780,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 685.5,
+          "y": 780,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "0",
+          "x": 831.0,
+          "y": 780,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "相同的数相减，得0",
+          "x": 540,
+          "y": 1030,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "吃掉"
+          ],
+          "do": "show",
+          "obj": "x0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "吃掉"
+          ],
+          "do": "show",
+          "obj": "x1",
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二",
+            1
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "show",
+          "obj": "e3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "相同"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个苹果，吃掉两个。",
+          {
+            "ctx": "讲故事"
+          }
+        ],
+        [
+          "墨",
+          "二减二等于零！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "相同的数相减，得零。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w0",
+          "type": "text",
+          "text": "5",
+          "x": 159.6,
+          "y": 560,
+          "size": 160
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "text": "+",
+          "x": 314.8,
+          "y": 560,
+          "size": 160
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "text": "0",
+          "x": 470.0,
+          "y": 560,
+          "size": 160
+        },
+        {
+          "id": "w3",
+          "type": "text",
+          "text": "=",
+          "x": 625.2,
+          "y": 560,
+          "size": 160
+        },
+        {
+          "id": "w4",
+          "type": "text",
+          "text": "0",
+          "x": 780.4,
+          "y": 560,
+          "size": 160,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 560,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 560,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "加0，还得原数",
+          "x": 540,
+          "y": 860,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "加零"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "还是五"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "还是五"
+          ],
+          "do": "text",
+          "obj": "w4",
+          "text": "5",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还是五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五加零，等于零！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，加零还是五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "一个也没有，用0表示。",
+            "一个数加0、减0，还得原数。",
+            "相同的数相减，得0。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个也没有"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "加零减零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "相同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个也没有，用零表示。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "加零减零得原数，相同的数相减得零。"
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 920,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "1 − 1 = ？",
+            "4 + 0 = ？"
+          ],
+          "fs": 130,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 920,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "得零"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "t0",
+          "v": "1 − 1 = [r]0[/]",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "t1",
+          "v": "4 + 0 = [r]4[/]",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一减一，四加零，各得几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "一减一得零，四加零得四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table; the bunny girl puts two fresh cookies on the empty plate, the penguin claps happily",
+      "action": "The penguin happily reaches for a cookie; the bunny girl laughs and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "一个也没有，就用零表示！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一单元，我们认识六到十！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

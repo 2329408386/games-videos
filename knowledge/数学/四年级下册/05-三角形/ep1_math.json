@@ -1,0 +1,1222 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "三角形",
+  "ep_title": "三角形的认识和三角形的高",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 三角形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table with three colorful drinking straws joined end to end into a triangle shape lying on the table, a few small modeling clay balls at the corners. The penguin sits behind the table, the bunny girl leans in with interest",
+      "action": "The penguin proudly lifts the straw triangle and asks; the bunny girl smiles and traces its three sides with her finger.",
+      "lines": [
+        [
+          "墨",
+          "我用三根吸管围了一个图形，它叫什么？",
+          {
+            "ctx": "好奇地举起来问"
+          }
+        ],
+        [
+          "柚",
+          "它叫三角形！今天就来认识它和它的高。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "由三条线段围成的图形，叫做三角形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每相邻两条线段的端点都要相连。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "什么是三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "k": 0,
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "lab": 0
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "三角形",
+          "x": 540,
+          "y": 1100,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三条线段"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "三角形"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "端点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "相连"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        }
+      ]
+    },
+    {
+      "id": "03_parts",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "三角形有三条边、三个角、三个顶点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "顶点就是两条边相交的那个点！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "三角形的各部分",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "id": "a0",
+          "type": "angle",
+          "x": 499.0,
+          "y": 456.5,
+          "rot": -118.01,
+          "deg": 63.01,
+          "len": 110,
+          "color": "#1c7ed6",
+          "vk": 0,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 240.0,
+          "y": 943.5,
+          "rot": -0.0,
+          "deg": 61.99,
+          "len": 110,
+          "color": "#1c7ed6",
+          "vk": 0,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 840.0,
+          "y": 943.5,
+          "rot": 125.0,
+          "deg": 55.0,
+          "len": 110,
+          "color": "#1c7ed6",
+          "vk": 0,
+          "hidden": true
+        },
+        {
+          "id": "v0",
+          "type": "text",
+          "text": "●",
+          "x": 499.0,
+          "y": 456.5,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "v1",
+          "type": "text",
+          "text": "●",
+          "x": 240.0,
+          "y": 943.5,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "v2",
+          "type": "text",
+          "text": "●",
+          "x": 840.0,
+          "y": 943.5,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t0",
+          "type": "text",
+          "text": "3条边",
+          "x": 250,
+          "y": 1110,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "3个角",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "3个顶点",
+          "x": 830,
+          "y": 1110,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "三条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三条边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "三条边"
+          ],
+          "do": "show",
+          "obj": "t0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "三个角"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三个顶点"
+          ],
+          "do": "show",
+          "obj": "v0"
+        },
+        {
+          "at": [
+            0,
+            "三个顶点"
+          ],
+          "do": "show",
+          "obj": "v1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "三个顶点"
+          ],
+          "do": "show",
+          "obj": "v2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "三个顶点"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "相交"
+          ],
+          "do": "pulse",
+          "obj": "v0"
+        },
+        {
+          "at": [
+            1,
+            "相交"
+          ],
+          "do": "pulse",
+          "obj": "v1"
+        },
+        {
+          "at": [
+            1,
+            "相交"
+          ],
+          "do": "pulse",
+          "obj": "v2"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个图形也是三角形吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "有两条线段没连上，没有围起来，不是三角形。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "它是三角形吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "k": 0.9,
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "lab": 0
+        },
+        {
+          "id": "gap",
+          "type": "text",
+          "text": "?",
+          "x": 640,
+          "y": 600,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1100,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "没连上"
+          ],
+          "do": "show",
+          "obj": "gap",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不是三角形"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "05_height",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "从三角形的一个顶点，向它的对边作垂线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "顶点和垂足之间的线段叫做高，这条对边叫做底。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "三角形的高和底",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "hline": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -41.0,
+              243.5
+            ]
+          ],
+          "sides": {
+            "1": "底"
+          }
+        },
+        {
+          "id": "dA",
+          "type": "text",
+          "text": "●",
+          "x": 499.0,
+          "y": 456.5,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ft",
+          "type": "text",
+          "text": "垂足",
+          "x": 419.0,
+          "y": 1013.5,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "show",
+          "obj": "dA",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "pulse",
+          "obj": "dA",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "垂线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "垂足"
+          ],
+          "do": "show",
+          "obj": "ft"
+        },
+        {
+          "at": [
+            1,
+            "高"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "底"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "底"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_three",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "换一个顶点、换一条底，又能画一条高。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "三个顶点，就有三条底和三条高！",
+          {
+            "ctx": "惊奇"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "三条底，三条高",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "hline": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -41.0,
+              243.5
+            ]
+          ],
+          "hk": 1
+        },
+        {
+          "id": "p2",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "fk": 0,
+          "hline": [
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              102.6,
+              -38.4
+            ]
+          ],
+          "hlab": " "
+        },
+        {
+          "id": "p3",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -41.0,
+              -243.5
+            ],
+            [
+              -300.0,
+              243.5
+            ],
+            [
+              300.0,
+              243.5
+            ]
+          ],
+          "fk": 0,
+          "hline": [
+            [
+              300.0,
+              243.5
+            ],
+            [
+              -167.7,
+              -5.2
+            ]
+          ],
+          "hlab": " "
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "3条高",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "换一个顶点"
+          ],
+          "do": "set",
+          "obj": "p2",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "又能"
+          ],
+          "do": "set",
+          "obj": "p3",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "三条高"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_right",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再看直角三角形，两条直角边互相垂直。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一条当底，另一条就是它的高！",
+          {
+            "ctx": "惊喜地发现"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：直角三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -280.0,
+              -333.7
+            ],
+            [
+              -280.0,
+              333.7
+            ],
+            [
+              280.0,
+              333.7
+            ]
+          ],
+          "right": [
+            1
+          ],
+          "sides": {
+            "1": "底",
+            "0": "高"
+          },
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直角边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "直角边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "互相垂直"
+          ],
+          "do": "pulse",
+          "obj": "p",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "就是它的高"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：三条线段围成三角形；顶点到对边的垂线段是高，对边是底。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "由三条线段围成的图形叫三角形",
+            "顶点到对边的垂线段叫做高",
+            "这条对边叫做底",
+            "三个顶点、三条底、三条高"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三角形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "是高"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对边是底"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：一个三角形有几条高？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三条！每个顶点都能向对边画一条。",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 680,
+          "pts": [
+            [
+              -41.0,
+              -223.5
+            ],
+            [
+              -300.0,
+              263.5
+            ],
+            [
+              300.0,
+              263.5
+            ]
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3条",
+          "x": 540,
+          "y": 1100,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 684.0,
+          "y": 1100,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same classroom table, the straw triangle now stands upright, with a thin red string hanging straight down from its top corner to the bottom straw",
+      "action": "The bunny girl points along the hanging red string, and the penguin gives a happy thumbs up to the camera.",
+      "lines": [
+        [
+          "柚",
+          "从顶点到对边的垂线段，就是三角形的高！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看看三角形有什么本领！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

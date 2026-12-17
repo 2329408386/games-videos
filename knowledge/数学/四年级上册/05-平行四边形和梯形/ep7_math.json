@@ -1,0 +1,1034 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "平行四边形和梯形",
+  "ep_title": "梯形",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 平行四边形和梯形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny playground beside a wooden step stool whose side is clearly shaped like a trapezoid, narrow at the top and wide at the bottom. The penguin stands next to it touching its side; the bunny girl crouches beside",
+      "action": "The penguin runs his flipper along the narrow top and wide bottom of the stool side, curious. The bunny girl smiles and explains.",
+      "lines": [
+        [
+          "墨",
+          "这个凳子的侧面上窄下宽，是什么形状？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "它是梯形！只有一组对边平行。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "只有一组对边平行的四边形，叫做梯形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "上下这组平行，左右两条边不平行。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "梯形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -120,
+              -150
+            ],
+            [
+              200,
+              -150
+            ],
+            [
+              320,
+              150
+            ],
+            [
+              -320,
+              150
+            ]
+          ],
+          "k": 0,
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "只有一组对边平行",
+          "x": 540,
+          "y": 1080,
+          "size": 66,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四边形"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            0,
+            "梯形"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "上下"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "上下"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不平行"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        }
+      ]
+    },
+    {
+      "id": "03_name",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "平行的一组对边，上面叫上底，下面叫下底。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "不平行的两条边，叫做腰。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "梯形也有高，而且也有无数条！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "各部分名称",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -120,
+              -150
+            ],
+            [
+              200,
+              -150
+            ],
+            [
+              320,
+              150
+            ],
+            [
+              -320,
+              150
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44",
+          "sides": {
+            "0": "上底",
+            "1": "腰",
+            "2": "下底",
+            "3": "腰"
+          },
+          "hline": [
+            [
+              40,
+              -150
+            ],
+            [
+              40,
+              150
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "上底"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "下底"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "下底"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "腰"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "腰"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "高"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "id": "04_kind",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "有一个角是直角的梯形，叫直角梯形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两腰相等的梯形，叫等腰梯形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "特殊的梯形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 540,
+          "y": 520,
+          "pts": [
+            [
+              -220,
+              -130
+            ],
+            [
+              100,
+              -130
+            ],
+            [
+              220,
+              130
+            ],
+            [
+              -220,
+              130
+            ]
+          ],
+          "hidden": true,
+          "right": [
+            0,
+            3
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "直角梯形",
+          "x": 540,
+          "y": 710,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 540,
+          "y": 930,
+          "pts": [
+            [
+              -140,
+              -120
+            ],
+            [
+              140,
+              -120
+            ],
+            [
+              260,
+              120
+            ],
+            [
+              -260,
+              120
+            ]
+          ],
+          "hidden": true,
+          "fill": "#fff3bf",
+          "color": "#e8590c",
+          "sides": {
+            "1": "腰",
+            "3": "腰"
+          }
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "等腰梯形",
+          "x": 540,
+          "y": 1120,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直角梯形"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "直角梯形"
+          ],
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": [
+            1,
+            "两腰"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "等腰梯形"
+          ],
+          "do": "show",
+          "obj": "tb",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个梯形倒过来了，就不是梯形了吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "还是梯形！只要只有一组对边平行就是。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "倒过来呢？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -320,
+              -150
+            ],
+            [
+              320,
+              -150
+            ],
+            [
+              200,
+              150
+            ],
+            [
+              -120,
+              150
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 460,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "还是梯形",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "倒过来"
+          ],
+          "do": "pulse",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "还是梯形"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "还是梯形"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "一组对边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一组对边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "找一找，这三个图形里哪些是梯形？",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一号和三号是梯形！",
+          {
+            "ctx": "认真判断"
+          }
+        ],
+        [
+          "墨",
+          "二号两组对边都平行，是平行四边形。",
+          {
+            "ctx": "认真判断"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：找一找",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 220,
+          "y": 520,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 540,
+          "y": 520,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 860,
+          "y": 520,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 220,
+          "y": 720,
+          "pts": [
+            [
+              -60,
+              -100
+            ],
+            [
+              60,
+              -100
+            ],
+            [
+              130,
+              100
+            ],
+            [
+              -130,
+              100
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -70,
+              -100
+            ],
+            [
+              130,
+              -100
+            ],
+            [
+              70,
+              100
+            ],
+            [
+              -130,
+              100
+            ]
+          ]
+        },
+        {
+          "id": "c",
+          "type": "poly",
+          "x": 860,
+          "y": 720,
+          "pts": [
+            [
+              -110,
+              -100
+            ],
+            [
+              40,
+              -100
+            ],
+            [
+              110,
+              100
+            ],
+            [
+              -110,
+              100
+            ]
+          ],
+          "right": [
+            0,
+            3
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "o1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 220,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "x2",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "o3",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一号"
+          ],
+          "do": "show",
+          "obj": "o1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三号"
+          ],
+          "do": "show",
+          "obj": "o3",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "平行四边形"
+          ],
+          "do": "show",
+          "obj": "x2",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：只有一组对边平行是梯形，有上底、下底和两条腰。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 46,
+          "lines": [
+            "只有一组对边平行的四边形是梯形",
+            "平行的叫上底、下底，不平行的叫腰",
+            "直角梯形、等腰梯形",
+            "梯形也有无数条高"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "梯形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "下底"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两条腰"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两条腰"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：两腰相等的梯形，叫什么梯形？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "叫等腰梯形！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -140,
+              -130
+            ],
+            [
+              140,
+              -130
+            ],
+            [
+              270,
+              130
+            ],
+            [
+              -270,
+              130
+            ]
+          ],
+          "fill": "#fff3bf",
+          "color": "#e8590c",
+          "sides": {
+            "1": "腰",
+            "3": "腰"
+          },
+          "sl": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "等腰梯形",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny playground with the trapezoid shaped wooden step stool. The penguin sits on the stool and the bunny girl stands beside him, both smiling",
+      "action": "The penguin pats the stool proudly, then both friends wave happily at the camera.",
+      "lines": [
+        [
+          "柚",
+          "只有一组对边平行，就是梯形！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，把四边形们排排关系！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

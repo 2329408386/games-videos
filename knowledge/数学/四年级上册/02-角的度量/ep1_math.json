@@ -1,0 +1,1026 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "角的度量",
+  "ep_title": "角的定义和角的大小",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 角的度量",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table by a sunny window. On the table lie a pair of open scissors and a half-opened paper folding fan. The penguin holds the fan and opens and closes it curiously; the bunny girl points at the open scissors",
+      "action": "The penguin opens the folding fan wider and narrower, looking curious. Then the bunny girl smiles and points at the scissors, explaining.",
+      "lines": [
+        [
+          "墨",
+          "剪刀张开，扇子打开，里面都藏着角吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "对呀！今天就来认识角，看看角的大小看什么。",
+          {
+            "ctx": "开心地引出问题"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先点一个点，从这个点引出两条射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这样得到的图形就是角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这个点叫顶点，两条射线叫角的边。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一个顶点，两条边，记住啦！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "什么是角",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 330,
+          "y": 900,
+          "rot": 0,
+          "deg": 50,
+          "len": 520,
+          "e1": 0,
+          "e2": 0,
+          "vk": 0,
+          "arc": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个点"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "vk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两条射线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "e1",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "两条射线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "e2",
+          "v": 1,
+          "delay": 0.6,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "角"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "fill",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "角"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "顶点"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            3,
+            "顶点"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        }
+      ]
+    },
+    {
+      "id": "03_sym",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "角有专门的符号，写起来像一个小尖嘴。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "给它标上一，就读作角一！",
+          {
+            "ctx": "开心地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "角的符号",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 330,
+          "y": 900,
+          "rot": 0,
+          "deg": 50,
+          "len": 520,
+          "fill": 1
+        },
+        {
+          "id": "sym",
+          "type": "text",
+          "text": "∠",
+          "x": 540,
+          "y": 470,
+          "size": 200,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "1",
+          "x": 470,
+          "y": 840,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "∠1",
+          "x": 540,
+          "y": 470,
+          "size": 150,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "符号"
+          ],
+          "do": "show",
+          "obj": "sym",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "标上一"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "角一"
+          ],
+          "do": "hide",
+          "obj": "sym"
+        },
+        {
+          "at": [
+            1,
+            "角一"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "下面这个角的边长，所以它更大吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不一定哦，把它们叠在一起比一比。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "完全重合！角的大小和边的长短没关系。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "比一比",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "s",
+          "type": "angle",
+          "x": 340,
+          "y": 560,
+          "rot": 0,
+          "deg": 40,
+          "len": 230,
+          "fill": 1
+        },
+        {
+          "id": "b",
+          "type": "angle",
+          "x": 240,
+          "y": 1000,
+          "rot": 0,
+          "deg": 40,
+          "len": 520,
+          "color": "#e8590c",
+          "fill": 1
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "大小一样！",
+          "x": 700,
+          "y": 470,
+          "size": 72,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "边长"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "叠"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "叠"
+          ],
+          "do": "move",
+          "obj": "s",
+          "x": 240,
+          "y": 1000,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "重合"
+          ],
+          "do": "pulse",
+          "obj": "s",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "没关系"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "05_open",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "那角的大小看什么？看两条边张开的程度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "张得越大，角就越大。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "张得越小，角就越小。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "张开的程度",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 300,
+          "y": 950,
+          "rot": 0,
+          "deg": 30,
+          "len": 500,
+          "fill": 1
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "角变大",
+          "x": 700,
+          "y": 450,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "角变小",
+          "x": 700,
+          "y": 450,
+          "size": 70,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "张开"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "越大"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 110,
+          "sfx": "whoosh",
+          "dur": 1.4
+        },
+        {
+          "at": [
+            1,
+            "越大"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            2,
+            "越小"
+          ],
+          "do": "hide",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            2,
+            "越小"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 20,
+          "sfx": "whoosh",
+          "dur": 1.4
+        },
+        {
+          "at": [
+            2,
+            "越小"
+          ],
+          "do": "show",
+          "obj": "t2"
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再来比一比：边短的角一，边长的角二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "这次我不看边，看张口，角一大！",
+          {
+            "ctx": "认真思考后回答"
+          }
+        ],
+        [
+          "柚",
+          "答对了！张口大的角就大。",
+          {
+            "ctx": "开心地表扬"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 330,
+          "y": 640,
+          "rot": 0,
+          "deg": 80,
+          "len": 220,
+          "fill": 1
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "∠1",
+          "x": 330,
+          "y": 720,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 200,
+          "y": 1060,
+          "rot": 0,
+          "deg": 30,
+          "len": 600,
+          "color": "#e8590c",
+          "fill": 1
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "∠2",
+          "x": 300,
+          "y": 1120,
+          "size": 60,
+          "color": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "text",
+          "text": "∠1 > ∠2",
+          "x": 740,
+          "y": 560,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 720,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "角一"
+          ],
+          "do": "pulse",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "角二"
+          ],
+          "do": "pulse",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "看张口"
+          ],
+          "do": "pulse",
+          "obj": "a1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "角一大"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "答对了"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把角的两条边延长，角会变大吗？",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "边变长了，张口没变，角也不变！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 260,
+          "y": 900,
+          "rot": 0,
+          "deg": 45,
+          "len": 220,
+          "fill": 1
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "45°",
+          "x": 600,
+          "y": 760,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "还是 45°",
+          "x": 760,
+          "y": 420,
+          "size": 72,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            0,
+            "延长"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "len",
+          "v": 600,
+          "sfx": "whoosh",
+          "dur": 1.4
+        },
+        {
+          "at": [
+            1,
+            "张口没变"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "角也不变"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：一个顶点两条边，角的大小只看张开的程度，和边的长短无关。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 740,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "从一点引出两条射线组成角",
+            "这个点是顶点，射线是边",
+            "角的符号：∠",
+            "大小只看两边张开的程度",
+            "和边的长短无关"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两条边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两条边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "张开的程度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "无关"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：角一和角二，哪个角大？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "角二大，因为它的两条边张得更大！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "angle",
+          "x": 160,
+          "y": 620,
+          "rot": 0,
+          "deg": 30,
+          "len": 520,
+          "fill": 1
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "∠1",
+          "x": 760,
+          "y": 560,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "a2",
+          "type": "angle",
+          "x": 470,
+          "y": 940,
+          "rot": 0,
+          "deg": 75,
+          "len": 230,
+          "color": "#e8590c",
+          "fill": 1
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "∠2",
+          "x": 620,
+          "y": 760,
+          "size": 60,
+          "color": "#e8590c"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "∠2 大",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 1120,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "张得更大"
+          ],
+          "do": "pulse",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1120
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom table by a sunny window. The folding fan lies wide open on the table next to the open scissors. The bunny girl and the penguin sit side by side, smiling",
+      "action": "The bunny girl opens her arms wide like an opening angle and talks happily, then the penguin nods and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "角的大小，看张口，不看边长！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们用量角器量一量角！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

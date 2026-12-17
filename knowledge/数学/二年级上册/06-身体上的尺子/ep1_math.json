@@ -1,0 +1,1174 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "身体上的尺子",
+  "ep_title": "身体尺：拃、步、庹",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 身体上的尺子",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy classroom. The penguin stands at a wooden desk, searching through his open empty pencil case with a worried face; the bunny girl stands beside him and spreads her paw wide open flat on the desk top, smiling",
+      "action": "The penguin looks into his pencil case and shrugs, worried. Then the bunny girl smiles, spreads her paw wide and lays it flat on the desk.",
+      "lines": [
+        [
+          "墨",
+          "糟糕，我忘带尺子了，怎么量课桌呢？",
+          {
+            "ctx": "着急地翻找"
+          }
+        ],
+        [
+          "柚",
+          "别急，我们身上就带着尺子呢！",
+          {
+            "ctx": "神秘又开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_intro",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "拃",
+          "x": 330,
+          "y": 520,
+          "size": 200,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "步",
+          "x": 750,
+          "y": 520,
+          "size": 200,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "old",
+          "type": "text",
+          "text": "古代用过的长度单位",
+          "x": 540,
+          "y": 790,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "身体尺",
+          "x": 540,
+          "y": 1020,
+          "size": 100,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            0,
+            "步"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "古代"
+          ],
+          "do": "show",
+          "obj": "old",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "身体尺"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "真神奇"
+          ],
+          "do": "pulse",
+          "obj": "nm",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "拃和步，是古代用过的长度单位。",
+          {
+            "ctx": "像讲故事一样"
+          }
+        ],
+        [
+          "柚",
+          "它们又叫身体尺。"
+        ],
+        [
+          "墨",
+          "身体也能当尺子，真神奇！",
+          {
+            "ctx": "惊奇"
+          }
+        ]
+      ],
+      "say": {
+        "0": "眨和步，是古代用过的长度单位。"
+      }
+    },
+    {
+      "id": "03_zha",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "hand",
+          "type": "text",
+          "text": "🖐",
+          "x": 540,
+          "y": 560,
+          "size": 300
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 840,
+          "x1": -230,
+          "y1": 0,
+          "x2": 230,
+          "y2": 0,
+          "k": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "大拇指指尖",
+          "x": 310,
+          "y": 920,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "中指指尖",
+          "x": 790,
+          "y": 920,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "1拃",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用力张开"
+          ],
+          "do": "pulse",
+          "obj": "hand",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "大拇指指尖"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "中指指尖"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "中指指尖"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "一拃"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把手指用力张开，大拇指指尖到中指指尖，就是一拃。",
+          {
+            "ctx": "一边张开手一边讲"
+          }
+        ]
+      ],
+      "say": {
+        "0": "把手指用力张开，大拇指指尖到中指指尖，就是一眨。"
+      }
+    },
+    {
+      "id": "04_desk",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "dk",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 880,
+          "h": 140,
+          "cols": 4,
+          "hidden": true
+        },
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "课桌",
+          "x": 540,
+          "y": 480,
+          "size": 70,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "h0",
+          "type": "text",
+          "text": "🖐",
+          "x": 210,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "🖐",
+          "x": 430,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "🖐",
+          "x": 650,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "h3",
+          "type": "text",
+          "text": "🖐",
+          "x": 870,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "课桌长约 4拃",
+          "x": 540,
+          "y": 900,
+          "size": 84,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "dk"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cap"
+        },
+        {
+          "at": [
+            0,
+            "一拃"
+          ],
+          "do": "shade",
+          "obj": "dk",
+          "parts": [
+            0
+          ],
+          "color": "#ffd8a8"
+        },
+        {
+          "at": [
+            0,
+            "一拃"
+          ],
+          "do": "show",
+          "obj": "h0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两拃"
+          ],
+          "do": "shade",
+          "obj": "dk",
+          "parts": [
+            1
+          ],
+          "color": "#ffd8a8"
+        },
+        {
+          "at": [
+            0,
+            "两拃"
+          ],
+          "do": "show",
+          "obj": "h1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三拃"
+          ],
+          "do": "shade",
+          "obj": "dk",
+          "parts": [
+            2
+          ],
+          "color": "#ffd8a8"
+        },
+        {
+          "at": [
+            0,
+            "三拃"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四拃"
+          ],
+          "do": "shade",
+          "obj": "dk",
+          "parts": [
+            3
+          ],
+          "color": "#ffd8a8"
+        },
+        {
+          "at": [
+            0,
+            "四拃"
+          ],
+          "do": "show",
+          "obj": "h3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四拃"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来量课桌：一拃、两拃、三拃、四拃！",
+          {
+            "ctx": "认真地一拃一拃量"
+          }
+        ],
+        [
+          "柚",
+          "课桌长大约四拃。",
+          {
+            "ctx": "点头肯定"
+          }
+        ]
+      ],
+      "say": {
+        "0": "我来量课桌：一眨、两眨、三眨、四眨！",
+        "1": "课桌长大约四眨。"
+      }
+    },
+    {
+      "id": "05_bu",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "f1",
+          "type": "rect",
+          "x": 300,
+          "y": 640,
+          "w": 80,
+          "h": 150,
+          "hidden": true,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "f2",
+          "type": "rect",
+          "x": 740,
+          "y": 640,
+          "w": 80,
+          "h": 150,
+          "hidden": true,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "fl1",
+          "type": "text",
+          "text": "左脚",
+          "x": 300,
+          "y": 470,
+          "size": 50,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "fl2",
+          "type": "text",
+          "text": "右脚",
+          "x": 740,
+          "y": 470,
+          "size": 50,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 790,
+          "x1": -240,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "k": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "1步",
+          "x": 520,
+          "y": 900,
+          "size": 84,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ex",
+          "type": "text",
+          "text": "门口 → 讲台：约 10步",
+          "x": 540,
+          "y": 1100,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "f1"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "fl1"
+        },
+        {
+          "at": [
+            0,
+            "迈出一次"
+          ],
+          "do": "show",
+          "obj": "f2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "迈出一次"
+          ],
+          "do": "show",
+          "obj": "fl2"
+        },
+        {
+          "at": [
+            0,
+            "迈出一次"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一步"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十步"
+          ],
+          "do": "show",
+          "obj": "ex",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "正常走路，一只脚向前迈出一次，就是一步。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "我从门口走到讲台，正好走了十步！",
+          {
+            "ctx": "开心地数着"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_tuo",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "hd",
+          "type": "pie",
+          "x": 540,
+          "y": 430,
+          "r": 60,
+          "hidden": true
+        },
+        {
+          "id": "arm",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 700,
+          "h": 24,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "bd",
+          "type": "rect",
+          "x": 540,
+          "y": 650,
+          "w": 30,
+          "h": 200,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "lg",
+          "type": "angle",
+          "x": 540,
+          "y": 750,
+          "rot": -120,
+          "deg": 60,
+          "len": 200,
+          "arc": false,
+          "vk": 0,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "p1",
+          "type": "text",
+          "text": "●",
+          "x": 190,
+          "y": 560,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "text": "●",
+          "x": 890,
+          "y": 560,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 1000,
+          "x1": -350,
+          "y1": 0,
+          "x2": 350,
+          "y2": 0,
+          "k": 0,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "1庹",
+          "x": 540,
+          "y": 1110,
+          "size": 84,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "hd"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "arm"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bd"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "lg"
+        },
+        {
+          "at": [
+            0,
+            "中指指尖"
+          ],
+          "do": "show",
+          "obj": "p1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "中指指尖"
+          ],
+          "do": "show",
+          "obj": "p2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "之间"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "一庹"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "绳子"
+          ],
+          "do": "pulse",
+          "obj": "s",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两臂左右平伸，两个中指指尖之间，就是一庹。",
+          {
+            "ctx": "张开双臂讲解"
+          }
+        ],
+        [
+          "墨",
+          "量长长的绳子，用庹就很方便！",
+          {
+            "ctx": "开心地张开翅膀"
+          }
+        ]
+      ],
+      "say": {
+        "0": "两臂左右平伸，两个中指指尖之间，就是一妥。",
+        "1": "量长长的绳子，用妥就很方便！"
+      }
+    },
+    {
+      "id": "07_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 490,
+          "y": 620,
+          "fs": 86,
+          "lines": [
+            "两臂平伸 → 1拃",
+            "手指张开 → 1拃"
+          ],
+          "lh": 230,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 490,
+          "y": 740,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 935,
+          "y": 505,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一庹"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "一庹"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "两臂平伸 → 1[g]庹[/]"
+        },
+        {
+          "at": [
+            1,
+            "一庹"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "手指张开"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我两臂张开，这是一拃！",
+          {
+            "ctx": "得意洋洋地张开翅膀"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，两臂平伸是一庹，手指张开才是一拃。",
+          {
+            "ctx": "笑着温和地纠正"
+          }
+        ]
+      ],
+      "say": {
+        "0": "我两臂张开，这是一眨！",
+        "1": "不对哦，两臂平伸是一妥，手指张开才是一眨。"
+      }
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "1拃：手指张开，拇指尖到中指尖",
+            "1步：一只脚向前迈出一次",
+            "1庹：两臂平伸，中指尖之间"
+          ],
+          "fs": 52,
+          "lh": 100
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一拃"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一步"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一庹"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：手指张开是一拃，迈一次脚是一步，两臂平伸是一庹。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ],
+      "say": {
+        "0": "记一记：手指张开是一眨，迈一次脚是一步，两臂平伸是一妥。"
+      }
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 960,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 70,
+          "lines": [
+            "量操场有多长，",
+            "用哪种身体尺？"
+          ],
+          "lh": 100,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "拃",
+          "x": 300,
+          "y": 720,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "步",
+          "x": 540,
+          "y": 720,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "text": "庹",
+          "x": 780,
+          "y": 720,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "用 步",
+          "x": 480,
+          "y": 960,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 960,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": 0.8,
+          "do": "show",
+          "obj": "a3"
+        },
+        {
+          "at": [
+            1,
+            "用步"
+          ],
+          "do": "pulse",
+          "obj": "a2",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "用步"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "用步"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：量操场有多长，用哪种身体尺最方便？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "走一走，数一数，用步！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A sunny school playground with a long straight running track. The penguin walks forward with big careful steps counting, while the bunny girl walks beside him with her arms stretched out wide, both laughing",
+      "action": "The penguin takes big steps forward, and the bunny girl stretches her arms wide and laughs; then both turn and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "身体尺随身带，量东西真方便！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来认识常用的尺子！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

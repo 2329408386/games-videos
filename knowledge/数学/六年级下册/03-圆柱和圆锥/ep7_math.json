@@ -1,0 +1,1427 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "认识圆锥",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cheerful birthday party table with pointy cone-shaped party hats and ice cream cones; the penguin wears a cone party hat, the bunny girl holds an ice cream cone",
+      "action": "The penguin takes off his pointy party hat and turns it upside down, curious; the bunny girl holds her ice cream cone next to it and smiles.",
+      "lines": [
+        [
+          "墨",
+          "生日帽和冰淇淋筒，都是尖尖的！",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "它们都是圆锥，今天就来认识圆锥！",
+          {
+            "ctx": "开心地介绍"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_rot",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "转出一个圆锥",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "axis",
+          "type": "poly",
+          "x": 540,
+          "y": 370,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              550
+            ]
+          ],
+          "fill": "none",
+          "color": "#868e96",
+          "hidden": false
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 640,
+          "size": 400,
+          "hr": 1.1,
+          "color": "#ffa94d",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              0,
+              -220
+            ],
+            [
+              0,
+              220
+            ],
+            [
+              200,
+              220
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c",
+          "right": [
+            1
+          ]
+        },
+        {
+          "id": "tl",
+          "type": "text",
+          "text": "圆锥",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直角边"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        },
+        {
+          "at": [
+            0,
+            "旋转一周"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "sx",
+          "v": -1,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "旋转一周"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "sx",
+          "v": 1,
+          "dur": 1.0,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "圆锥"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "圆锥"
+          ],
+          "do": "hide",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "圆锥"
+          ],
+          "do": "show",
+          "obj": "tl",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "直角三角形绕着一条直角边旋转一周，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "哇，转出来一个圆锥！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_parts",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "圆锥的底面和侧面",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 640,
+          "size": 400,
+          "hr": 1.1,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "text": "顶点",
+          "x": 670,
+          "y": 410,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vd",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 422,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "底面：一个圆",
+          "x": 540,
+          "y": 970,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "侧面：曲面",
+          "x": 830,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "show",
+          "obj": "vd",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "圆"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "圆"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "曲面"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "曲面"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "曲面"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆锥有一个顶点，底面是一个圆，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "侧面是一个曲面。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_height",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "圆锥的高",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 640,
+          "size": 400,
+          "hr": 1.1,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "高",
+          "x": 480,
+          "y": 640,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "只有一条高",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "距离"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "高"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一条高"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从圆锥的顶点到底面圆心的距离，是圆锥的高。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "那圆锥就只有一条高！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "这条是高吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 640,
+          "size": 400,
+          "hr": 1.1,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "w",
+          "type": "poly",
+          "x": 540,
+          "y": 420,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              200,
+              440
+            ]
+          ],
+          "fill": "none",
+          "color": "#7048e8",
+          "k": 0
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 420,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "高 ✓",
+          "x": 460,
+          "y": 640,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "顶点 → 底面圆心",
+          "x": 540,
+          "y": 1080,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "边上"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "圆心"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "圆心"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "垂直"
+          ],
+          "do": "show",
+          "obj": "h"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "从顶点到底面边上的这条线，也是高吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，高要到底面圆心，和底面垂直。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_cmp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "圆柱和圆锥比一比",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 290,
+          "y": 660,
+          "size": 260,
+          "hr": 1.1,
+          "color": "#d0ebff"
+        },
+        {
+          "id": "h0",
+          "type": "poly",
+          "x": 199.0,
+          "y": 546.7,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0,
+              286.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "h1",
+          "type": "poly",
+          "x": 264.0,
+          "y": 557.8,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0,
+              286.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "h2",
+          "type": "poly",
+          "x": 329.0,
+          "y": 556.7,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0,
+              286.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "h3",
+          "type": "poly",
+          "x": 387.5,
+          "y": 544.5,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0,
+              286.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 790,
+          "y": 660,
+          "size": 260,
+          "hr": 1.1,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "无数条高",
+          "x": 290,
+          "y": 920,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tc",
+          "type": "text",
+          "text": "一条高",
+          "x": 790,
+          "y": 920,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "无数条"
+          ],
+          "do": "set",
+          "obj": "h0",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "无数条"
+          ],
+          "do": "set",
+          "obj": "h1",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "无数条"
+          ],
+          "do": "set",
+          "obj": "h2",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "无数条"
+          ],
+          "do": "set",
+          "obj": "h3",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.9
+        },
+        {
+          "at": [
+            0,
+            "无数条"
+          ],
+          "do": "show",
+          "obj": "ta",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一条高"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "一条高"
+          ],
+          "do": "show",
+          "obj": "tc",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆柱有无数条高，圆锥呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "圆锥只有一条高！",
+          {
+            "ctx": "大声回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：绕 3cm 的边转",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "axis",
+          "type": "poly",
+          "x": 400,
+          "y": 485.0,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              310.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#868e96",
+          "hidden": false
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 400,
+          "y": 640,
+          "size": 560,
+          "hr": 0.375,
+          "color": "#ffa94d",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 400,
+          "y": 640,
+          "pts": [
+            [
+              0,
+              -105.0
+            ],
+            [
+              0,
+              105.0
+            ],
+            [
+              280,
+              105.0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c",
+          "right": [
+            1
+          ]
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "3cm",
+          "x": 340,
+          "y": 640,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "l4",
+          "type": "text",
+          "text": "4cm",
+          "x": 540.0,
+          "y": 805.0,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "lines": [
+            "高 = [r]3cm[/]",
+            "底面半径 = [b]4cm[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "sx",
+          "v": -1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "sx",
+          "v": 1,
+          "dur": 0.9,
+          "delay": 0.9
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "show",
+          "obj": "c",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "hide",
+          "obj": "t",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "hide",
+          "obj": "l4",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            1,
+            "高是"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "高是"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "半径"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两条直角边三厘米和四厘米，绕三厘米的边转，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "高是三厘米，底面半径是四厘米！",
+          {
+            "ctx": "思考后回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "换成绕 4cm 的边转",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "axis",
+          "type": "poly",
+          "x": 540,
+          "y": 450.0,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              380.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#868e96",
+          "hidden": false
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 640,
+          "size": 420,
+          "hr": 0.6666666666666666,
+          "color": "#b2f2bb",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              0,
+              -140.0
+            ],
+            [
+              0,
+              140.0
+            ],
+            [
+              210,
+              140.0
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44",
+          "right": [
+            1
+          ]
+        },
+        {
+          "id": "l4",
+          "type": "text",
+          "text": "4cm",
+          "x": 480,
+          "y": 640,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "3cm",
+          "x": 645.0,
+          "y": 840.0,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "高 = [r]4cm[/]",
+            "底面半径 = [b]3cm[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "sx",
+          "v": -1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "sx",
+          "v": 1,
+          "dur": 0.9,
+          "delay": 0.9
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "show",
+          "obj": "c",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "hide",
+          "obj": "t",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            0,
+            "绕"
+          ],
+          "do": "hide",
+          "obj": "l3",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            1,
+            "高四"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "高四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "半径"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要是绕四厘米的边转呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "高四厘米，底面半径三厘米，变瘦高啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "直角三角形绕直角边转 → 圆锥",
+            "底面：一个圆    侧面：曲面",
+            "高：顶点到底面圆心的距离",
+            "圆锥只有一条高"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "旋转"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "曲面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "圆心"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "只有一条"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：直角三角形绕直角边旋转成圆锥，底面是圆，侧面是曲面，顶点到底面圆心是高，只有一条。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：圆锥有几条高？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "只有一条！从顶点到底面圆心。",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 680,
+          "size": 320,
+          "hr": 1.1,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "1 条：顶点到底面圆心",
+          "x": 480,
+          "y": 1100,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 849,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "圆心"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "11_outro",
+      "type": "3d",
+      "scene": "The same birthday party table; the penguin and the bunny girl both wear pointy cone party hats and hold ice cream cones, colorful balloons behind them",
+      "action": "The two friends tap their ice cream cones together like a toast, laugh, and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "一个顶点、一个圆底面、一条高，这就是圆锥！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，算算圆锥的体积！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

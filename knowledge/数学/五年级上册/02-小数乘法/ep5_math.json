@@ -1,0 +1,785 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "积与因数的大小比较",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny playground with a long jump sand pit. The penguin stands at the edge of the sand pit about to jump, the bunny girl holds a long measuring tape and a stopwatch",
+      "action": "The penguin bounces on his feet and talks confidently; the bunny girl tilts her head and smiles.",
+      "lines": [
+        [
+          "墨",
+          "乘法嘛，算出来的积一定比原来的数大！",
+          {
+            "ctx": "自信满满"
+          }
+        ],
+        [
+          "柚",
+          "真的吗？我们用二点八来试一试。",
+          {
+            "ctx": "俏皮地反问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b0",
+          "type": "rect",
+          "x": 380.0,
+          "y": 400,
+          "w": 420.0,
+          "h": 90,
+          "parts": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "l0",
+          "type": "text",
+          "text": "2.8",
+          "x": 660.0,
+          "y": 400,
+          "size": 56
+        },
+        {
+          "id": "b1",
+          "type": "rect",
+          "x": 485.0,
+          "y": 560,
+          "w": 630.0,
+          "h": 90,
+          "parts": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "2.8 × 1.5 = 4.2",
+          "x": 540,
+          "y": 680,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "乘大于 1 的数，积比原数大",
+          "x": 540,
+          "y": 1000,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b0",
+          "parts": [
+            0
+          ],
+          "color": "#ffd43b",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            0
+          ],
+          "color": "#ff8a3d",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "一点五"
+          ],
+          "do": "show",
+          "obj": "b1"
+        },
+        {
+          "at": [
+            0,
+            "四点二"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大于一"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二点八乘一点五，是一个二点八再加半个，得四点二。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "乘的数大于一，积比二点八大！",
+          {
+            "ctx": "点头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_small",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b0",
+          "type": "rect",
+          "x": 380.0,
+          "y": 400,
+          "w": 420.0,
+          "h": 90,
+          "parts": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "l0",
+          "type": "text",
+          "text": "2.8",
+          "x": 660.0,
+          "y": 400,
+          "size": 56
+        },
+        {
+          "id": "b2",
+          "type": "rect",
+          "x": 275.0,
+          "y": 560,
+          "w": 210.0,
+          "h": 90,
+          "parts": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "2.8 × 0.5 = 1.4",
+          "x": 540,
+          "y": 680,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b3",
+          "type": "rect",
+          "x": 380.0,
+          "y": 820,
+          "w": 420.0,
+          "h": 90,
+          "parts": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "2.8 × 1 = 2.8",
+          "x": 540,
+          "y": 940,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "乘小于 1 的数，积变小；乘 1，积不变",
+          "x": 540,
+          "y": 1100,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b0",
+          "parts": [
+            0
+          ],
+          "color": "#ffd43b",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            0
+          ],
+          "color": "#74c0fc",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            0
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "零点五"
+          ],
+          "do": "show",
+          "obj": "b2"
+        },
+        {
+          "at": [
+            0,
+            "一点四"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘一"
+          ],
+          "do": "show",
+          "obj": "b3"
+        },
+        {
+          "at": [
+            1,
+            "乘一"
+          ],
+          "do": "show",
+          "obj": "l3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不变"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二点八乘零点五，只取它的一半，积是一点四，反而变小了。",
+          {
+            "ctx": "强调“变小”"
+          }
+        ],
+        [
+          "墨",
+          "那乘一呢？还是二点八，积不变！",
+          {
+            "ctx": "好奇又恍然"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "积一定比因数大？",
+          "x": 540,
+          "y": 420,
+          "size": 72,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 420,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "2.8 × 1.5 = 4.2 [r]＞[/] 2.8",
+            "2.8 × 0.5 = 1.4 [b]＜[/] 2.8"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "要看乘的数比 1 大还是小",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "比一"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "原来不是积一定比因数大呀！",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "对，不一定。乘大于一的数积变大，乘小于一的数积变小。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "关键看乘的数比一大还是比一小。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "不计算，比大小",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "5.6 × 0.9 ○ 5.6",
+            "5.6 × 1.01 ○ 5.6",
+            "0.9 × 1 ○ 0.9",
+            "0.45 × 1.22 ○ 0.45"
+          ],
+          "fs": 72
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "5.6 × 0.9 [b]＜[/] 5.6",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "5.6 × 1.01 [r]＞[/] 5.6",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t2",
+          "v": "0.9 × 1 [g]＝[/] 0.9",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "零点四五乘"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 0.9
+        },
+        {
+          "at": [
+            3,
+            "大于零点四五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t3",
+          "v": "0.45 × 1.22 [r]＞[/] 0.45",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "不计算，比一比大小。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "零点九小于一，第一个小于；一点零一大于一，第二个大于！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "乘一，积就等于原来的数。",
+          {
+            "ctx": "肯定"
+          }
+        ],
+        [
+          "墨",
+          "零点四五乘一点二二，一点二二大于一，积大于零点四五！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "一个数（0 除外）：",
+            "乘大于 1 的数，积比原数大",
+            "乘小于 1 的数，积比原数小",
+            "乘 1，积等于原数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零除外"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "乘一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个数，零除外，乘大于一的数积变大，乘小于一的数积变小，乘一积不变。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "3.7 × 0.98 ○ 3.7",
+          "x": 540,
+          "y": 560,
+          "size": 84,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "＜",
+          "x": 540,
+          "y": 820,
+          "size": 130,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 820,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "text",
+          "obj": "a",
+          "text": "3.7 × 0.98 ＜ 3.7"
+        },
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "小于"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三点七乘零点九八，和三点七比，谁大？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "零点九八小于一，积变小，所以小于三点七！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny playground. The penguin lands in the sand pit with a big smile, the bunny girl claps beside him",
+      "action": "The penguin stands up from the sand and talks happily, then the bunny girl claps and nods.",
+      "lines": [
+        [
+          "墨",
+          "积大还是小，要看乘的数比一大还是小！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学习求积的近似数。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

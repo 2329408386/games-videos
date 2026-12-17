@@ -1,0 +1,1373 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "有余数的除法",
+  "ep_title": "有余数的除法的意义",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 有余数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright kitchen table with a small pile of colorful wrapped candies and four small white plates in a row. The penguin holds a candy and looks at the plates thinking hard; the bunny girl sits beside him smiling",
+      "action": "The penguin puts candies onto the plates one by one and then holds up the last candy looking puzzled. The bunny girl giggles and points at the last candy.",
+      "lines": [
+        [
+          "墨",
+          "十三颗糖，平均分到四个盘子里。",
+          {
+            "ctx": "认真、有点自信"
+          }
+        ],
+        [
+          "柚",
+          "分着分着，好像会多出来一颗哦！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_share",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p0",
+          "type": "pie",
+          "x": 210,
+          "y": 820,
+          "r": 100,
+          "n": 1
+        },
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 430,
+          "y": 820,
+          "r": 100,
+          "n": 1
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 650,
+          "y": 820,
+          "r": 100,
+          "n": 1
+        },
+        {
+          "id": "p3",
+          "type": "pie",
+          "x": 870,
+          "y": 820,
+          "r": 100,
+          "n": 1
+        },
+        {
+          "id": "c0",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 120,
+          "y": 420
+        },
+        {
+          "id": "c1",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 190,
+          "y": 420
+        },
+        {
+          "id": "c2",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 260,
+          "y": 420
+        },
+        {
+          "id": "c3",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 330,
+          "y": 420
+        },
+        {
+          "id": "c4",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 400,
+          "y": 420
+        },
+        {
+          "id": "c5",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 470,
+          "y": 420
+        },
+        {
+          "id": "c6",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 540,
+          "y": 420
+        },
+        {
+          "id": "c7",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 610,
+          "y": 420
+        },
+        {
+          "id": "c8",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 680,
+          "y": 420
+        },
+        {
+          "id": "c9",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 750,
+          "y": 420
+        },
+        {
+          "id": "c10",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 820,
+          "y": 420
+        },
+        {
+          "id": "c11",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 890,
+          "y": 420
+        },
+        {
+          "id": "c12",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 960,
+          "y": 420
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "13 颗糖 → 4 盘",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "left",
+          "type": "text",
+          "text": "还剩 1 颗",
+          "x": 540,
+          "y": 560,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一颗"
+          ],
+          "do": "move",
+          "obj": "c0",
+          "x": 210,
+          "y": 760,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一颗"
+          ],
+          "do": "move",
+          "obj": "c1",
+          "x": 430,
+          "y": 760,
+          "dur": 0.6,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "一颗"
+          ],
+          "do": "move",
+          "obj": "c2",
+          "x": 650,
+          "y": 760,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一颗"
+          ],
+          "do": "move",
+          "obj": "c3",
+          "x": 870,
+          "y": 760,
+          "dur": 0.6,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "两颗"
+          ],
+          "do": "move",
+          "obj": "c4",
+          "x": 210,
+          "y": 820,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两颗"
+          ],
+          "do": "move",
+          "obj": "c5",
+          "x": 430,
+          "y": 820,
+          "dur": 0.6,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "两颗"
+          ],
+          "do": "move",
+          "obj": "c6",
+          "x": 650,
+          "y": 820,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "两颗"
+          ],
+          "do": "move",
+          "obj": "c7",
+          "x": 870,
+          "y": 820,
+          "dur": 0.6,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "三颗"
+          ],
+          "do": "move",
+          "obj": "c8",
+          "x": 210,
+          "y": 880,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三颗"
+          ],
+          "do": "move",
+          "obj": "c9",
+          "x": 430,
+          "y": 880,
+          "dur": 0.6,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "三颗"
+          ],
+          "do": "move",
+          "obj": "c10",
+          "x": 650,
+          "y": 880,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三颗"
+          ],
+          "do": "move",
+          "obj": "c11",
+          "x": 870,
+          "y": 880,
+          "dur": 0.6,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            2,
+            "还剩一颗"
+          ],
+          "do": "move",
+          "obj": "c12",
+          "x": 540,
+          "y": 420,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            2,
+            "还剩一颗"
+          ],
+          "do": "pulse",
+          "obj": "c12",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            2,
+            "还剩一颗"
+          ],
+          "do": "show",
+          "obj": "left",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "我们来分一分，每盘一样多。",
+          {
+            "ctx": "轻快"
+          }
+        ],
+        [
+          "柚",
+          "每盘放一颗、两颗、三颗，",
+          {
+            "ctx": "一边放一边数"
+          }
+        ],
+        [
+          "墨",
+          "还剩一颗，不够每盘再放一颗了！",
+          {
+            "ctx": "发现问题，有点着急"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_eq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sub",
+          "type": "text",
+          "text": "每盘 3 颗，还剩 1 颗",
+          "x": 540,
+          "y": 330,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "13",
+          "x": 104.5,
+          "y": 560,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 270.9,
+          "y": 560,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "4",
+          "x": 397.0,
+          "y": 560,
+          "size": 130,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 523.1,
+          "y": 560,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 649.2,
+          "y": 560,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e5",
+          "type": "text",
+          "text": "……",
+          "x": 832.5,
+          "y": 560,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e6",
+          "type": "text",
+          "text": "1",
+          "x": 1015.8,
+          "y": 560,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "eL0",
+          "type": "text",
+          "text": "被除数",
+          "x": 104.5,
+          "y": 683.5,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "eL2",
+          "type": "text",
+          "text": "除数",
+          "x": 397.0,
+          "y": 683.5,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "eL4",
+          "type": "text",
+          "text": "商",
+          "x": 649.2,
+          "y": 683.5,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "eL6",
+          "type": "text",
+          "text": "余数",
+          "x": 1015.8,
+          "y": 683.5,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "p0",
+          "type": "pie",
+          "x": 170,
+          "y": 960,
+          "r": 80,
+          "n": 1
+        },
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 370,
+          "y": 960,
+          "r": 80,
+          "n": 1
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 570,
+          "y": 960,
+          "r": 80,
+          "n": 1
+        },
+        {
+          "id": "p3",
+          "type": "pie",
+          "x": 770,
+          "y": 960,
+          "r": 80,
+          "n": 1
+        },
+        {
+          "id": "cc0",
+          "type": "items",
+          "kind": "candy",
+          "n": 3,
+          "cols": 1,
+          "gap": 45,
+          "size": 18,
+          "x": 170,
+          "y": 960
+        },
+        {
+          "id": "cc1",
+          "type": "items",
+          "kind": "candy",
+          "n": 3,
+          "cols": 1,
+          "gap": 45,
+          "size": 18,
+          "x": 370,
+          "y": 960
+        },
+        {
+          "id": "cc2",
+          "type": "items",
+          "kind": "candy",
+          "n": 3,
+          "cols": 1,
+          "gap": 45,
+          "size": 18,
+          "x": 570,
+          "y": 960
+        },
+        {
+          "id": "cc3",
+          "type": "items",
+          "kind": "candy",
+          "n": 3,
+          "cols": 1,
+          "gap": 45,
+          "size": 18,
+          "x": 770,
+          "y": 960
+        },
+        {
+          "id": "c1",
+          "type": "items",
+          "kind": "candy",
+          "n": 1,
+          "cols": 1,
+          "size": 26,
+          "x": 930,
+          "y": 960
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sub"
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "delay": 0.18
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "delay": 0.36
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e3",
+          "delay": 0.54
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "delay": 0.72
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e5",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            0,
+            "这样写"
+          ],
+          "do": "show",
+          "obj": "e6",
+          "delay": 1.08
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "pulse",
+          "obj": "c1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "pulse",
+          "obj": "e5",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "pulse",
+          "obj": "e6",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "被除数"
+          ],
+          "do": "show",
+          "obj": "eL0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "除数"
+          ],
+          "do": "show",
+          "obj": "eL2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "是商"
+          ],
+          "do": "show",
+          "obj": "eL4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "余数"
+          ],
+          "do": "show",
+          "obj": "eL6",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每盘三颗，剩一颗，可以这样写。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "读作：十三除以四等于三余一。",
+          {
+            "ctx": "一字一字读清楚"
+          }
+        ],
+        [
+          "柚",
+          "十三是被除数，四是除数，",
+          {
+            "ctx": "指着算式"
+          }
+        ],
+        [
+          "柚",
+          "三是商，剩下的一叫余数。",
+          {
+            "ctx": "在“余数”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "10 个苹果，每 3 个装一袋",
+          "x": 540,
+          "y": 300,
+          "size": 58,
+          "hidden": true
+        },
+        {
+          "id": "ap",
+          "type": "items",
+          "kind": "apple",
+          "n": 9,
+          "cols": 9,
+          "gap": 90,
+          "size": 34,
+          "group": 3,
+          "x": 495,
+          "y": 560
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 34,
+          "x": 945,
+          "y": 560
+        },
+        {
+          "id": "left",
+          "type": "text",
+          "text": "剩 1 个",
+          "x": 945,
+          "y": 680,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "10",
+          "x": 104.5,
+          "y": 900,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 270.9,
+          "y": 900,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "3",
+          "x": 397.0,
+          "y": 900,
+          "size": 130,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 523.1,
+          "y": 900,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 649.2,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e5",
+          "type": "text",
+          "text": "……",
+          "x": 832.5,
+          "y": 900,
+          "size": 130,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "e6",
+          "type": "text",
+          "text": "1",
+          "x": 1015.8,
+          "y": 900,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三个三个"
+          ],
+          "do": "set",
+          "obj": "ap",
+          "prop": "gk",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还剩一个"
+          ],
+          "do": "pulse",
+          "obj": "a1",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "还剩一个"
+          ],
+          "do": "show",
+          "obj": "left",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "delay": 0.15
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e3",
+          "delay": 0.45
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e5",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            2,
+            "十除以三"
+          ],
+          "do": "show",
+          "obj": "e6",
+          "delay": 0.9
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十个苹果，每三个装一袋呢？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "三个三个圈，装三袋，还剩一个，",
+          {
+            "ctx": "边圈边说"
+          }
+        ],
+        [
+          "柚",
+          "十除以三等于三余一。",
+          {
+            "ctx": "清楚地读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "13 ÷ 4 = 3",
+            "13 ÷ 4 = 3[r]……1[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 555,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 725,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "等于三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十三除以四，等于三，剩的不要啦！",
+          {
+            "ctx": "大大咧咧"
+          }
+        ],
+        [
+          "柚",
+          "不行哦，剩下的一要写成余数：三余一。",
+          {
+            "ctx": "认真地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "平均分后有剩余",
+            "13 ÷ 4 = 3……1",
+            "读作：13 除以 4 等于 3 余 1",
+            "剩下的数叫余数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "有剩余"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "平均分有剩余时，用有余数的除法，剩下的数叫余数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1010,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "7 个球，每 2 个一组",
+          "x": 540,
+          "y": 400,
+          "size": 58
+        },
+        {
+          "id": "b6",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 6,
+          "gap": 110,
+          "size": 40,
+          "group": 2,
+          "x": 485,
+          "y": 600,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 870,
+          "y": 600,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "7 ÷ 2 = ？……？",
+          "x": 540,
+          "y": 820,
+          "size": 90
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "7 ÷ 2 = 3……1",
+          "x": 520,
+          "y": 1010,
+          "size": 96,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 1010,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "三组"
+          ],
+          "do": "set",
+          "obj": "b6",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还剩一个"
+          ],
+          "do": "pulse",
+          "obj": "b1",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三余一"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七个球，两个一组，能分几组？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三组，还剩一个，七除以二等于三余一！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The bright kitchen table with four white plates each holding a few candies and one single candy left in the middle. The penguin and the bunny girl share the last candy happily, breaking it in half",
+      "action": "The bunny girl talks cheerfully to the camera, then the penguin gives a thumbs up with a big smile.",
+      "lines": [
+        [
+          "柚",
+          "分不完剩下的，就是余数！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次看看余数有什么秘密！",
+          {
+            "ctx": "开心，预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

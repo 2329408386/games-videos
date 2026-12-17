@@ -1,0 +1,912 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "小数的意义",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy classroom. A small green chalkboard on a wooden easel, with nothing written on it. The penguin holds a long plain wooden measuring stick (no numbers or marks on it) against the edge of the chalkboard; the stick is clearly longer than the board. The bunny girl stands beside holding a notebook, paw on her chin, thinking",
+      "action": "The penguin compares the stick with the board and scratches his head while talking. Then the bunny girl smiles and explains, raising one finger.",
+      "lines": [
+        [
+          "墨",
+          "这块黑板不到一米长，长度该怎么写呢？",
+          {
+            "ctx": "疑惑、挠头"
+          }
+        ],
+        [
+          "柚",
+          "测量时得不到整数，就用小数来表示！",
+          {
+            "ctx": "胸有成竹、亲切"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_tenth",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "one",
+          "type": "text",
+          "text": "1 m",
+          "x": 540,
+          "y": 360,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 500,
+          "w": 860,
+          "h": 140
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": "3",
+          "den": "10",
+          "x": 290,
+          "y": 800,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "mu",
+          "type": "text",
+          "text": "m",
+          "x": 420,
+          "y": 810,
+          "size": 72,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 490,
+          "y": 810,
+          "lines": [
+            "= [r]0.3[/] m"
+          ],
+          "fs": 96,
+          "build": true,
+          "align": "left"
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "一位小数",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "十份"
+          ],
+          "do": "split",
+          "obj": "bar",
+          "cols": 10,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "每份"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            1,
+            "十分之三米"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "十分之三米"
+          ],
+          "do": "show",
+          "obj": "mu"
+        },
+        {
+          "at": [
+            1,
+            "零点三米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一位小数"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把一米平均分成十份，每份是十分之一米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "取三份，是十分之三米，写成零点三米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "分母是十的分数，可以写成一位小数！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_hund",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sq",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 540,
+          "h": 540,
+          "rows": 10,
+          "cols": 10
+        },
+        {
+          "id": "f",
+          "type": "frac",
+          "num": "25",
+          "den": "100",
+          "x": 330,
+          "y": 990,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 450,
+          "y": 990,
+          "lines": [
+            "= [r]0.25[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "align": "left"
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "两位小数",
+          "x": 540,
+          "y": 1140,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sq"
+        },
+        {
+          "at": [
+            0,
+            "一百份"
+          ],
+          "do": "pulse",
+          "obj": "sq",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "百分之一"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "二十五份"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "at": [
+            1,
+            "百分之二十五"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "零点二五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把一个正方形平均分成一百份，每份是百分之一。"
+        ],
+        [
+          "柚",
+          "涂二十五份，是百分之二十五，写成零点二五。"
+        ],
+        [
+          "墨",
+          "分母是一百，就写成两位小数！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_thou",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "eq",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "1 m = 1000 mm"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "f1",
+          "type": "frac",
+          "num": "5",
+          "den": "1000",
+          "x": 260,
+          "y": 640,
+          "size": 96,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 390,
+          "y": 640,
+          "lines": [
+            "m = [r]0.005[/] m"
+          ],
+          "fs": 88,
+          "build": true,
+          "align": "left"
+        },
+        {
+          "id": "f2",
+          "type": "frac",
+          "num": "25",
+          "den": "1000",
+          "x": 260,
+          "y": 920,
+          "size": 96,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 390,
+          "y": 920,
+          "lines": [
+            "m = [r]0.025[/] m"
+          ],
+          "fs": 88,
+          "build": true,
+          "align": "left"
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "三位小数",
+          "x": 540,
+          "y": 1140,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "eq",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "千分之五米"
+          ],
+          "do": "show",
+          "obj": "f1"
+        },
+        {
+          "at": [
+            1,
+            "零点零零五米"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三位小数"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "千分之二十五米"
+          ],
+          "do": "show",
+          "obj": "f2"
+        },
+        {
+          "at": [
+            2,
+            "零点零二五米"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一米等于一千毫米，五毫米就是千分之五米。"
+        ],
+        [
+          "柚",
+          "写成零点零零五米，是三位小数。"
+        ],
+        [
+          "墨",
+          "二十五毫米是千分之二十五米，零点零二五米！",
+          {
+            "ctx": "抢着说，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 320,
+          "lines": [
+            "0.05 → 十分之五 ?"
+          ],
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 920,
+          "y": 320,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 290,
+          "y": 640,
+          "w": 380,
+          "h": 380,
+          "cols": 10,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 790,
+          "y": 640,
+          "w": 380,
+          "h": 380,
+          "rows": 10,
+          "cols": 10,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "math",
+          "x": 290,
+          "y": 960,
+          "lines": [
+            "0.5",
+            "十分之五"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "lb",
+          "type": "math",
+          "x": 790,
+          "y": 960,
+          "lines": [
+            "[r]0.05[/]",
+            "[r]百分之五[/]"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "百分之五"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "at": [
+            1,
+            "百分之五"
+          ],
+          "do": "set",
+          "obj": "lb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "百分之五"
+          ],
+          "do": "set",
+          "obj": "lb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "零点五"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            2,
+            "十分之五"
+          ],
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "at": [
+            2,
+            "十分之五"
+          ],
+          "do": "set",
+          "obj": "la",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "十分之五"
+          ],
+          "do": "set",
+          "obj": "la",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "差得多"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "hold": 1.0,
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点零五里有个五，也表示十分之五吧？",
+          {
+            "ctx": "自以为是、得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，零点零五是两位小数，表示百分之五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "零点五才表示十分之五，你看差得多远！",
+          {
+            "ctx": "认真对比"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 60,
+          "lines": [
+            "一位小数 → 十分之几",
+            "两位小数 → 百分之几",
+            "三位小数 → 千分之几"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分之几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分之几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "千分之几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一位小数表示十分之几，两位表示百分之几，三位表示千分之几。",
+          {
+            "ctx": "认真总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "0.07 表示几分之几？"
+          ],
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "frac",
+          "num": "7",
+          "den": "100",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 900,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "百分之七"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "百分之七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：零点零七表示几分之几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "两位小数，表示百分之七！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. The bunny girl and the penguin stand side by side in front of the small chalkboard, the penguin proudly holding the plain wooden measuring stick, both smiling at the camera",
+      "action": "The penguin raises the stick happily and talks, then the bunny girl claps and nods.",
+      "lines": [
+        [
+          "墨",
+          "原来小数就是十分之几、百分之几、千分之几！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们来认识小数的数位和计数单位！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1071 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "图形的面积",
+  "ep_title": "长方形、正方形的面积",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 图形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. On a wooden table lies a rectangular tray, half covered with small identical square paper tiles in neat rows. The penguin holds a big stack of square tiles and looks tired; the bunny girl stands beside him smiling",
+      "action": "The penguin places one more tile and sighs, then talks. The bunny girl points along one row of tiles and then down the column, explaining.",
+      "lines": [
+        [
+          "墨",
+          "用小方块铺满再数，太麻烦啦！",
+          {
+            "ctx": "累得叹气"
+          }
+        ],
+        [
+          "柚",
+          "有更快的办法，我们来找找规律！",
+          {
+            "ctx": "神秘、笑眯眯"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_rows",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "用一平方厘米的小方格铺这个长方形，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每排四个，摆了三排，一共十二个。",
+          {
+            "ctx": "一排一排慢慢数"
+          }
+        ],
+        [
+          "墨",
+          "四乘三等于十二，面积十二平方厘米！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "铺一铺，数一数",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 440,
+          "h": 330,
+          "rows": 3,
+          "cols": 4
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长4厘米",
+          "x": 540,
+          "y": 390.0,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ll",
+          "type": "text",
+          "text": "宽3厘米",
+          "x": 225,
+          "y": 600,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 66,
+          "lines": [
+            "4×3=12（平方厘米）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "小方格"
+          ],
+          "do": "pulse",
+          "obj": "g",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "每排四个"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#a5d8ff",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "每排四个"
+          ],
+          "do": "show",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            1,
+            "三排"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "color": "#b2f2bb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三排"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "color": "#ffc078",
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三排"
+          ],
+          "do": "show",
+          "obj": "ll",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            2,
+            "四乘三"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "每排的个数就是长，排数就是宽。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以，长方形的面积等于长乘宽。",
+          {
+            "ctx": "加重“长乘宽”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "长方形的面积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 440,
+          "h": 330,
+          "rows": 3,
+          "cols": 4,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长4厘米",
+          "x": 540,
+          "y": 390.0,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "ll",
+          "type": "text",
+          "text": "宽3厘米",
+          "x": 225,
+          "y": 600,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "每排个数 = 长",
+          "x": 540,
+          "y": 860,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "排数 = 宽",
+          "x": 540,
+          "y": 940,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "长方形的面积=长×宽",
+          "x": 540,
+          "y": 1070,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            11
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            10
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            9
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            8
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            7
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            6
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            5
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            4
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            3
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            2
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            1
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            0
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "每排的个数"
+          ],
+          "do": "pulse",
+          "obj": "g",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "长"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "排数"
+          ],
+          "do": "pulse",
+          "obj": "g",
+          "parts": [
+            0,
+            4,
+            8
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "宽"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长乘宽"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_square",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "正方形的面积，等于边长乘边长。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "边长三厘米，三乘三，九平方厘米！",
+          {
+            "ctx": "抢着算，很开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "正方形的面积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 360,
+          "h": 360,
+          "rows": 3,
+          "cols": 3
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "边长3厘米",
+          "x": 540,
+          "y": 395.0,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "fs": 58,
+          "lines": [
+            "[o]正方形的面积=边长×边长[/]",
+            "3×3=9（平方厘米）"
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "边长乘边长"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三乘三"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "color": "#ffc078",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九平方厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "课桌面长六分米，宽四分米，面积是多少？",
+          {
+            "ctx": "出题，带点好奇"
+          }
+        ],
+        [
+          "墨",
+          "六乘四等于二十四，二十四平方分米！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：课桌面",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -240.0,
+              -160.0
+            ],
+            [
+              240.0,
+              -160.0
+            ],
+            [
+              240.0,
+              160.0
+            ],
+            [
+              -240.0,
+              160.0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#b0651c",
+          "fk": 0.4
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长6分米",
+          "x": 540,
+          "y": 415,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "宽4分米",
+          "x": 870,
+          "y": 620,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "fs": 66,
+          "lines": [
+            "6×4=24（平方分米）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "面积"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "fk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "六乘四"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十四平方分米"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我写的是：面积二十四分米！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "面积要用平方分米，分米是长度单位哦。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "单位写对了吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 470,
+          "y": 600,
+          "fs": 66,
+          "lines": [
+            "6×4=24（分米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 850,
+          "y": 600,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 470,
+          "y": 780,
+          "fs": 66,
+          "lines": [
+            "6×4=24（[r]平方分米[/]）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 780,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "面积单位：平方分米",
+          "x": 540,
+          "y": 980,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "二十四分米"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平方分米"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "平方分米"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "长度单位"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "长度单位"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：长方形的面积等于长乘宽，正方形的面积等于边长乘边长。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "长方形的面积=长×宽",
+            "正方形的面积=边长×边长"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：长九米、宽五米的长方形，面积是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "九乘五等于四十五，四十五平方米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -270.0,
+              -150.0
+            ],
+            [
+              270.0,
+              -150.0
+            ],
+            [
+              270.0,
+              150.0
+            ],
+            [
+              -270.0,
+              150.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长9米",
+          "x": 540,
+          "y": 425,
+          "size": 48,
+          "color": "#e03131"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "宽5米",
+          "x": 890,
+          "y": 620,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "9×5=45（平方米）",
+          "x": 500,
+          "y": 1000,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 1000,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "九乘五"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "四十五平方米"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "四十五平方米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. The rectangular tray on the table now has just one row of square paper tiles along the top and one column down the side. The bunny girl and the penguin stand behind the table, smiling and giving a high five",
+      "action": "The penguin points along the row and down the column happily, then the two friends give each other a high five.",
+      "lines": [
+        [
+          "墨",
+          "量出长和宽，一乘就知道面积，太快啦！",
+          {
+            "ctx": "开心、惊喜"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来学面积单位的进率！",
+          {
+            "ctx": "开心地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

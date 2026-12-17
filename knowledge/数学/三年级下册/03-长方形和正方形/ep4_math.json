@@ -1,0 +1,1022 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "长方形和正方形",
+  "ep_title": "长方形和正方形的周长",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 长方形和正方形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom craft table. A big rectangular wooden photo frame with a blank cream-colored picture inside lies on the table next to a roll of colorful lace ribbon. The penguin holds the ribbon roll; the bunny girl looks at the frame",
+      "action": "The penguin unrolls the lace ribbon along one edge of the frame and asks, puzzled. The bunny girl smiles and points around the edge of the frame.",
+      "lines": [
+        [
+          "墨",
+          "我想给相框贴一圈花边，要多长呢？",
+          {
+            "ctx": "好奇、有点发愁"
+          }
+        ],
+        [
+          "柚",
+          "算出相框的周长，就知道啦！",
+          {
+            "ctx": "温柔地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_add",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "长方形有两条长、两条宽，加起来就是周长。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "六加四加六加四，等于二十厘米！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "长方形的周长",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -270.0,
+              -180.0
+            ],
+            [
+              270.0,
+              -180.0
+            ],
+            [
+              270.0,
+              180.0
+            ],
+            [
+              -270.0,
+              180.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长6厘米",
+          "x": 540,
+          "y": 410.0,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "宽4厘米",
+          "x": 820.0,
+          "y": 870.0,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 70,
+          "lines": [
+            "6+4+6+4=20（厘米）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "两条长"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两条长"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两条宽"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两条宽"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六加四"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十厘米"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_half",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一条长加一条宽，正好是周长的一半，",
+          {
+            "ctx": "耐心讲解，放慢"
+          }
+        ],
+        [
+          "柚",
+          "所以长方形的周长，等于长加宽的和乘二。",
+          {
+            "ctx": "加重“乘二”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "更快的算法",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -270.0,
+              -180.0
+            ],
+            [
+              270.0,
+              -180.0
+            ],
+            [
+              270.0,
+              180.0
+            ],
+            [
+              -270.0,
+              180.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长6厘米",
+          "x": 540,
+          "y": 410.0,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "宽4厘米",
+          "x": 820.0,
+          "y": 870.0,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "一半",
+          "x": 905,
+          "y": 580,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 66,
+          "build": true,
+          "lines": [
+            "(6+4)×2=20（厘米）",
+            "[o]长方形的周长=(长+宽)×2[/]"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "一条长"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一条宽"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一半"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长加宽"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_square",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "正方形四条边都相等，周长等于边长乘四。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "边长五厘米，五乘四，周长二十厘米！",
+          {
+            "ctx": "抢着算，很开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "正方形的周长",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "q",
+          "type": "poly",
+          "x": 540,
+          "y": 660,
+          "pts": [
+            [
+              -180.0,
+              -180.0
+            ],
+            [
+              180.0,
+              -180.0
+            ],
+            [
+              180.0,
+              180.0
+            ],
+            [
+              -180.0,
+              180.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "边长5厘米",
+          "x": 540,
+          "y": 430.0,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "fs": 66,
+          "build": true,
+          "lines": [
+            "[o]正方形的周长=边长×4[/]",
+            "5×4=20（厘米）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.75
+        },
+        {
+          "at": [
+            0,
+            "乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "长六宽四，我列的是六加四乘二，等于十四！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "要先算长加宽，别忘了加括号哦！",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "哪里错了？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -270.0,
+              -180.0
+            ],
+            [
+              270.0,
+              -180.0
+            ],
+            [
+              270.0,
+              180.0
+            ],
+            [
+              -270.0,
+              180.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长6厘米",
+          "x": 540,
+          "y": 410.0,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "宽4厘米",
+          "x": 820.0,
+          "y": 870.0,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 480,
+          "y": 960,
+          "fs": 66,
+          "lines": [
+            "6+4×2=14（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 480,
+          "y": 1100,
+          "fs": 66,
+          "lines": [
+            "[r]([/]6+4[r])[/]×2=20（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "六加四乘二"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先算"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "括号"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "括号"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "花坛长八米、宽五米，围一圈栅栏要多长？",
+          {
+            "ctx": "出题，带点好奇"
+          }
+        ],
+        [
+          "墨",
+          "八加五等于十三，十三乘二，二十六米！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：花坛的栅栏",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -280.0,
+              -175.0
+            ],
+            [
+              280.0,
+              -175.0
+            ],
+            [
+              280.0,
+              175.0
+            ],
+            [
+              -280.0,
+              175.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "长8米",
+          "x": 540,
+          "y": 415.0,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "宽5米",
+          "x": 900.0,
+          "y": 640,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 62,
+          "build": true,
+          "lh": 84,
+          "lines": [
+            "(8+5)×2",
+            "=13×2",
+            "=26（米）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "一圈"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "k",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "一圈"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.6,
+          "e": "lin",
+          "delay": 0.05,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "八加五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十三乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十六米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：长方形的周长等于长加宽的和乘二，正方形的周长等于边长乘四。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "长方形的周长=(长+宽)×2",
+            "正方形的周长=边长×4"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1010,
+      "lines": [
+        [
+          "柚",
+          "考考你：正方形手帕边长三分米，周长是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三乘四等于十二，周长十二分米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "q",
+          "type": "poly",
+          "x": 540,
+          "y": 620,
+          "pts": [
+            [
+              -170.0,
+              -170.0
+            ],
+            [
+              170.0,
+              -170.0
+            ],
+            [
+              170.0,
+              170.0
+            ],
+            [
+              -170.0,
+              170.0
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "边长3分米",
+          "x": 540,
+          "y": 400,
+          "size": 50,
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3×4=12（分米）",
+          "x": 500,
+          "y": 1010,
+          "size": 66,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 1010,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三乘四"
+          ],
+          "do": "pulse",
+          "obj": "q",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "十二分米"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "十二分米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom craft table. The big rectangular wooden photo frame now has colorful lace ribbon glued neatly all the way around its edge. The bunny girl and the penguin hold up the decorated frame together, smiling",
+      "action": "The penguin and the bunny girl lift the decorated frame and show it to the camera, then the penguin cheers.",
+      "lines": [
+        [
+          "墨",
+          "花边不长不短，正好贴一圈！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们用小正方形拼图形！",
+          {
+            "ctx": "开心地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

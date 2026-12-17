@@ -1,0 +1,979 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "公倍数和最小公倍数",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny playground with a long row of square floor tiles; the bunny girl hops along the tiles with big jumps and the penguin waddles behind with small jumps, both looking at where their footprints meet",
+      "action": "The two friends hop along the tiles, then stop on the same tile and look at each other in surprise; the penguin speaks first, then the bunny girl laughs.",
+      "lines": [
+        [
+          "墨",
+          "我每次跳两格，你每次跳三格，我们会落在同一格吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "会！落在两和三的公倍数上，我们来找找。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_list",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "rows": [
+            [
+              "3 的倍数",
+              "3",
+              "6",
+              "9",
+              "12",
+              "15",
+              "18",
+              "…",
+              "",
+              "",
+              ""
+            ],
+            [
+              "2 的倍数",
+              "2",
+              "4",
+              "6",
+              "8",
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "…"
+            ]
+          ],
+          "cw": [
+            190,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+          ],
+          "rh": 110,
+          "fs": 50,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ],
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三的倍数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二的倍数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三的倍数：三、六、九、十二、十五、十八……",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "二的倍数：二、四、六、八……一直到十八。"
+        ]
+      ]
+    },
+    {
+      "id": "03_common",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "rows": [
+            [
+              "3 的倍数",
+              "3",
+              "6",
+              "9",
+              "12",
+              "15",
+              "18",
+              "…",
+              "",
+              "",
+              ""
+            ],
+            [
+              "2 的倍数",
+              "2",
+              "4",
+              "6",
+              "8",
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "…"
+            ]
+          ],
+          "cw": [
+            190,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80,
+            80
+          ],
+          "rh": 110,
+          "fs": 50,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ],
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "公倍数：6、12、18……",
+            "最小公倍数：[r]6[/]"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "公倍数有无数个，没有最大的",
+          "x": 540,
+          "y": 1050,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两边都有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "两边都有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_4",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "两边都有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_6",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "两边都有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "两边都有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_6",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "两边都有"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_9",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "公倍数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六最小"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "无数个"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六、十二、十八，两边都有！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "这些是公有的倍数，叫公倍数，其中六最小，叫最小公倍数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "公倍数有无数个，所以没有最大公倍数。",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_special",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "互质关系",
+          "x": 540,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ma",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "5 和 7 → 5 × 7 = [r]35[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "倍数关系",
+          "x": 540,
+          "y": 720,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "mb",
+          "type": "math",
+          "x": 540,
+          "y": 870,
+          "lines": [
+            "4 和 12 → 较大数 [r]12[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两数互质"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "ma",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "倍数关系"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "较大数"
+          ],
+          "do": "set",
+          "obj": "mb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两数互质，最小公倍数是它们的乘积，比如五和七是三十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "两数是倍数关系，最小公倍数是较大数，比如四和十二是十二。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "一般关系：6 和 8",
+          "x": 540,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "在 8 的倍数里找 6 的倍数",
+          "x": 540,
+          "y": 440,
+          "size": 50,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            [
+              "8",
+              "16",
+              "24"
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          "cw": 200,
+          "rh": 110,
+          "fs": 60,
+          "color": [
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ],
+            [
+              "#f1f3f5",
+              "#f1f3f5",
+              "#f1f3f5"
+            ]
+          ]
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "最小公倍数是 [r]24[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从大数的倍数"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "八"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_0",
+          "v": "不是",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十六"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "不是",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十四是"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "是",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十四是"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "最小公倍数是二十四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一般的，比如六和八，从大数的倍数里找。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "八、十六都不是六的倍数，二十四是！最小公倍数是二十四。",
+          {
+            "ctx": "认真地试"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 430,
+          "lines": [
+            "4 和 6 → 4 × 6 = 24"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 430,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "4 和 6 有公因数 2，不互质",
+            "最小公倍数是 [g]12[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 835,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘积"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "公因数二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是十二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四和六的最小公倍数，就是乘积二十四！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，四和六有公因数二，不互质，最小公倍数是十二。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "几个数共有的倍数叫做它们的公倍数",
+            "其中最小的一个叫最小公倍数",
+            "互质：最小公倍数是它们的乘积",
+            "倍数关系：最小公倍数是较大数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "共有的倍数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最小的"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘积"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "较大数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：几个数共有的倍数叫公倍数，最小的叫最小公倍数；互质时是乘积，倍数关系时是较大数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "9 和 12 的最小公倍数是？"
+          ],
+          "fs": 74,
+          "lh": 160,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "12、24、[r]36[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九和十二的最小公倍数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十二、二十四都不行，三十六是九的倍数，是三十六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny playground tiles; the bunny girl and the penguin both land on the same tile together and hold hands, laughing",
+      "action": "The two friends land on the same tile together, the bunny girl speaks, then the penguin jumps with joy.",
+      "lines": [
+        [
+          "柚",
+          "共有的倍数是公倍数，最小的就是最小公倍数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，用最小公倍数来通分！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

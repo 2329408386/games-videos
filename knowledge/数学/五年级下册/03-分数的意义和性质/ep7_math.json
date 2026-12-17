@@ -1,0 +1,828 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "互质数",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A playground with two swings side by side; the penguin sits on one swing and the bunny girl on the other, a few colorful number blocks without any writing lie in the sand in front of them",
+      "action": "The penguin swings gently and asks a question, then the bunny girl jumps off her swing and smiles.",
+      "lines": [
+        [
+          "墨",
+          "八和九的公因数只有一，它们是什么关系？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "它们叫互质数，今天学怎么一眼认出来！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 460,
+          "rows": [
+            [
+              "8 的因数",
+              "1",
+              "2",
+              "4",
+              "8"
+            ],
+            [
+              "9 的因数",
+              "1",
+              "3",
+              "9",
+              ""
+            ]
+          ],
+          "cw": [
+            220,
+            100,
+            100,
+            100,
+            100
+          ],
+          "rh": 110,
+          "fs": 54,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ],
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ],
+          "build": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "公因数只有 1",
+          "x": 540,
+          "y": 700,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "8 和 9 是互质数",
+          "x": 540,
+          "y": 960,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八的因数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "九的因数"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "只有一"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "只有一"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "只有一"
+          ],
+          "do": "show",
+          "obj": "u"
+        },
+        {
+          "at": [
+            1,
+            "互质数"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "八的因数和九的因数，公有的只有一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "公因数只有一的两个数，叫做互质数。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rules1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "1 和任何大于 1 的自然数",
+          "x": 540,
+          "y": 420,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "1 和 15",
+          "x": 540,
+          "y": 515,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": "2 和任何奇数",
+          "x": 540,
+          "y": 650,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "2 和 9",
+          "x": 540,
+          "y": 745,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "相邻的两个自然数",
+          "x": 540,
+          "y": 880,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "14 和 15",
+          "x": 540,
+          "y": 975,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一和任何"
+          ],
+          "do": "show",
+          "obj": "r0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比如"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            1,
+            "二和任何奇数"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比如"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            2,
+            "相邻的两个自然数"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "比如"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一和任何大于一的自然数互质，比如一和十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "二和任何奇数互质，比如二和九。"
+        ],
+        [
+          "墨",
+          "相邻的两个自然数也互质，比如十四和十五！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rules2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "相邻的两个奇数",
+          "x": 540,
+          "y": 420,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "9 和 11",
+          "x": 540,
+          "y": 515,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": "不相同的两个质数",
+          "x": 540,
+          "y": 650,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "5 和 7",
+          "x": 540,
+          "y": 745,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "合数和质数（合数不是质数的倍数）",
+          "x": 540,
+          "y": 880,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "9 和 2 互质　9 和 3 不互质",
+          "x": 540,
+          "y": 975,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相邻的两个奇数"
+          ],
+          "do": "show",
+          "obj": "r0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比如"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            1,
+            "不相同的两个质数"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比如"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            2,
+            "合数和质数"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "九和二"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "相邻的两个奇数互质，比如九和十一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "不相同的两个质数互质，比如五和七。"
+        ],
+        [
+          "柚",
+          "合数和质数，只要合数不是这个质数的倍数，也互质。"
+        ],
+        [
+          "墨",
+          "九和二互质，九和三就不互质！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 430,
+          "lines": [
+            "两个合数一定不互质"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 430,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 720,
+          "rows": [
+            [
+              "8 的因数",
+              "1",
+              "2",
+              "4",
+              "8"
+            ],
+            [
+              "9 的因数",
+              "1",
+              "3",
+              "9",
+              ""
+            ]
+          ],
+          "cw": [
+            220,
+            100,
+            100,
+            100,
+            100
+          ],
+          "rh": 110,
+          "fs": 54,
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ],
+            [
+              "#ffe8a3",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "8 和 9 都是合数，却互质",
+          "x": 540,
+          "y": 980,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一定不互质"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "八和九"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "可它们互质"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两个合数一定不互质！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，八和九都是合数，可它们互质。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "公因数只有1的两个数叫做互质数",
+            "1和任何大于1的自然数　2和任何奇数",
+            "相邻的两个自然数　相邻的两个奇数",
+            "不相同的两个质数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "公因数只有一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "这几种情况"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一眼"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "认出来"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：公因数只有一的两个数叫互质数，这几种情况要记牢，一眼就能认出来！",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "哪组是互质数？",
+            "6 和 9　　4 和 15　　10 和 12"
+          ],
+          "fs": 68,
+          "lh": 140,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "[r]4 和 15[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "四和十五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "只有一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六和九、四和十五、十和十二，哪组是互质数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四和十五，公因数只有一！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same playground; the penguin and the bunny girl swing side by side in rhythm, laughing, under a clear blue sky",
+      "action": "The two friends swing together, the bunny girl speaks, then the penguin waves happily.",
+      "lines": [
+        [
+          "柚",
+          "公因数只有一，就是互质数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学习约分和最简分数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1021 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "角的度量",
+  "ep_title": "用量角器画角",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 角的度量",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table by a sunny window. A blank sheet of paper, a pencil and a transparent half-circle protractor are on the table. The penguin scratches his head holding the pencil; the bunny girl picks up the protractor",
+      "action": "The penguin looks at the blank paper and scratches his head. Then the bunny girl holds up the protractor and smiles confidently.",
+      "lines": [
+        [
+          "墨",
+          "老师让画一个六十五度的角，我该怎么画呀？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "用量角器，三步就能画得准准的！",
+          {
+            "ctx": "自信又鼓励"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_step1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第一步定线：先画一条射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "量角器的中心和射线的端点重合，零度刻度线和射线重合。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第一步：定线",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 65,
+          "len": 440,
+          "e1": 0,
+          "e2": 0,
+          "arc": 0,
+          "vk": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 700,
+          "R": 330,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "射线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "vk",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "射线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "e1",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "量角器"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "端点重合"
+          ],
+          "do": "move",
+          "obj": "p",
+          "y": 900,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            1,
+            "端点重合"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "cen",
+          "v": 1,
+          "delay": 0.9,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零度刻度线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "base",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "03_step2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第二步定点：射线朝右，找内圈的六十五。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "在六十五度的刻度线这里，点一个点！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第二步：定点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 65,
+          "len": 440,
+          "e2": 0,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 900,
+          "R": 330,
+          "base": 1
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六十五"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 65
+        },
+        {
+          "at": [
+            0,
+            "六十五"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "点一个点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dot",
+          "v": 65
+        },
+        {
+          "at": [
+            1,
+            "点一个点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "04_step3",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第三步连线：拿开量角器，从端点通过这个点画射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "标上度数，六十五度的角就画好了！",
+          {
+            "ctx": "开心地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第三步：连线",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 65,
+          "len": 440,
+          "e2": 0,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 900,
+          "R": 330,
+          "base": 1,
+          "dot": 65,
+          "dk": 1
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "●",
+          "x": 678.0693861106865,
+          "y": 603.9092459751264,
+          "size": 34,
+          "color": "#e03131"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "65°",
+          "x": 760,
+          "y": 700,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拿开"
+          ],
+          "do": "hide",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "画射线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "e2",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.9
+        },
+        {
+          "at": [
+            1,
+            "标上度数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "标上度数"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我在外圈的六十五点了点，怎么画得这么大？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "射线朝右，要看内圈。你点的是一百一十五度。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "小心点错圈",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 65,
+          "len": 440,
+          "e2": 0,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 900,
+          "R": 330,
+          "base": 1,
+          "dot": 115,
+          "dk": 1,
+          "rayColor": "#adb5bd"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "115°",
+          "x": 300,
+          "y": 1080,
+          "size": 72,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 450,
+          "y": 1080,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "内圈 65°",
+          "x": 760,
+          "y": 1080,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "画得这么大"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "ray",
+          "v": 115
+        },
+        {
+          "at": [
+            0,
+            "画得这么大"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "rk",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "一百一十五度"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "一百一十五度"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dot",
+          "v": 65
+        },
+        {
+          "at": [
+            1,
+            "内圈"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再画一个一百二十度的角，还是三步。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "定线，定点，连线，画好啦！",
+          {
+            "ctx": "一步一步地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：画 120°",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 120,
+          "len": 420,
+          "e2": 0,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 700,
+          "R": 330,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "120°",
+          "x": 760,
+          "y": 700,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三步"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "定线"
+          ],
+          "do": "move",
+          "obj": "p",
+          "y": 900,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "定线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "base",
+          "v": 1,
+          "delay": 0.6,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "定点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dot",
+          "v": 120
+        },
+        {
+          "at": [
+            1,
+            "定点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "连线"
+          ],
+          "do": "hide",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "连线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "e2",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "画好啦"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "arc",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "画好啦"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "画三十度，点要点在内圈的三十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "画完再量一量，正好三十度！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：画 30°",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 30,
+          "len": 440,
+          "e2": 0,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 900,
+          "R": 330,
+          "base": 1
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "30°",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dot",
+          "v": 30
+        },
+        {
+          "at": [
+            0,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "e2",
+          "v": 1,
+          "delay": 0.8,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "量一量"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 30
+        },
+        {
+          "at": [
+            1,
+            "量一量"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三十度"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：画角三步，定线、定点、连线，最后别忘了标上度数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "画角三步",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "① 定线：中心对端点，0°线对射线",
+            "② 定点：在度数的刻度处点一点",
+            "③ 连线：过这点画射线，标度数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "定线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "定点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "标上度数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：画八十度的角，点要点在哪儿？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "射线朝右，点在内圈的八十度刻度！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 900,
+          "rot": 0,
+          "deg": 80,
+          "len": 440,
+          "e2": 0,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 900,
+          "R": 330,
+          "base": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "内圈 80° 处",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1110,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "八十度"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dot",
+          "v": 80
+        },
+        {
+          "at": [
+            1,
+            "八十度"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "dk",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八十度"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 80
+        },
+        {
+          "at": [
+            1,
+            "八十度"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom table by a sunny window. On the paper there is a neat pencil angle with a small arc, the protractor beside it. The penguin holds up the paper proudly, the bunny girl gives a thumbs up",
+      "action": "The penguin proudly lifts his drawing toward the camera, the bunny girl gives a big thumbs up and talks happily.",
+      "lines": [
+        [
+          "柚",
+          "定线、定点、连线，你也试试吧！",
+          {
+            "ctx": "开心地鼓励"
+          }
+        ],
+        [
+          "墨",
+          "下一集，用三角尺拼出各种角！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

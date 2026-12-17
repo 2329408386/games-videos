@@ -1,6 +1,10 @@
 """逐句 TTS 合成 + 词级时间戳 → 每个字的发音时刻。带缓存（文本/音色/语速不变就不重新合成）。
 后端按音色名自动选：zh-CN-xxxNeural → edge-tts；其他（如 zh_female_xxx_uranus_bigtts、S_xxx 复刻音色）→ 豆包语音。
-豆包凭据写在仓库根 .env：DOUBAO_TTS_API_KEY（新版控制台 API Key），或旧版 DOUBAO_TTS_APP_ID + DOUBAO_TTS_ACCESS_KEY。"""
+豆包凭据写在仓库根 .env：DOUBAO_TTS_API_KEY（新版控制台 API Key），或旧版 DOUBAO_TTS_APP_ID + DOUBAO_TTS_ACCESS_KEY。
+千问 Qwen-Audio-TTS：音色名 qwen:<模型>:<音色>（如 qwen:qwen-audio-3.1-tts-plus:longanlingxin_v3.1）；
+  模型名含 next 时第三段是声音描述 text_prompt（声音设计，如“七岁小女孩，甜美活泼”）。key 在 .env 的 QWEN_TTS_API_KEY。
+  plus 返回逐字时间戳；next 不返回，用 .venv-asr 的 faster-whisper 对齐（engine/align_asr.py）。
+  dashscope.aliyuncs.com 走代理会 SSL EOF：.env 的 AGNES_DIRECT_HOSTS 加了 aliyuncs.com，借 agnes 的直连补丁。"""
 import asyncio
 import base64
 import hashlib
@@ -44,7 +48,78 @@ def _env():
 
 
 def is_doubao(voice):
-    return not voice.startswith("zh-CN-")
+    return not voice.startswith(("zh-CN-", "qwen:"))
+
+
+def is_qwen(voice):
+    return voice.startswith("qwen:")
+
+
+def _synth_qwen(text, voice, rate, pitch, mp3_path, ctx=None):
+    """千问 SSE 流式合成：音频是 base64 分块；plus 的逐字时间戳在 output.sentence.words（毫秒，绝对时间，事件间重复）。"""
+    import urllib.request
+    import agnes  # noqa: F401  导入即启用直连补丁（aliyuncs.com 不走代理）
+    env = _env()
+    _, model, spec = voice.split(":", 2)
+    sr = int(re.sub(r"[^-\d]", "", rate or "0") or 0)
+    inp = {"text": text, "format": "mp3", "sample_rate": 24000, "word_timestamp_enabled": True}
+    if "next" in model:  # 声音设计模型：台词要写进 text_prompt，否则它会自己编内容；input.text 会被忽略
+        inp = {"text_prompt": f"{spec}。{('语气：' + ctx.rstrip('。') + '。') if ctx else ''}请一字不差地只说这句台词：“{text}”"}
+        ctx = None
+    else:
+        inp["voice"] = spec
+        if sr:
+            inp["rate"] = round(max(0.5, min(2.0, 1 + sr / 100)), 3)
+    if ctx:
+        inp["instruction"] = ctx
+    req = urllib.request.Request(
+        env.get("QWEN_TTS_BASE", "https://dashscope.aliyuncs.com") + "/api/v1/services/audio/tts/SpeechSynthesizer",
+        method="POST", data=json.dumps({"model": model, "input": inp}, ensure_ascii=False).encode(),
+        headers={"Authorization": "Bearer " + env["QWEN_TTS_API_KEY"], "Content-Type": "application/json",
+                 "X-DashScope-SSE": "enable"})
+    try:
+        body = urllib.request.urlopen(req, timeout=180).read().decode()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"千问 TTS HTTP {e.code}: {e.read().decode()[:300]}")
+    audio, ws = b"", {}
+    for ln in body.splitlines():
+        if not ln.startswith("data:"):
+            continue
+        d = json.loads(ln[5:])
+        if d.get("code"):
+            raise RuntimeError(f"千问 TTS 错误 {d['code']}: {d.get('message')}")
+        o = d.get("output") or {}
+        if (o.get("audio") or {}).get("data"):
+            audio += base64.b64decode(o["audio"]["data"])
+        sent = o.get("sentence") or {}
+        for w in sent.get("words") or []:
+            ws[(sent.get("index", 0), w["begin_index"])] = {"text": w["text"], "start": w["begin_time"] / 1000,
+                                                           "end": w["end_time"] / 1000}
+    if not audio:
+        raise RuntimeError("千问 TTS 没有返回音频")
+    open(mp3_path, "wb").write(audio)
+    words = [ws[k] for k in sorted(ws)]
+    for w in words:  # “哦！”这类带标点的词：去掉标点，免得 char_times 对不上原文
+        w["text"] = "".join(c for c in w["text"] if not is_punct(c)) or w["text"]
+    n = sum(1 for c in text if not is_punct(c))
+    if sum(len(w["text"]) for w in words) >= 0.6 * n:
+        return words
+    words = _align_asr(text, mp3_path)
+    if len(words) < 0.75 * n:  # next 偶尔自由发挥/漏字：抛错让 synth 重试
+        raise RuntimeError(f"千问 TTS 台词不完整（对上 {len(words)}/{n} 字）")
+    return words
+
+
+def _align_asr(text, mp3_path):
+    """接口不给时间戳时：faster-whisper 逐字时间戳，按字序列对齐到原文，只返回对上的字。"""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    env = {k: v for k, v in os.environ.items() if k.lower() != "all_proxy"}
+    env["HF_HUB_OFFLINE"] = "1"
+    r = subprocess.run([os.path.join(root, ".venv-asr", "bin", "python"), os.path.join(root, "engine", "align_asr.py"),
+                        FFMPEG, mp3_path, text], capture_output=True, text=True, env=env)
+    if r.returncode:
+        raise RuntimeError("ASR 对齐失败: " + r.stderr[-800:])
+    return json.loads(r.stdout.strip().splitlines()[-1])
 
 
 def _synth_doubao(text, voice, rate, pitch, mp3_path, ctx=None):
@@ -124,7 +199,7 @@ def char_times(text, words, total):
 
 def synth(text, voice, rate, pitch, cache_dir, retries=4, ctx=None):
     os.makedirs(cache_dir, exist_ok=True)
-    ctx = ctx if (ctx and is_doubao(voice)) else None  # 语气指令只有豆包支持
+    ctx = ctx if (ctx and (is_doubao(voice) or is_qwen(voice))) else None  # 语气指令：豆包、千问支持
     key = hashlib.md5((f"{text}|{voice}|{rate}|{pitch}" + (f"|{ctx}" if ctx else "")).encode()).hexdigest()[:16]
     mp3 = os.path.join(cache_dir, key + ".mp3")
     meta = os.path.join(cache_dir, key + ".json")
@@ -139,7 +214,9 @@ def synth(text, voice, rate, pitch, cache_dir, retries=4, ctx=None):
         else:
             for attempt in range(retries):
                 try:
-                    if is_doubao(voice):
+                    if is_qwen(voice):
+                        words = _synth_qwen(spoken, voice, rate, pitch, mp3, ctx)
+                    elif is_doubao(voice):
                         words = _synth_doubao(spoken, voice, rate, pitch, mp3, ctx)
                     else:
                         words = asyncio.run(_synth(spoken, voice, rate, pitch, mp3))

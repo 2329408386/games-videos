@@ -1,0 +1,935 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "百分数（二）",
+  "ep_title": "成数",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 百分数（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny apple orchard in autumn; trees full of red apples, wooden crates stacked on the grass; the penguin carries a small basket of apples and looks up at a farmer's radio on a crate, the bunny girl picks an apple from a low branch",
+      "action": "The penguin tilts his head listening to the radio and asks a question; the bunny girl turns around holding the apple and smiles.",
+      "lines": [
+        [
+          "墨",
+          "广播说今年苹果增产两成，两成是多少呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "成数和折扣是好朋友，一学就会！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "u",
+          "type": "text",
+          "text": "去年的产量",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 440,
+          "w": 900,
+          "h": 140,
+          "cols": 10,
+          "rows": 1
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "一个数是另一个数的十分之几，叫成数",
+          "x": 520,
+          "y": 610,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "三成 = {3/10} = [r]30%[/]",
+            "两成 = {2/10} = [r]20%[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十份"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "叫成数"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之三十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "两成"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把去年的产量看作十份，三成就是其中三份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "一个数是另一个数的十分之几叫成数，三成是百分之三十。"
+        ],
+        [
+          "墨",
+          "那两成就是百分之二十！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_35",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 400,
+          "w": 900,
+          "h": 140,
+          "cols": 20,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "几成 = 十分之几 = 百分之几十",
+            "三成五 = {3.5/10} = [r]35%[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 220
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "几成"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三成五"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "三成五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "几成就是十分之几，也就是百分之几十。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "三成五是十分之三点五，就是百分之三十五！",
+          {
+            "ctx": "举一反三"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "去年收苹果 500 千克，今年增产两成",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 540,
+          "y": 450,
+          "w": 600,
+          "h": 90,
+          "cols": 10,
+          "rows": 1
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 600,
+          "y": 580,
+          "w": 720,
+          "h": 90,
+          "cols": 12,
+          "rows": 1,
+          "hidden": true
+        },
+        {
+          "id": "al",
+          "type": "text",
+          "text": "去年",
+          "x": 175,
+          "y": 450,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "今年",
+          "x": 175,
+          "y": 580,
+          "size": 40,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "500 × (1 + 20%)",
+            "= 500 × 120% = [r]600[/]（千克）"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "看作十份"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "多了两份"
+          ],
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": [
+            0,
+            "多了两份"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "多了两份"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "color": "#a5d8ff"
+        },
+        {
+          "at": [
+            0,
+            "多了两份"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            10,
+            11
+          ],
+          "delay": 0.4,
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "一加百分之二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六百千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "去年看作十份，增产两成，今年就多了两份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "今年是五百乘一加百分之二十，六百千克。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "两成 = 2%",
+            "500 × 2% = 10（千克）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 380,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "两成 = {2/10} = [g]20%[/]",
+            "多了 500 × 20% = [g]100[/]（千克）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十千克"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十分之二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百千克"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百千克"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两成就是百分之二，只多了十千克！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，两成是十分之二，百分之二十，多了一百千克。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "去年用电 2000 千瓦时，今年节约一成五",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "一成五 = [r]15%[/]",
+            "2000 × (1 − 15%)",
+            "= 2000 × 85% = [r]1700[/]（千瓦时）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一减百分之十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千七百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "节约一成五，一成五就是百分之十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "今年用电二千乘一减百分之十五，一千七百千瓦时！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "今年产粮 330 吨，比去年增产一成，去年？",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "去年 × (1 + 10%) = 330",
+            "去年 = 330 ÷ 110% = [r]300[/]（吨）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "验算：300 × 110% = 330"
+          ],
+          "fs": 56,
+          "build": true,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘一加百分之十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三百吨"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三百吨"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "比去年增产一成，就是去年乘一加百分之十，等于三百三十吨。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "去年就是三百三十除以百分之一百一十，三百吨！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "成数：一个数是另一个数的十分之几",
+            "几成 = 十分之几 = 百分之几十",
+            "三成五 = 35%",
+            "增产两成：是原来的 (1 + 20%)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分之几叫成数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分之几十"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三成五"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "增产两成"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：十分之几叫成数，几成就是百分之几十，三成五是百分之三十五，增产两成就是原来的一加百分之二十。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "去年收小麦 800 千克",
+            "今年增产三成，今年收多少？"
+          ],
+          "fs": 60,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "800 × (1 + 30%) = [r]1040[/]（千克）"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一加百分之三十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千零四十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：去年收小麦八百千克，今年增产三成，今年收多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "八百乘一加百分之三十，一千零四十千克！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny apple orchard; wooden crates now overflow with red apples, the penguin and the bunny girl sit on a crate each biting a big apple",
+      "action": "The penguin takes a big crunchy bite and grins; the bunny girl laughs and gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "柚",
+          "几成就是百分之几十，丰收算得清清楚楚！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学纳税！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

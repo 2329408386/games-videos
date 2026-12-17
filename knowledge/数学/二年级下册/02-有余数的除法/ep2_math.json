@@ -1,0 +1,948 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "有余数的除法",
+  "ep_title": "余数要比除数小",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 有余数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright playroom. Several small woven baskets on a rug and a pile of colorful toy balls. The penguin happily drops balls into the baskets with a few balls still left in his flippers; the bunny girl kneels beside him tilting her head",
+      "action": "The penguin holds up the leftover balls proudly and talks. Then the bunny girl smiles and shakes her finger gently.",
+      "lines": [
+        [
+          "墨",
+          "剩下的球越多越好，对吧？",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "那可不一定，剩下的够不够再分一份呢？",
+          {
+            "ctx": "眨眨眼，引导思考"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_table",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "7 ÷ 3 = 2[r]……1[/]",
+            "8 ÷ 3 = 2[r]……2[/]",
+            "9 ÷ 3 = 3",
+            "10 ÷ 3 = 3[r]……1[/]",
+            "11 ÷ 3 = 3[r]……2[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 125
+        },
+        {
+          "id": "rr",
+          "type": "text",
+          "text": "余数：1、2",
+          "x": 540,
+          "y": 1060,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.35
+        },
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.05
+        },
+        {
+          "at": [
+            0,
+            "除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.4
+        },
+        {
+          "at": [
+            1,
+            "余数"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.4
+        },
+        {
+          "at": [
+            1,
+            "一和二"
+          ],
+          "do": "show",
+          "obj": "rr",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "我们看看除以三的这些算式。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "余数只有一和二，没有三。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "墨",
+          "咦，为什么没有三呢？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g6",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 6,
+          "gap": 100,
+          "size": 38,
+          "group": 3,
+          "x": 340,
+          "y": 450,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "g3",
+          "type": "items",
+          "kind": "ball",
+          "n": 3,
+          "cols": 3,
+          "gap": 100,
+          "size": 38,
+          "group": 3,
+          "x": 790,
+          "y": 450,
+          "color": "#ffa94d"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "9 ÷ 3 = 2……3",
+          "x": 470,
+          "y": 700,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 700,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "9 ÷ 3 = 3",
+          "x": 470,
+          "y": 860,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 860,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "rule",
+          "type": "text",
+          "text": "余数 < 除数",
+          "x": 540,
+          "y": 1060,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分两组"
+          ],
+          "do": "set",
+          "obj": "g6",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "剩三个"
+          ],
+          "do": "pulse",
+          "obj": "g3",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "剩三个"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "还能"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "再分一组"
+          ],
+          "do": "set",
+          "obj": "g3",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "再分一组"
+          ],
+          "do": "show",
+          "obj": "r",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "再分一组"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.7,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "比除数小"
+          ],
+          "do": "show",
+          "obj": "rule",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九个球三个一组，分两组，剩三个！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "剩下三个，还能再分一组呀！",
+          {
+            "ctx": "笑着指出"
+          }
+        ],
+        [
+          "柚",
+          "所以余数一定要比除数小。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_maxmin",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "除数是 4，余数可以是：",
+          "x": 540,
+          "y": 360,
+          "size": 66
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "1",
+          "x": 210,
+          "y": 600,
+          "size": 110,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "2",
+          "x": 430,
+          "y": 600,
+          "size": 110,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "3",
+          "x": 650,
+          "y": 600,
+          "size": 110,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n4",
+          "type": "text",
+          "text": "4",
+          "x": 870,
+          "y": 600,
+          "size": 110,
+          "color": "#fff",
+          "bg": "#adb5bd",
+          "hidden": true
+        },
+        {
+          "id": "x4",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 600,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "mx",
+          "type": "text",
+          "text": "最大 3（比 4 小 1）",
+          "x": 540,
+          "y": 870,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "mn",
+          "type": "text",
+          "text": "最小 1",
+          "x": 540,
+          "y": 1040,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n4",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "三"
+          ],
+          "do": "show",
+          "obj": "x4",
+          "delay": 0.8,
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "最大"
+          ],
+          "do": "pulse",
+          "obj": "n3",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "小一"
+          ],
+          "do": "show",
+          "obj": "mx",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "最小"
+          ],
+          "do": "pulse",
+          "obj": "n1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            2,
+            "是一"
+          ],
+          "do": "show",
+          "obj": "mn",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "除数是四，余数可以是一、二、三。",
+          {
+            "ctx": "一个一个数"
+          }
+        ],
+        [
+          "柚",
+          "最大的余数是三，比除数小一；",
+          {
+            "ctx": "强调“小一”"
+          }
+        ],
+        [
+          "柚",
+          "最小的余数是一。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "除数是 6，余数最大是？",
+          "x": 540,
+          "y": 360,
+          "size": 66
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "6 − 1 = 5",
+          "x": 540,
+          "y": 560,
+          "size": 100,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "23 ÷ 6 = 3[r]……5[/]"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "最大是五"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三余五"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "除数是六，余数最大是几？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "比六小一，最大是五，",
+          {
+            "ctx": "肯定"
+          }
+        ],
+        [
+          "柚",
+          "比如二十三除以六等于三余五。",
+          {
+            "ctx": "举例，清楚地读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 470,
+          "y": 560,
+          "lines": [
+            "17 ÷ 5 = 2[r]……7[/]",
+            "17 ÷ 5 = 3[r]……2[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 475,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 645,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "7 > 5，还能再分",
+          "x": 540,
+          "y": 900,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二余七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还大"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "还大"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "三余二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三余二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十七除以五，等于二余七！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "余数七比除数五还大，还能再分，",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "应该是三余二。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "余数一定比除数小",
+            "最大的余数比除数小 1",
+            "最小的余数是 1"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "余数一定"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最大的余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最小的余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "余数一定要比除数小，最大的余数比除数小一，最小的余数是一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 960,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "□ ÷ 5 = □……□",
+          "x": 540,
+          "y": 560,
+          "size": 100
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "text": "余数最大是几？",
+          "x": 540,
+          "y": 740,
+          "size": 70
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4",
+          "x": 540,
+          "y": 960,
+          "size": 130,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "是四"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "是四"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：除数是五，余数最大是几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "比五小一，是四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The bright playroom. Every small woven basket now holds the same number of colorful balls. The penguin and the bunny girl sit on the rug giving each other a high five",
+      "action": "The penguin talks happily to the camera, then the bunny girl gives a thumbs up and waves.",
+      "lines": [
+        [
+          "墨",
+          "我记住了，余数要比除数小！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次我们学除法竖式！",
+          {
+            "ctx": "开心收尾，预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

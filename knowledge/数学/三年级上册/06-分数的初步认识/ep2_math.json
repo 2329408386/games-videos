@@ -1,0 +1,720 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "几分之一比大小",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny kitchen. On a wooden table lie two round pepperoni pizzas of exactly the same size, one cut into two big halves and the other cut into eight thin slices. The penguin reaches eagerly toward one thin slice from the eight-slice pizza, the bunny girl stands beside him smiling",
+      "action": "The penguin grabs toward a thin slice and boasts happily. Then the bunny girl raises a paw, smiles and points at the two pizzas.",
+      "lines": [
+        [
+          "墨",
+          "我要八分之一，八比二大，肯定多！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "真的吗？我们把披萨切开比一比。",
+          {
+            "ctx": "俏皮、带点悬念"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_compare",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一样大的两个披萨，一个平均分成两份。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "另一个平均分成四份，各取一份。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "二分之一那块大多了！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "p2",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 290,
+          "y": 620,
+          "r": 200,
+          "seed": 3,
+          "hidden": true
+        },
+        {
+          "id": "p4",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 790,
+          "y": 620,
+          "r": 200,
+          "seed": 5,
+          "hidden": true
+        },
+        {
+          "id": "f2",
+          "type": "frac",
+          "num": 1,
+          "den": 2,
+          "x": 290,
+          "y": 1000,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f4",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 790,
+          "y": 1000,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p2"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p4"
+        },
+        {
+          "at": [
+            0,
+            "两份"
+          ],
+          "do": "split",
+          "obj": "p2",
+          "n": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "四份"
+          ],
+          "do": "split",
+          "obj": "p4",
+          "n": 4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "各取一份"
+          ],
+          "do": "shade",
+          "obj": "p2",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "各取一份"
+          ],
+          "do": "shade",
+          "obj": "p4",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            1,
+            "各取一份"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "f2"
+        },
+        {
+          "at": [
+            1,
+            "各取一份"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "f4"
+        },
+        {
+          "at": [
+            2,
+            "大多了"
+          ],
+          "do": "pulse",
+          "obj": "p2",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "所以二分之一大于四分之一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "平均分的份数越多，每份就越小。",
+          {
+            "ctx": "耐心讲解，在“越小”上加重"
+          }
+        ],
+        [
+          "墨",
+          "分母大的，反而小！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "p2",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 290,
+          "y": 560,
+          "r": 200,
+          "seed": 3,
+          "n": 2,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "p4",
+          "type": "pie",
+          "fill": "pizza",
+          "x": 790,
+          "y": 560,
+          "r": 200,
+          "seed": 5,
+          "n": 4,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "f2",
+          "type": "frac",
+          "num": 1,
+          "den": 2,
+          "x": 340,
+          "y": 1000,
+          "size": 150,
+          "color": "#e8590c"
+        },
+        {
+          "id": "gt",
+          "type": "text",
+          "text": ">",
+          "x": 540,
+          "y": 1000,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f4",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 740,
+          "y": 1000,
+          "size": 150,
+          "color": "#e8590c"
+        },
+        {
+          "id": "f8",
+          "type": "frac",
+          "num": 1,
+          "den": 8,
+          "x": 740,
+          "y": 1000,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "gt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "越多"
+          ],
+          "do": "split",
+          "obj": "p4",
+          "n": 8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "越多"
+          ],
+          "do": "hide",
+          "obj": "f4"
+        },
+        {
+          "at": [
+            1,
+            "越多"
+          ],
+          "do": "show",
+          "obj": "f8"
+        },
+        {
+          "at": [
+            1,
+            "越小"
+          ],
+          "do": "pulse",
+          "obj": "p4",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "分母大"
+          ],
+          "do": "set",
+          "obj": "f8",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            2,
+            "分母大"
+          ],
+          "do": "set",
+          "obj": "f2",
+          "prop": "hl_den",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "八分之一和二分之一，八大，所以八分之一大！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，分子都是一，分母大的分数反而小。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "f8",
+          "type": "frac",
+          "num": 1,
+          "den": 8,
+          "x": 340,
+          "y": 560,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": ">",
+          "x": 540,
+          "y": 560,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f2",
+          "type": "frac",
+          "num": 1,
+          "den": 2,
+          "x": 740,
+          "y": 560,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 330,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "p8",
+          "type": "pie",
+          "x": 340,
+          "y": 960,
+          "r": 140,
+          "n": 8,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 740,
+          "y": 960,
+          "r": 140,
+          "n": 2,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "f8"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "f2"
+        },
+        {
+          "at": [
+            0,
+            "八分之一大"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分子都是一"
+          ],
+          "do": "show",
+          "obj": "p8"
+        },
+        {
+          "at": [
+            1,
+            "分子都是一"
+          ],
+          "do": "show",
+          "obj": "p2"
+        },
+        {
+          "at": [
+            1,
+            "反而小"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "<",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：分子是一的两个分数，分母大的分数反而小。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "分子是 1 的两个分数",
+            "分母大的分数反而小"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "反而小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 600,
+      "lines": [
+        [
+          "柚",
+          "考考你：三分之一和五分之一，哪个大？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "分母小的反而大，三分之一大！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "f3",
+          "type": "frac",
+          "num": 1,
+          "den": 3,
+          "x": 300,
+          "y": 600,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "f5",
+          "type": "frac",
+          "num": 1,
+          "den": 5,
+          "x": 780,
+          "y": 600,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": ">",
+          "x": 540,
+          "y": 600,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "p3",
+          "type": "pie",
+          "x": 300,
+          "y": 980,
+          "r": 140,
+          "n": 3,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "p5",
+          "type": "pie",
+          "x": 780,
+          "y": 980,
+          "r": 140,
+          "n": 5,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 800,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "f3"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "f5"
+        },
+        {
+          "at": [
+            1,
+            "分母小"
+          ],
+          "do": "show",
+          "obj": "p3"
+        },
+        {
+          "at": [
+            1,
+            "分母小"
+          ],
+          "do": "show",
+          "obj": "p5"
+        },
+        {
+          "at": [
+            1,
+            "三分之一大"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "三分之一大"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy sunny kitchen. On the wooden table two same-size pepperoni pizzas, one cut into two big halves and one cut into eight thin slices. The penguin happily holds one big half slice, the bunny girl stands next to him laughing",
+      "action": "The bunny girl points at the big half and the thin slice and talks happily, then the penguin hugs his big half slice and cheers.",
+      "lines": [
+        [
+          "柚",
+          "分子都是一，分母大的反而小！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次比一比同分母的分数！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

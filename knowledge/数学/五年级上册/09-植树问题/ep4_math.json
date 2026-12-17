@@ -1,0 +1,853 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "植树问题",
+  "ep_title": "锯木问题",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 植树问题",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy wooden workshop with sawdust on the floor; a long round log lies across two sturdy wooden sawhorses. The penguin wears small safety goggles and holds a hand saw resting on the log; the bunny girl stands beside him holding a measuring tape and a pencil",
+      "action": "The penguin looks at the long log and counts on his flipper, puzzled; the bunny girl smiles and marks the log with her pencil.",
+      "lines": [
+        [
+          "墨",
+          "把木头锯成四段，要锯几次？四次吗？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "锯一次变两段，我们数一数！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_cut",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "lg",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 820,
+          "h": 110,
+          "cols": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "lines": [
+            "锯 1 次 → 2 段",
+            "锯 2 次 → 3 段",
+            "锯 3 次 → 4 段"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "lg",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#e0a96d"
+        },
+        {
+          "at": [
+            0,
+            "锯一次"
+          ],
+          "do": "split",
+          "obj": "lg",
+          "cols": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "两段"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "锯两次"
+          ],
+          "do": "split",
+          "obj": "lg",
+          "cols": 3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "三段"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "锯三次"
+          ],
+          "do": "split",
+          "obj": "lg",
+          "cols": 4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "四段"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "多一"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "锯一次，变成两段。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "锯两次，三段；锯三次，四段。"
+        ],
+        [
+          "墨",
+          "段数总比次数多一！",
+          {
+            "ctx": "发现规律"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "lg",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 820,
+          "h": 110,
+          "cols": 4
+        },
+        {
+          "id": "cut1",
+          "type": "arrow",
+          "x1": 335.0,
+          "y1": 355.0,
+          "x2": 335.0,
+          "y2": 450.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "cut2",
+          "type": "arrow",
+          "x1": 540.0,
+          "y1": 355.0,
+          "x2": 540.0,
+          "y2": 450.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "cut3",
+          "type": "arrow",
+          "x1": 745.0,
+          "y1": 355.0,
+          "x2": 745.0,
+          "y2": 450.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "两头不锯",
+          "x": 540,
+          "y": 690,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "段数 = 次数 + 1",
+            "次数 = 段数 − 1"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "lg",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#e0a96d"
+        },
+        {
+          "at": [
+            0,
+            "段数等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "次数等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "锯口在中间"
+          ],
+          "do": "show",
+          "obj": "cut1",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "锯口在中间"
+          ],
+          "do": "show",
+          "obj": "cut2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "锯口在中间"
+          ],
+          "do": "show",
+          "obj": "cut3",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "两头不锯"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "段数等于次数加一，次数等于段数减一。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "柚",
+          "锯口在中间，两头不锯，就像两端都不栽。",
+          {
+            "ctx": "启发"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_time",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "锯一次 3 分钟，锯成 4 段要几分钟？",
+          "x": 540,
+          "y": 320,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "lg",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 820,
+          "h": 110,
+          "cols": 4
+        },
+        {
+          "id": "cut1",
+          "type": "arrow",
+          "x1": 335.0,
+          "y1": 355.0,
+          "x2": 335.0,
+          "y2": 450.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "cut2",
+          "type": "arrow",
+          "x1": 540.0,
+          "y1": 355.0,
+          "x2": 540.0,
+          "y2": 450.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "cut3",
+          "type": "arrow",
+          "x1": 745.0,
+          "y1": 355.0,
+          "x2": 745.0,
+          "y2": 450.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "3 × 4 = 12（分钟）"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 760,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "4 − 1 = 3（次）",
+            "3 × 3 = [r]9[/]（分钟）"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 130,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "lg",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#e0a96d"
+        },
+        {
+          "at": [
+            1,
+            "三乘四"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "只锯三次"
+          ],
+          "do": "show",
+          "obj": "cut1",
+          "delay": 0.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "只锯三次"
+          ],
+          "do": "show",
+          "obj": "cut2",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "只锯三次"
+          ],
+          "do": "show",
+          "obj": "cut3",
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "只锯三次"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "九分钟"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "锯一次要三分钟，锯成四段要多久？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "四段，三乘四，十二分钟！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，四段只锯三次，三乘三，九分钟。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "锯成 5 段用 12 分钟，锯成 8 段要几分钟？",
+          "x": 540,
+          "y": 320,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "l5",
+          "type": "rect",
+          "x": 540,
+          "y": 470,
+          "w": 760,
+          "h": 80,
+          "cols": 5
+        },
+        {
+          "id": "l8",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 760,
+          "h": 80,
+          "cols": 8,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "12 ÷ (5 − 1) = 3（分钟）",
+            "3 × (8 − 1) = [r]21[/]（分钟）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "l5",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "color": "#e0a96d"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "l8",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "color": "#e0a96d"
+        },
+        {
+          "at": [
+            1,
+            "一次三分钟"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "八段"
+          ],
+          "do": "show",
+          "obj": "l8"
+        },
+        {
+          "at": [
+            2,
+            "二十一分钟"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "锯成五段用了十二分钟，锯成八段要多久？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "五段锯四次，一次三分钟。",
+          {
+            "ctx": "认真想"
+          }
+        ],
+        [
+          "墨",
+          "八段锯七次，三乘七，二十一分钟！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "段数 = 次数 + 1",
+            "次数 = 段数 − 1",
+            "总时间 = 每次时间 × 次数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "段数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "次数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "总时间"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：段数等于次数加一，次数等于段数减一，总时间等于每次时间乘次数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "每锯一次 2 分钟",
+            "锯成 6 段要几分钟？"
+          ],
+          "fs": 62,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "2 × (6 − 1) = [r]10[/]（分钟）"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "锯五次"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十分钟"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：每锯一次两分钟，锯成六段要几分钟？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "锯五次，五乘二，十分钟！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy wooden workshop; four neat short log pieces stand on the floor; the penguin takes off his safety goggles and the bunny girl gives him a high five",
+      "action": "They high five happily; the bunny girl talks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "锯木头，次数比段数少一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学方阵问题！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

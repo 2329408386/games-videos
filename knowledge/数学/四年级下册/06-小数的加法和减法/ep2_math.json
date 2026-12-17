@@ -1,0 +1,975 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的加法和减法",
+  "ep_title": "整数与小数相加减",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的加法和减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school snack kiosk window with fresh bread rolls and juice boxes on display. The penguin holds one paper banknote and a bread roll, the bunny girl stands next to him",
+      "action": "The penguin holds up the banknote and the bread, thinking hard; the bunny girl leans in to help.",
+      "lines": [
+        [
+          "墨",
+          "我有十元，买面包花了三点七五元。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "还剩多少？整数减小数，来算一算！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_point",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先在整数十的右边，点上小数点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "再添上两个零，和三点七五一样多。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "整数变一变",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "10"
+          ],
+          "fs": 160
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "3.75"
+          ],
+          "fs": 90
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "小数部分两位",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "点上小数点"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "10[r].[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "三点七五"
+          ],
+          "do": "pulse",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "三点七五"
+          ],
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "10.[o]00[/]",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        }
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "然后按小数减法，从末位算起。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "十减三点七五，还剩六点二五元！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "10 − 3.75",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 650,
+          "a": "10.00",
+          "b": "3.75",
+          "res": "6.25",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·",
+            "3": "·"
+          },
+          "line": 0,
+          "s": 1.25,
+          "padA": 2,
+          "za": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "10 − 3.75 = 6.25（元）",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "dp",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "小数减法"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "末位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六点二五"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_add",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "加法也一样：五点六八加十二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "十二写成十二点零零，对齐再加。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "等于十七点六八！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "5.68 + 12",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 650,
+          "a": "5.68",
+          "b": "12.00",
+          "res": "17.68",
+          "op": "+",
+          "carries": {},
+          "line": 0,
+          "s": 1.25,
+          "padB": 2
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "5.68 + 12 = 17.68",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十二点零零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "zb",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "dp",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "再加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            1,
+            "再加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "再加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.3
+        },
+        {
+          "at": [
+            1,
+            "再加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十七点六八"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "二十没有小数点，那怎么对齐呀？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "整数的小数点，就藏在个位的右边！",
+          {
+            "ctx": "温和地解释"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "整数的小数点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "20"
+          ],
+          "fs": 180
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 760,
+          "y1": 900,
+          "x2": 650,
+          "y2": 760,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "个位右边",
+          "x": 820,
+          "y": 950,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有小数点"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "藏在"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "20[r].[/]",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "二十减四点六：点上小数点，添一个零。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "二十点零减四点六，等于十五点四！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "20 − 4.6",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 650,
+          "a": "20.0",
+          "b": "4.6",
+          "res": "15.4",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 0,
+          "s": 1.25,
+          "padA": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "20 − 4.6 = 15.4",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "点上小数点"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "dp",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "za",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "减四点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "减四点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "减四点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "减四点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "减四点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "减四点六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五点四"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：整数右边点上小数点，添上同样多的零，再按小数加减法算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "① 先在整数的右边点上小数点",
+            "② 再添上和另一个小数的小数部分",
+            "同样多个数的0",
+            "③ 然后按小数加减法计算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "小数点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同样多的零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同样多的零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：八减二点三五，等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "八写成八点零零，减二点三五，得五点六五！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "8 − 2.35 = ?"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "5.65",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740.0,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same snack kiosk, the penguin holds a few coins of change in one flipper and the bread roll in the other, the bunny girl beside him",
+      "action": "The penguin takes a happy bite of bread, the bunny girl laughs and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "整数添上小数点和零，就能对齐算啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学小数加减混合运算！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

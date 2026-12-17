@@ -1,0 +1,1022 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "20以内的退位减法",
+  "ep_title": "破十法和巧记口诀",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 20以内的退位减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A classroom math corner with bundles of wooden counting sticks tied with red strings and some loose sticks on a desk; the penguin holds one bundle, the bunny girl sits beside him with loose sticks",
+      "action": "The penguin tries to take sticks from the few loose ones and frowns; the bunny girl smiles and unties the red string of a bundle.",
+      "lines": [
+        [
+          "墨",
+          "十三减九，三根不够减九根！",
+          {
+            "ctx": "着急"
+          }
+        ],
+        [
+          "柚",
+          "那就拆开一捆，用破十法！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_split",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "13 − 9 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "bd",
+          "type": "items",
+          "kind": "bundle",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 100,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "id": "one",
+          "type": "items",
+          "kind": "stick",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 26,
+          "x": 330,
+          "y": 480,
+          "hidden": true
+        },
+        {
+          "id": "st",
+          "type": "items",
+          "kind": "stick",
+          "n": 3,
+          "cols": 3,
+          "size": 80,
+          "gap": 60,
+          "x": 590,
+          "y": 480
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 640,
+          "top": "13",
+          "parts": [
+            "10",
+            "3"
+          ],
+          "fs": 80,
+          "w": 260,
+          "h": 170
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "10 − 9 = 1",
+            "1 + 3 = [r]4[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 115
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十"
+          ],
+          "do": "pulse",
+          "obj": "bd"
+        },
+        {
+          "at": [
+            0,
+            "三"
+          ],
+          "do": "pulse",
+          "obj": "st"
+        },
+        {
+          "at": [
+            1,
+            "十减九"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得一"
+          ],
+          "do": "hide",
+          "obj": "bd"
+        },
+        {
+          "at": [
+            1,
+            "得一"
+          ],
+          "do": "show",
+          "obj": "one",
+          "sfx": "whoosh"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十三分成十和三。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "先用一捆十减九，得一。"
+        ]
+      ]
+    },
+    {
+      "id": "03_add",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "13 − 9 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "bd",
+          "type": "items",
+          "kind": "bundle",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 100,
+          "x": 330,
+          "y": 480,
+          "hidden": true
+        },
+        {
+          "id": "one",
+          "type": "items",
+          "kind": "stick",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 26,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "id": "st",
+          "type": "items",
+          "kind": "stick",
+          "n": 3,
+          "cols": 3,
+          "size": 80,
+          "gap": 60,
+          "x": 590,
+          "y": 480
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 640,
+          "top": "13",
+          "parts": [
+            "10",
+            "3"
+          ],
+          "fs": 80,
+          "w": 260,
+          "h": 170,
+          "p0": 1,
+          "p1": 1
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "10 − 9 = 1",
+            "1 + 3 = [r]4[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 115
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "一和三"
+          ],
+          "do": "pulse",
+          "obj": "one"
+        },
+        {
+          "at": [
+            0,
+            "一和三"
+          ],
+          "do": "pulse",
+          "obj": "st",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十三减九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "13 − 9 = [r]4[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再把一和三加起来，",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "墨",
+          "等于四！十三减九等于四！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rhyme",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "巧记口诀",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 750,
+          "lines": [
+            "十几减 9，是几加 1",
+            "十几减 8，是几加 2",
+            "十几减 7，是几加 3",
+            "十几减 6，是几加 4",
+            "十几减 5，是几加 5"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十几减九"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十几减八"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "减七"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "减六"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "减五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记口诀：十几减九，是几加一，",
+          {
+            "ctx": "有节奏地念"
+          }
+        ],
+        [
+          "墨",
+          "十几减八，是几加二！",
+          {
+            "ctx": "跟着念"
+          }
+        ],
+        [
+          "柚",
+          "减七加三，减六加四，",
+          {
+            "ctx": "有节奏地念"
+          }
+        ],
+        [
+          "墨",
+          "减五就加五！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_use",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "13 − 9 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "g",
+          "type": "text",
+          "text": "个位是 3",
+          "x": 540,
+          "y": 560,
+          "size": 80,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "3 + 1 = [r]4[/]"
+          ],
+          "fs": 110,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "十几减 9，是几加 1",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三加一"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "13 − 9 = [r]4[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十三减九，个位是三，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "三加一，等于四！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "15 − 8 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "5 + 1 = 6"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 580,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "十几减 8，是几加 2",
+          "x": 540,
+          "y": 790,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "5 + 2 = [r]7[/]"
+          ],
+          "fs": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五加一"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "减八"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五加二"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "等于七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "15 − 8 = [r]7[/]",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十五减八，五加一等于六？",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，减八要加二，五加二等于七。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "14 − 6 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "bd",
+          "type": "items",
+          "kind": "bundle",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 100,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "id": "one",
+          "type": "items",
+          "kind": "stick",
+          "n": 4,
+          "cols": 4,
+          "size": 80,
+          "gap": 26,
+          "x": 330,
+          "y": 480,
+          "hidden": true
+        },
+        {
+          "id": "st",
+          "type": "items",
+          "kind": "stick",
+          "n": 4,
+          "cols": 4,
+          "size": 80,
+          "gap": 60,
+          "x": 620,
+          "y": 480
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 640,
+          "top": "14",
+          "parts": [
+            "10",
+            "4"
+          ],
+          "fs": 80,
+          "w": 260,
+          "h": 170
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "10 − 6 = 4",
+            "4 + 4 = [r]8[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 115
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十减六"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十减六"
+          ],
+          "do": "hide",
+          "obj": "bd"
+        },
+        {
+          "at": [
+            2,
+            "十减六"
+          ],
+          "do": "show",
+          "obj": "one",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "四加四"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "14 − 6 = [r]8[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十四减六，怎么破十？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十四分成十和四，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "十减六得四，四加四得八。"
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "破十法：看大数，分出10，",
+            "一减一加，算得数。",
+            "十几减9，是几加1。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "破十法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一减一加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十几减九"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记破十法：看大数，分出十，一减一加，算得数。十几减九，是几加一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "12 − 9 = ？"
+          ],
+          "fs": 120
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "12 − 9 = [r]3[/]"
+          ],
+          "fs": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "等于三"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十二减九等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二加一，十二减九等于三！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same classroom math corner with bundles of counting sticks; the bunny girl and the penguin sit side by side, the penguin holding an untied bundle",
+      "action": "The penguin happily waves a few sticks, the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "柚",
+          "分出十，一减一加，真好算！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学平十法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

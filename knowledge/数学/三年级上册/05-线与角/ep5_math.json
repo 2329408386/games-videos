@@ -1,0 +1,795 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "用尺子画角",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A tidy study desk by a sunny window. A blank sheet of white paper, a pencil and a plain wooden ruler lie on the desk. The penguin holds the pencil and looks puzzled at the paper, the bunny girl stands beside him holding up the plain wooden ruler",
+      "action": "The penguin scratches his head with the pencil and asks. Then the bunny girl places the ruler on the paper and answers with a confident smile.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，角要怎么画才又直又好看？",
+          {
+            "ctx": "有点苦恼地问"
+          }
+        ],
+        [
+          "柚",
+          "拿出尺子，两步就能画好一个角！",
+          {
+            "ctx": "自信又亲切"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_step1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第一步，先画一个点作顶点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "从这个点出发，沿着尺子画一条射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "这条射线叫基准线！",
+          {
+            "ctx": "认真地复述"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第一步",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ru",
+          "type": "rect",
+          "x": 560,
+          "y": 945,
+          "w": 580,
+          "h": 64,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 900,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "tv",
+          "type": "text",
+          "text": "顶点",
+          "x": 230,
+          "y": 830,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "基准线",
+          "x": 600,
+          "y": 1060,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "一个点"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "show",
+          "obj": "tv"
+        },
+        {
+          "at": [
+            1,
+            "尺子"
+          ],
+          "do": "show",
+          "obj": "ru"
+        },
+        {
+          "at": [
+            1,
+            "画一条射线"
+          ],
+          "do": "set",
+          "obj": "r1",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "画一条射线"
+          ],
+          "delay": 0.9,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "基准线"
+          ],
+          "do": "hide",
+          "obj": "ru"
+        },
+        {
+          "at": [
+            2,
+            "基准线"
+          ],
+          "do": "show",
+          "obj": "tb",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_step2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第二步，从顶点再画一条射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两条射线不重合，就组成了一个角。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "我也画好一个角啦！",
+          {
+            "ctx": "开心又骄傲"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第二步",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ag",
+          "type": "angle",
+          "x": 300,
+          "y": 900,
+          "rot": 0,
+          "deg": 55,
+          "len": 520,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 900,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 900,
+          "x1": 0,
+          "y1": 0,
+          "x2": 298,
+          "y2": -426
+        },
+        {
+          "id": "tv",
+          "type": "text",
+          "text": "顶点",
+          "x": 230,
+          "y": 830,
+          "size": 52,
+          "color": "#e03131"
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "组成一个角",
+          "x": 540,
+          "y": 1080,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "再画"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "再画"
+          ],
+          "delay": 0.9,
+          "do": "set",
+          "obj": "r2",
+          "prop": "ext",
+          "v": 0.3,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一个角"
+          ],
+          "do": "show",
+          "obj": "ag"
+        },
+        {
+          "at": [
+            1,
+            "一个角"
+          ],
+          "do": "set",
+          "obj": "ag",
+          "prop": "fill",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "一个角"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "第二条线，我从旁边随便起笔。",
+          {
+            "ctx": "大大咧咧、很随意"
+          }
+        ],
+        [
+          "柚",
+          "不对，第二条射线也要从顶点出发。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 900,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0
+        },
+        {
+          "id": "bad",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 900,
+          "x1": 130,
+          "y1": -70,
+          "x2": 390,
+          "y2": -420,
+          "color": "#adb5bd",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 420,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 900,
+          "x1": 0,
+          "y1": 0,
+          "x2": 298,
+          "y2": -426,
+          "hidden": true
+        },
+        {
+          "id": "tv",
+          "type": "text",
+          "text": "从顶点出发",
+          "x": 300,
+          "y": 1020,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": [
+            0,
+            "随便起笔"
+          ],
+          "do": "show",
+          "obj": "bad"
+        },
+        {
+          "at": [
+            0,
+            "随便起笔"
+          ],
+          "do": "set",
+          "obj": "bad",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "hide",
+          "obj": "bad"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "出发"
+          ],
+          "do": "show",
+          "obj": "tv",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "delay": 0.8,
+          "do": "set",
+          "obj": "r2",
+          "prop": "ext",
+          "v": 0.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：先画顶点和基准线，再从顶点画第二条射线。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "用尺子画角",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "① 画一个点作顶点",
+            "② 画一条射线作基准线",
+            "③ 从顶点再画一条射线"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "基准线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "第二条射线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100,
+      "lines": [
+        [
+          "柚",
+          "考考你：画第二条射线，要从哪里起笔？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "从顶点起笔，还不能和基准线重合！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：从哪里起笔？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 880,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "qm",
+          "type": "text",
+          "text": "？",
+          "x": 560,
+          "y": 600,
+          "size": 110,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 300,
+          "y": 880,
+          "x1": 0,
+          "y1": 0,
+          "x2": 180,
+          "y2": -400,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "从顶点起笔",
+          "x": 540,
+          "y": 1100,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1100,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r1",
+          "prop": "ext",
+          "v": 0.3
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "hide",
+          "obj": "qm"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "起笔"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "重合"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "从顶点"
+          ],
+          "delay": 0.8,
+          "do": "set",
+          "obj": "r2",
+          "prop": "ext",
+          "v": 0.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same tidy study desk by a sunny window. On the sheet of white paper a simple pencil drawing of an open V shape made of two straight lines meeting at one point. The bunny girl and the penguin stand behind the desk smiling, the penguin holding the pencil and the plain wooden ruler",
+      "action": "The bunny girl points at the drawing and talks happily, then the penguin raises the pencil and cheers.",
+      "lines": [
+        [
+          "柚",
+          "一个点，两条射线，角就画好啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们来认识直角！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

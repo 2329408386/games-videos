@@ -1,0 +1,1019 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "平行四边形和梯形",
+  "ep_title": "垂直和垂足",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 平行四边形和梯形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school playground with a tall straight flagpole standing on flat ground. The penguin stands at the foot of the flagpole looking up, the bunny girl beside him spreading her arms like a square corner",
+      "action": "The penguin looks up the flagpole and then down at the ground, amazed. The bunny girl makes a square corner with her arms and explains.",
+      "lines": [
+        [
+          "墨",
+          "旗杆和地面相交，交出来的角好正啊！",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "那是直角！相交成直角，就是互相垂直。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "两条直线相交成直角，就说这两条直线互相垂直。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "其中一条直线，叫做另一条直线的垂线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "互相垂直",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 760,
+          "x1": -260,
+          "y1": 0,
+          "x2": 260,
+          "y2": 0,
+          "ext": 0.6
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 760,
+          "x1": 0,
+          "y1": 200,
+          "x2": 0,
+          "y2": -200,
+          "ext": 0.5,
+          "k": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 760,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "hidden": true,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "a",
+          "x": 940,
+          "y": 710,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "b",
+          "x": 590,
+          "y": 460,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "b 是 a 的垂线",
+          "x": 540,
+          "y": 1140,
+          "size": 66,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相交"
+          ],
+          "do": "show",
+          "obj": "b",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "相交"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "相交"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            0,
+            "直角"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "垂线"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_foot",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "这两条直线的交点，叫做垂足。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "垂足就是它们碰在一起的那个点！",
+          {
+            "ctx": "认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "垂足",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 760,
+          "x1": -260,
+          "y1": 0,
+          "x2": 260,
+          "y2": 0,
+          "ext": 0.6
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 760,
+          "x1": 0,
+          "y1": 200,
+          "x2": 0,
+          "y2": -200,
+          "ext": 0.5,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 760,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "o",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 760,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "垂足",
+          "x": 330,
+          "y": 900,
+          "size": 72,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 370,
+          "y1": 860,
+          "x2": 510,
+          "y2": 785,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "交点"
+          ],
+          "do": "show",
+          "obj": "o",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "垂足"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "垂足"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "那个点"
+          ],
+          "do": "pulse",
+          "obj": "o"
+        }
+      ]
+    },
+    {
+      "id": "04_sym",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "直线a和直线b互相垂直，记作这样。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "读作：a垂直于b！",
+          {
+            "ctx": "认真地读"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "记作 · 读作",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 680,
+          "x1": -220,
+          "y1": 0,
+          "x2": 220,
+          "y2": 0,
+          "ext": 0.6
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 680,
+          "x1": 0,
+          "y1": 180,
+          "x2": 0,
+          "y2": -180,
+          "ext": 0.5,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 680,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "a",
+          "x": 940,
+          "y": 630,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "b",
+          "x": 590,
+          "y": 440,
+          "size": 60,
+          "color": "#e8590c"
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "a ⊥ b",
+          "x": 540,
+          "y": 1040,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "rd",
+          "type": "text",
+          "text": "读作：a 垂直于 b",
+          "x": 540,
+          "y": 1170,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "记作"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "垂直于"
+          ],
+          "do": "show",
+          "obj": "rd",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这两条直线也相交了，它们互相垂直吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "相交不一定垂直，要相交成直角才行。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "这里是七十度，不是直角。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "相交 ≠ 垂直",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 760,
+          "x1": -260,
+          "y1": 0,
+          "x2": 260,
+          "y2": 0,
+          "ext": 0.6
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 760,
+          "x1": -68,
+          "y1": 188,
+          "x2": 68,
+          "y2": -188,
+          "ext": 0.5,
+          "color": "#e8590c"
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "70°",
+          "x": 680,
+          "y": 690,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 450,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "要相交成直角",
+          "x": 540,
+          "y": 1120,
+          "size": 70,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相交"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "直角"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "七十度"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "长方形相邻的两条边，就互相垂直。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "四个角都是直角，处处都有垂直！",
+          {
+            "ctx": "开心地发现"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：找垂直",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -300,
+              -200
+            ],
+            [
+              300,
+              -200
+            ],
+            [
+              300,
+              200
+            ],
+            [
+              -300,
+              200
+            ]
+          ],
+          "fill": "#fff3bf",
+          "color": "#868e96",
+          "right": []
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四个角"
+          ],
+          "do": "pulse",
+          "obj": "r"
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "怎么判断垂直？用三角尺的直角比一比。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "直角正好对上，就说明互相垂直。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：比一比",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 440,
+          "y": 900,
+          "x1": -300,
+          "y1": 0,
+          "x2": 400,
+          "y2": 0,
+          "ext": 0.3
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 440,
+          "y": 900,
+          "x1": 0,
+          "y1": 200,
+          "x2": 0,
+          "y2": -420,
+          "ext": 0.2,
+          "color": "#e8590c"
+        },
+        {
+          "id": "tr",
+          "type": "tri",
+          "x": 680,
+          "y": 700,
+          "size": 260,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 600,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "互相垂直",
+          "x": 760,
+          "y": 1080,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三角尺"
+          ],
+          "do": "show",
+          "obj": "tr"
+        },
+        {
+          "at": [
+            0,
+            "比一比"
+          ],
+          "do": "move",
+          "obj": "tr",
+          "x": 440,
+          "y": 900,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "对上"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "互相垂直"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：两条直线相交成直角就互相垂直，交点叫垂足。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "两条直线相交成直角",
+            "就说它们互相垂直",
+            "一条是另一条的垂线，交点叫垂足",
+            "记作 a⊥b，读作 a 垂直于 b"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相交成直角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "互相垂直"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "垂足"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "垂足"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：两条直线互相垂直，交点叫什么？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "交点叫垂足！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 700,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.6
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 700,
+          "x1": 0,
+          "y1": 180,
+          "x2": 0,
+          "y2": -180,
+          "ext": 0.5,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 700,
+          "rot": 0,
+          "deg": 90,
+          "len": 60,
+          "right": true,
+          "vk": 0,
+          "color": "rgba(0,0,0,0)"
+        },
+        {
+          "id": "qm",
+          "type": "text",
+          "text": "?",
+          "x": 470,
+          "y": 780,
+          "size": 90,
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "垂足",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1110,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground by the tall flagpole. The bunny girl and the penguin stand straight like the flagpole, then make a T shape together with their arms",
+      "action": "The penguin stands straight while the bunny girl holds her arm out flat, together making a T shape, then both laugh and wave.",
+      "lines": [
+        [
+          "柚",
+          "相交成直角，就是互相垂直！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看看哪条路最短！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

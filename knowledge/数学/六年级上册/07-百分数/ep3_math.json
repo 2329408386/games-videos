@@ -1,0 +1,1023 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "百分数",
+  "ep_title": "小数和百分数互化",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 百分数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A school sports day; the penguin and the bunny girl sit on a bench beside a running track, the penguin holds a clipboard and looks puzzled, the bunny girl leans over to look at the clipboard",
+      "action": "The penguin taps his clipboard and looks confused, then the bunny girl smiles and nods.",
+      "lines": [
+        [
+          "墨",
+          "零点三五和百分之三十五，哪个大呀？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "一样大！小数和百分数可以互相变。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_d2p",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "0.35 = {35/100} = 35%"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "a0",
+          "type": "text",
+          "text": "0",
+          "x": 438.0,
+          "y": 520,
+          "size": 140,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "3",
+          "x": 540.0,
+          "y": 520,
+          "size": 140,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "5",
+          "x": 642.0,
+          "y": 520,
+          "size": 140,
+          "color": "#4a3222"
+        },
+        {
+          "id": "adot",
+          "type": "text",
+          "text": "●",
+          "x": 489.0,
+          "y": 573.2,
+          "size": 39.2,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "apc",
+          "type": "text",
+          "text": "%",
+          "x": 747.0,
+          "y": 520,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "小数点向右移动两位，加上 %",
+          "x": 540,
+          "y": 800,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百分之三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "adot"
+        },
+        {
+          "at": [
+            1,
+            "向右移动两位"
+          ],
+          "do": "move",
+          "obj": "adot",
+          "x": 693.0,
+          "dur": 1.2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "向右移动两位"
+          ],
+          "do": "hide",
+          "obj": "a0",
+          "delay": 1.2
+        },
+        {
+          "at": [
+            1,
+            "百分号"
+          ],
+          "do": "show",
+          "obj": "apc",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分号"
+          ],
+          "do": "hide",
+          "obj": "adot"
+        },
+        {
+          "at": [
+            1,
+            "百分号"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "零点三五是一百分之三十五，就是百分之三十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "小数化百分数，小数点向右移动两位，再加上百分号。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b0",
+          "type": "text",
+          "text": "1",
+          "x": 452.0,
+          "y": 430,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "b1",
+          "type": "text",
+          "text": "2",
+          "x": 540.0,
+          "y": 430,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "b2",
+          "type": "text",
+          "text": "0",
+          "x": 628.0,
+          "y": 430,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "bdot",
+          "type": "text",
+          "text": "●",
+          "x": 496.0,
+          "y": 475.6,
+          "size": 33.6,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bpc",
+          "type": "text",
+          "text": "%",
+          "x": 718.0,
+          "y": 430,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c0",
+          "type": "text",
+          "text": "0",
+          "x": 408.0,
+          "y": 800,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "0",
+          "x": 496.0,
+          "y": 800,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "6",
+          "x": 584.0,
+          "y": 800,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "text": "8",
+          "x": 672.0,
+          "y": 800,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "cdot",
+          "type": "text",
+          "text": "●",
+          "x": 452.0,
+          "y": 845.6,
+          "size": 33.6,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "cpc",
+          "type": "text",
+          "text": "%",
+          "x": 762.0,
+          "y": 800,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "位数不够，用 0 补足",
+          "x": 540,
+          "y": 590,
+          "size": 48,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bdot"
+        },
+        {
+          "at": [
+            0,
+            "补零"
+          ],
+          "do": "show",
+          "obj": "b2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "补零"
+          ],
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "补零"
+          ],
+          "do": "move",
+          "obj": "bdot",
+          "x": 672.0,
+          "dur": 1.0,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "百分之一百二十"
+          ],
+          "do": "hide",
+          "obj": "bdot"
+        },
+        {
+          "at": [
+            0,
+            "百分之一百二十"
+          ],
+          "do": "show",
+          "obj": "bpc",
+          "sfx": "pop"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cdot"
+        },
+        {
+          "at": [
+            1,
+            "百分之六点八"
+          ],
+          "do": "move",
+          "obj": "cdot",
+          "x": 628.0,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "百分之六点八"
+          ],
+          "do": "hide",
+          "obj": "c0",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "百分之六点八"
+          ],
+          "do": "hide",
+          "obj": "c1",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "百分之六点八"
+          ],
+          "do": "show",
+          "obj": "cpc",
+          "delay": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一点二呢？位数不够就补零，是百分之一百二十。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "零点零六八，是百分之六点八。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_p2d",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d0",
+          "type": "text",
+          "text": "0",
+          "x": 438.0,
+          "y": 450,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "4",
+          "x": 540.0,
+          "y": 450,
+          "size": 140,
+          "color": "#4a3222"
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "2",
+          "x": 642.0,
+          "y": 450,
+          "size": 140,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ddot",
+          "type": "text",
+          "text": "●",
+          "x": 693.0,
+          "y": 503.2,
+          "size": 39.2,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dpc",
+          "type": "text",
+          "text": "%",
+          "x": 747.0,
+          "y": 450,
+          "size": 140,
+          "color": "#e03131"
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "0",
+          "x": 438.0,
+          "y": 820,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "0",
+          "x": 540.0,
+          "y": 820,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "5",
+          "x": 642.0,
+          "y": 820,
+          "size": 140,
+          "color": "#4a3222"
+        },
+        {
+          "id": "edot",
+          "type": "text",
+          "text": "●",
+          "x": 693.0,
+          "y": 873.2,
+          "size": 39.2,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "epc",
+          "type": "text",
+          "text": "%",
+          "x": 747.0,
+          "y": 820,
+          "size": 140,
+          "color": "#e03131"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "去掉 %，小数点向左移动两位",
+          "x": 540,
+          "y": 1080,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "去掉百分号"
+          ],
+          "do": "hide",
+          "obj": "dpc"
+        },
+        {
+          "at": [
+            0,
+            "去掉百分号"
+          ],
+          "do": "show",
+          "obj": "ddot"
+        },
+        {
+          "at": [
+            0,
+            "向左移动两位"
+          ],
+          "do": "move",
+          "obj": "ddot",
+          "x": 489.0,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "零点四二"
+          ],
+          "do": "show",
+          "obj": "d0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之五"
+          ],
+          "do": "hide",
+          "obj": "epc"
+        },
+        {
+          "at": [
+            1,
+            "百分之五"
+          ],
+          "do": "show",
+          "obj": "edot"
+        },
+        {
+          "at": [
+            1,
+            "百分之五"
+          ],
+          "do": "move",
+          "obj": "edot",
+          "x": 489.0,
+          "dur": 1.0,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "补零"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零点零五"
+          ],
+          "do": "show",
+          "obj": "e0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "百分之四十二，去掉百分号，向左移动两位，是零点四二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "百分之五，往左移两位不够，补零，是零点零五！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "8% = 0.8"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 450,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "8% = [r]0.08[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 800,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "0.8 = 80%",
+          "x": 540,
+          "y": 1020,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点八"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "零点零八"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点零八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "百分之八十"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "百分之八，就是零点八！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，要移两位，补零是零点零八；零点八是百分之八十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "230% = [r]2.3[/]",
+            "0.9 = [r]90%[/]"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 260
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二点三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之九十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "百分之二百三十，小数点左移两位，是二点三。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "零点九，右移两位补个零，是百分之九十。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "小数 → 百分数：",
+            "小数点向右移两位，加%",
+            "百分数 → 小数：",
+            "去掉%，小数点向左移两位"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "小数化百分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "向右"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分数化小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "向左"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：小数化百分数，小数点向右移两位加百分号；百分数化小数，去掉百分号向左移两位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "0.07 = ?%",
+          "x": 540,
+          "y": 540,
+          "size": 110,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "7%",
+          "x": 540,
+          "y": 860,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "百分之七"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "百分之七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：零点零七化成百分数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "小数点右移两位，是百分之七！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sports day bench beside the running track; the penguin and the bunny girl give each other a high five and laugh",
+      "action": "The two friends give a high five, the bunny girl speaks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "小数点移两位，小数百分数轻松换！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学分数和百分数互化！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

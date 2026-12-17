@@ -1,0 +1,1239 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "认识立体图形",
+  "ep_title": "圆柱和球",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 认识立体图形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright playroom with a smooth wooden floor; a shiny tin can lies on its side and a red rubber ball sits nearby; the penguin crouches behind the can, the bunny girl kneels behind the ball",
+      "action": "The penguin gently pushes the tin can and it rolls straight forward; the bunny girl pushes the ball and it rolls away in a different direction; both look surprised.",
+      "lines": [
+        [
+          "墨",
+          "罐子和皮球，都会滚！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "可它们滚得不一样哦！",
+          {
+            "ctx": "神秘"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_cyl",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cy",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 220,
+          "hr": 1.2,
+          "color": "#63e6be",
+          "x": 540,
+          "y": 560
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "直直的",
+          "x": 230,
+          "y": 460,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "上下一样粗",
+          "x": 850,
+          "y": 640,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "text": "上下两个圆面，大小一样",
+          "x": 540,
+          "y": 950,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 380,
+          "y1": 400,
+          "x2": 380,
+          "y2": 720,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直直的"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "直直的"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "一样粗"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "圆面"
+          ],
+          "do": "set",
+          "obj": "cy",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大小一样"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆柱直直的，上下一样粗。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "上下两个圆面，大小一样。"
+        ]
+      ]
+    },
+    {
+      "id": "03_roll",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb1",
+          "type": "poly",
+          "x": 290,
+          "y": 600,
+          "pts": [
+            [
+              -150.0,
+              -60.0
+            ],
+            [
+              270.0,
+              -60.0
+            ],
+            [
+              150.0,
+              60.0
+            ],
+            [
+              -270.0,
+              60.0
+            ]
+          ],
+          "fill": "#e9c48f",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "tb2",
+          "type": "poly",
+          "x": 790,
+          "y": 600,
+          "pts": [
+            [
+              -150.0,
+              -60.0
+            ],
+            [
+              270.0,
+              -60.0
+            ],
+            [
+              150.0,
+              60.0
+            ],
+            [
+              -270.0,
+              60.0
+            ]
+          ],
+          "fill": "#e9c48f",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "c1",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 120,
+          "hr": 1.8,
+          "color": "#63e6be",
+          "x": 290,
+          "y": 575,
+          "spin": 90
+        },
+        {
+          "id": "c2",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 120,
+          "hr": 1.2,
+          "color": "#63e6be",
+          "x": 790,
+          "y": 530
+        },
+        {
+          "id": "u1",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 560,
+          "x2": 370,
+          "y2": 420,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "arrow",
+          "x1": 250,
+          "y1": 600,
+          "x2": 210,
+          "y2": 740,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "平放：能滚动",
+          "x": 290,
+          "y": 860,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "立着：不能滚",
+          "x": 790,
+          "y": 860,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 790,
+          "y": 380,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平放"
+          ],
+          "do": "pulse",
+          "obj": "c1"
+        },
+        {
+          "at": [
+            0,
+            "能滚动"
+          ],
+          "do": "show",
+          "obj": "u1",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "能滚动"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "能滚动"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            1,
+            "立起来"
+          ],
+          "do": "pulse",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            1,
+            "滚不动"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "滚不动"
+          ],
+          "do": "show",
+          "obj": "l2"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "平放在桌上，圆柱能滚动。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "立起来，就滚不动了！",
+          {
+            "ctx": "发现了"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_sphere",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sp",
+          "type": "solid",
+          "kind": "sphere",
+          "size": 200,
+          "color": "#ff6b6b",
+          "x": 540,
+          "y": 610
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "圆圆的，很光滑",
+          "x": 540,
+          "y": 260,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "往哪边都能滚",
+          "x": 540,
+          "y": 1010,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a0",
+          "type": "arrow",
+          "x1": 690,
+          "y1": 610,
+          "x2": 800,
+          "y2": 610,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 646,
+          "y1": 716,
+          "x2": 724,
+          "y2": 794,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 760,
+          "x2": 540,
+          "y2": 870,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "arrow",
+          "x1": 434,
+          "y1": 716,
+          "x2": 356,
+          "y2": 794,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a4",
+          "type": "arrow",
+          "x1": 390,
+          "y1": 610,
+          "x2": 280,
+          "y2": 610,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a5",
+          "type": "arrow",
+          "x1": 434,
+          "y1": 504,
+          "x2": 356,
+          "y2": 426,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a6",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 460,
+          "x2": 540,
+          "y2": 350,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a7",
+          "type": "arrow",
+          "x1": 646,
+          "y1": 504,
+          "x2": 724,
+          "y2": 426,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "圆圆的"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "delay": 0.08
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "delay": 0.16
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a3",
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a4",
+          "delay": 0.32
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a5",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a6",
+          "delay": 0.48
+        },
+        {
+          "at": [
+            1,
+            "哪边"
+          ],
+          "do": "show",
+          "obj": "a7",
+          "delay": 0.56
+        },
+        {
+          "at": [
+            1,
+            "都能滚"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "球圆圆的，摸起来很光滑。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "放在桌上，往哪边都能滚。"
+        ]
+      ]
+    },
+    {
+      "id": "05_diff",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "poly",
+          "x": 290,
+          "y": 600,
+          "pts": [
+            [
+              -150.0,
+              -60.0
+            ],
+            [
+              270.0,
+              -60.0
+            ],
+            [
+              150.0,
+              60.0
+            ],
+            [
+              -270.0,
+              60.0
+            ]
+          ],
+          "fill": "#e9c48f",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "c1",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 120,
+          "hr": 1.8,
+          "color": "#63e6be",
+          "x": 290,
+          "y": 575,
+          "spin": 90
+        },
+        {
+          "id": "u1",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 560,
+          "x2": 370,
+          "y2": 420,
+          "color": "#e03131"
+        },
+        {
+          "id": "d1",
+          "type": "arrow",
+          "x1": 250,
+          "y1": 600,
+          "x2": 210,
+          "y2": 740,
+          "color": "#e03131"
+        },
+        {
+          "id": "sp",
+          "type": "solid",
+          "kind": "sphere",
+          "size": 120,
+          "color": "#ff6b6b",
+          "x": 790,
+          "y": 580
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "圆柱：一个方向",
+          "x": 290,
+          "y": 880,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "球：任意方向",
+          "x": 790,
+          "y": 880,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a0",
+          "type": "arrow",
+          "x1": 880,
+          "y1": 580,
+          "x2": 980,
+          "y2": 580,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 854,
+          "y1": 644,
+          "x2": 924,
+          "y2": 714,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 790,
+          "y1": 670,
+          "x2": 790,
+          "y2": 770,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "arrow",
+          "x1": 726,
+          "y1": 644,
+          "x2": 656,
+          "y2": 714,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a4",
+          "type": "arrow",
+          "x1": 700,
+          "y1": 580,
+          "x2": 600,
+          "y2": 580,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a5",
+          "type": "arrow",
+          "x1": 726,
+          "y1": 516,
+          "x2": 656,
+          "y2": 446,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a6",
+          "type": "arrow",
+          "x1": 790,
+          "y1": 490,
+          "x2": 790,
+          "y2": 390,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a7",
+          "type": "arrow",
+          "x1": 854,
+          "y1": 516,
+          "x2": 924,
+          "y2": 446,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个方向"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一个方向"
+          ],
+          "do": "pulse",
+          "obj": "u1"
+        },
+        {
+          "at": [
+            0,
+            "一个方向"
+          ],
+          "do": "pulse",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a1",
+          "delay": 0.06
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a3",
+          "delay": 0.18
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a4",
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a5",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a6",
+          "delay": 0.36
+        },
+        {
+          "at": [
+            1,
+            "哪个方向"
+          ],
+          "do": "show",
+          "obj": "a7",
+          "delay": 0.42
+        },
+        {
+          "at": [
+            2,
+            "任意方向"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "平放的圆柱，只能朝一个方向滚。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "球呢，往哪个方向都能滚！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "对，球能向任意方向滚动。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -190.0,
+              -70.0
+            ],
+            [
+              310.0,
+              -70.0
+            ],
+            [
+              190.0,
+              70.0
+            ],
+            [
+              -310.0,
+              70.0
+            ]
+          ],
+          "fill": "#e9c48f",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "c2",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 160,
+          "hr": 1.2,
+          "color": "#63e6be",
+          "x": 540,
+          "y": 560
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "立着能滚？",
+          "x": 540,
+          "y": 320,
+          "size": 66,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 320,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "圆面贴着桌子，滚不动",
+          "x": 540,
+          "y": 900,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "立着"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "圆面"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "圆面"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "滚不动"
+          ],
+          "do": "pulse",
+          "obj": "c2"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "圆柱立着，也能滚！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "立着放，圆面贴着桌子，滚不动。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "圆柱：上下一样粗，",
+            "平放能滚，立着不能滚。",
+            "球：圆圆的，",
+            "能向任意方向滚动。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "圆柱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "立着"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "球"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "哪边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：圆柱平放能滚，立着不能滚；球往哪边都能滚。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "s0",
+          "type": "solid",
+          "kind": "cube",
+          "size": 140,
+          "color": "#748ffc",
+          "x": 230,
+          "y": 560
+        },
+        {
+          "id": "s1",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 130,
+          "hr": 1.2,
+          "color": "#63e6be",
+          "x": 540,
+          "y": 560
+        },
+        {
+          "id": "s2",
+          "type": "solid",
+          "kind": "sphere",
+          "size": 140,
+          "color": "#ff6b6b",
+          "x": 850,
+          "y": 560
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "球",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "球"
+          ],
+          "do": "set",
+          "obj": "s2",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "球"
+          ],
+          "do": "pulse",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            1,
+            "球"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "球"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：哪个往哪边都能滚？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "是球！球能向任意方向滚。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright playroom; the bunny girl and the penguin sit on the floor rolling the red ball back and forth to each other, the tin can standing upright beside them",
+      "action": "The penguin rolls the ball to the bunny girl, she catches it and waves to the camera with a big smile.",
+      "lines": [
+        [
+          "柚",
+          "圆柱平放能滚，球到处都能滚！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，用积木拼一拼！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "通分",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A garden table with two identical tall glasses of lemonade, one filled a bit higher than the other, the bunny girl holds one glass and the penguin holds the other, comparing them side by side",
+      "action": "The penguin lifts his glass next to the bunny girl's glass and squints, then the bunny girl smiles and nods.",
+      "lines": [
+        [
+          "墨",
+          "三分之二和四分之三，分母不一样，怎么比大小？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "先通分，变成分母相同的分数就好比啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "异分母",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "{2/3}　　{3/4}"
+          ],
+          "fs": 110,
+          "lh": 230
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 640,
+          "x2": 540,
+          "y2": 760,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "同分母",
+          "x": 540,
+          "y": 840,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "{8/12}　　{9/12}"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 230
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "同分母分数"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            0,
+            "同分母分数"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同分母分数"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "通分"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把异分母分数分别化成和原来相等的同分母分数，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "这就叫做通分。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_how",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "text",
+          "text": "3 和 4 的最小公倍数是 12",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "{2/3} = {2×4/3×4} = [r]{8/12}[/]",
+            "{3/4} = {3×3/4×3} = [b]{9/12}[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 260
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "{9/12} > {8/12}，所以 {3/4} > {2/3}"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最小公倍数"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二分之八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二分之九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四分之三大"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三和四的最小公倍数是十二，用它作公分母。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "三分之二等于十二分之八，四分之三等于十二分之九。"
+        ],
+        [
+          "墨",
+          "十二分之九大，所以四分之三大！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_bar",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 580,
+          "y": 400,
+          "w": 760,
+          "h": 150,
+          "cols": 3,
+          "rows": 1
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 580,
+          "y": 640,
+          "w": 760,
+          "h": 150,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "fa",
+          "type": "math",
+          "x": 130,
+          "y": 400,
+          "lines": [
+            "{2/3}"
+          ],
+          "fs": 76,
+          "lh": 160
+        },
+        {
+          "id": "fb",
+          "type": "math",
+          "x": 130,
+          "y": 640,
+          "lines": [
+            "{3/4}"
+          ],
+          "fs": 76,
+          "lh": 160
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "都分成 12 份：8 份和 9 份"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0,
+            1
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 0.01,
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            0,
+            "再细分"
+          ],
+          "do": "split",
+          "obj": "a",
+          "cols": 12
+        },
+        {
+          "at": [
+            0,
+            "再细分"
+          ],
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "再细分"
+          ],
+          "do": "split",
+          "obj": "b",
+          "cols": 12
+        },
+        {
+          "at": [
+            0,
+            "再细分"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "dur": 0.01,
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            1,
+            "八份"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "用纸条看：把两张纸条都再细分成十二份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "一张涂了八份，一张涂了九份，一看就知道！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "text",
+          "text": "6 和 9 的最小公倍数是 18",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "{5/6} = {5×3/6×3} = [r]{15/18}[/]",
+            "{4/9} = {4×2/9×2} = [b]{8/18}[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 260
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十八分之十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八分之八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "再来一组：六分之五和九分之四呢？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "最小公倍数是十八，化成十八分之十五和十八分之八。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 430,
+          "lines": [
+            "{2/3} = {2/12}"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 430,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "{2/3} = {2×4/3×4} = [g]{8/12}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 760,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "分母乘几，分子也要乘几",
+          "x": 540,
+          "y": 1020,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二分之二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分子也要乘四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二分之八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十二分之八"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "通分只改分母：三分之二变成十二分之二！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，分母乘四，分子也要乘四，是十二分之八。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "把异分母分数分别化成和原来",
+            "分数相等的同分母分数，叫做通分",
+            "一般用分母的最小公倍数作公分母",
+            "分子和分母要同时乘相同的数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "异分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "叫做通分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最小公倍数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "公分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：异分母分数化成相等的同分母分数叫做通分，一般用分母的最小公倍数作公分母。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "通分：{1/4} 和 {5/6}"
+          ],
+          "fs": 90,
+          "lh": 200,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "[r]{3/12}[/] 和 [r]{10/12}[/]"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "十二分之三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二分之十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四分之一和六分之五，通分后是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "公分母是十二，是十二分之三和十二分之十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same garden table; the two lemonade glasses now stand next to a measuring cup, the bunny girl and the penguin clink their glasses happily",
+      "action": "The two friends clink their glasses, the bunny girl speaks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "分母不同先通分，比大小就容易啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学习分数和小数的互化！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

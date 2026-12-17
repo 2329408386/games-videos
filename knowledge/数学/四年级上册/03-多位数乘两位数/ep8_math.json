@@ -1,0 +1,643 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "多位数乘两位数",
+  "ep_title": "乘法估算",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 多位数乘两位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school gate where a tour bus is parked. The penguin wears a small backpack and a sun hat, holding a ticket envelope; the bunny girl stands beside him with a small wallet, both ready for a spring outing",
+      "action": "The penguin waves the envelope and asks a question with a worried face. The bunny girl smiles and raises one finger, thinking quickly.",
+      "lines": [
+        [
+          "墨",
+          "春游要买门票，不用算准，只想知道大约多少钱。",
+          {
+            "ctx": "好奇又着急"
+          }
+        ],
+        [
+          "柚",
+          "那就用估算，又快又方便！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_est",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "198 × 21 ≈ ?",
+          "x": 540,
+          "y": 330,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 84,
+          "lines": [
+            "198 ≈ [b]200[/]",
+            "21 ≈ [o]20[/]",
+            "[b]200[/] × [o]20[/] = [r]4000[/]",
+            "198 × 21 ≈ [r]4000[/]"
+          ],
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "接近二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "接近二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于四千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "大约是四千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "大约是四千"
+          ],
+          "do": "text",
+          "obj": "tt",
+          "text": "198 × 21 ≈ 4000",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百九十八接近二百，二十一接近二十。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二百乘二十等于四千，所以大约是四千。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "198 ≈ 100　100 × 20 = 2000",
+          "x": 540,
+          "y": 480,
+          "size": 66
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "fs": 66,
+          "lines": [
+            "198 ≈ [b]200[/]　200 × 20 = [r]4000[/]"
+          ],
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "估成最接近的整十、整百数",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "更接近二百"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "整百数"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把一百九十八估成一百，大约是两千！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，一百九十八更接近二百，要估成和它接近的整百数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_enough",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "38 元 × 29 人，带 1200 元够吗？",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "fs": 76,
+          "lines": [
+            "38 ≈ [b]40[/]　29 ≈ [b]30[/]",
+            "40 × 30 = 1200",
+            "两个数都[r]估大[/]了",
+            "实际 < 1200，[g]够[/]！"
+          ],
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "估大了"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "所以够"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "所以够"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "门票每张三十八元，二十九人，带一千二百元够吗？",
+          {
+            "ctx": "担心地问"
+          }
+        ],
+        [
+          "柚",
+          "三十八估成四十，二十九估成三十，四十乘三十是一千二百。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "两个数都估大了，实际比一千二百少，所以够！",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "每箱 52 瓶 × 41 箱，超过 2000 瓶吗？",
+          "x": 540,
+          "y": 330,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "fs": 76,
+          "lines": [
+            "52 ≈ [b]50[/]　41 ≈ [b]40[/]",
+            "两个数都[o]估小[/]了",
+            "50 × 40 = 2000",
+            "实际 > 2000，[g]超过[/]！"
+          ],
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "都估小了"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都估小了"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "两千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比两千多"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，五十二和四十一都估小了：",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "墨",
+          "五十乘四十是两千，实际比两千多，超过啦！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_board",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 56,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 把乘数估成接近的整十、整百数",
+            "② 再口算",
+            "③ 想一想：估大了还是估小了"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整百数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再口算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "估小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：把乘数估成接近的整十、整百数，再口算，还要想想是估大还是估小。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "302 × 19 ≈ ?",
+          "x": 540,
+          "y": 620,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "6000",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "六千"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六千"
+          ],
+          "do": "text",
+          "obj": "m",
+          "text": "302 × 19 ≈ 6000"
+        },
+        {
+          "at": [
+            1,
+            "六千"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三百零二乘十九，大约是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三百乘二十，大约是六千！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "A sunny green park with blooming flowers on a spring outing. The bunny girl and the penguin wear small backpacks and sun hats, waving happily at the camera",
+      "action": "The two friends wave happily; the penguin talks cheerfully, then the bunny girl smiles and nods.",
+      "lines": [
+        [
+          "墨",
+          "钱带够了，春游出发啦！",
+          {
+            "ctx": "兴奋、开心"
+          }
+        ],
+        [
+          "柚",
+          "估算又快又好用，生活里常常用得上！",
+          {
+            "ctx": "温柔地总结"
+          }
+        ]
+      ]
+    }
+  ]
+}

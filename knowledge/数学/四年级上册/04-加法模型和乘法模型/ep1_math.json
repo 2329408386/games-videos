@@ -1,0 +1,1181 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "加法模型和乘法模型",
+  "ep_title": "总量和分量",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 加法模型和乘法模型",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom reading corner with two small wooden bookshelves side by side, one full of colorful storybooks and one full of science books with planets and dinosaurs on the covers. The penguin stands between the shelves with his flippers spread wide; the bunny girl sits on a floor cushion holding a notebook",
+      "action": "The penguin points at one shelf and then the other and asks, then the bunny girl stands up and answers happily.",
+      "lines": [
+        [
+          "墨",
+          "图书角有故事书和科技书，一共有多少本呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "这就要用到总量和分量的关系啦！",
+          {
+            "ctx": "开心、有把握"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_model",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 840,
+          "h": 110,
+          "parts": [
+            [
+              0,
+              0,
+              0.63,
+              1
+            ],
+            [
+              0.63,
+              0,
+              1,
+              1
+            ]
+          ],
+          "c0": "#ffa94d",
+          "c1": "#74c0fc",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "故事书 128本",
+          "x": 384.6,
+          "y": 450,
+          "size": 50,
+          "color": "#d9480f",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "科技书 75本",
+          "x": 804.6,
+          "y": 450,
+          "size": 50,
+          "color": "#1864ab",
+          "hidden": true
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "分量",
+          "x": 384.6,
+          "y": 560,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "分量",
+          "x": 804.6,
+          "y": 560,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 670,
+          "x2": 130,
+          "y2": 670,
+          "hidden": true,
+          "color": "#7048e8"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 670,
+          "x2": 950,
+          "y2": 670,
+          "hidden": true,
+          "color": "#7048e8"
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "总量 ？本",
+          "x": 540,
+          "y": 745,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "[o]总量[/] = 分量 + 分量"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "故事书"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "at": [
+            0,
+            "故事书"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#74c0fc"
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            0,
+            "分量"
+          ],
+          "do": "show",
+          "obj": "pa",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分量"
+          ],
+          "do": "show",
+          "obj": "pb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "合起来"
+          ],
+          "do": "show",
+          "obj": "ar1"
+        },
+        {
+          "at": [
+            1,
+            "合起来"
+          ],
+          "do": "show",
+          "obj": "ar2"
+        },
+        {
+          "at": [
+            1,
+            "总量"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "总量等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "故事书一百二十八本，科技书七十五本，这两个是分量。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "合起来一共多少本，就是总量。"
+        ],
+        [
+          "墨",
+          "所以总量等于分量加分量！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 840,
+          "h": 110,
+          "parts": [
+            [
+              0,
+              0,
+              0.63,
+              1
+            ],
+            [
+              0.63,
+              0,
+              1,
+              1
+            ]
+          ],
+          "c0": "#ffa94d",
+          "c1": "#74c0fc",
+          "s0": 1,
+          "s1": 1
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "故事书 128本",
+          "x": 384.6,
+          "y": 410,
+          "size": 50,
+          "color": "#d9480f"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "科技书 75本",
+          "x": 804.6,
+          "y": 410,
+          "size": 50,
+          "color": "#1864ab"
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "分量",
+          "x": 384.6,
+          "y": 520,
+          "size": 44,
+          "color": "#fff"
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "分量",
+          "x": 804.6,
+          "y": 520,
+          "size": 44,
+          "color": "#fff"
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 630,
+          "x2": 130,
+          "y2": 630,
+          "color": "#7048e8"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 630,
+          "x2": 950,
+          "y2": 630,
+          "color": "#7048e8"
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "总量 ？本",
+          "x": 540,
+          "y": 705,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "128 + 75 = 203（本）",
+            "[o]分量[/] = 总量 − 分量"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#74c0fc"
+        },
+        {
+          "at": [
+            0,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "二百零三本"
+          ],
+          "do": "text",
+          "obj": "tot",
+          "text": "总量 203本"
+        },
+        {
+          "at": [
+            1,
+            "一个分量"
+          ],
+          "do": "pulse",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "减去"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百二十八加七十五，等于二百零三本。"
+        ],
+        [
+          "柚",
+          "知道总量和一个分量呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "那就用总量减去另一个分量！",
+          {
+            "ctx": "抢着答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 840,
+          "h": 110,
+          "parts": [
+            [
+              0,
+              0,
+              0.5244444444444445,
+              1
+            ],
+            [
+              0.5244444444444445,
+              0,
+              1,
+              1
+            ]
+          ],
+          "c0": "#ffa94d",
+          "c1": "#74c0fc",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "男生 236人",
+          "x": 340.26666666666665,
+          "y": 410,
+          "size": 50,
+          "color": "#d9480f",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "女生 ？人",
+          "x": 760.2666666666667,
+          "y": 410,
+          "size": 50,
+          "color": "#1864ab",
+          "hidden": true
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "分量",
+          "x": 340.26666666666665,
+          "y": 520,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "分量",
+          "x": 760.2666666666667,
+          "y": 520,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 630,
+          "x2": 130,
+          "y2": 630,
+          "hidden": true,
+          "color": "#7048e8"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 630,
+          "x2": 950,
+          "y2": 630,
+          "hidden": true,
+          "color": "#7048e8"
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "总量 450人",
+          "x": 540,
+          "y": 705,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "450 − 236 = 214（人）"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "四百五十人"
+          ],
+          "do": "show",
+          "obj": "ar1"
+        },
+        {
+          "at": [
+            0,
+            "四百五十人"
+          ],
+          "do": "show",
+          "obj": "ar2"
+        },
+        {
+          "at": [
+            0,
+            "四百五十人"
+          ],
+          "do": "show",
+          "obj": "tot",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "男生"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "at": [
+            0,
+            "男生"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            1,
+            "女生"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#74c0fc"
+        },
+        {
+          "at": [
+            1,
+            "女生"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            1,
+            "分量"
+          ],
+          "do": "show",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            1,
+            "分量"
+          ],
+          "do": "show",
+          "obj": "pb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二百一十四人"
+          ],
+          "do": "text",
+          "obj": "lb",
+          "text": "女生 214人"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四百五十人参加活动，男生二百三十六人。"
+        ],
+        [
+          "柚",
+          "女生是另一个分量，用总量减去男生。"
+        ],
+        [
+          "墨",
+          "四百五十减二百三十六，等于二百一十四人！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 480,
+          "w": 840,
+          "h": 110,
+          "parts": [
+            [
+              0,
+              0,
+              0.5625,
+              1
+            ],
+            [
+              0.5625,
+              0,
+              1,
+              1
+            ]
+          ],
+          "c0": "#ffa94d",
+          "c1": "#74c0fc",
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "卖了 ？个",
+          "x": 356.25,
+          "y": 370,
+          "size": 50,
+          "color": "#d9480f",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "剩下 140个",
+          "x": 776.25,
+          "y": 370,
+          "size": 50,
+          "color": "#1864ab",
+          "hidden": true
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "分量",
+          "x": 356.25,
+          "y": 480,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "分量",
+          "x": 776.25,
+          "y": 480,
+          "size": 44,
+          "color": "#fff",
+          "hidden": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 590,
+          "x2": 130,
+          "y2": 590,
+          "hidden": true,
+          "color": "#7048e8"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 590,
+          "x2": 950,
+          "y2": 590,
+          "hidden": true,
+          "color": "#7048e8"
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "一共 320个",
+          "x": 540,
+          "y": 665,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 820,
+          "lines": [
+            "320 + 140 = 460"
+          ],
+          "fs": 68,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 820,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 470,
+          "y": 1020,
+          "lines": [
+            "320 − 140 = 180（个）"
+          ],
+          "fs": 68,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 1020,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "一共"
+          ],
+          "do": "show",
+          "obj": "ar1"
+        },
+        {
+          "at": [
+            0,
+            "一共"
+          ],
+          "do": "show",
+          "obj": "ar2"
+        },
+        {
+          "at": [
+            0,
+            "一共"
+          ],
+          "do": "show",
+          "obj": "tot"
+        },
+        {
+          "at": [
+            0,
+            "卖了"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "at": [
+            0,
+            "卖了"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            0,
+            "还剩"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#74c0fc"
+        },
+        {
+          "at": [
+            0,
+            "还剩"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            1,
+            "加"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "总量"
+          ],
+          "do": "pulse",
+          "obj": "tot",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            3,
+            "卖了"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "一百八十个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "一百八十个"
+          ],
+          "do": "text",
+          "obj": "la",
+          "text": "卖了 180个"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "苹果一共三百二十个，卖了一些，还剩一百四十个。"
+        ],
+        [
+          "墨",
+          "卖了多少？三百二十加一百四十！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，三百二十是总量，求分量要用减法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "三百二十减一百四十，卖了一百八十个。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 64,
+          "lines": [
+            "总量 = 分量 + 分量",
+            "分量 = 总量 − 分量"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分量加分量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "总量减分量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：总量等于分量加分量，分量等于总量减分量。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "一本书 260 页",
+            "看了 95 页，还剩多少页？"
+          ],
+          "fs": 60,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "260 − 95 = 165（页）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "还剩"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百六十五页"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一本书二百六十页，看了九十五页，还剩多少页？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二百六十减九十五，还剩一百六十五页！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy reading corner. The penguin and the bunny girl sit on floor cushions side by side, each reading a picture book, then look up at the camera smiling",
+      "action": "The bunny girl closes her book and talks happily, then the penguin raises his book and cheers.",
+      "lines": [
+        [
+          "柚",
+          "求总量用加法，求分量用减法！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学单价、数量和总价！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,891 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "小数的初步认识",
+  "ep_title": "小数的含义和组成",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 小数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright small supermarket aisle with shelves of colorful snacks and fruit, small blank price tags on the shelf edges. The penguin holds a shopping basket and squints at a price tag with curiosity; the bunny girl stands beside him pushing a little shopping cart, smiling",
+      "action": "The penguin points at a price tag and asks, puzzled. Then the bunny girl smiles and raises one finger, explaining cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "价签上的数中间有个小圆点，这是什么数呀？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "这是小数！今天我们来认识小数。",
+          {
+            "ctx": "轻快、开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_what",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "像三点四五、零点八五、二点六零、三十六点六，这样的数都是小数。",
+          {
+            "ctx": "耐心讲解，一个一个说"
+          }
+        ],
+        [
+          "柚",
+          "中间的小圆点，叫作小数点。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "3.45 元",
+          "x": 300,
+          "y": 400,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "0.85 米",
+          "x": 780,
+          "y": 400,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "2.60 元",
+          "x": 300,
+          "y": 560,
+          "size": 72,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "36.6 ℃",
+          "x": 780,
+          "y": 560,
+          "size": 72,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "3.45",
+          "x": 540,
+          "y": 850,
+          "cw": 150,
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 470,
+          "y1": 1080,
+          "x2": 470,
+          "y2": 960,
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "小数点",
+          "x": 640,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三点四五"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零点八五"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二点六零"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三十六点六"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小圆点"
+          ],
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            1,
+            "小数点"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "小数点"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "小数点"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_parts",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "小数由三部分组成：整数部分、小数点和小数部分。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三点四五，点前面的三是整数部分，后面的四五是小数部分。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "3.45",
+          "x": 540,
+          "y": 680,
+          "cw": 190,
+          "fs": 130,
+          "lfs": 50,
+          "groups": [
+            [
+              0,
+              0,
+              "整数部分",
+              "#e8590c"
+            ],
+            [
+              1,
+              1,
+              "小数点",
+              "#e03131"
+            ],
+            [
+              2,
+              3,
+              "小数部分",
+              "#1c7ed6"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小数点"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小数部分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "前面的三"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "后面"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四五"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四五"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "04_places",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "小数部分有几位数，它就是几位小数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三点四五是两位小数，三十六点六是一位小数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "零点八五也是两位小数！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "小数部分有几位，就是几位小数",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "b1",
+          "type": "boxes",
+          "text": "3.45",
+          "x": 540,
+          "y": 560,
+          "cw": 130,
+          "lfs": 44,
+          "groups": [
+            [
+              2,
+              3,
+              "两位小数",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "b2",
+          "type": "boxes",
+          "text": "36.6",
+          "x": 540,
+          "y": 830,
+          "cw": 130,
+          "lfs": 44,
+          "groups": [
+            [
+              3,
+              3,
+              "一位小数",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "b3",
+          "type": "boxes",
+          "text": "0.85",
+          "x": 540,
+          "y": 1100,
+          "cw": 130,
+          "lfs": 44,
+          "groups": [
+            [
+              2,
+              3,
+              "两位小数",
+              "#1c7ed6"
+            ]
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一位小数"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "零点八五"
+          ],
+          "do": "show",
+          "obj": "b3"
+        },
+        {
+          "at": [
+            2,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "b3",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "三十六点六有三个数字，是三位小数！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，只看小数点后面，只有一个六，是一位小数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "36.6",
+          "x": 540,
+          "y": 560,
+          "cw": 170,
+          "fs": 120,
+          "lfs": 50,
+          "groups": [
+            [
+              3,
+              3,
+              "一位小数",
+              "#2f9e44"
+            ]
+          ]
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "三位小数？",
+          "x": 540,
+          "y": 860,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "一位小数",
+          "x": 540,
+          "y": 1030,
+          "size": 70,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1030,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三位小数"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "小数点后面"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一个六"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一位小数"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一位小数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_zero",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "二点六零呢？小数部分是六和零，是两位小数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "原来末尾的零也要数上！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "2.60",
+          "x": 540,
+          "y": 620,
+          "cw": 170,
+          "fs": 120,
+          "lfs": 50,
+          "groups": [
+            [
+              2,
+              3,
+              "两位小数",
+              "#1c7ed6"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六和零"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "六和零"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "零"
+          ],
+          "do": "pulse",
+          "obj": "bx"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：小数由整数部分、小数点、小数部分组成，小数部分有几位，就是几位小数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "小数 = 整数部分 + 小数点 + 小数部分",
+            "“.” 叫作小数点",
+            "小数部分有几位，就是几位小数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小数部分组成"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几位小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：四十点二五是几位小数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "小数部分是二和五，是两位小数！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "40.25",
+          "x": 540,
+          "y": 620,
+          "cw": 150,
+          "lfs": 48,
+          "groups": [
+            [
+              3,
+              4,
+              "小数部分",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "两位小数",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "二和五"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright supermarket aisle. The penguin happily holds up a juice box and a snack bag, the bunny girl stands beside the shopping cart and gives a thumbs up, both smiling",
+      "action": "The penguin lifts his snacks and talks happily, then the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "墨",
+          "价签上的小数，我现在认识啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学小数怎么读、怎么写。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

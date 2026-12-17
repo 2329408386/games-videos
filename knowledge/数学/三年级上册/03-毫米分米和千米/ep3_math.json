@@ -1,0 +1,648 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "毫米、分米和千米",
+  "ep_title": "认识分米",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 毫米、分米和千米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. A long wooden student desk; the penguin bends over it holding a very short plain wooden ruler against the long edge of the desk, looking dizzy and confused. The bunny girl stands at the other end of the desk holding a longer plain wooden stick, smiling",
+      "action": "The penguin moves the short ruler along the desk again and again, then rubs his dizzy head and talks. The bunny girl laughs softly and lifts the longer stick.",
+      "lines": [
+        [
+          "墨",
+          "用厘米量课桌，一格一格数，我都数乱啦！",
+          {
+            "ctx": "晕乎乎、有点崩溃"
+          }
+        ],
+        [
+          "柚",
+          "让比厘米更大的单位来帮忙，它叫分米！",
+          {
+            "ctx": "轻快地笑着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_dm",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 620,
+          "cm": 10,
+          "u": 80,
+          "obj": {
+            "len": 10,
+            "color": "#ff922b",
+            "label": "1分米"
+          },
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "fs": 92,
+          "lh": 150,
+          "lines": [
+            "1分米 = [r]10[/]厘米",
+            "1dm = 10cm"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "r",
+          "prop": "objk",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "从零到十"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "objk",
+          "v": 1,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从零到十，这一段长度就是一分米。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一分米等于十厘米。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "分米用字母写成这样！",
+          {
+            "ctx": "得意地补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_m",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "1米",
+          "x": 540,
+          "y": 450,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 900,
+          "h": 100,
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "1分米",
+          "x": 135,
+          "y": 730,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "fs": 100,
+          "lines": [
+            "1米 = [r]10[/]分米"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "十个"
+          ],
+          "do": "split",
+          "obj": "bar",
+          "cols": 10,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "一分米"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            0,
+            "一分米"
+          ],
+          "do": "show",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "十分米"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一米里面，有十个这样的一分米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以一米等于十分米。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_order",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "o",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 84,
+          "lines": [
+            "毫米 < 厘米 < [r]分米[/] < 米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 76,
+          "lh": 130,
+          "lines": [
+            "1厘米 = 10毫米",
+            "1分米 = 10厘米",
+            "1米 = 10分米"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "o"
+        },
+        {
+          "at": [
+            0,
+            "又比米小"
+          ],
+          "do": "pulse",
+          "obj": "o",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "从小到大"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这么说，分米比厘米大，又比米小！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "对，从小到大是毫米、厘米、分米、米。",
+          {
+            "ctx": "开心地肯定，一个一个数"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "fs": 100,
+          "lines": [
+            "1米 = 100分米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 800,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "fs": 90,
+          "lines": [
+            "1米 = 100厘米"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十分米"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "十分米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "1米 = [g]10[/]分米"
+        },
+        {
+          "at": [
+            1,
+            "十分米"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一百厘米"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那一米就等于一百分米！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，一米等于十分米，等于一百厘米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "1分米 = 10厘米",
+            "1米 = 10分米",
+            "分米比厘米大，比米小"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一分米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分米比厘米大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一分米等于十厘米，一米等于十分米，分米比厘米大。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "fs": 104,
+          "lines": [
+            "3分米 = ？厘米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "30厘米",
+          "x": 480,
+          "y": 880,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 880,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "三十厘米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "三十厘米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三分米等于多少厘米？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "一分米是十厘米，三分米就是三十厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the long wooden student desk. The bunny girl and the penguin stand together beside the desk, the penguin holding the longer plain wooden stick proudly, both smiling at the camera",
+      "action": "The bunny girl gives a thumbs up and talks happily, then the penguin waves the stick and cheers.",
+      "lines": [
+        [
+          "柚",
+          "一分米等于十厘米，你记住了吗？",
+          {
+            "ctx": "开心地问观众"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们去认识更长的千米！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

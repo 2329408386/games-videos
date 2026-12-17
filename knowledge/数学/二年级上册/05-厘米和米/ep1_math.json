@@ -1,0 +1,834 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "厘米和米",
+  "ep_title": "认识厘米和米",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 厘米和米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy classroom. On a wooden desk lie one short yellow pencil and one small pink eraser; behind them is the tall classroom door. The penguin holds the short pencil up and looks from it to the tall door, puzzled; the bunny girl stands beside him, smiling and pointing at the door",
+      "action": "The penguin holds up the pencil, then looks at the tall door and scratches his head. The bunny girl smiles and points at the door, then at the pencil.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，量铅笔和量教室的门，用一样的单位吗？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "不一样哦！短的和长的，用的单位可不同呢。",
+          {
+            "ctx": "神秘地笑着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_cm",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 165,
+          "y": 700,
+          "cm": 5,
+          "u": 150,
+          "obj": {
+            "len": 1,
+            "color": "#ff8a3d",
+            "label": "1厘米"
+          },
+          "objk": 0,
+          "hidden": true
+        },
+        {
+          "id": "unit",
+          "type": "text",
+          "text": "厘米  →  cm",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "从零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "到一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "这么长"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "objk",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "字母"
+          ],
+          "do": "show",
+          "obj": "unit",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "指甲"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "直尺上，从零到一这么长，就是一厘米。",
+          {
+            "ctx": "耐心地讲解"
+          }
+        ],
+        [
+          "柚",
+          "厘米还可以用两个字母来写。"
+        ],
+        [
+          "墨",
+          "一厘米好短，和我的指甲差不多宽！",
+          {
+            "ctx": "惊奇地比划"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_short",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 760,
+          "cm": 10,
+          "u": 80,
+          "obj": {
+            "len": 8,
+            "color": "#fab005",
+            "label": "铅笔"
+          },
+          "objk": 0,
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "较短的  →  用厘米",
+          "x": 540,
+          "y": 1080,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "8厘米",
+          "x": 540,
+          "y": 470,
+          "size": 110,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "铅笔"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "objk",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            0,
+            "比较短"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八厘米"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 8
+        },
+        {
+          "at": [
+            1,
+            "八厘米"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "量铅笔、橡皮这些比较短的东西，通常用厘米。"
+        ],
+        [
+          "墨",
+          "这支铅笔，正好是八厘米长！",
+          {
+            "ctx": "开心地报数"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_m",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "st",
+          "type": "rect",
+          "x": 540,
+          "y": 560,
+          "w": 880,
+          "h": 90,
+          "cols": 10,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "hidden": true
+        },
+        {
+          "id": "one",
+          "type": "text",
+          "text": "1米",
+          "x": 540,
+          "y": 440,
+          "size": 90,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "unit",
+          "type": "text",
+          "text": "米  →  m",
+          "x": 540,
+          "y": 720,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "cm1",
+          "type": "rect",
+          "x": 104,
+          "y": 830,
+          "w": 9,
+          "h": 70,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "cml",
+          "type": "text",
+          "text": "← 1厘米",
+          "x": 230,
+          "y": 830,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "黑板",
+          "x": 330,
+          "y": 960,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "教室",
+          "x": 540,
+          "y": 960,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "text": "操场",
+          "x": 750,
+          "y": 960,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "较长的  →  用米",
+          "x": 540,
+          "y": 1100,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "st"
+        },
+        {
+          "at": [
+            0,
+            "黑板"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "教室"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比较长"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用米"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一米"
+          ],
+          "do": "show",
+          "obj": "one",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一米"
+          ],
+          "do": "pulse",
+          "obj": "st",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "字母"
+          ],
+          "do": "show",
+          "obj": "unit",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一厘米"
+          ],
+          "do": "show",
+          "obj": "cm1"
+        },
+        {
+          "at": [
+            2,
+            "一厘米"
+          ],
+          "do": "show",
+          "obj": "cml"
+        },
+        {
+          "at": [
+            2,
+            "好多"
+          ],
+          "do": "pulse",
+          "obj": "st",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "量黑板、教室、操场这些比较长的，通常用米。"
+        ],
+        [
+          "柚",
+          "这么长就是一米，米也有字母写法。"
+        ],
+        [
+          "墨",
+          "一米比一厘米，长了好多好多呀！",
+          {
+            "ctx": "张大嘴巴，很惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 110,
+          "lines": [
+            "铅笔长 18 米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 900,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 900,
+          "size": 140,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "要用厘米"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "要用厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "铅笔长 18 [g]厘米[/]"
+        },
+        {
+          "at": [
+            1,
+            "十八厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我的新铅笔，长十八米！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，铅笔那么短，要用厘米，是十八厘米。",
+          {
+            "ctx": "笑着温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "fs": 84,
+          "lines": [
+            "课桌高约 70（　　）",
+            "大树高约 8（　　）"
+          ],
+          "lh": 260,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "大树"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "填厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "课桌高约 70（[r]厘米[/]）",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "填米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "大树高约 8（[r]米[/]）",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来填一填：课桌高约七十，填什么？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "课桌不算长，填厘米！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "对！大树高约八，又高又长，就填米。",
+          {
+            "ctx": "开心地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "量较短的：用厘米（cm）",
+            "量较长的：用米（m）"
+          ],
+          "fs": 62
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "较短"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "较长"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：量较短的东西用厘米，量较长的东西用米。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 96,
+          "lines": [
+            "跳绳长约 2（　　）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "米",
+          "x": 540,
+          "y": 900,
+          "size": 150,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 900,
+          "size": 130,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "填米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "填米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "跳绳长约 2（[r]米[/]）"
+        },
+        {
+          "at": [
+            1,
+            "填米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一根跳绳长约二，填厘米还是米？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "跳绳比较长，填米！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom by the tall door. The bunny girl and the penguin stand side by side, smiling and giving each other a high five; a short yellow pencil lies on the desk beside them",
+      "action": "The bunny girl and the penguin give a high five and wave happily at the camera.",
+      "lines": [
+        [
+          "柚",
+          "短的用厘米，长的用米，记住啦！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学用直尺量长度！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

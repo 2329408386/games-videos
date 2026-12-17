@@ -1,0 +1,790 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "因数与倍数",
+  "ep_title": "和、差的奇偶性",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 因数与倍数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny picnic blanket in a park; the penguin holds a small basket with five red apples, the bunny girl holds a basket with three red apples",
+      "action": "The penguin lifts his basket and asks curiously; the bunny girl puts her basket next to his and answers.",
+      "lines": [
+        [
+          "墨",
+          "我有五个苹果，你有三个，合起来是奇数还是偶数？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们用小圆点摆一摆就知道！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_oo",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "ball",
+          "n": 5,
+          "cols": 3,
+          "size": 56,
+          "gap": 130,
+          "color": "#e03131",
+          "x": 290,
+          "y": 420
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "ball",
+          "n": 3,
+          "cols": 2,
+          "size": 56,
+          "gap": 130,
+          "color": "#1c7ed6",
+          "x": 790,
+          "y": 420
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "5（奇数）",
+          "x": 290,
+          "y": 610,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "3（奇数）",
+          "x": 790,
+          "y": 610,
+          "size": 50,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "items",
+          "kind": "ball",
+          "n": 8,
+          "cols": 4,
+          "size": 56,
+          "gap": 130,
+          "color": "#2f9e44",
+          "x": 540,
+          "y": 830,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "奇数 + 奇数 = [r]偶数[/]　5 + 3 = 8"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个两个配对"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            0,
+            "两个两个配对"
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            0,
+            "多出一个"
+          ],
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            2
+          ]
+        },
+        {
+          "at": [
+            0,
+            "多出一个"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            1
+          ],
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "凑成一对"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "偶数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "奇数两个两个配对，总会多出一个。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "两个奇数合起来，多出的两个正好凑成一对，"
+        ],
+        [
+          "墨",
+          "所以奇数加奇数等于偶数！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_add",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "偶数 + 偶数 = [r]偶数[/]",
+            "4 + 6 = 10"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "奇数 + 偶数 = [b]奇数[/]",
+            "5 + 4 = 9"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "偶数加偶数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "还是偶数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "奇数加偶数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是奇数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "偶数加偶数，全都能配对，还是偶数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "奇数加偶数，落单的那个还落单，是奇数！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "奇数 − 奇数 = [r]偶数[/]　9 − 5 = 4",
+            "偶数 − 偶数 = [r]偶数[/]　10 − 4 = 6",
+            "奇数 − 偶数 = [b]奇数[/]　9 − 4 = 5"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "奇减奇"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "偶减偶"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "奇减偶"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九减五"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "减法也一样：奇减奇、偶减偶得偶数，奇减偶得奇数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "九减五等于四，真的是偶数！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "相同为奇，不同为偶"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 550,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "[r]相同为偶[/]，[b]不同为奇[/]"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "o",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 940,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同为奇"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "说反啦"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "奇偶相同"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不同才是奇数"
+          ],
+          "do": "show",
+          "obj": "o",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我编了一句口诀：相同为奇，不同为偶！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "说反啦！两个数奇偶相同，和差是偶数；不同才是奇数。",
+          {
+            "ctx": "笑着纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "15 + 28 = ？"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "a2",
+          "type": "math",
+          "x": 540,
+          "y": 530,
+          "lines": [
+            "奇 + 偶 → 不同为奇 → [b]奇数[/]（43）"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "37 − 19 = ？"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "b2",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "奇 − 奇 → 相同为偶 → [r]偶数[/]（18）"
+          ],
+          "fs": 54,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五加二十八"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一奇一偶"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三十七减十九"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "两个奇数"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "不用算：十五加二十八，和是奇数还是偶数？",
+          {
+            "ctx": "提问"
+          }
+        ],
+        [
+          "墨",
+          "一奇一偶，不同为奇，是奇数！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "三十七减十九呢？",
+          {
+            "ctx": "追问"
+          }
+        ],
+        [
+          "墨",
+          "两个奇数，相同为偶，差是偶数！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "奇+奇=偶　偶+偶=偶　奇+偶=奇",
+            "奇−奇=偶　偶−偶=偶　奇−偶=奇",
+            "相同为偶，不同为奇"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "偶数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "奇数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：两个数奇偶相同，和与差是偶数；不同，就是奇数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "1 + 3 + 5 + 7 + 9",
+            "和是奇数还是偶数？"
+          ],
+          "fs": 68,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "奇+奇 → 偶，再 + 奇 → [r]奇数[/]（25）"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "前四个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是奇数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一加三加五加七加九，和是奇数还是偶数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "前四个配成两对是偶数，再加九，是奇数！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny picnic blanket in the park; the penguin and the bunny girl pour their apples into one big basket together and laugh",
+      "action": "The two friends cheer and wave happily at the camera, the bunny girl speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "相同为偶，不同为奇，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "因数与倍数单元，我们全学完啦！",
+          {
+            "ctx": "欢呼"
+          }
+        ]
+      ]
+    }
+  ]
+}

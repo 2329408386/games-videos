@@ -1,0 +1,786 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "1–6 表内除法",
+  "ep_title": "平均分的两种问题",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 1–6 表内除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table with a glass jar of twelve colorful wrapped candies and several small paper bags. The penguin holds the jar up; the bunny girl sits beside him holding two small paper bags",
+      "action": "The penguin shakes the candy jar and asks a question; then the bunny girl holds up the paper bags and asks another question with a playful smile.",
+      "lines": [
+        [
+          "墨",
+          "十二颗糖，每人三颗，能分给几人？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "要是平均分给三人，每人又是几颗呢？",
+          {
+            "ctx": "俏皮地追问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_parts",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "12颗糖，每人3颗，分给几人？",
+          "x": 540,
+          "y": 300,
+          "size": 58
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 560,
+          "n": 12,
+          "cols": 3,
+          "kind": "candy",
+          "size": 40,
+          "gap": 110,
+          "group": 3
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "fs": 90,
+          "lines": [
+            "12 ÷ 3 = 4（人）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "总数 ÷ 每份数 = 份数",
+          "x": 540,
+          "y": 1060,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三颗一圈"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二除以三"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "总数除以每份数"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先看第一题：每人三颗，分给几人？",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三颗一圈，十二除以三等于四，四人。",
+          {
+            "ctx": "一步一步"
+          }
+        ],
+        [
+          "柚",
+          "总数除以每份数，等于份数。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_each",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "12颗糖，平均分给3人，每人几颗？",
+          "x": 540,
+          "y": 300,
+          "size": 56
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 560,
+          "n": 12,
+          "cols": 4,
+          "kind": "candy",
+          "size": 40,
+          "gap": 110,
+          "group": 4
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "fs": 90,
+          "lines": [
+            "12 ÷ 3 = 4（颗）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "总数 ÷ 份数 = 每份数",
+          "x": 540,
+          "y": 1060,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分给三人"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二除以三"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "总数除以份数"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第二题：平均分给三人，每人几颗？",
+          {
+            "ctx": "轻快"
+          }
+        ],
+        [
+          "柚",
+          "每人四颗，十二除以三等于四。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "柚",
+          "总数除以份数，等于每份数。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "fs": 90,
+          "lines": [
+            "12 ÷ 3 = 4（[o]人[/]）"
+          ]
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "求份数",
+          "x": 540,
+          "y": 560,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "fs": 90,
+          "lines": [
+            "12 ÷ 3 = 4（[b]颗[/]）"
+          ]
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "求每份数",
+          "x": 540,
+          "y": 920,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "求人数"
+          ],
+          "do": "show",
+          "obj": "ta",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "求人数"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "每人几颗"
+          ],
+          "do": "show",
+          "obj": "tb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "每人几颗"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "咦，两道题的算式一样？",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "对，可一个求人数，一个求每人几颗。",
+          {
+            "ctx": "耐心解释"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "15个苹果，每人5个，分给几人？",
+          "x": 540,
+          "y": 300,
+          "size": 56
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 500,
+          "n": 15,
+          "cols": 5,
+          "kind": "apple",
+          "size": 34,
+          "gap": 95,
+          "group": 5
+        },
+        {
+          "id": "x",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 90,
+          "lines": [
+            "[r]15 × 5[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 760,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "fs": 90,
+          "lines": [
+            "15 ÷ 5 = 3（人）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五乘五"
+          ],
+          "do": "show",
+          "obj": "x"
+        },
+        {
+          "at": [
+            1,
+            "用除法"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十五除以五"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十五除以五"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "分给三人"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十五个苹果，每人五个，用十五乘五！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "平均分要用除法：十五除以五等于三，分给三人。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_check",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 100,
+          "lines": [
+            "20 ÷ 4 = 5",
+            "5 × 4 = 20"
+          ],
+          "lh": 170,
+          "build": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "被除数 = 商 × 除数",
+          "x": 540,
+          "y": 900,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 605,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "被除数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "被除数"
+          ],
+          "do": "show",
+          "obj": "f"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十除以四等于五，怎么知道算对了？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "商乘除数：五乘四等于二十，正好是被除数！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 700,
+          "w": 960,
+          "title": "记一记",
+          "lines": [
+            "总数 ÷ 每份数 = 份数",
+            "总数 ÷ 份数 = 每份数",
+            "被除数 = 商 × 除数"
+          ],
+          "fs": 64,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总数除以每份数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "总数除以份数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "被除数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：总数除以每份数等于份数，总数除以份数等于每份数。",
+          {
+            "ctx": "认真总结"
+          }
+        ],
+        [
+          "柚",
+          "被除数等于商乘除数。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "18朵花，每瓶插6朵，能插几瓶？",
+          "x": 540,
+          "y": 420,
+          "size": 56,
+          "hidden": true
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 660,
+          "n": 18,
+          "cols": 6,
+          "kind": "star",
+          "size": 34,
+          "gap": 95,
+          "group": 6,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 90,
+          "lines": [
+            "18 ÷ 6 = [o]3[/]（瓶）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 1000,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            1,
+            "十八除以六"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八除以六"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三瓶"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十八朵花，每瓶插六朵，能插几瓶？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十八除以六等于三，插三瓶！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom table. Three small paper bags each with four colorful candies peeking out stand in a row. The bunny girl and the penguin sit behind them, smiling",
+      "action": "The bunny girl hands a paper bag to the penguin and talks to the camera; then the penguin hugs the bag happily and waves.",
+      "lines": [
+        [
+          "柚",
+          "求份数、求每份数，都用除法！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学两步计算！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1081 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "厘米和米",
+  "ep_title": "认识线段和画线段",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 厘米和米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school playground. The penguin holds one end of a long soft jump rope that lies on the ground in wavy curves; the bunny girl holds the other end and is about to pull it straight. Both look at the wavy rope",
+      "action": "The penguin looks at the wavy rope and tilts his head, puzzled. Then the bunny girl steps back and pulls her end so the rope becomes straight and tight.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，这根绳子弯弯的，能量出多长吗？",
+          {
+            "ctx": "挠着头，疑惑"
+          }
+        ],
+        [
+          "柚",
+          "把它拉直，就变成一条线段啦！",
+          {
+            "ctx": "开心地拉直绳子"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_seg",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 640,
+          "x1": -350,
+          "y1": 0,
+          "x2": 350,
+          "y2": 0,
+          "k": 0
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "端点",
+          "x": 190,
+          "y": 740,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "端点",
+          "x": 890,
+          "y": 740,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "直直的",
+          "x": 540,
+          "y": 520,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "线段",
+          "x": 540,
+          "y": 950,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            0,
+            "线段"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "直的"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个端点"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个端点"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "小红点"
+          ],
+          "do": "pulse",
+          "obj": "e1",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "小红点"
+          ],
+          "do": "pulse",
+          "obj": "e2",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把绳子拉直，就可以看成一条线段。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "线段是直的，有两个端点。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "两头的小红点，就叫端点！",
+          {
+            "ctx": "开心地指着"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_measure",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 820,
+          "cm": 10,
+          "u": 80,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 140,
+          "y": 770,
+          "x1": 0,
+          "y1": 0,
+          "x2": 400,
+          "y2": 0,
+          "k": 0
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "5厘米",
+          "x": 540,
+          "y": 520,
+          "size": 110,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "长度"
+          ],
+          "do": "pulse",
+          "obj": "s",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "对准零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "对着五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 5,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "五厘米"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "线段还能量出长度，左端对准零。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "右端对着五，这条线段长五厘米！",
+          {
+            "ctx": "开心地读出来"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_judge",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s1",
+          "type": "geo",
+          "kind": "segment",
+          "x": 470,
+          "y": 400,
+          "x1": -280,
+          "y1": 0,
+          "x2": 280,
+          "y2": 0,
+          "k": 1
+        },
+        {
+          "id": "s2",
+          "type": "angle",
+          "x": 470,
+          "y": 600,
+          "rot": -150,
+          "deg": 120,
+          "len": 220,
+          "arc": false,
+          "vk": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "s3",
+          "type": "geo",
+          "kind": "ray",
+          "x": 470,
+          "y": 920,
+          "x1": -280,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "k": 1,
+          "ext": 0.4
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 120,
+          "y": 400,
+          "size": 64
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 120,
+          "y": 650,
+          "size": 64
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 120,
+          "y": 920,
+          "size": 64
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 400,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "no2",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 650,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "no3",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 920,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "第二条"
+          ],
+          "do": "show",
+          "obj": "no2",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "do": "show",
+          "obj": "no3",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "第一条"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "第一条"
+          ],
+          "do": "pulse",
+          "obj": "s1",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这三条，都是线段吧？",
+          {
+            "ctx": "得意地问"
+          }
+        ],
+        [
+          "柚",
+          "第二条弯了，不是直的；第三条只有一个端点。",
+          {
+            "ctx": "耐心地指出来"
+          }
+        ],
+        [
+          "柚",
+          "只有第一条才是线段。"
+        ]
+      ]
+    },
+    {
+      "id": "05_draw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "st",
+          "type": "math",
+          "x": 330,
+          "y": 440,
+          "fs": 58,
+          "lines": [
+            "① 摆尺子",
+            "② 找刻度",
+            "③ 标端点",
+            "④ 画直线",
+            "⑤ 写长度"
+          ],
+          "lh": 78,
+          "build": true,
+          "align": "left"
+        },
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 920,
+          "cm": 6,
+          "u": 130,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 140,
+          "y": 860,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0,
+          "k": 0
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "●",
+          "x": 140,
+          "y": 860,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "●",
+          "x": 660,
+          "y": 860,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "lab",
+          "type": "text",
+          "text": "4厘米",
+          "x": 400,
+          "y": 720,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "摆好尺子"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "找到零和四"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "找到零和四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "找到零和四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 4,
+          "dur": 0.8,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "标出端点"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "各点一个点"
+          ],
+          "do": "show",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            1,
+            "各点一个点"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            2,
+            "连成直线"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "连成直线"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "写上"
+          ],
+          "do": "set",
+          "obj": "st",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "写上"
+          ],
+          "do": "show",
+          "obj": "lab",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "摆尺子"
+          ],
+          "do": "pulse",
+          "obj": "st",
+          "hold": 1.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "画四厘米的线段：先摆好尺子，找到零和四。",
+          {
+            "ctx": "一步一步耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "在零和四的上面各点一个点，标出端点。"
+        ],
+        [
+          "柚",
+          "再把两个点连成直线，写上四厘米。"
+        ],
+        [
+          "墨",
+          "摆尺子，找刻度，标端点，画直线，写长度！",
+          {
+            "ctx": "跟着节奏念口诀"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 840,
+          "cm": 6,
+          "u": 130,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 140,
+          "y": 790,
+          "x1": 130,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0,
+          "k": 0,
+          "color": "#e03131"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "4厘米？",
+          "x": 540,
+          "y": 480,
+          "size": 90,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 480,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "geo",
+          "kind": "segment",
+          "x": 140,
+          "y": 700,
+          "x1": 0,
+          "y1": 0,
+          "x2": 520,
+          "y2": 0,
+          "k": 0,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "fs": 84,
+          "lines": [
+            "4 − 1 = 3（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 700,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "画到四"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "四厘米"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "从零开始"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            1,
+            "画到四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我从一画到四，这是四厘米的线段！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，四减一只有三厘米，要从零开始画到四。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "线段是直的，有两个端点",
+            "线段可以量出长度",
+            "摆尺子，找刻度，标端点",
+            "画直线，写长度"
+          ],
+          "fs": 56,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直的"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "量出长度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "摆尺子"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "画直线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：线段是直的，有两个端点，可以量出长度。",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "画线段：摆尺子，找刻度，标端点，画直线，写长度！",
+          {
+            "ctx": "大声跟读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1040,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "fs": 72,
+          "lines": [
+            "画一条 3厘米 的线段，",
+            "从 0 画到几？"
+          ],
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 165,
+          "y": 800,
+          "cm": 5,
+          "u": 150,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "geo",
+          "kind": "segment",
+          "x": 165,
+          "y": 745,
+          "x1": 0,
+          "y1": 0,
+          "x2": 450,
+          "y2": 0,
+          "k": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "画到 3",
+          "x": 480,
+          "y": 1040,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1040,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "画到三"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：画三厘米的线段，从零画到几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "从零画到三，就是三厘米！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground. The jump rope is pulled perfectly straight between the bunny girl and the penguin, each holding one end; both smile happily at the camera",
+      "action": "The bunny girl and the penguin hold the straight rope tight, then both lift their free paws and cheer.",
+      "lines": [
+        [
+          "柚",
+          "线段直直的，有两个端点，记住啦！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下次我也能画得又直又准！",
+          {
+            "ctx": "自信地挥手"
+          }
+        ]
+      ]
+    }
+  ]
+}

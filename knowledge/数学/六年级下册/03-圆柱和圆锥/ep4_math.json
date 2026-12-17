@@ -1,0 +1,988 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "圆柱的侧面积",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A small garden pavilion with tall round wooden pillars; the penguin holds a paint bucket and a brush next to one pillar, the bunny girl stands beside him holding a roller",
+      "action": "The penguin looks up at the tall round pillar and scratches his head; the bunny girl rolls fresh red paint around the side of the pillar and smiles.",
+      "lines": [
+        [
+          "墨",
+          "给这根圆柱子刷漆，要刷多大面积呀？",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "只刷侧面，就是求圆柱的侧面积！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_net",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "侧面展开",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 500,
+          "y": 640,
+          "r": 100,
+          "h": 280,
+          "k": 0,
+          "color": "#ffc9c9"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "侧面积 = 长方形面积 = 长 × 宽"
+          ],
+          "fs": 52,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "展开"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 2.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "长乘宽"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长乘宽"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把侧面沿着高展开，就是一个长方形，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "它的面积是长乘宽。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "侧面积公式",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 500,
+          "y": 560,
+          "r": 80,
+          "h": 220,
+          "k": 1,
+          "lab": 1,
+          "color": "#ffc9c9"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "S侧 = 长 × 宽",
+            "= 底面周长 × 高",
+            "= [r]Ch[/]"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长是"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "宽是高"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘高"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "长是底面周长，宽是高，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以侧面积等于底面周长乘高！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_var",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "知道 d 或 r",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 560,
+          "size": 240,
+          "hr": 1.0,
+          "color": "#ffc9c9"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "知道直径：S侧 = [b]πd[/] × h",
+            "知道半径：S侧 = [o]2πr[/] × h"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直径"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "半径"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "知道直径，就用派乘直径，再乘高；",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "知道半径，就用二乘派乘半径，再乘高。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：d = 4cm，h = 10cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 400,
+          "y": 640,
+          "size": 160,
+          "hr": 2.5,
+          "color": "#b2f2bb"
+        },
+        {
+          "id": "d",
+          "type": "poly",
+          "x": 320.0,
+          "y": 440.0,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              160.0,
+              0.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#1c7ed6",
+          "hidden": false
+        },
+        {
+          "id": "dt",
+          "type": "text",
+          "text": "4cm",
+          "x": 400,
+          "y": 380.0,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 520.0,
+          "y": 440.0,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0,
+              400.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "hidden": false
+        },
+        {
+          "id": "ht",
+          "type": "text",
+          "text": "10cm",
+          "x": 600.0,
+          "y": 640,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "S侧 = 3.14 × 4 × 10",
+            "= [r]125.6[/]（cm²）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三点一四乘四乘十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百二十五点六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "底面直径四厘米，高十厘米，侧面积是多少？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "三点一四乘四乘十，一百二十五点六平方厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "r = 3cm，h = 5cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 560,
+          "size": 260,
+          "hr": 0.8333333333333334,
+          "color": "#d0bfff"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 880,
+          "lines": [
+            "3.14 × 3 × 5 = 47.1"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 880,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "lines": [
+            "[o]2 ×[/] 3.14 × 3 × 5 = [r]94.2[/]（cm²）"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘三乘五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "乘二"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "九十四点二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "半径三厘米，高五厘米，三点一四乘三乘五！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "用半径求周长要乘二，答案是九十四点二平方厘米。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_back",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "反过来求",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n",
+          "type": "cylnet",
+          "x": 470,
+          "y": 540,
+          "r": 80,
+          "h": 134,
+          "k": 1,
+          "color": "#ffd8a8",
+          "bottom": "底面周长 = ?",
+          "side": "高 = 5cm",
+          "fs": 50
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "S侧 = 94.2cm²",
+          "x": 470,
+          "y": 540,
+          "size": 50,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "底面周长 = 侧面积 ÷ 高",
+            "94.2 ÷ 5 = [r]18.84[/]（cm）",
+            "高 = 侧面积 ÷ 底面周长"
+          ],
+          "fs": 52,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底面周长"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "lab",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "除以五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八点八四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "也能求高"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，侧面积九十四点二，高五厘米，底面周长呢？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "九十四点二除以五，十八点八四厘米！",
+          {
+            "ctx": "思考后回答"
+          }
+        ],
+        [
+          "柚",
+          "同样，知道周长，也能求高。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_pillar",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：刷柱子",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 260,
+          "y": 760,
+          "size": 90,
+          "hr": 6,
+          "color": "#ff8787"
+        },
+        {
+          "id": "dt",
+          "type": "text",
+          "text": "d = 0.5m",
+          "x": 260,
+          "y": 435.0,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 335.0,
+          "y": 490.0,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0,
+              540.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "hidden": false
+        },
+        {
+          "id": "ht",
+          "type": "text",
+          "text": "3m",
+          "x": 385.0,
+          "y": 760,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 740,
+          "y": 760,
+          "lines": [
+            "S侧 = 3.14 × 0.5 × 3",
+            "= [r]4.71[/]（m²）"
+          ],
+          "fs": 48,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四点七一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "柱子底面直径零点五米，高三米，要刷多少？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "三点一四乘零点五乘三，四点七一平方米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "S侧 = 底面周长 × 高 = Ch",
+            "= πdh = 2πrh",
+            "底面周长 = S侧 ÷ 高",
+            "高 = S侧 ÷ 底面周长"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘高"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "派乘直径"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "底面周长等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：侧面积等于底面周长乘高，也就是派乘直径乘高；底面周长等于侧面积除以高，高等于侧面积除以底面周长。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：半径一米、高两米的柱子，侧面积多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "二乘三点一四乘一乘二，十二点五六平方米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 680,
+          "size": 200,
+          "hr": 1.0,
+          "color": "#ff8787"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "r = 1m   h = 2m",
+          "x": 540,
+          "y": 450,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "2 × 3.14 × 1 × 2 = 12.56（m²）",
+          "x": 480,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 1022,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "11_outro",
+      "type": "3d",
+      "scene": "The same garden pavilion; the round pillars are freshly painted bright red and shiny, the penguin and the bunny girl stand proudly with their brushes",
+      "action": "The penguin gives the bunny girl a high five, paint brush in his other flipper; both smile and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "侧面积，就是底面周长乘高！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，加上两个底面，算表面积！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

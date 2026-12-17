@@ -1,0 +1,760 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数乘法",
+  "ep_title": "积与因数的大小关系",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom with a big empty green chalkboard; the penguin stands in front of the chalkboard with chalk in his flipper and his chest puffed out confidently, the bunny girl sits on a desk swinging her legs",
+      "action": "The penguin boasts with his flipper raised high; the bunny girl shakes her head with a playful smile and raises one finger.",
+      "lines": [
+        [
+          "墨",
+          "乘法嘛，肯定是越乘越大！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "乘分数可不一定，我们来比一比！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_cmp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "12 × {3/2} = 18  > 12",
+            "12 × 1 = 12  [b]=[/] 12",
+            "12 × {3/4} = 9  < 12"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还是十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二乘二分之三等于十八，积比十二大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "十二乘一，还是十二。"
+        ],
+        [
+          "柚",
+          "十二乘四分之三等于九，积比十二小。"
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "lines": [
+            "12 × {3/4}：求 12 的 {3/4}"
+          ],
+          "fs": 56
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 800,
+          "h": 130,
+          "cols": 4
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 500,
+          "x2": 140,
+          "y2": 500,
+          "color": "#7048e8"
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 500,
+          "x2": 940,
+          "y2": 500,
+          "color": "#7048e8"
+        },
+        {
+          "id": "tot",
+          "type": "text",
+          "text": "12",
+          "x": 540,
+          "y": 450,
+          "size": 50,
+          "color": "#7048e8",
+          "bg": "#f3f0ff",
+          "hidden": true
+        },
+        {
+          "id": "part",
+          "type": "text",
+          "text": "9",
+          "x": 440,
+          "y": 760,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "部分 < 整体",
+          "x": 540,
+          "y": 950,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "四分之三"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            0,
+            "一部分"
+          ],
+          "do": "show",
+          "obj": "part",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "部分"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "乘四分之三，就是求十二的四分之三，只取了一部分。",
+          {
+            "ctx": "耐心讲道理"
+          }
+        ],
+        [
+          "墨",
+          "部分当然比整体小！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "一个数（0 除外）",
+            "× 大于 1 的数，积 [r]>[/] 原数",
+            "× 1，积 [b]=[/] 原数",
+            "× 小于 1 的数，积 [g]<[/] 原数"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零除外"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数，零除外，乘大于一的数，积比原数大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "乘一，积等于原数；乘小于一的数，积比原数小。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "0 × {3/2} > 0 ？"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "0 × {3/2} = 0"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "所以要说“0 除外”",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零乘二分之三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零乘任何数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "都得零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零除外"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零乘二分之三，积比零大！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "零乘任何数都得零，所以要说零除外。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "{5/6} × {7/8} ○ {5/6}",
+            "{5/6} × {9/8} ○ {5/6}"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "{7/8} < 1，填 <",
+            "{9/8} > 1，填 >"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八分之七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积小"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "{5/6} × {7/8} < {5/6}",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "八分之九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "积大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "{5/6} × {9/8} > {5/6}",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "不用算，比一比：六分之五乘八分之七和六分之五。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "八分之七小于一，积小！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "换成乘八分之九呢？"
+        ],
+        [
+          "墨",
+          "八分之九大于一，积大！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "一个数（0 除外）：",
+            "乘大于 1 的数，积大于原数",
+            "乘 1，积等于原数",
+            "乘小于 1 的数，积小于原数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零除外"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一个数，零除外，乘大于一的数积变大，乘一不变，乘小于一的数积变小。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "{4/7} × {11/10} ○ {4/7}"
+          ],
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{11/10} > 1，填 >"
+          ],
+          "fs": 68,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "大于号"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七分之四乘十分之十一，和七分之四比，填什么？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十分之十一大于一，填大于号！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the green chalkboard; the penguin and the bunny girl stand together in front of it, the penguin holding chalk sheepishly",
+      "action": "The penguin laughs and scratches his head, then gives a thumbs up together with the bunny girl.",
+      "lines": [
+        [
+          "墨",
+          "原来乘法不一定越乘越大！",
+          {
+            "ctx": "不好意思地笑"
+          }
+        ],
+        [
+          "柚",
+          "下一集，分数的混合运算和简便运算！",
+          {
+            "ctx": "开心地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

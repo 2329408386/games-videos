@@ -1,0 +1,904 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "曹冲称象的故事",
+  "ep_title": "认识吨",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 曹冲称象的故事",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny backyard sandbox with a big yellow toy dump truck loaded with small sacks of rice, and a grey toy elephant standing next to it. The penguin tries hard to push the heavy toy truck, puffing; the bunny girl stands beside him laughing kindly",
+      "action": "The penguin pushes the toy truck with effort and talks; then the bunny girl raises one finger and explains cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "大象、大卡车这么重，用千克说，数字好大呀！",
+          {
+            "ctx": "吃力又好奇"
+          }
+        ],
+        [
+          "柚",
+          "重的东西，可以用一个更大的单位：吨！",
+          {
+            "ctx": "开心地揭晓"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_ton",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "big",
+          "type": "text",
+          "text": "吨",
+          "x": 420,
+          "y": 520,
+          "size": 220,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "(t)",
+          "x": 680,
+          "y": 540,
+          "size": 140,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "text": "大象",
+          "x": 260,
+          "y": 880,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "text": "一车货物",
+          "x": 540,
+          "y": 880,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#a9714b",
+          "hidden": true
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "text": "一车煤",
+          "x": 820,
+          "y": 880,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#495057",
+          "hidden": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "较重的或大宗物品",
+          "x": 540,
+          "y": 1060,
+          "size": 56,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "big"
+        },
+        {
+          "at": [
+            0,
+            "较重"
+          ],
+          "do": "show",
+          "obj": "u"
+        },
+        {
+          "at": [
+            0,
+            "吨"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大象"
+          ],
+          "do": "show",
+          "obj": "k1"
+        },
+        {
+          "at": [
+            1,
+            "一车货物"
+          ],
+          "do": "show",
+          "obj": "k2"
+        },
+        {
+          "at": [
+            1,
+            "一车货物"
+          ],
+          "do": "show",
+          "obj": "k3",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "计量较重的或大宗物品，通常用吨作单位。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "像大象、一车货物，都用吨来计量！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_convert",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "rect",
+          "x": 540,
+          "y": 550,
+          "w": 800,
+          "h": 320,
+          "rows": 2,
+          "cols": 5,
+          "hidden": false
+        },
+        {
+          "id": "c0",
+          "type": "text",
+          "text": "100千克",
+          "x": 220,
+          "y": 470,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "100千克",
+          "x": 380,
+          "y": 470,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "100千克",
+          "x": 540,
+          "y": 470,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "text": "100千克",
+          "x": 700,
+          "y": 470,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "text": "100千克",
+          "x": 860,
+          "y": 470,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c5",
+          "type": "text",
+          "text": "100千克",
+          "x": 220,
+          "y": 630,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c6",
+          "type": "text",
+          "text": "100千克",
+          "x": 380,
+          "y": 630,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c7",
+          "type": "text",
+          "text": "100千克",
+          "x": 540,
+          "y": 630,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c8",
+          "type": "text",
+          "text": "100千克",
+          "x": 700,
+          "y": 630,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "c9",
+          "type": "text",
+          "text": "100千克",
+          "x": 860,
+          "y": 630,
+          "size": 32,
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "100 × 10 = 1000（千克）",
+            "1吨 = 1000千克"
+          ],
+          "fs": 72,
+          "hidden": false,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            0
+          ],
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            1
+          ],
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            2
+          ],
+          "delay": 0.24
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            3
+          ],
+          "delay": 0.36
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            4
+          ],
+          "delay": 0.48
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            5
+          ],
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            6
+          ],
+          "delay": 0.72
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            7
+          ],
+          "delay": 0.84
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            8
+          ],
+          "delay": 0.96
+        },
+        {
+          "at": [
+            0,
+            "十袋"
+          ],
+          "do": "shade",
+          "obj": "g",
+          "parts": [
+            9
+          ],
+          "delay": 1.08
+        },
+        {
+          "at": [
+            0,
+            "一千千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一吨"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一千千克"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一袋大米重一百千克，十袋就是一千千克。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一千千克就是一吨。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "一吨等于一千千克！",
+          {
+            "ctx": "大声跟读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "3吨 = [r]3000[/]千克",
+            "5000千克 = [r]5[/]吨"
+          ],
+          "fs": 88,
+          "hidden": false,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "3吨 = ？千克",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "三吨是几千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三千千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "3吨 = [r]3000[/]千克",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "五千千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三吨是几千克？一吨是一千千克，三吨就是三千千克。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "那五千千克，就是五吨！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "墨点儿体重 25吨？",
+          "x": 540,
+          "y": 480,
+          "size": 76,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 660,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "墨点儿体重 25千克",
+          "x": 540,
+          "y": 900,
+          "size": 76,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十五吨"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "千克"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "千克"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我体重二十五千克，那就是二十五吨吧！",
+          {
+            "ctx": "得意、想当然"
+          }
+        ],
+        [
+          "柚",
+          "不对哦！二十五吨，比好几头大象还重呢。",
+          {
+            "ctx": "忍住笑，温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "你的体重，要用千克作单位。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "较重的或大宗物品",
+            "通常用吨（t）作单位",
+            "1吨 = 1000千克"
+          ],
+          "fs": 60,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "较重"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用吨"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一千千克"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：较重的或大宗物品，通常用吨作单位，一吨等于一千千克。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "el",
+          "type": "text",
+          "text": "一头大象",
+          "x": 540,
+          "y": 440,
+          "size": 64,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "4吨 = ？千克",
+            "4吨 = [r]4000[/]千克"
+          ],
+          "fs": 96,
+          "hidden": false,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "el"
+        },
+        {
+          "at": [
+            1,
+            "四千千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四千千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四千千克"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一头大象重四吨，是多少千克？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "四吨就是四千千克！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "A sunny backyard sandbox with a big yellow toy dump truck loaded with small sacks of rice, and a grey toy elephant standing next to it. The bunny girl and the penguin sit on the edge of the sandbox side by side, smiling and waving",
+      "action": "The penguin pats the toy truck proudly and talks; then the bunny girl waves at the camera and talks.",
+      "lines": [
+        [
+          "墨",
+          "重的东西用吨，一吨等于一千千克！",
+          {
+            "ctx": "自豪地总结"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来认识公斤、斤和两！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

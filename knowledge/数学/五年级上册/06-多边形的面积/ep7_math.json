@@ -1,0 +1,1254 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "多边形的面积",
+  "ep_title": "公顷和平方千米",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 多边形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "On a grassy hilltop overlooking wide green farm fields, a lake and a big park in the distance on a sunny day; the penguin holds a small toy binoculars, the bunny girl stands beside him with her arms spread wide",
+      "action": "The penguin looks through the binoculars at the huge fields, then the bunny girl spreads her arms wide to show how big it is.",
+      "lines": [
+        [
+          "墨",
+          "这么大的农田，用平方米量，数字也太大了！",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "那就用更大的单位：公顷和平方千米！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_ha",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "1 公顷",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "sq",
+          "type": "poly",
+          "x": 540.0,
+          "y": 650.0,
+          "pts": [
+            [
+              -200.0,
+              -200.0
+            ],
+            [
+              200.0,
+              -200.0
+            ],
+            [
+              200.0,
+              200.0
+            ],
+            [
+              -200.0,
+              200.0
+            ]
+          ],
+          "fill": "#8ce99a",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "100m",
+          "x": 540,
+          "y": 410,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "100m",
+          "x": 250,
+          "y": 650,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "100 × 100 = 10000（m²）",
+            "10000 m² = [r]1 公顷[/]"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百米"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一百米"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一万平方米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一公顷"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "边长一百米的正方形，面积是一万平方米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一万平方米，就是一公顷！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_km",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "1 平方千米",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "sq",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 440,
+          "h": 440,
+          "rows": 10,
+          "cols": 10
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "1000m",
+          "x": 540,
+          "y": 385,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "1000m",
+          "x": 225,
+          "y": 640,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "1公顷",
+          "x": 895,
+          "y": 760,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ca",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 860,
+          "y1": 795,
+          "x2": 775,
+          "y2": 840,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "1000 × 1000 = 1000000（m²）= 1 km²",
+            "10 × 10 = 100 个 1 公顷",
+            "[r]1 km² = 100 公顷[/]"
+          ],
+          "fs": 48,
+          "build": true,
+          "lh": 72
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一千米"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一千米"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "一平方千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一公顷"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            99
+          ],
+          "color": "#40c057"
+        },
+        {
+          "at": [
+            1,
+            "一公顷"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "一公顷"
+          ],
+          "do": "show",
+          "obj": "ca"
+        },
+        {
+          "at": [
+            1,
+            "一百个"
+          ],
+          "do": "shade",
+          "obj": "sq",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98
+          ],
+          "color": "#d3f9d8",
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "一百个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百公顷"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "边长一千米的正方形，面积是一平方千米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "里面能放十乘十，一百个一公顷。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以一平方千米等于一百公顷！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "大化小，乘进率",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "u1",
+          "type": "text",
+          "text": "平方千米",
+          "x": 210,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "u2",
+          "type": "text",
+          "text": "公顷",
+          "x": 540,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "u3",
+          "type": "text",
+          "text": "平方米",
+          "x": 860,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "r1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 340,
+          "y1": 430,
+          "x2": 470,
+          "y2": 430,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r1t",
+          "type": "text",
+          "text": "× 100",
+          "x": 405,
+          "y": 390,
+          "size": 40,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 610,
+          "y1": 430,
+          "x2": 760,
+          "y2": 430,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r2t",
+          "type": "text",
+          "text": "× 10000",
+          "x": 685,
+          "y": 390,
+          "size": 40,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 470,
+          "y1": 570,
+          "x2": 340,
+          "y2": 570,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l1t",
+          "type": "text",
+          "text": "÷ 100",
+          "x": 405,
+          "y": 615,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 760,
+          "y1": 570,
+          "x2": 610,
+          "y2": 570,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l2t",
+          "type": "text",
+          "text": "÷ 10000",
+          "x": 685,
+          "y": 615,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "3 公顷 = 3 × 10000 = [r]30000[/] m²",
+            "2 km² = 2 × 100 = [r]200[/] 公顷"
+          ],
+          "fs": 54,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘进率"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            0,
+            "乘进率"
+          ],
+          "do": "show",
+          "obj": "r1t"
+        },
+        {
+          "at": [
+            0,
+            "乘进率"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "乘进率"
+          ],
+          "do": "show",
+          "obj": "r2t",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二百公顷"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "大单位化小单位，乘进率。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三公顷乘一万，是三万平方米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "两平方千米乘一百，是二百公顷！",
+          {
+            "ctx": "认真算完"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_small",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "小化大，除以进率",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "u1",
+          "type": "text",
+          "text": "平方千米",
+          "x": 210,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "u2",
+          "type": "text",
+          "text": "公顷",
+          "x": 540,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "u3",
+          "type": "text",
+          "text": "平方米",
+          "x": 860,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "r1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 340,
+          "y1": 430,
+          "x2": 470,
+          "y2": 430,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r1t",
+          "type": "text",
+          "text": "× 100",
+          "x": 405,
+          "y": 390,
+          "size": 40,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 610,
+          "y1": 430,
+          "x2": 760,
+          "y2": 430,
+          "color": "#e8590c"
+        },
+        {
+          "id": "r2t",
+          "type": "text",
+          "text": "× 10000",
+          "x": 685,
+          "y": 390,
+          "size": 40,
+          "color": "#e8590c"
+        },
+        {
+          "id": "l1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 470,
+          "y1": 570,
+          "x2": 340,
+          "y2": 570,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l1t",
+          "type": "text",
+          "text": "÷ 100",
+          "x": 405,
+          "y": 615,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 760,
+          "y1": 570,
+          "x2": 610,
+          "y2": 570,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l2t",
+          "type": "text",
+          "text": "÷ 10000",
+          "x": 685,
+          "y": 615,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "50000 m² = 50000 ÷ 10000 = [r]5[/] 公顷",
+            "800 公顷 = 800 ÷ 100 = [r]8[/] km²"
+          ],
+          "fs": 50,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以进率"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            0,
+            "除以进率"
+          ],
+          "do": "show",
+          "obj": "l1t"
+        },
+        {
+          "at": [
+            0,
+            "除以进率"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "除以进率"
+          ],
+          "do": "show",
+          "obj": "l2t",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五公顷"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "八平方千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小单位化大单位，除以进率。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "五万平方米除以一万，是五公顷。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "八百公顷除以一百，是八平方千米！",
+          {
+            "ctx": "认真算完"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "1 km² 是多少 m²？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "1 km² = 1000 m²"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "sq",
+          "type": "poly",
+          "x": 540.0,
+          "y": 770.0,
+          "pts": [
+            [
+              -130.0,
+              -130.0
+            ],
+            [
+              130.0,
+              -130.0
+            ],
+            [
+              130.0,
+              130.0
+            ],
+            [
+              -130.0,
+              130.0
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "1000m",
+          "x": 540,
+          "y": 600,
+          "size": 42,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "1000m",
+          "x": 320,
+          "y": 770,
+          "size": 42,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "[g]1000 × 1000 = 1000000（m²）[/]"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一千平方米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一千米乘一千米"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一千米乘一千米"
+          ],
+          "do": "pulse",
+          "obj": "sq"
+        },
+        {
+          "at": [
+            1,
+            "一百万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一千米是一千米，那一平方千米就是一千平方米！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，一千米乘一千米，是一百万平方米。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "1 公顷 = 10000 平方米",
+            "1 平方千米 = 100 公顷",
+            "大化小乘进率，小化大除以进率"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一万"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一百公顷"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘进率"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一公顷等于一万平方米，一平方千米等于一百公顷，大化小乘进率。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：四平方千米等于多少公顷？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "四乘一百，等于四百公顷！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q1",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "4 km² = (　　) 公顷"
+          ],
+          "fs": 72
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4 × 100 = 400 公顷",
+          "x": 480,
+          "y": 1100,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 888,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same grassy hilltop overlooking the wide green fields at golden sunset; the penguin and the bunny girl sit side by side on the grass",
+      "action": "The two friends point at the big fields far away, nod at each other and wave happily at the camera.",
+      "lines": [
+        [
+          "柚",
+          "量土地用公顷，量城市用平方千米！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，数一数圆木有几根！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "比例尺的计算",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy study room; a big road map without any words spread on a wooden table, two toy pins marking two cities; the penguin lays a ruler between the two pins, the bunny girl leans over the map with a pencil",
+      "action": "The penguin measures between the two pins with the ruler and looks up puzzled, then the bunny girl taps the map and smiles.",
+      "lines": [
+        [
+          "墨",
+          "地图上两城相距五厘米，实际有多远呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "用比例尺就能算出来！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "图上距离 : 实际距离 = [r]比例尺[/]",
+            "实际距离 × 比例尺 = [b]图上距离[/]",
+            "图上距离 ÷ 比例尺 = [g]实际距离[/]"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "注意：先统一单位",
+          "x": 540,
+          "y": 1000,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "图上距离"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得实际距离"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "统一好"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "图上距离比实际距离，等于比例尺。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "实际距离乘比例尺得图上距离，图上距离除以比例尺得实际距离。"
+        ],
+        [
+          "墨",
+          "单位要先统一好！",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "比例尺 1 : 6000000，图上 5 cm",
+          "x": 540,
+          "y": 310,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "实际距离 = 5 ÷ {1/6000000}",
+            "= 30000000 (cm)",
+            "= [r]300 km[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三千万厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三百千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五除以六百万分之一，等于三千万厘米。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "三千万厘米，化成千米是三百千米！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 400,
+          "lines": [
+            "30000000 km"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 400,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "1 km = 100000 cm",
+          "x": 540,
+          "y": 620,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "30000000 cm ÷ 100000",
+            "= [g]300 km[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三千万千米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "单位是厘米"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十万厘米"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十万厘米"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我直接写成三千万千米！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "单位是厘米！一千米等于十万厘米，要换算。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "比例尺 1 : 8000000，实际 240 km",
+          "x": 540,
+          "y": 310,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "240 km = 24000000 cm",
+            "图上距离 = 24000000 × {1/8000000}",
+            "= [r]3 (cm)[/]"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "二千四百万厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八百万分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "实际二百四十千米，比例尺一比八百万，图上画多长？",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "先化成二千四百万厘米，再乘八百万分之一，是三厘米。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex3",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "图上 4 cm，实际 2 km",
+          "x": 540,
+          "y": 310,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "2 km = 200000 cm",
+            "4 : 200000",
+            "= [r]1 : 50000[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十万厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四比二十万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一比五万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "图上四厘米表示实际两千米，两千米是二十万厘米。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "四比二十万，化简得比例尺一比五万！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "比例尺 = 图上距离 : 实际距离",
+            "计算前先统一单位",
+            "图上距离 = 实际距离 × 比例尺",
+            "实际距离 = 图上距离 ÷ 比例尺"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "比例尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "统一单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "图上距离等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "实际距离等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：比例尺是图上距离比实际距离，先统一单位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "图上距离等于实际距离乘比例尺，实际距离等于图上距离除以比例尺。"
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "比例尺 1 : 2000000",
+            "图上 3.5 cm，实际多少千米？"
+          ],
+          "fs": 64,
+          "lh": 120,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "3.5 ÷ {1/2000000} = 7000000 (cm)",
+            "= [r]70 km[/]"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 940,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "七百万厘米"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七十千米"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七十千米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：比例尺一比二百万，图上三点五厘米，实际多少千米？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "七百万厘米，就是七十千米！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy study room; the penguin and the bunny girl hold the folded road map together, a toy car placed on the table ready for a trip, both smiling",
+      "action": "The penguin rolls the toy car across the map happily, the bunny girl speaks, then the penguin waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "单位统一好，距离算得准！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学图形的放大与缩小！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

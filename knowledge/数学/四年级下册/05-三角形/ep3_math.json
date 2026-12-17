@@ -1,0 +1,1201 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "三角形",
+  "ep_title": "三角形的三边关系",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 三角形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom desk with several colored wooden sticks of different lengths, one stick is very long. The penguin tries to join three sticks into a triangle but the two short sticks cannot reach each other over the long one; the bunny girl watches",
+      "action": "The penguin pushes the two short sticks toward each other over the long stick, they cannot meet, he scratches his head; the bunny girl smiles and raises a finger.",
+      "lines": [
+        [
+          "墨",
+          "这三根小棒，怎么也围不成三角形！",
+          {
+            "ctx": "着急、苦恼"
+          }
+        ],
+        [
+          "柚",
+          "那是长度不合适，来看看三边的关系！",
+          {
+            "ctx": "温柔地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_short",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "三厘米和四厘米两根，加起来才七厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "比八厘米短，两头碰不到，围不成。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "3cm、4cm、8cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bs",
+          "type": "poly",
+          "x": 540,
+          "y": 893,
+          "pts": [
+            [
+              -360.0,
+              13.0
+            ],
+            [
+              360.0,
+              13.0
+            ],
+            [
+              360.0,
+              -13.0
+            ],
+            [
+              -360.0,
+              -13.0
+            ]
+          ],
+          "fill": "#1c7ed6",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "8cm",
+          "x": 540,
+          "y": 960,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "s1",
+          "type": "poly",
+          "x": 300,
+          "y": 800,
+          "pts": [
+            [
+              -108.7,
+              99.5
+            ],
+            [
+              26.3,
+              -134.3
+            ],
+            [
+              3.7,
+              -147.3
+            ],
+            [
+              -131.3,
+              86.5
+            ]
+          ],
+          "pts2": [
+            [
+              -120.0,
+              58.0
+            ],
+            [
+              150.0,
+              58.0
+            ],
+            [
+              150.0,
+              32.0
+            ],
+            [
+              -120.0,
+              32.0
+            ]
+          ],
+          "fill": "#e8590c",
+          "color": "#e8590c"
+        },
+        {
+          "id": "s2",
+          "type": "poly",
+          "x": 760,
+          "y": 800,
+          "pts": [
+            [
+              151.3,
+              86.5
+            ],
+            [
+              -28.7,
+              -225.3
+            ],
+            [
+              -51.3,
+              -212.3
+            ],
+            [
+              128.7,
+              99.5
+            ]
+          ],
+          "pts2": [
+            [
+              140.0,
+              32.0
+            ],
+            [
+              -220.0,
+              32.0
+            ],
+            [
+              -220.0,
+              58.0
+            ],
+            [
+              140.0,
+              58.0
+            ]
+          ],
+          "fill": "#2f9e44",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "3cm",
+          "x": 315,
+          "y": 795,
+          "size": 50,
+          "color": "#e8590c"
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "4cm",
+          "x": 720,
+          "y": 795,
+          "size": 50,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "lines": [
+            "3+4=7 [r]<[/] 8"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 1090,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "s1",
+          "prop": "mt",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "s2",
+          "prop": "mt",
+          "v": 1,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            0,
+            "七厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "碰不到"
+          ],
+          "do": "pulse",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            1,
+            "碰不到"
+          ],
+          "do": "pulse",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            1,
+            "围不成"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "03_equal",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "换成三厘米和五厘米，正好八厘米！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "相等只能平平地贴在底边上，还是围不成。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "3cm、5cm、8cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bs",
+          "type": "poly",
+          "x": 540,
+          "y": 893,
+          "pts": [
+            [
+              -360.0,
+              13.0
+            ],
+            [
+              360.0,
+              13.0
+            ],
+            [
+              360.0,
+              -13.0
+            ],
+            [
+              -360.0,
+              -13.0
+            ]
+          ],
+          "fill": "#1c7ed6",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "8cm",
+          "x": 540,
+          "y": 960,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "s1",
+          "type": "poly",
+          "x": 300,
+          "y": 800,
+          "pts": [
+            [
+              -108.7,
+              99.5
+            ],
+            [
+              26.3,
+              -134.3
+            ],
+            [
+              3.7,
+              -147.3
+            ],
+            [
+              -131.3,
+              86.5
+            ]
+          ],
+          "pts2": [
+            [
+              -120.0,
+              58.0
+            ],
+            [
+              150.0,
+              58.0
+            ],
+            [
+              150.0,
+              32.0
+            ],
+            [
+              -120.0,
+              32.0
+            ]
+          ],
+          "fill": "#e8590c",
+          "color": "#e8590c"
+        },
+        {
+          "id": "s2",
+          "type": "poly",
+          "x": 760,
+          "y": 800,
+          "pts": [
+            [
+              151.3,
+              86.5
+            ],
+            [
+              -73.7,
+              -303.2
+            ],
+            [
+              -96.3,
+              -290.2
+            ],
+            [
+              128.7,
+              99.5
+            ]
+          ],
+          "pts2": [
+            [
+              140.0,
+              32.0
+            ],
+            [
+              -310.0,
+              32.0
+            ],
+            [
+              -310.0,
+              58.0
+            ],
+            [
+              140.0,
+              58.0
+            ]
+          ],
+          "fill": "#2f9e44",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "3cm",
+          "x": 315,
+          "y": 795,
+          "size": 50,
+          "color": "#e8590c"
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "5cm",
+          "x": 675,
+          "y": 795,
+          "size": 50,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "lines": [
+            "3+5=8"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 1090,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "正好"
+          ],
+          "do": "set",
+          "obj": "s1",
+          "prop": "mt",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "正好"
+          ],
+          "do": "set",
+          "obj": "s2",
+          "prop": "mt",
+          "v": 1,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            0,
+            "八厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "贴在底边"
+          ],
+          "do": "pulse",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            1,
+            "围不成"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "04_ok",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "五厘米加六厘米，比八厘米长。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "两根能搭起来，围成三角形啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "5cm、6cm、8cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 690,
+          "pts": [
+            [
+              -61.9,
+              -168.5
+            ],
+            [
+              -360.0,
+              168.5
+            ],
+            [
+              360.0,
+              168.5
+            ]
+          ],
+          "k": 0,
+          "sides": {
+            "0": "5cm",
+            "1": "8cm",
+            "2": "6cm"
+          }
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "lines": [
+            "5+6=11 [g]>[/] 8"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 1090,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "比八厘米长"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "搭起来"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "搭起来"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.4
+        },
+        {
+          "at": [
+            1,
+            "围成"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "任意两边的和，大于第三边。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "任意两边的差，小于第三边。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "三边的关系",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -41.2,
+              -112.4
+            ],
+            [
+              -240.0,
+              112.4
+            ],
+            [
+              240.0,
+              112.4
+            ]
+          ],
+          "sides": {
+            "0": "5cm",
+            "1": "8cm",
+            "2": "6cm"
+          },
+          "sl": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "5+6>8　5+8>6　6+8>5",
+            "[b]8−5<6　8−6<5　6−5<8[/]"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大于第三边"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于第三边"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "二、三、六厘米，二加六大于三，能围成！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "要看两条短边！二加三小于六，围不成。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "2cm、3cm、6cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "2+6>3",
+            "[r]2+3<6[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok0",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 610,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 790,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "围不成",
+          "x": 540,
+          "y": 1060,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二加六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "大于三"
+          ],
+          "do": "show",
+          "obj": "ok0"
+        },
+        {
+          "at": [
+            1,
+            "二加三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "小于六"
+          ],
+          "do": "show",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "围不成"
+          ],
+          "do": "show",
+          "obj": "w"
+        }
+      ]
+    },
+    {
+      "id": "07_quick",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "快速判断：两条较短边的和大于最长边就行。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "四、五、七：四加五等于九，大于七，能围成！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "快速判断",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -51.4,
+              -112.0
+            ],
+            [
+              -280.0,
+              112.0
+            ],
+            [
+              280.0,
+              112.0
+            ]
+          ],
+          "k": 0,
+          "sides": {
+            "0": "4cm",
+            "1": "7cm",
+            "2": "5cm"
+          }
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "4+5=9 [g]>[/] 7"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "四加五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "能围成"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "能围成"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "能围成"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 1.0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：任意两边的和大于第三边，任意两边的差小于第三边。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "三角形任意两边的和大于第三边",
+            "任意两边的差小于第三边",
+            "两条短边的和大于最长边，就能围成"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大于第三边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小于第三边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：四厘米、六厘米、十厘米，能围成三角形吗？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "不能！四加六正好等于十。",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "4cm　6cm　10cm"
+          ],
+          "fs": 90
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "不能",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 700.0,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "why",
+          "type": "text",
+          "text": "4+6=10",
+          "x": 540,
+          "y": 1110,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "等于十"
+          ],
+          "do": "show",
+          "obj": "why"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same classroom desk, the penguin has swapped in a shorter stick and joined three sticks into a neat triangle on the desk, the bunny girl beside him",
+      "action": "The penguin lifts the finished stick triangle happily, the bunny girl gives a thumbs up and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "两条短边的和大于最长边，才能围成三角形！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们按角给三角形分类！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

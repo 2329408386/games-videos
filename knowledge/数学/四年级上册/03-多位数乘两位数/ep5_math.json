@@ -1,0 +1,1084 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "多位数乘两位数",
+  "ep_title": "乘数末尾有0的乘法",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 多位数乘两位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright fruit warehouse. Many identical wooden crates full of red apples are stacked in neat rows. The penguin sits on top of one crate, holding a big red apple in his flippers; the bunny girl stands beside the crates holding a notebook and a pencil",
+      "action": "The penguin holds up the apple and asks a question. The bunny girl smiles and taps her notebook with the pencil.",
+      "lines": [
+        [
+          "墨",
+          "一箱苹果二百四十个，三十箱一共多少个？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "两个乘数末尾都有零，有个简便算法！",
+          {
+            "ctx": "神秘又开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_main",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "va3",
+          "type": "text",
+          "text": "2",
+          "x": 460,
+          "y": 400,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "va2",
+          "type": "text",
+          "text": "4",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "va1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 400,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "vb2",
+          "type": "text",
+          "text": "3",
+          "x": 560,
+          "y": 534.4,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "vb1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 534.4,
+          "size": 120,
+          "color": "#e8590c"
+        },
+        {
+          "id": "vx",
+          "type": "text",
+          "text": "×",
+          "x": 360,
+          "y": 534.4,
+          "size": 120,
+          "color": "#4a3222"
+        },
+        {
+          "id": "vln",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x1": 310.0,
+          "y1": 615.04,
+          "x2": 810.0,
+          "y2": 615.04,
+          "color": "#4a3222"
+        },
+        {
+          "id": "vr3",
+          "type": "text",
+          "text": "7",
+          "x": 460,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr2",
+          "type": "text",
+          "text": "2",
+          "x": 560,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "vr0",
+          "type": "text",
+          "text": "0",
+          "x": 760,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "cal",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1090,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "末尾的零"
+          ],
+          "do": "pulse",
+          "obj": "va1",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "末尾的零"
+          ],
+          "do": "pulse",
+          "obj": "vb1",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "二十四乘三"
+          ],
+          "do": "show",
+          "obj": "cal"
+        },
+        {
+          "at": [
+            0,
+            "二十四乘三"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "24 × 3 = 72"
+        },
+        {
+          "at": [
+            0,
+            "七十二"
+          ],
+          "do": "show",
+          "obj": "vr3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "七十二"
+          ],
+          "do": "show",
+          "obj": "vr2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "pulse",
+          "obj": "va1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "pulse",
+          "obj": "vb1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            2,
+            "添上两个零"
+          ],
+          "do": "show",
+          "obj": "vr1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "添上两个零"
+          ],
+          "do": "show",
+          "obj": "vr0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七千二百"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "240 × 30 = 7200",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先不看末尾的零，算二十四乘三，得七十二。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两个乘数的末尾，一共有两个零。",
+          {
+            "ctx": "在“两个零”上加重"
+          }
+        ],
+        [
+          "柚",
+          "就在七十二后面添上两个零，是七千二百。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "va3",
+          "type": "text",
+          "text": "1",
+          "x": 460,
+          "y": 400,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "va2",
+          "type": "text",
+          "text": "5",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "va1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 400,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "vb2",
+          "type": "text",
+          "text": "4",
+          "x": 560,
+          "y": 534.4,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vb1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 534.4,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "vx",
+          "type": "text",
+          "text": "×",
+          "x": 360,
+          "y": 534.4,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vln",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x1": 310.0,
+          "y1": 615.04,
+          "x2": 810.0,
+          "y2": 615.04,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vr3",
+          "type": "text",
+          "text": "6",
+          "x": 460,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr2",
+          "type": "text",
+          "text": "0",
+          "x": 560,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "vr0",
+          "type": "text",
+          "text": "0",
+          "x": 760,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "cal",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1090,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "va3"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "va2"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "va1"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vb2"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vb1"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vx"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vln"
+        },
+        {
+          "at": [
+            0,
+            "十五乘四"
+          ],
+          "do": "show",
+          "obj": "cal"
+        },
+        {
+          "at": [
+            0,
+            "十五乘四"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "15 × 4 = 60"
+        },
+        {
+          "at": [
+            0,
+            "得六十"
+          ],
+          "do": "show",
+          "obj": "vr3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "得六十"
+          ],
+          "do": "show",
+          "obj": "vr2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一共两个零"
+          ],
+          "do": "pulse",
+          "obj": "va1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "一共两个零"
+          ],
+          "do": "pulse",
+          "obj": "vb1",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "添上两个零"
+          ],
+          "do": "show",
+          "obj": "vr1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添上两个零"
+          ],
+          "do": "show",
+          "obj": "vr0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六千"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "150 × 40 = 6000",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看一百五十乘四十：先算十五乘四，得六十。",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "柚",
+          "末尾一共两个零，添上两个零，是六千。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "150 × 40 = 600",
+          "x": 500,
+          "y": 480,
+          "size": 96
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 480,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 96,
+          "lines": [
+            "150 × 40 = [r]60[/][o]00[/]"
+          ],
+          "build": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "60 的 0 是乘出来的，还要添两个 0",
+          "x": 540,
+          "y": 960,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1110,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "乘出来的"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "添两个零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六千"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十五乘四得六十，已经有个零了，答案是六百！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，六十的零是乘出来的，后面还要添两个零，是六千。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "va2",
+          "type": "text",
+          "text": "3",
+          "x": 560,
+          "y": 400,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "va1",
+          "type": "text",
+          "text": "6",
+          "x": 660,
+          "y": 400,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vb1",
+          "type": "text",
+          "text": "5",
+          "x": 660,
+          "y": 534.4,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vb0",
+          "type": "text",
+          "text": "0",
+          "x": 760,
+          "y": 534.4,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "vx",
+          "type": "text",
+          "text": "×",
+          "x": 360,
+          "y": 534.4,
+          "size": 120,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vln",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x1": 310.0,
+          "y1": 615.04,
+          "x2": 810.0,
+          "y2": 615.04,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "vr3",
+          "type": "text",
+          "text": "1",
+          "x": 460,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr2",
+          "type": "text",
+          "text": "8",
+          "x": 560,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr1",
+          "type": "text",
+          "text": "0",
+          "x": 660,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "vr0",
+          "type": "text",
+          "text": "0",
+          "x": 760,
+          "y": 702.4000000000001,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "cal",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1090,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "va2"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "va1"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vb1"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vb0"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vx"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "vln"
+        },
+        {
+          "at": [
+            0,
+            "一个零"
+          ],
+          "do": "pulse",
+          "obj": "vb0",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "三十六乘五"
+          ],
+          "do": "show",
+          "obj": "cal"
+        },
+        {
+          "at": [
+            1,
+            "三十六乘五"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "36 × 5 = 180"
+        },
+        {
+          "at": [
+            1,
+            "一百八十"
+          ],
+          "do": "show",
+          "obj": "vr3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百八十"
+          ],
+          "do": "show",
+          "obj": "vr2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百八十"
+          ],
+          "do": "show",
+          "obj": "vr1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添一个零"
+          ],
+          "do": "show",
+          "obj": "vr0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千八百"
+          ],
+          "do": "text",
+          "obj": "cal",
+          "text": "36 × 50 = 1800",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十六乘五十，末尾只有一个零。",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "柚",
+          "三十六乘五得一百八十，添一个零，是一千八百。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先把末尾0前面的数相乘",
+            "② 看两个乘数末尾一共有几个0",
+            "③ 就在积的末尾添上几个0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零前面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一共有几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "添上几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先把零前面的数相乘，末尾一共有几个零，积的末尾就添上几个零。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "210 × 40 = ?",
+          "x": 540,
+          "y": 620,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "8400",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "八千四百"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八千四百"
+          ],
+          "do": "text",
+          "obj": "m",
+          "text": "210 × 40 = 8400"
+        },
+        {
+          "at": [
+            1,
+            "八千四百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二百一十乘四十，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二十一乘四得八十四，添两个零，是八千四百！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright fruit warehouse with stacked crates of red apples. The bunny girl and the penguin each hold a red apple and smile at the camera",
+      "action": "The bunny girl raises her apple and talks happily, then the penguin cheers and bites his apple.",
+      "lines": [
+        [
+          "柚",
+          "三十箱苹果，一共七千二百个！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下次，我们来找积的变化规律！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

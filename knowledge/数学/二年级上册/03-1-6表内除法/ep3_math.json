@@ -1,0 +1,1153 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "1–6 表内除法",
+  "ep_title": "认识除法",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 1–6 表内除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny classroom table with six red apples and two small white plates, three apples on each plate. The bunny girl sits behind the plates holding a piece of chalk; the penguin sits beside her looking curious",
+      "action": "The bunny girl points at the two plates of apples and talks; then the penguin tilts his head in surprise and asks a question.",
+      "lines": [
+        [
+          "柚",
+          "六个苹果平均分成两盘，也能写成算式哦。",
+          {
+            "ctx": "神秘又开心"
+          }
+        ],
+        [
+          "墨",
+          "分东西也有算式？快教教我！",
+          {
+            "ctx": "惊讶好奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "pa",
+          "type": "pie",
+          "x": 300,
+          "y": 620,
+          "r": 160,
+          "n": 1
+        },
+        {
+          "id": "pb",
+          "type": "pie",
+          "x": 780,
+          "y": 620,
+          "r": 160,
+          "n": 1
+        },
+        {
+          "id": "ga",
+          "type": "items",
+          "x": 390,
+          "y": 340,
+          "n": 3,
+          "cols": 3,
+          "kind": "apple",
+          "size": 46,
+          "gap": 100
+        },
+        {
+          "id": "gb",
+          "type": "items",
+          "x": 690,
+          "y": 340,
+          "n": 3,
+          "cols": 3,
+          "kind": "apple",
+          "size": 46,
+          "gap": 100
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "fs": 120,
+          "lines": [
+            "6 ÷ 2 = 3"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分成两份"
+          ],
+          "do": "move",
+          "obj": "ga",
+          "x": 300,
+          "y": 620,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "平均分成两份"
+          ],
+          "do": "move",
+          "obj": "gb",
+          "x": 780,
+          "y": 620,
+          "dur": 0.8,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三个"
+          ],
+          "do": "pulse",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            1,
+            "三个"
+          ],
+          "do": "pulse",
+          "obj": "pb"
+        },
+        {
+          "at": [
+            2,
+            "除法"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六个苹果，平均分成两份，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每份三个。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "柚",
+          "只要是平均分，就可以用除法表示。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "6",
+          "x": 300,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 420,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "2",
+          "x": 540,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 660,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 780,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "sym",
+          "type": "text",
+          "text": "除号",
+          "x": 420,
+          "y": 640,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "rd",
+          "type": "text",
+          "text": "读作：6除以2等于3",
+          "x": 540,
+          "y": 880,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除号"
+          ],
+          "do": "pulse",
+          "obj": "e1",
+          "hold": 1.5
+        },
+        {
+          "at": [
+            0,
+            "除号"
+          ],
+          "do": "show",
+          "obj": "sym",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "读作"
+          ],
+          "do": "show",
+          "obj": "rd",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六除以二"
+          ],
+          "do": "pulse",
+          "obj": "rd"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "中间这个符号叫除号。",
+          {
+            "ctx": "指着符号"
+          }
+        ],
+        [
+          "柚",
+          "这道算式读作：六除以二等于三。",
+          {
+            "ctx": "慢慢读"
+          }
+        ],
+        [
+          "墨",
+          "六除以二等于三！",
+          {
+            "ctx": "跟着大声读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_names",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "6",
+          "x": 300,
+          "y": 430,
+          "size": 130,
+          "color": "#e8590c"
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 420,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "2",
+          "x": 540,
+          "y": 430,
+          "size": 130,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 660,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 780,
+          "y": 430,
+          "size": 130,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "被除数",
+          "x": 300,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n0_ar",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 645,
+          "x2": 300,
+          "y2": 520,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "除数",
+          "x": 540,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n1_ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 645,
+          "x2": 540,
+          "y2": 520,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "商",
+          "x": 780,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n2_ar",
+          "type": "arrow",
+          "x1": 780,
+          "y1": 645,
+          "x2": 780,
+          "y2": 520,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "被除数"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "被除数"
+          ],
+          "do": "show",
+          "obj": "n0_ar"
+        },
+        {
+          "at": [
+            1,
+            "叫除数"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "叫除数"
+          ],
+          "do": "show",
+          "obj": "n1_ar"
+        },
+        {
+          "at": [
+            2,
+            "叫商"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "叫商"
+          ],
+          "do": "show",
+          "obj": "n2_ar"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "除号前面的六，叫被除数；",
+          {
+            "ctx": "一个一个介绍"
+          }
+        ],
+        [
+          "柚",
+          "除号后面的二，叫除数；",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "柚",
+          "得数三，叫商。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "12",
+          "x": 255,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 420,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "4",
+          "x": 540,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 660,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 780,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "bad",
+          "type": "text",
+          "text": "被除数？",
+          "x": 540,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bad_ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 645,
+          "x2": 540,
+          "y2": 520,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 700,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "除数",
+          "x": 540,
+          "y": 860,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n1_ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 805,
+          "x2": 540,
+          "y2": 520,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "被除数",
+          "x": 255,
+          "y": 860,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n0_ar",
+          "type": "arrow",
+          "x1": 255,
+          "y1": 805,
+          "x2": 255,
+          "y2": 520,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四是被除数"
+          ],
+          "do": "show",
+          "obj": "bad",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            0,
+            "四是被除数"
+          ],
+          "do": "show",
+          "obj": "bad_ar"
+        },
+        {
+          "at": [
+            0,
+            "四是被除数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "是除数"
+          ],
+          "do": "hide",
+          "obj": "bad"
+        },
+        {
+          "at": [
+            1,
+            "是除数"
+          ],
+          "do": "hide",
+          "obj": "bad_ar"
+        },
+        {
+          "at": [
+            1,
+            "是除数"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "是除数"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "是除数"
+          ],
+          "do": "show",
+          "obj": "n1_ar"
+        },
+        {
+          "at": [
+            1,
+            "才是被除数"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "才是被除数"
+          ],
+          "do": "show",
+          "obj": "n0_ar"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十二除以四等于三，四是被除数！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "四在除号后面，是除数；十二才是被除数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "15",
+          "x": 255,
+          "y": 430,
+          "size": 130,
+          "color": "#e8590c"
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 420,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "5",
+          "x": 540,
+          "y": 430,
+          "size": 130,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 660,
+          "y": 430,
+          "size": 130
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "3",
+          "x": 780,
+          "y": 430,
+          "size": 130,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "被除数",
+          "x": 255,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n0_ar",
+          "type": "arrow",
+          "x1": 255,
+          "y1": 645,
+          "x2": 255,
+          "y2": 520,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "除数",
+          "x": 540,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n1_ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 645,
+          "x2": 540,
+          "y2": 520,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "商",
+          "x": 780,
+          "y": 700,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n2_ar",
+          "type": "arrow",
+          "x1": 780,
+          "y1": 645,
+          "x2": 780,
+          "y2": 520,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 920,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五是被除数"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十五是被除数"
+          ],
+          "do": "show",
+          "obj": "n0_ar"
+        },
+        {
+          "at": [
+            0,
+            "五是除数"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五是除数"
+          ],
+          "do": "show",
+          "obj": "n1_ar"
+        },
+        {
+          "at": [
+            0,
+            "三是商"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三是商"
+          ],
+          "do": "show",
+          "obj": "n2_ar"
+        },
+        {
+          "at": [
+            1,
+            "全对"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十五除以五等于三：十五是被除数，五是除数，三是商！",
+          {
+            "ctx": "认真地一个个说"
+          }
+        ],
+        [
+          "柚",
+          "全对啦！",
+          {
+            "ctx": "开心表扬"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 700,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "“÷”读作“除以”",
+            "被除数 ÷ 除数 = 商"
+          ],
+          "fs": 70,
+          "l0": 0,
+          "l1": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "读作除以"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "前面是被除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：除号读作除以，前面是被除数，后面是除数，得数是商。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "10",
+          "x": 255,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 420,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "5",
+          "x": 540,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 660,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "2",
+          "x": 780,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "被除数是几？",
+          "x": 540,
+          "y": 700,
+          "size": 70,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "被除数是10",
+          "x": 540,
+          "y": 900,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": 0.30000000000000004,
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "e3"
+        },
+        {
+          "at": 0.6000000000000001,
+          "do": "show",
+          "obj": "e4"
+        },
+        {
+          "at": [
+            0,
+            "被除数是几"
+          ],
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "pulse",
+          "obj": "e0",
+          "hold": 1.5
+        },
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十除以五等于二，被除数是几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "除号前面的十，是被除数！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom. The bunny girl and the penguin stand in front of a plain green chalkboard with nothing written on it, each holding a plate with three red apples",
+      "action": "The bunny girl lifts her plate and talks to the camera happily; then the penguin lifts his plate and waves.",
+      "lines": [
+        [
+          "柚",
+          "平均分，就能用除法来表示！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，用乘法口诀求商！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

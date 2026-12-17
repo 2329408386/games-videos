@@ -1,0 +1,979 @@
+{
+ "volume": "三年级上册",
+ "lesson_title": "观察物体",
+ "ep_title": "圆柱",
+ "title_tag": "三年级上册 · 数学",
+ "header": "三上数学 · 观察物体",
+ "bgm": "playful",
+ "bgm_volume": 0.12,
+ "beats": [
+  {
+   "id": "01_hook",
+   "type": "3d",
+   "title": true,
+   "scene": "A tidy sunny kitchen. On the wooden kitchen table stands one plain red cylindrical tin can with no label and no lid handle. The penguin stands on a chair leaning over the table looking down at the can; the bunny girl stands at the table edge looking at the can from the front",
+   "action": "The penguin peers down at the top of the can and talks with curiosity; the bunny girl points at the front of the can and answers cheerfully.",
+   "lines": [
+    [
+     "墨",
+     "这个圆柱罐子，换着位置看，是什么形状呢？",
+     {
+      "ctx": "好奇"
+     }
+    ],
+    [
+     "柚",
+     "我们一个方向一个方向地看！",
+     {
+      "ctx": "兴致勃勃"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "02_views",
+   "type": "anim",
+   "objs": [
+    {
+     "id": "cy",
+     "type": "solid",
+     "kind": "cylinder",
+     "x": 420,
+     "y": 580,
+     "size": 230,
+     "color": "#fa5252",
+     "hidden": true,
+     "hr": 1.5
+    },
+    {
+     "id": "eT",
+     "type": "eye",
+     "x": 420,
+     "y": 290,
+     "dir": 90,
+     "len": 40,
+     "hidden": true
+    },
+    {
+     "id": "eF",
+     "type": "eye",
+     "x": 420,
+     "y": 905,
+     "dir": 270,
+     "len": 40,
+     "hidden": true
+    },
+    {
+     "id": "eS",
+     "type": "eye",
+     "x": 800,
+     "y": 580,
+     "dir": 180,
+     "len": 60,
+     "hidden": true
+    },
+    {
+     "id": "r0_l",
+     "type": "text",
+     "text": "上面看",
+     "x": 240,
+     "y": 995,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "r0",
+     "type": "rect",
+     "x": 240,
+     "y": 1135,
+     "w": 110,
+     "h": 165,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "r1_l",
+     "type": "text",
+     "text": "前面看",
+     "x": 540,
+     "y": 995,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "r1",
+     "type": "rect",
+     "x": 540,
+     "y": 1135,
+     "w": 110,
+     "h": 165,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "r2_l",
+     "type": "text",
+     "text": "侧面看",
+     "x": 840,
+     "y": 995,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "r2",
+     "type": "rect",
+     "x": 840,
+     "y": 1135,
+     "w": 110,
+     "h": 165,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "r0x",
+     "type": "pie",
+     "x": 240,
+     "y": 1135,
+     "r": 55,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "same",
+     "type": "text",
+     "text": "形状相同",
+     "x": 690,
+     "y": 820,
+     "size": 56,
+     "color": "#fff",
+     "bg": "#2f9e44",
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "at": 0,
+     "do": "show",
+     "obj": "cy"
+    },
+    {
+     "at": [
+      0,
+      "上面"
+     ],
+     "do": "show",
+     "obj": "eT"
+    },
+    {
+     "at": [
+      0,
+      "上面"
+     ],
+     "do": "set",
+     "obj": "cy",
+     "prop": "hf_top",
+     "v": 1,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      0,
+      "是圆"
+     ],
+     "do": "show",
+     "obj": "r0_l"
+    },
+    {
+     "at": [
+      0,
+      "是圆"
+     ],
+     "do": "show",
+     "obj": "r0x",
+     "sfx": "ding"
+    },
+    {
+     "at": [
+      1,
+      "前面"
+     ],
+     "do": "hide",
+     "obj": "eT"
+    },
+    {
+     "at": [
+      1,
+      "前面"
+     ],
+     "do": "set",
+     "obj": "cy",
+     "prop": "hf_top",
+     "v": 0,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      1,
+      "前面"
+     ],
+     "do": "show",
+     "obj": "eF"
+    },
+    {
+     "at": [
+      1,
+      "前面"
+     ],
+     "do": "set",
+     "obj": "cy",
+     "prop": "hf_front",
+     "v": 1,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      1,
+      "长方形"
+     ],
+     "do": "show",
+     "obj": "r1_l"
+    },
+    {
+     "at": [
+      1,
+      "长方形"
+     ],
+     "do": "show",
+     "obj": "r1",
+     "sfx": "ding"
+    },
+    {
+     "at": [
+      1,
+      "侧面"
+     ],
+     "do": "hide",
+     "obj": "eF"
+    },
+    {
+     "at": [
+      1,
+      "侧面"
+     ],
+     "do": "show",
+     "obj": "eS"
+    },
+    {
+     "at": [
+      1,
+      "长方形",
+      1
+     ],
+     "do": "show",
+     "obj": "r2_l"
+    },
+    {
+     "at": [
+      1,
+      "长方形",
+      1
+     ],
+     "do": "show",
+     "obj": "r2",
+     "sfx": "ding"
+    },
+    {
+     "at": [
+      2,
+      "形状相同"
+     ],
+     "do": "pulse",
+     "obj": "r1",
+     "parts": [
+      0
+     ],
+     "hold": 1.0
+    },
+    {
+     "at": [
+      2,
+      "形状相同"
+     ],
+     "do": "pulse",
+     "obj": "r2",
+     "parts": [
+      0
+     ],
+     "hold": 1.0
+    },
+    {
+     "at": [
+      2,
+      "形状相同"
+     ],
+     "do": "show",
+     "obj": "same",
+     "sfx": "pop"
+    }
+   ],
+   "lines": [
+    [
+     "柚",
+     "圆柱从上面看，看到的是圆。",
+     {
+      "ctx": "耐心讲解"
+     }
+    ],
+    [
+     "柚",
+     "从前面看是长方形，从侧面看也是长方形。",
+     {
+      "ctx": "耐心讲解"
+     }
+    ],
+    [
+     "墨",
+     "这两个长方形，形状相同！",
+     {
+      "ctx": "惊喜地发现"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "03_more",
+   "type": "anim",
+   "objs": [
+    {
+     "id": "c1",
+     "type": "solid",
+     "kind": "cylinder",
+     "x": 300,
+     "y": 560,
+     "size": 150,
+     "color": "#4dabf7",
+     "hidden": true,
+     "hr": 2.2
+    },
+    {
+     "id": "c2",
+     "type": "solid",
+     "kind": "cylinder",
+     "x": 760,
+     "y": 600,
+     "size": 280,
+     "color": "#69db7c",
+     "hidden": true,
+     "hr": 0.7
+    },
+    {
+     "id": "t1",
+     "type": "pie",
+     "x": 300,
+     "y": 1000,
+     "r": 55,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "t2",
+     "type": "pie",
+     "x": 760,
+     "y": 1000,
+     "r": 110,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "lab",
+     "type": "text",
+     "text": "从上面看都是圆",
+     "x": 540,
+     "y": 1170,
+     "size": 56,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "at": 0,
+     "do": "show",
+     "obj": "c1"
+    },
+    {
+     "at": 0.3,
+     "do": "show",
+     "obj": "c2"
+    },
+    {
+     "at": [
+      1,
+      "上面"
+     ],
+     "do": "set",
+     "obj": "c1",
+     "prop": "hf_top",
+     "v": 1,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      1,
+      "上面"
+     ],
+     "do": "set",
+     "obj": "c2",
+     "prop": "hf_top",
+     "v": 1,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      1,
+      "都是圆"
+     ],
+     "do": "show",
+     "obj": "t1"
+    },
+    {
+     "at": [
+      1,
+      "都是圆"
+     ],
+     "do": "show",
+     "obj": "t2",
+     "delay": 0.2
+    },
+    {
+     "at": [
+      1,
+      "都是圆"
+     ],
+     "do": "show",
+     "obj": "lab",
+     "delay": 0.4,
+     "sfx": "ding"
+    }
+   ],
+   "lines": [
+    [
+     "墨",
+     "细细的电池，胖胖的鼓，都是圆柱吗？",
+     {
+      "ctx": "好奇"
+     }
+    ],
+    [
+     "柚",
+     "是呀！竖着放，从上面看，看到的都是圆。",
+     {
+      "ctx": "耐心讲解"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "04_trap",
+   "type": "anim",
+   "objs": [
+    {
+     "id": "cy",
+     "type": "solid",
+     "kind": "cylinder",
+     "x": 420,
+     "y": 580,
+     "size": 230,
+     "color": "#fa5252",
+     "hidden": true,
+     "hr": 1.5
+    },
+    {
+     "id": "eS",
+     "type": "eye",
+     "x": 800,
+     "y": 580,
+     "dir": 180,
+     "len": 60,
+     "hidden": true
+    },
+    {
+     "id": "q",
+     "type": "text",
+     "text": "侧面看是圆？",
+     "x": 540,
+     "y": 900,
+     "size": 60,
+     "color": "#4a3222",
+     "hidden": true
+    },
+    {
+     "id": "no",
+     "type": "mark",
+     "kind": "no",
+     "x": 840,
+     "y": 900,
+     "size": 90,
+     "hidden": true
+    },
+    {
+     "id": "rS_l",
+     "type": "text",
+     "text": "侧面看",
+     "x": 360,
+     "y": 995,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "rS",
+     "type": "rect",
+     "x": 360,
+     "y": 1135,
+     "w": 110,
+     "h": 165,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "rT_l",
+     "type": "text",
+     "text": "上面看",
+     "x": 720,
+     "y": 995,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "rT",
+     "type": "pie",
+     "x": 720,
+     "y": 1135,
+     "r": 55,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "at": 0,
+     "do": "show",
+     "obj": "cy"
+    },
+    {
+     "at": 0,
+     "do": "show",
+     "obj": "eS"
+    },
+    {
+     "at": [
+      0,
+      "圆"
+     ],
+     "do": "show",
+     "obj": "q"
+    },
+    {
+     "at": [
+      1,
+      "不对"
+     ],
+     "do": "show",
+     "obj": "no",
+     "sfx": "boing"
+    },
+    {
+     "at": [
+      1,
+      "侧面"
+     ],
+     "do": "set",
+     "obj": "cy",
+     "prop": "hf_front",
+     "v": 1,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      1,
+      "长方形"
+     ],
+     "do": "show",
+     "obj": "rS_l"
+    },
+    {
+     "at": [
+      1,
+      "长方形"
+     ],
+     "do": "show",
+     "obj": "rS",
+     "sfx": "ding"
+    },
+    {
+     "at": [
+      2
+     ],
+     "do": "hide",
+     "obj": "eS"
+    },
+    {
+     "at": [
+      2
+     ],
+     "do": "set",
+     "obj": "cy",
+     "prop": "hf_front",
+     "v": 0,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      2,
+      "上面"
+     ],
+     "do": "set",
+     "obj": "cy",
+     "prop": "hf_top",
+     "v": 1,
+     "dur": 0.4
+    },
+    {
+     "at": [
+      2,
+      "才是圆"
+     ],
+     "do": "show",
+     "obj": "rT_l"
+    },
+    {
+     "at": [
+      2,
+      "才是圆"
+     ],
+     "do": "show",
+     "obj": "rT",
+     "sfx": "ding"
+    }
+   ],
+   "lines": [
+    [
+     "墨",
+     "我从侧面看，圆柱应该是个圆吧？",
+     {
+      "ctx": "猜测、有点得意"
+     }
+    ],
+    [
+     "柚",
+     "不对哦，从侧面看和前面一样，是长方形。",
+     {
+      "ctx": "温和地纠正"
+     }
+    ],
+    [
+     "柚",
+     "只有从上面看，才是圆。",
+     {
+      "ctx": "认真地强调"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "05_rule",
+   "type": "anim",
+   "objs": [
+    {
+     "id": "bd",
+     "type": "board",
+     "x": 540,
+     "y": 720,
+     "w": 940,
+     "title": "记一记",
+     "build": true,
+     "lines": [
+      "圆柱",
+      "从上面看：圆",
+      "从前面、侧面看：",
+      "形状相同的长方形"
+     ],
+     "fs": 60,
+     "hidden": false
+    }
+   ],
+   "steps": [
+    {
+     "at": [
+      0,
+      "圆柱"
+     ],
+     "do": "set",
+     "obj": "bd",
+     "prop": "l0",
+     "v": 1,
+     "dur": 0.4,
+     "sfx": "pop"
+    },
+    {
+     "at": [
+      0,
+      "是圆"
+     ],
+     "do": "set",
+     "obj": "bd",
+     "prop": "l1",
+     "v": 1,
+     "dur": 0.4,
+     "sfx": "pop"
+    },
+    {
+     "at": [
+      0,
+      "前面"
+     ],
+     "do": "set",
+     "obj": "bd",
+     "prop": "l2",
+     "v": 1,
+     "dur": 0.4,
+     "sfx": "pop"
+    },
+    {
+     "at": [
+      0,
+      "长方形"
+     ],
+     "do": "set",
+     "obj": "bd",
+     "prop": "l3",
+     "v": 1,
+     "dur": 0.4,
+     "sfx": "ding"
+    }
+   ],
+   "lines": [
+    [
+     "柚",
+     "记住：圆柱从上面看是圆，从前面和侧面看，是形状相同的长方形。",
+     {
+      "ctx": "认真地总结"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "06_quiz",
+   "type": "anim",
+   "hold_after": 0,
+   "hold": 3,
+   "count_y": 1060,
+   "objs": [
+    {
+     "id": "q",
+     "type": "text",
+     "text": "考考你",
+     "x": 540,
+     "y": 290,
+     "size": 60,
+     "color": "#fff",
+     "bg": "#7048e8",
+     "hidden": true
+    },
+    {
+     "id": "a_l",
+     "type": "text",
+     "text": "前面看",
+     "x": 300,
+     "y": 460,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "a",
+     "type": "rect",
+     "x": 300,
+     "y": 600,
+     "w": 110,
+     "h": 165,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "b_l",
+     "type": "text",
+     "text": "上面看",
+     "x": 780,
+     "y": 460,
+     "size": 46,
+     "color": "#fff",
+     "bg": "#1c7ed6",
+     "hidden": true
+    },
+    {
+     "id": "b",
+     "type": "pie",
+     "x": 780,
+     "y": 600,
+     "r": 55,
+     "shaded": [
+      0
+     ],
+     "hidden": true
+    },
+    {
+     "id": "qq",
+     "type": "text",
+     "text": "是什么物体？",
+     "x": 540,
+     "y": 820,
+     "size": 64,
+     "color": "#4a3222",
+     "hidden": true
+    },
+    {
+     "id": "cy",
+     "type": "solid",
+     "kind": "cylinder",
+     "x": 470,
+     "y": 1060,
+     "size": 150,
+     "color": "#fa5252",
+     "hidden": true,
+     "hr": 1.5
+    },
+    {
+     "id": "ok",
+     "type": "mark",
+     "kind": "ok",
+     "x": 700,
+     "y": 1060,
+     "size": 110,
+     "hidden": true
+    }
+   ],
+   "steps": [
+    {
+     "at": 0,
+     "do": "show",
+     "obj": "q"
+    },
+    {
+     "at": 0.2,
+     "do": "show",
+     "obj": "a_l"
+    },
+    {
+     "at": 0.2,
+     "do": "show",
+     "obj": "a"
+    },
+    {
+     "at": 0.5,
+     "do": "show",
+     "obj": "b_l"
+    },
+    {
+     "at": 0.5,
+     "do": "show",
+     "obj": "b"
+    },
+    {
+     "at": [
+      0,
+      "哪个物体"
+     ],
+     "do": "show",
+     "obj": "qq"
+    },
+    {
+     "at": [
+      1,
+      "圆柱"
+     ],
+     "do": "show",
+     "obj": "cy"
+    },
+    {
+     "at": [
+      1,
+      "圆柱"
+     ],
+     "do": "show",
+     "obj": "ok",
+     "delay": 0.4,
+     "sfx": "ding"
+    }
+   ],
+   "lines": [
+    [
+     "柚",
+     "考考你：前面看是长方形，上面看是圆，是哪个物体？",
+     {
+      "ctx": "俏皮地出题，带点悬念"
+     }
+    ],
+    [
+     "墨",
+     "是圆柱！",
+     {
+      "ctx": "自信、大声地回答"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "07_outro",
+   "type": "3d",
+   "scene": "The same tidy sunny kitchen. On the wooden table stands one plain red cylindrical tin can with no label and no lid handle. The bunny girl and the penguin stand side by side behind the table, smiling and clapping",
+   "action": "The penguin points at the can and talks proudly; then the bunny girl claps and smiles at the camera.",
+   "lines": [
+    [
+     "墨",
+     "罐子从上面看是圆，前面侧面是长方形！",
+     {
+      "ctx": "自豪地总结"
+     }
+    ],
+    [
+     "柚",
+     "换着位置看，物体就认得清清楚楚！",
+     {
+      "ctx": "开心地收尾"
+     }
+    ]
+   ]
+  }
+ ]
+}

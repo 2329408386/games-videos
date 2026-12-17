@@ -1,0 +1,827 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "四则运算",
+  "ep_title": "有关0的计算",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 四则运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy kitchen. On the table there is an empty glass cookie jar and five small empty plates in a row. The penguin holds the empty jar upside down and peeks inside; the bunny girl sits at the table laughing",
+      "action": "The penguin shakes the empty cookie jar and asks with a confused face. Then the bunny girl laughs and answers.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，零块饼干分给五个人，每人几块？",
+          {
+            "ctx": "困惑、好笑"
+          }
+        ],
+        [
+          "柚",
+          "零除以五等于零！今天专门研究零。",
+          {
+            "ctx": "笑着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_addsub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 400,
+          "y": 720,
+          "lines": [
+            "25 + [r]0[/] = 25",
+            "[r]0[/] + 25 = 25",
+            "25 − [r]0[/] = 25",
+            "25 − 25 = [r]0[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "还得原数",
+          "x": 850,
+          "y": 580,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "减去自己得 0",
+          "x": 850,
+          "y": 929,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相加"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "还得原数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "还得原数"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "减去零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减去它自己"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "结果得零"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数和零相加，结果还得原数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一个数减去零，还得这个数；减去它自己，结果得零。",
+          {
+            "ctx": "一条一条讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "8 × 0 = [r]0[/]",
+            "0 × 8 = [r]0[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "s",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 = [r]0[/]"
+          ],
+          "fs": 64,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "8 个 0 相加",
+          "x": 540,
+          "y": 950,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相乘"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "结果得零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八个零相加"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "八个零相加"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "也是零"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一个数和零相乘，结果得零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "零乘八就是八个零相加，还是零，所以也是零！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "0 ÷ 6 = [r]0[/]"
+          ],
+          "fs": 120
+        },
+        {
+          "id": "pl",
+          "type": "items",
+          "x": 540,
+          "y": 800,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "size": 40,
+          "gap": 140,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "每人 0 个",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "note",
+          "type": "text",
+          "text": "（除数不能是 0）",
+          "x": 540,
+          "y": 560,
+          "size": 48,
+          "color": "#868e96"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "六个人"
+          ],
+          "do": "show",
+          "obj": "pl"
+        },
+        {
+          "at": [
+            1,
+            "六个人"
+          ],
+          "do": "set",
+          "obj": "pl",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "每人还是零个"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "零除以一个不是零的数，结果也得零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "零个饼干分给六个人，每人还是零个。",
+          {
+            "ctx": "温柔地举例"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 480,
+          "y": 420,
+          "lines": [
+            "5 ÷ 0 = 0 ?"
+          ],
+          "fs": 110,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 420,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "why",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "□ × 0 = 5 ?"
+          ],
+          "fs": 96,
+          "hidden": true
+        },
+        {
+          "id": "nf",
+          "type": "text",
+          "text": "找不到这样的数",
+          "x": 540,
+          "y": 820,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#495057",
+          "hidden": true
+        },
+        {
+          "id": "rule",
+          "type": "text",
+          "text": "0 不能做除数",
+          "x": 540,
+          "y": 1020,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "零不能做除数"
+          ],
+          "do": "show",
+          "obj": "rule",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "哪个数乘零"
+          ],
+          "do": "show",
+          "obj": "why"
+        },
+        {
+          "at": [
+            1,
+            "都得不到五"
+          ],
+          "do": "show",
+          "obj": "nf"
+        },
+        {
+          "at": [
+            2,
+            "没有意义"
+          ],
+          "do": "pulse",
+          "obj": "rule",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那五除以零，也等于零！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，零不能做除数。哪个数乘零都得不到五，",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "所以五除以零没有意义。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 275,
+          "y": 700,
+          "lines": [
+            "18 × 0 + 18",
+            "= 0 + 18",
+            "= [g]18[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 805,
+          "y": 700,
+          "lines": [
+            "(25 − 25) ÷ 7",
+            "= 0 ÷ 7",
+            "= [g]0[/]"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "得零"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "结果是十八"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "括号"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得零"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还是零"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十八乘零加十八，先算乘法得零，结果是十八。",
+          {
+            "ctx": "一步一步算"
+          }
+        ],
+        [
+          "墨",
+          "括号二十五减二十五得零，零除以七还是零！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "a + 0 = a　 0 + a = a",
+            "a − 0 = a　 a − a = 0",
+            "a × 0 = 0　 0 × a = 0",
+            "0 ÷ a = 0（a 不是 0）",
+            "0 不能做除数"
+          ],
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "减零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零除以"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不能做除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：加零减零得原数，减自己得零，乘零得零，零除以非零数得零，零不能做除数。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "100 × 0 + 100",
+            "= 0 + 100",
+            "= [g]100[/]"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 850,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于一百"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一百乘零加一百，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "一百乘零得零，零加一百，等于一百！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 850
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen. Now the glass cookie jar is full of cookies and each of the five small plates has a cookie. The penguin munches a cookie happily; the bunny girl smiles at the camera",
+      "action": "The penguin holds up a cookie and talks happily; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "零不能做除数，我可记住了！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们用先假设再调整的方法来租船。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

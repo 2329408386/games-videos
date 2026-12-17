@@ -1,0 +1,599 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "多位数乘一位数",
+  "ep_title": "两位数乘一位数口算",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 多位数乘一位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy kitchen. On the wooden table sit three closed cardboard egg cartons in a row. The penguin points at the cartons counting with his flipper, looking confused; the bunny girl stands beside him wearing a small apron, smiling",
+      "action": "The penguin points at the egg cartons one by one and asks a question. The bunny girl nods, then makes a gesture of pulling something apart with both paws.",
+      "lines": [
+        [
+          "墨",
+          "一盒鸡蛋十二个，三盒一共多少个呀？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "十二乘三，我们可以拆开来算！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_split",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 90,
+          "lines": [
+            "12 × 3 = ？",
+            "12 = [r]10[/] + [b]2[/]",
+            "[r]10[/] × 3 = 30",
+            "[b]2[/] × 3 = 6",
+            "30 + 6 = [o]36[/]"
+          ],
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三十加六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先把十二分成十和二。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "十乘三得三十，二乘三得六。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "最后加起来，三十加六等于三十六。",
+          {
+            "ctx": "清楚地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_23x2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 96,
+          "lines": [
+            "23 × 2 = ？",
+            "20 × 2 = 40",
+            "3 × 2 = 6",
+            "40 + 6 = [o]46[/]"
+          ],
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 940,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "二十乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三乘二得六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "算对啦"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来试试二十三乘二：二十乘二得四十，三乘二得六。",
+          {
+            "ctx": "认真地算，有点小骄傲"
+          }
+        ],
+        [
+          "柚",
+          "合起来是四十六，算对啦！",
+          {
+            "ctx": "开心地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 440,
+          "fs": 100,
+          "lines": [
+            "32 × 3 = 90"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 600,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "fs": 90,
+          "lines": [
+            "30 × 3 = 90",
+            "[r]2 × 3 = 6[/]",
+            "90 + 6 = [g]96[/]"
+          ],
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m2",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m2",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "三十乘三"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "漏掉了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二乘三"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "32 × 3 = [g]96[/]",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "九十六"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "九十六"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十二乘三，三十乘三得九十，答案就是九十！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "漏掉了二乘三！九十再加六，是九十六。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 拆成整十数和一位数",
+            "② 分别和一位数相乘",
+            "③ 把两次的积加起来"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拆成"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分别相乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先拆成整十数和一位数，分别相乘，再把两次的积加起来。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "fs": 110,
+          "lines": [
+            "41 × 2 = ？"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "82",
+          "x": 480,
+          "y": 880,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 680,
+          "y": 880,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "八十二"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "八十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四十一乘二等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "四十乘二得八十，一乘二得二，是八十二！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright cozy kitchen. The three egg cartons are stacked neatly on the table; the bunny girl and the penguin stand behind the table giving each other a high five, smiling",
+      "action": "The bunny girl talks happily and pats the stacked cartons, then the penguin cheers and flaps his flippers.",
+      "lines": [
+        [
+          "柚",
+          "三盒鸡蛋三十六个，拆开算真简单！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来学笔算乘法！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

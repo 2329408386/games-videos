@@ -1,0 +1,719 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "厘米和米",
+  "ep_title": "用直尺量长度",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 厘米和米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom desk by the window. A plain wooden ruler lies on the desk and a purple crayon is placed on top of the middle of the ruler, not at its left end. The penguin leans over the desk pointing at the right end of the crayon proudly; the bunny girl stands beside him, raising one paw to say wait",
+      "action": "The penguin points at the crayon on the ruler and talks proudly. Then the bunny girl gently raises her paw and points at the left end of the crayon.",
+      "lines": [
+        [
+          "墨",
+          "我来量蜡笔，看右边对着几，就是几厘米！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "等一下，你的蜡笔左边没对准零呀。",
+          {
+            "ctx": "温柔地提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_how",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 800,
+          "cm": 10,
+          "u": 80,
+          "hidden": true,
+          "obj": {
+            "len": 6,
+            "color": "#7048e8",
+            "label": "蜡笔"
+          },
+          "edge": 0
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "6厘米",
+          "x": 540,
+          "y": 500,
+          "size": 110,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "左端"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "edge",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "零刻度"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            0,
+            "零刻度"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "右端"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 6,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            2,
+            "六厘米"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "量的时候，左端对准零刻度。",
+          {
+            "ctx": "耐心清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再看右端对着几，就是几厘米。"
+        ],
+        [
+          "墨",
+          "右端对着六，蜡笔长六厘米！",
+          {
+            "ctx": "开心地读出来"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 800,
+          "cm": 10,
+          "u": 80,
+          "hidden": true,
+          "obj": {
+            "len": 4,
+            "color": "#f783ac",
+            "label": "橡皮"
+          },
+          "edge": 1
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "4厘米",
+          "x": 540,
+          "y": 500,
+          "size": 110,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "对准零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "对着四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 4,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再量这块橡皮，左端也对准零。"
+        ],
+        [
+          "墨",
+          "右端对着四，橡皮长四厘米！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_notzero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 760,
+          "cm": 10,
+          "u": 80,
+          "hidden": true,
+          "obj": {
+            "len": 5,
+            "color": "#2f9e44",
+            "label": "小棒",
+            "off": 2
+          },
+          "edge": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "fs": 96,
+          "lines": [
+            "7 − 2 = 5（厘米）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "对着二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 2
+        },
+        {
+          "at": [
+            0,
+            "对着二"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "对着七"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 7,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            1,
+            "七减二"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "右边减去左边"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "要是左端没对着零，而是对着二呢？",
+          {
+            "ctx": "抛出问题"
+          }
+        ],
+        [
+          "柚",
+          "右端对着七，就用七减二，等于五厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "右边减去左边，原来这么简单！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 760,
+          "cm": 10,
+          "u": 80,
+          "hidden": true,
+          "obj": {
+            "len": 4,
+            "color": "#e03131",
+            "label": "彩带",
+            "off": 3
+          },
+          "edge": 1
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "7厘米",
+          "x": 440,
+          "y": 480,
+          "size": 100,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 700,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 460,
+          "y": 1060,
+          "fs": 96,
+          "lines": [
+            "7 − 3 = [g]4[/]（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "对着七"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 7
+        },
+        {
+          "at": [
+            0,
+            "七厘米"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "对着三"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 3,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "七减三"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这根彩带右端对着七，是七厘米！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，左端对着三，七减三，是四厘米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "左端对着0：",
+            "右端是几，就是几厘米",
+            "左端不对着0：",
+            "右边减左边"
+          ],
+          "fs": 58,
+          "lh": 88
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "左端对着零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "右端是几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不对着零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "右边减左边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：左端对着零，右端是几就是几厘米；不对着零，右边减左边。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1020,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 720,
+          "cm": 10,
+          "u": 80,
+          "hidden": true,
+          "obj": {
+            "len": 3,
+            "color": "#1c7ed6",
+            "label": "小棒",
+            "off": 1
+          },
+          "edge": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 460,
+          "y": 1020,
+          "fs": 96,
+          "lines": [
+            "4 − 1 = 3（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 1020,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "四减一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 4,
+          "dur": 0.6,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这根小棒有多长？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四减一等于三，是三厘米！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom desk by the window, a plain wooden ruler and a purple crayon lying neatly side by side on the desk. The bunny girl and the penguin stand behind the desk, smiling and clapping happily",
+      "action": "The bunny girl and the penguin clap and cheer happily, then wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "先对准零，再看右端，量得准准的！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，一米到底有多少厘米？",
+          {
+            "ctx": "好奇地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

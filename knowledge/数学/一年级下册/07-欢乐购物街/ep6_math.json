@@ -1,0 +1,764 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "欢乐购物街",
+  "ep_title": "人民币减法",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 欢乐购物街",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sticker stall at the school shopping street with sheets of colorful animal stickers on a little table; the penguin holds two shiny coins, the bunny girl stands behind the stall as the seller",
+      "action": "The penguin hands one coin to the bunny girl and receives a sheet of stickers; then he looks at his remaining coin, wondering.",
+      "lines": [
+        [
+          "墨",
+          "我有二元，买了七角的贴纸，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "还剩多少钱呢？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_borrow",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "2 元 − 7 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "y1",
+          "type": "items",
+          "kind": "coin",
+          "n": 1,
+          "cols": 1,
+          "size": 85,
+          "gap": 161.5,
+          "x": 220,
+          "y": 530,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "y2",
+          "type": "items",
+          "kind": "coin",
+          "n": 1,
+          "cols": 1,
+          "size": 85,
+          "gap": 161.5,
+          "x": 440,
+          "y": 530,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "j",
+          "type": "items",
+          "kind": "coin",
+          "n": 10,
+          "cols": 5,
+          "size": 48,
+          "gap": 98,
+          "x": 740,
+          "y": 530,
+          "hidden": true,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "2 元 − 7 角",
+            "= 20 角 − 7 角",
+            "= 13 角 = [r]1 元 3 角[/]"
+          ],
+          "fs": 78,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "角不够减，向元借 1 当 10 角",
+          "x": 540,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有角"
+          ],
+          "do": "pulse",
+          "obj": "y2"
+        },
+        {
+          "at": [
+            1,
+            "换十角"
+          ],
+          "do": "hide",
+          "obj": "y2"
+        },
+        {
+          "at": [
+            1,
+            "换十角"
+          ],
+          "do": "show",
+          "obj": "j",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "换十角"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            1,
+            "换十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "剩三角"
+          ],
+          "do": "set",
+          "obj": "j",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "剩三角"
+          ],
+          "do": "set",
+          "obj": "j",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "剩三角"
+          ],
+          "do": "set",
+          "obj": "j",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "剩三角"
+          ],
+          "do": "set",
+          "obj": "j",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            3,
+            "一元三角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "一元三角"
+          ],
+          "do": "pulse",
+          "obj": "y1"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "角减角，可是没有角呀。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "拿一元换十角，二元就是二十角。"
+        ],
+        [
+          "墨",
+          "十角减七角，剩三角！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "还有一元，一共剩一元三角。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "2 元 8 角 − 9 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "2 元 8 角 = 28 角",
+            "28 角 − 9 角 = 19 角",
+            "19 角 = [r]1 元 9 角[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "二十八角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "减九角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一元九角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二元八角减九角呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "变成二十八角减九角，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "十九角，就是一元九角！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "9 元 5 角 − 8 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "95 角 − 8 角 = 87 角",
+            "87 角 = [r]8 元 7 角[/]"
+          ],
+          "fs": 88,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "八十七角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "八元七角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来：九元五角减八角，",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "柚",
+          "九十五角减八角，是八十七角，"
+        ],
+        [
+          "墨",
+          "就是八元七角！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "5 元 − 2 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 420,
+          "y": 520,
+          "lines": [
+            "5 元 − 2 角 = 3 元"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 460,
+          "y": 820,
+          "lines": [
+            "50 角 − 2 角 = 48 角",
+            "48 角 = [r]4 元 8 角[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 895,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "单位不一样，不能直接减",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三元"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不能直接减"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不能直接减"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十角减二角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四元八角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四元八角"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五元减二角，五减二，三元！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "单位不一样，不能直接减。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "五十角减二角，是四元八角。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 76,
+          "lines": [
+            "元减元，角减角",
+            "角不够减，",
+            "向元借 1 当 10 角"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "元减元"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不够减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "借一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：元减元，角减角，",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "柚",
+          "角不够减，就向元借一当十角。"
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "3 元 − 4 角 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "2 元 6 角",
+          "x": 540,
+          "y": 840,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "二元六角"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二元六角"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三元减四角是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三十角减四角，二十六角，二元六角！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sticker stall; the penguin happily sticks a colorful animal sticker on his notebook, the bunny girl puts the coin into a little cash box",
+      "action": "They both smile, the penguin shows his notebook with the sticker to the camera and they wave.",
+      "lines": [
+        [
+          "柚",
+          "角不够减，向元借一当十角！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学购物找钱！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

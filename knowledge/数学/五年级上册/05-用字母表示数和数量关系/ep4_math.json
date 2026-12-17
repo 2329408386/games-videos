@@ -1,0 +1,726 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "用字母表示数和数量关系",
+  "ep_title": "求含有字母的式子的值",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 用字母表示数和数量关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A quiet tree-lined bike path in a park on a sunny day. The penguin rides his small bicycle toward the camera, the bunny girl stands at a finish point holding a stopwatch",
+      "action": "The penguin stops the bicycle at the finish point and asks; the bunny girl shows the stopwatch and smiles.",
+      "lines": [
+        [
+          "墨",
+          "我每分钟骑二百五十米，骑了十二分钟，骑了多远？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "用公式 s 等于 vt，把数代进去就行！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 280,
+          "y": 680,
+          "lines": [
+            "① s = vt",
+            "② = 250 × 12",
+            "　 = 3000",
+            "③ 3000 米"
+          ],
+          "fs": 88,
+          "build": true,
+          "align": "left"
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "v = 250 米/分　t = 12 分",
+          "x": 540,
+          "y": 290,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "写出公式"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "还原乘号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "单位"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第一步，写出公式 s 等于 vt。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "第二步，代入数据、还原乘号：二百五十乘十二，等于三千。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "第三步写上单位：骑了三千米！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "当 a = 3 时，5a = ？",
+          "x": 540,
+          "y": 320,
+          "size": 70,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "5a = 53",
+          "x": 540,
+          "y": 540,
+          "size": 100,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 540,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "5a = 5 × 3 = 15",
+          "x": 540,
+          "y": 760,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 760,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "代入时要还原乘号",
+          "x": 540,
+          "y": 980,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "还原"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "a 等于三，五 a 就是五十三！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，五 a 是五乘 a，代入要还原乘号：五乘三得十五。",
+          {
+            "ctx": "温和纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_sq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 270,
+          "y": 560,
+          "pts": [
+            [
+              -120.0,
+              -120.0
+            ],
+            [
+              120.0,
+              -120.0
+            ],
+            [
+              120.0,
+              120.0
+            ],
+            [
+              -120.0,
+              120.0
+            ]
+          ],
+          "sides": {
+            "2": "4.5 厘米"
+          },
+          "right": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fill": "#d0ebff",
+          "sl": 0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 700,
+          "y": 560,
+          "lines": [
+            "S = a²",
+            "= 4.5 × 4.5",
+            "= 20.25（平方厘米）"
+          ],
+          "fs": 60,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "C = 4a = 4 × 4.5 = 18（厘米）"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "a 的平方"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四点五乘四点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十点二五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "周长"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "正方形边长四点五厘米，面积 S 等于 a 的平方，就是四点五乘四点五，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "等于二十点二五平方厘米！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "周长四 a，就是四乘四点五，等于十八厘米。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "k",
+          "type": "text",
+          "text": "当 x = 1.5 时，求 3x + 2",
+          "x": 540,
+          "y": 320,
+          "size": 66,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "3x + 2",
+            "= 3 × 1.5 + 2",
+            "= 4.5 + 2",
+            "= [g]6.5[/]"
+          ],
+          "fs": 84,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三乘一点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来：x 等于一点五时，三 x 加二等于多少？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "三乘一点五得四点五，再加二，等于六点五！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "求值三步",
+          "build": true,
+          "lines": [
+            "① 写出字母公式",
+            "② 代入数据，还原乘号，算出结果",
+            "③ 在结果后面写上单位名称"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "写出"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "代入"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先写出字母公式，再代入数据、还原乘号算出结果，最后写上单位名称。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 280,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 480,
+          "y": 520,
+          "pts": [
+            [
+              -180.0,
+              -105.0
+            ],
+            [
+              180.0,
+              -105.0
+            ],
+            [
+              180.0,
+              105.0
+            ],
+            [
+              -180.0,
+              105.0
+            ]
+          ],
+          "sides": {
+            "2": "6 米"
+          },
+          "right": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fill": "#d3f9d8",
+          "sl": 0,
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "3.5 米",
+          "x": 790,
+          "y": 520,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "S = ab = 6 × 3.5 = 21（平方米）",
+          "x": 540,
+          "y": 860,
+          "size": 58,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 990,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：长方形长六米，宽三点五米，面积是多少？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "S 等于 ab，六乘三点五，是二十一平方米！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same park bike path. The penguin parks his bicycle and gives a high five to the bunny girl, both smiling at the camera",
+      "action": "The penguin and the bunny girl high-five; the penguin talks happily, then the bunny girl nods.",
+      "lines": [
+        [
+          "墨",
+          "写公式、代数据、写单位，三步就搞定！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "用字母表示数这个单元，我们学完啦！",
+          {
+            "ctx": "温柔收尾"
+          }
+        ]
+      ]
+    }
+  ]
+}

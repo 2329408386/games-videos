@@ -1,0 +1,665 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数除法",
+  "ep_title": "商与被除数的大小比较",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy bakery kitchen; a long loaf of bread lies on a wooden cutting board. The penguin holds a butter knife and looks at the bread thoughtfully; the bunny girl stands beside him wearing a small apron",
+      "action": "The penguin points at the loaf and says something confidently, then the bunny girl shakes her head with a gentle smile and raises one finger.",
+      "lines": [
+        [
+          "墨",
+          "除法嘛，越除越小，商一定比被除数小！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不一定！要看除数比一大还是比一小。",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "12 ÷ 4 = 3   [b]3 < 12[/]",
+            "12 ÷ 1.5 = 8   [b]8 < 12[/]",
+            "12 ÷ 1 = [g]12[/]（不变）"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "除数大于1，商比被除数小",
+          "x": 540,
+          "y": 1020,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "等于三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "都比十二小"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "除以一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二除以四等于三，除以一点五等于八，都比十二小。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "除以一呢，商还是十二。"
+        ]
+      ]
+    },
+    {
+      "id": "03_small",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "12 ÷ 0.5 = ?",
+          "x": 540,
+          "y": 300,
+          "size": 72,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 880,
+          "h": 110,
+          "cols": 12
+        },
+        {
+          "id": "l12",
+          "type": "text",
+          "text": "12 个 1",
+          "x": 540,
+          "y": 430,
+          "size": 48,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "里面有 24 个 0.5",
+          "x": 540,
+          "y": 660,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "12 ÷ 0.5 = 24   [r]24 > 12[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "除数大于0小于1，商比被除数大",
+          "x": 540,
+          "y": 1020,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二十四个"
+          ],
+          "do": "split",
+          "obj": "bar",
+          "cols": 24,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "二十四个"
+          ],
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            1,
+            "商是"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "比被除数大"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十二除以零点五，商比十二还大？",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "十二里面有二十四个零点五，商是二十四。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "除数大于零小于一，商比被除数大。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "9 ÷ 0.9 < 9 ？"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 920,
+          "y": 480,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "9 ÷ 0.9 = 10   [r]10 > 9[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 940,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "越除越小"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "商是十"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "比九大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九除以零点九，越除越小，商比九小！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，零点九小于一，商是十，比九大。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "不计算，填 >、< 或 =",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "5.6 ÷ 0.8 ○ 5.6",
+            "5.6 ÷ 1.4 ○ 5.6",
+            "5.6 ÷ 1 ○ 5.6"
+          ],
+          "fs": 80,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "商大于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "5.6 ÷ 0.8 [r]>[/] 5.6",
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商小于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "5.6 ÷ 1.4 [b]<[/] 5.6",
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "商等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t2",
+          "v": "5.6 ÷ 1 [g]=[/] 5.6",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "不用计算，比一比大小。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "除以零点八，商大于五点六；除以一点四，商小于五点六。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "墨",
+          "除以一，商等于五点六！"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "一个数(0除外)：",
+            "除以大于1的数，商比原数小",
+            "除以大于0小于1的数，",
+            "商比原数大"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "变小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大于零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "变大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：除以大于一的数，商变小；除以大于零小于一的数，商变大。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "38 ÷ 0.95 ○ 38"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "38 ÷ 0.95 [r]>[/] 38"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "商比"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十八除以零点九五，和三十八比，谁大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "除数小于一，商比三十八大！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy bakery kitchen; the loaf is now cut into many small slices on the cutting board; the bunny girl and the penguin each hold a slice of bread and smile",
+      "action": "The penguin takes a happy bite of bread, then the bunny girl laughs and gives a thumbs up.",
+      "lines": [
+        [
+          "墨",
+          "原来除以小于一的数，商会变大！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学商的近似数！",
+          {
+            "ctx": "开心地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

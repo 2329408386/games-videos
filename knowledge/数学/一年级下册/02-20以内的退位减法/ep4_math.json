@@ -1,0 +1,894 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "20以内的退位减法",
+  "ep_title": "想加算减法",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 20以内的退位减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom with a small table holding a glass jar of colorful round candies; the penguin holds the jar and stares at it, the bunny girl sits next to him",
+      "action": "The penguin shakes his head and covers his eyes, pretending it is too hard; the bunny girl smiles and gently taps his shoulder with an idea.",
+      "lines": [
+        [
+          "墨",
+          "十五减八，我一下想不出来！",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "想想加法：八加几等于十五？",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_think",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "15 − 8 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "ball",
+          "n": 8,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 285.0,
+          "y": 470,
+          "group": 8,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "ball",
+          "n": 7,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 795.0,
+          "y": 470,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 680,
+          "top": "15",
+          "parts": [
+            "8",
+            "？"
+          ],
+          "fs": 80,
+          "w": 300,
+          "h": 170,
+          "p0": 1,
+          "p1": 1
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "8 + [r]7[/] = 15"
+          ],
+          "fs": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八"
+          ],
+          "do": "pulse",
+          "obj": "A"
+        },
+        {
+          "at": [
+            0,
+            "几"
+          ],
+          "do": "pulse",
+          "obj": "B"
+        },
+        {
+          "at": [
+            1,
+            "八加七"
+          ],
+          "do": "show",
+          "obj": "p",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八加七"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "t1",
+          "v": "7",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八加七"
+          ],
+          "do": "pulse",
+          "obj": "s"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十五分成八和几？",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "八加七等于十五！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "15 − 8 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "ball",
+          "n": 8,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 285.0,
+          "y": 470,
+          "group": 8,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "ball",
+          "n": 7,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 795.0,
+          "y": 470,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 680,
+          "top": "15",
+          "parts": [
+            "8",
+            "7"
+          ],
+          "fs": 80,
+          "w": 300,
+          "h": 170,
+          "p0": 1,
+          "p1": 1
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "想：8 + 7 = 15"
+          ],
+          "fs": 90
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 1130,
+          "lines": [
+            "算：15 − 8 = [r]7[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拿走"
+          ],
+          "do": "hide",
+          "obj": "A",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "剩下"
+          ],
+          "do": "pulse",
+          "obj": "B"
+        },
+        {
+          "at": [
+            1,
+            "十五减八"
+          ],
+          "do": "show",
+          "obj": "q",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "15 − 8 = [r]7[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "拿走八个，剩下的就是七个。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "所以，十五减八等于七。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "15 − 8 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "8 + 8 = 16"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 790,
+          "lines": [
+            "8 + [r]7[/] = 15"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 790,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八加八"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十六"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "八加七"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十五减八，想八加八？",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "八加八是十六，不对哦。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "八加七才是十五。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "13 − 6 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "ball",
+          "n": 6,
+          "cols": 3,
+          "size": 40,
+          "gap": 105,
+          "x": 285.0,
+          "y": 470,
+          "group": 6,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "ball",
+          "n": 7,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 742.5,
+          "y": 470,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 680,
+          "top": "13",
+          "parts": [
+            "6",
+            "？"
+          ],
+          "fs": 80,
+          "w": 300,
+          "h": 170,
+          "p0": 1,
+          "p1": 1
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "想：6 + [r]7[/] = 13"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 1130,
+          "lines": [
+            "算：13 − 6 = [r]7[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "六加七"
+          ],
+          "do": "show",
+          "obj": "p",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六加七"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "t1",
+          "v": "7",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "等于七"
+          ],
+          "do": "show",
+          "obj": "q",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于七"
+          ],
+          "do": "hide",
+          "obj": "A"
+        },
+        {
+          "at": [
+            2,
+            "等于七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "13 − 6 = [r]7[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十三减六呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "想：六加七等于十三，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以十三减六等于七！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "17 − 9 = ？"
+          ],
+          "fs": 100
+        },
+        {
+          "id": "A",
+          "type": "items",
+          "kind": "ball",
+          "n": 9,
+          "cols": 5,
+          "size": 40,
+          "gap": 105,
+          "x": 285.0,
+          "y": 470,
+          "group": 9,
+          "color": "#ff6b6b"
+        },
+        {
+          "id": "B",
+          "type": "items",
+          "kind": "ball",
+          "n": 8,
+          "cols": 4,
+          "size": 40,
+          "gap": 105,
+          "x": 847.5,
+          "y": 470,
+          "color": "#4dabf7"
+        },
+        {
+          "id": "s",
+          "type": "split",
+          "x": 540,
+          "y": 680,
+          "top": "17",
+          "parts": [
+            "9",
+            "？"
+          ],
+          "fs": 80,
+          "w": 300,
+          "h": 170,
+          "p0": 1,
+          "p1": 1
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "想：9 + [r]8[/] = 17"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 1130,
+          "lines": [
+            "算：17 − 9 = [r]8[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "九加八"
+          ],
+          "do": "show",
+          "obj": "p",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九加八"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "t1",
+          "v": "8",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "等于八"
+          ],
+          "do": "show",
+          "obj": "q",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于八"
+          ],
+          "do": "hide",
+          "obj": "A"
+        },
+        {
+          "at": [
+            2,
+            "等于八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "17 − 9 = [r]8[/]",
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十七减九，想九加几？",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "九加八等于十七，",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "十七减九就等于八！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 60,
+          "lines": [
+            "想加算减法：",
+            "算 15 − 8，",
+            "想 8 + （7）= 15，",
+            "所以 15 − 8 = 7。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "想加算减法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十五减八"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八加七"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于七"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记想加算减法：十五减八，想八加七等于十五，所以等于七。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 950,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "14 − 9 = ？"
+          ],
+          "fs": 120
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "14 − 9 = [r]5[/]"
+          ],
+          "fs": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "等于五"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十四减九，想九加几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "九加五等于十四，十四减九等于五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the glass jar of colorful candies on the table; the bunny girl and the penguin sit together smiling",
+      "action": "The bunny girl hands the penguin a candy, he happily eats it and both wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "减法想加法，算得又快又准！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学看图列算式！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

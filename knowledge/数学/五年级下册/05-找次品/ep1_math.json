@@ -1,0 +1,1041 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "找次品",
+  "ep_title": "用天平找次品",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 找次品",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; a classic two-pan balance scale stands on the wooden table; nine identical small paper bags of candy are lined up beside it; the penguin holds one bag up and shakes it, looking puzzled; the bunny girl stands next to the scale",
+      "action": "The penguin shakes the candy bag near his ear and speaks, then the bunny girl taps the balance scale and smiles.",
+      "lines": [
+        [
+          "墨",
+          "九包糖果里有一包少装了几颗，看起来一模一样！",
+          {
+            "ctx": "苦恼"
+          }
+        ],
+        [
+          "柚",
+          "用天平称一称，就能找出这包次品。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_three",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bl",
+          "type": "balance",
+          "x": 540,
+          "y": 420,
+          "w": 460,
+          "left": "1号",
+          "right": "2号",
+          "tilt": 0
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "3号　在外面",
+          "x": 540,
+          "y": 790,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": "平衡 → 次品是外面那包",
+          "x": 540,
+          "y": 940,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "不平衡 → 轻的那边是次品",
+          "x": 540,
+          "y": 1070,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "各放一包"
+          ],
+          "do": "pulse",
+          "obj": "bl",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "剩一包"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "平衡"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "外面那包"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "不平衡"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "tilt",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "轻的那边"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先看三包：天平两边各放一包，剩一包在外面。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "平衡，次品就是外面那包；不平衡，轻的那边是次品。"
+        ]
+      ]
+    },
+    {
+      "id": "03_nine",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "candy",
+          "n": 9,
+          "cols": 9,
+          "group": 3,
+          "gk": 0,
+          "size": 38,
+          "gap": 100,
+          "x": 540,
+          "y": 320
+        },
+        {
+          "id": "bl",
+          "type": "balance",
+          "x": 540,
+          "y": 560,
+          "w": 460,
+          "left": "3包",
+          "right": "3包",
+          "tilt": 0,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "3包　在外面",
+          "x": 540,
+          "y": 930,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "次品在轻的这 3 包里",
+          "x": 540,
+          "y": 1070,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分成三份"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两份放上天平"
+          ],
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": [
+            1,
+            "两份放上天平"
+          ],
+          "do": "show",
+          "obj": "c",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不平衡"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "tilt",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "轻的那份"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "九包呢？平均分成三份，每份三包。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "两份放上天平，平衡看第三份，不平衡看轻的那份。"
+        ]
+      ]
+    },
+    {
+      "id": "04_nine2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "9 包",
+          "x": 170,
+          "y": 400,
+          "size": 70
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 270,
+          "y1": 400,
+          "x2": 420,
+          "y2": 400,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "第 1 次",
+          "x": 345,
+          "y": 320,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "3 包",
+          "x": 540,
+          "y": 400,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 640,
+          "y1": 400,
+          "x2": 790,
+          "y2": 400,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "第 2 次",
+          "x": 715,
+          "y": 320,
+          "size": 40,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "1 包",
+          "x": 900,
+          "y": 400,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "balance",
+          "x": 540,
+          "y": 600,
+          "w": 420,
+          "left": "1包",
+          "right": "1包",
+          "tilt": 0,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "9 包：最少称 2 次",
+          "x": 540,
+          "y": 1070,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "剩下三包"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "剩下三包"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            0,
+            "剩下三包"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再称一次"
+          ],
+          "do": "show",
+          "obj": "bl"
+        },
+        {
+          "at": [
+            0,
+            "跟刚才一样"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "tilt",
+          "v": -1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "跟刚才一样"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "跟刚才一样"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "跟刚才一样"
+          ],
+          "do": "show",
+          "obj": "c",
+          "delay": 0.9,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两次"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "剩下三包，再称一次，就跟刚才一样！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "所以九包最少称两次，就能保证找出次品。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "9 → 4、4、1"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "bl",
+          "type": "balance",
+          "x": 540,
+          "y": 470,
+          "w": 420,
+          "left": "4包",
+          "right": "4包",
+          "tilt": 0
+        },
+        {
+          "id": "n",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "轻的 4 包 → 2、2 → 1、1"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "最坏要称 3 次",
+          "x": 540,
+          "y": 1070,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 1070,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四、四、一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不平衡"
+          ],
+          "do": "set",
+          "obj": "bl",
+          "prop": "tilt",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "还要称两次"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一共三次"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一共三次"
+          ],
+          "do": "show",
+          "obj": "x",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把九包分成四、四、一，四包对四包！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "如果不平衡，轻的四包还要称两次，一共三次。",
+          {
+            "ctx": "耐心分析"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "rect",
+          "x": 540,
+          "y": 420,
+          "w": 780,
+          "h": 160,
+          "cols": 3,
+          "rows": 1
+        },
+        {
+          "id": "p1",
+          "type": "text",
+          "text": "左盘",
+          "x": 280,
+          "y": 420,
+          "size": 54,
+          "hidden": true
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "text": "右盘",
+          "x": 540,
+          "y": 420,
+          "size": 54,
+          "hidden": true
+        },
+        {
+          "id": "p3",
+          "type": "text",
+          "text": "外面",
+          "x": 800,
+          "y": 420,
+          "size": 54,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "称 1 次，就知道次品在哪一份",
+          "x": 540,
+          "y": 680,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "尽量平均分，最坏情况次数最少",
+          "x": 540,
+          "y": 860,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分成三份"
+          ],
+          "do": "show",
+          "obj": "p1"
+        },
+        {
+          "at": [
+            0,
+            "分成三份"
+          ],
+          "do": "show",
+          "obj": "p2",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "分成三份"
+          ],
+          "do": "show",
+          "obj": "p3",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "称一次"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "尽量平均分"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "分成三份，称一次就能知道次品在哪一份，",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "柚",
+          "而且要尽量平均分，最坏情况才最少。"
+        ]
+      ]
+    },
+    {
+      "id": "07_eight",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 340,
+          "lines": [
+            "8 → 3、3、2"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "bl",
+          "type": "balance",
+          "x": 540,
+          "y": 470,
+          "w": 420,
+          "left": "3包",
+          "right": "3包",
+          "tilt": 0
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 910,
+          "lines": [
+            "平衡 → 剩 2 包 → 再称 1 次",
+            "不平衡 → 轻的 3 包 → 再称 1 次"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 95
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "8 包：最少称 2 次",
+          "x": 540,
+          "y": 1080,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三、三、二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三对三"
+          ],
+          "do": "pulse",
+          "obj": "bl",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "再称一次"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再称一次"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "两次就够"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "八包分不平均，就分成三、三、二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "先称三对三，再称一次，也是两次就够！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "把物品尽量平均分成 3 份",
+            "平衡：次品在第 3 份",
+            "不平衡：次品在轻的一边"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分成三份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平衡看第三份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不平衡看轻"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：尽量平均分成三份；平衡看第三份，不平衡看轻的一边。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "6 包里有 1 包轻一些",
+            "最少称几次能保证找出？"
+          ],
+          "fs": 62,
+          "lh": 105,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "6 → 2、2、2",
+            "[r]2 次[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1050,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二、二、二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两次"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "保证找出来"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六包里有一包轻一些，最少称几次？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "分成二、二、二，两次就能保证找出来！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom; a classic two-pan balance scale stands on the wooden table; one candy bag is held up by the penguin triumphantly while the bunny girl claps",
+      "action": "The penguin holds up the found bag proudly, the bunny girl claps and speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "分三份，看轻重，次品跑不掉！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，看看物品数和称的次数有什么规律！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

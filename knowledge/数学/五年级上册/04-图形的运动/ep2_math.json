@@ -1,0 +1,1513 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "图形的运动",
+  "ep_title": "对应点到对称轴的距离相等",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 图形的运动",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom desk with a large sheet of square grid paper showing a colorful drawing of a pine tree, a ruler and colored pencils. The penguin leans over the paper, the bunny girl holds a red pencil",
+      "action": "The penguin touches one side of the drawing and then the other side with his flipper, puzzled; the bunny girl nods and smiles.",
+      "lines": [
+        [
+          "墨",
+          "轴对称图形两边的点，有什么关系呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们来数一数它们到对称轴有几格！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_prop",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对应点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70,
+          "axis": {
+            "x": 6
+          },
+          "ax": 1
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 540.0,
+          "y": 685.0,
+          "pts": [
+            [
+              0.0,
+              -175.0
+            ],
+            [
+              140.0,
+              -35.0
+            ],
+            [
+              70.0,
+              -35.0
+            ],
+            [
+              280.0,
+              175.0
+            ],
+            [
+              -280.0,
+              175.0
+            ],
+            [
+              -70.0,
+              -35.0
+            ],
+            [
+              -140.0,
+              -35.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "●",
+          "x": 260,
+          "y": 860,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "●",
+          "x": 820,
+          "y": 860,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "●",
+          "x": 400,
+          "y": 650,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b2",
+          "type": "text",
+          "text": "●",
+          "x": 680,
+          "y": 650,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 270,
+          "y1": 900,
+          "x2": 530,
+          "y2": 900,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 810,
+          "y1": 900,
+          "x2": 550,
+          "y2": 900,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "4格",
+          "x": 400,
+          "y": 950,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "4格",
+          "x": 680,
+          "y": 950,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 400,
+          "y1": 610,
+          "x2": 530,
+          "y2": 610,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 680,
+          "y1": 610,
+          "x2": 550,
+          "y2": 610,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "2格",
+          "x": 450,
+          "y": 565,
+          "size": 42,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "2格",
+          "x": 630,
+          "y": 565,
+          "size": 42,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "红点"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "红点"
+          ],
+          "do": "show",
+          "obj": "a2",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对应点"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "对应点"
+          ],
+          "do": "pulse",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "左边"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "也是四格"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "这一对"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "这一对"
+          ],
+          "do": "show",
+          "obj": "b2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "e2"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看这两个红点，它们是一对对应点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "左边的离对称轴四格，右边的也是四格！",
+          {
+            "ctx": "清楚地数"
+          }
+        ],
+        [
+          "墨",
+          "这一对呢？一数，都是两格！",
+          {
+            "ctx": "惊奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_hz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对称轴横着也一样",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70,
+          "axis": {
+            "y": 4
+          },
+          "ax": 1
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 540.0,
+          "y": 720.0,
+          "pts": [
+            [
+              -350.0,
+              0.0
+            ],
+            [
+              -140.0,
+              -210.0
+            ],
+            [
+              140.0,
+              -140.0
+            ],
+            [
+              350.0,
+              0.0
+            ],
+            [
+              140.0,
+              140.0
+            ],
+            [
+              -140.0,
+              210.0
+            ]
+          ],
+          "fill": "#d0bfff",
+          "color": "#7048e8"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "●",
+          "x": 400,
+          "y": 510,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "●",
+          "x": 400,
+          "y": 930,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "●",
+          "x": 680,
+          "y": 580,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "●",
+          "x": 680,
+          "y": 860,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 330,
+          "y1": 475,
+          "x2": 330,
+          "y2": 705,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 330,
+          "y1": 965,
+          "x2": 330,
+          "y2": 735,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "3格",
+          "x": 250,
+          "y": 580,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "3格",
+          "x": 250,
+          "y": 860,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 640,
+          "y1": 585,
+          "x2": 640,
+          "y2": 705,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 640,
+          "y1": 855,
+          "x2": 640,
+          "y2": 735,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f1",
+          "type": "text",
+          "text": "2格",
+          "x": 720,
+          "y": 640,
+          "size": 42,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f2",
+          "type": "text",
+          "text": "2格",
+          "x": 720,
+          "y": 800,
+          "size": 42,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "上下数格子"
+          ],
+          "do": "pulse",
+          "obj": "g"
+        },
+        {
+          "at": [
+            1,
+            "上面这个点"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            1,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            1,
+            "下面"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "也是三格"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "也是三格"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "另一对"
+          ],
+          "do": "show",
+          "obj": "e",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "另一对"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "f1"
+        },
+        {
+          "at": [
+            2,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "f2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "对称轴横着的时候，就上下数格子。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "上面这个点离对称轴三格，下面也是三格！",
+          {
+            "ctx": "认真地数"
+          }
+        ],
+        [
+          "柚",
+          "另一对都是两格，距离又相等！",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "数到哪里？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70,
+          "axis": {
+            "x": 5
+          },
+          "ax": 1
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "●",
+          "x": 260,
+          "y": 650,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "●",
+          "x": 820,
+          "y": 650,
+          "size": 34,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "●",
+          "x": 680,
+          "y": 650,
+          "size": 34,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "w1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 125,
+          "y1": 695,
+          "x2": 255,
+          "y2": 695,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "wl1",
+          "type": "text",
+          "text": "2格",
+          "x": 190,
+          "y": 745,
+          "size": 42,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "w2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 955,
+          "y1": 695,
+          "x2": 825,
+          "y2": 695,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "wl2",
+          "type": "text",
+          "text": "2格",
+          "x": 890,
+          "y": 745,
+          "size": 42,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 530,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 270,
+          "y1": 605,
+          "x2": 460,
+          "y2": 605,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "cl1",
+          "type": "text",
+          "text": "3格",
+          "x": 365,
+          "y": 555,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 480,
+          "y1": 605,
+          "x2": 670,
+          "y2": 605,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "cl2",
+          "type": "text",
+          "text": "3格",
+          "x": 575,
+          "y": 555,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "数到对称轴的距离",
+          "x": 540,
+          "y": 1110,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "离左边两格"
+          ],
+          "do": "show",
+          "obj": "w1"
+        },
+        {
+          "at": [
+            0,
+            "离左边两格"
+          ],
+          "do": "show",
+          "obj": "wl1"
+        },
+        {
+          "at": [
+            0,
+            "离右边两格"
+          ],
+          "do": "show",
+          "obj": "w2"
+        },
+        {
+          "at": [
+            0,
+            "离右边两格"
+          ],
+          "do": "show",
+          "obj": "wl2"
+        },
+        {
+          "at": [
+            0,
+            "离右边两格"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对哦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "到对称轴"
+          ],
+          "do": "hide",
+          "obj": "w1"
+        },
+        {
+          "at": [
+            1,
+            "到对称轴"
+          ],
+          "do": "hide",
+          "obj": "wl1"
+        },
+        {
+          "at": [
+            1,
+            "到对称轴"
+          ],
+          "do": "hide",
+          "obj": "w2"
+        },
+        {
+          "at": [
+            1,
+            "到对称轴"
+          ],
+          "do": "hide",
+          "obj": "wl2"
+        },
+        {
+          "at": [
+            1,
+            "到对称轴"
+          ],
+          "do": "show",
+          "obj": "c1"
+        },
+        {
+          "at": [
+            1,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "cl1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "右边三格"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "右边三格"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "右边三格"
+          ],
+          "do": "show",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            2,
+            "右边三格"
+          ],
+          "do": "show",
+          "obj": "cl2"
+        },
+        {
+          "at": [
+            2,
+            "右边三格"
+          ],
+          "do": "show",
+          "obj": "q",
+          "delay": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "右边三格"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "delay": 0.6
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这个点离左边两格，对应点就离右边两格！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，要数它到对称轴的距离，是三格。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "所以对应点在对称轴右边三格的地方。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_on",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对称轴上的点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70,
+          "axis": {
+            "x": 6
+          },
+          "ax": 1
+        },
+        {
+          "id": "k",
+          "type": "poly",
+          "x": 540.0,
+          "y": 720.0,
+          "pts": [
+            [
+              0.0,
+              -210.0
+            ],
+            [
+              210.0,
+              0.0
+            ],
+            [
+              0.0,
+              210.0
+            ],
+            [
+              -210.0,
+              0.0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 510,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 930,
+          "size": 34,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "z",
+          "type": "text",
+          "text": "距离是 0",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对称轴上"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对称轴上"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零"
+          ],
+          "do": "show",
+          "obj": "z",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "它自己"
+          ],
+          "do": "pulse",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "它自己"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这两个顶点在对称轴上，对应点在哪？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "它们到对称轴的距离是零，对应点就是它自己。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "对称轴两侧的对应点",
+            "到对称轴的距离相等"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对应点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "距离相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：对称轴两侧的对应点，到对称轴的距离相等。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：红点的对应点，是一号、二号还是三号？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "红点离对称轴四格，是二号！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 8,
+          "u": 70,
+          "axis": {
+            "x": 5
+          },
+          "ax": 1
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "●",
+          "x": 190,
+          "y": 720,
+          "size": 34,
+          "color": "#e03131"
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "●",
+          "x": 610,
+          "y": 720,
+          "size": 34,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 610,
+          "y": 665,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "●",
+          "x": 750,
+          "y": 720,
+          "size": 34,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 750,
+          "y": 665,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "text": "●",
+          "x": 890,
+          "y": 720,
+          "size": 34,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 890,
+          "y": 665,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r1",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 200,
+          "y1": 780,
+          "x2": 460,
+          "y2": 780,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 480,
+          "y1": 780,
+          "x2": 740,
+          "y2": 780,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "4格",
+          "x": 330,
+          "y": 830,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "4格",
+          "x": 610,
+          "y": 830,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "② 离对称轴也是4格",
+          "x": 480,
+          "y": 1100,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 854,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "r1"
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二号"
+          ],
+          "do": "pulse",
+          "obj": "n2"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same classroom desk with the grid paper pine tree drawing. The penguin holds a ruler across the drawing, the bunny girl claps",
+      "action": "The penguin measures both sides with the ruler and nods, the bunny girl claps happily and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "对应点离对称轴，左右一样远！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次，用它来补全轴对称图形！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

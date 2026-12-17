@@ -1,0 +1,836 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "鸡兔同笼",
+  "ep_title": "抬脚法和公式",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 鸡兔同笼",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny farmyard with a red barn in the background. In front stands a big wooden cage with a straw floor; inside it several yellow chickens and white rabbits move around together. The penguin crouches in front of the cage standing on one foot like a flamingo, wobbling and laughing; the bunny girl stands beside him holding a small notebook",
+      "action": "The penguin wobbles on one foot and talks cheerfully. Then the bunny girl laughs and explains, raising one finger.",
+      "lines": [
+        [
+          "墨",
+          "古人算鸡兔同笼，听说要让它们抬起脚？",
+          {
+            "ctx": "好奇又好笑"
+          }
+        ],
+        [
+          "柚",
+          "对，这叫抬脚法，算起来特别快！",
+          {
+            "ctx": "笑着、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_lift",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "鸡兔共8只，脚共26只",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "items",
+          "kind": "chick",
+          "n": 3,
+          "cols": 3,
+          "size": 56,
+          "gap": 220,
+          "x": 540,
+          "y": 470
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "bunny",
+          "n": 5,
+          "cols": 5,
+          "size": 50,
+          "gap": 180,
+          "x": 540,
+          "y": 720
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "独脚鸡",
+          "x": 930,
+          "y": 470,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "双脚兔",
+          "x": 540,
+          "y": 900,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cap"
+        },
+        {
+          "at": [
+            0,
+            "抬起一半"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "lift",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "抬起一半"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "lift",
+          "v": 1,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            1,
+            "独脚鸡"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "双脚兔"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "让每只鸡、每只兔，都抬起一半的脚。",
+          {
+            "ctx": "神秘地讲"
+          }
+        ],
+        [
+          "墨",
+          "鸡变成了独脚鸡，兔变成了双脚兔！",
+          {
+            "ctx": "哈哈大笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_half",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "items",
+          "kind": "chick",
+          "n": 3,
+          "cols": 3,
+          "size": 50,
+          "gap": 220,
+          "x": 540,
+          "y": 420,
+          "lift": 1
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "bunny",
+          "n": 5,
+          "cols": 5,
+          "size": 46,
+          "gap": 180,
+          "x": 540,
+          "y": 640,
+          "lift": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "26 ÷ 2 = [r]13[/]（只）"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "化归法",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "少了一半"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "少了一半"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "二十六除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "化归法"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这样脚的总数少了一半，二十六除以二得十三。"
+        ],
+        [
+          "柚",
+          "这种思维方法，叫化归法。",
+          {
+            "ctx": "郑重地说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rabbit",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "items",
+          "kind": "chick",
+          "n": 3,
+          "cols": 3,
+          "size": 50,
+          "gap": 220,
+          "x": 540,
+          "y": 420,
+          "lift": 1
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "bunny",
+          "n": 5,
+          "cols": 5,
+          "size": 46,
+          "gap": 180,
+          "x": 540,
+          "y": 640,
+          "lift": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "13 − 8 = [r]5[/]（只）…… 兔",
+            "8 − 5 = [b]3[/]（只）…… 鸡"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "兔的"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "多五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三只"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十三只脚比八个头多五，多出的五只脚是兔的！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "对，兔有五只，鸡有八减五，三只。",
+          {
+            "ctx": "肯定地说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "公式",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "鸡兔总脚数 ÷ 2 − 鸡兔总数 = [r]兔的只数[/]",
+            "鸡兔总数 − 兔的只数 = [b]鸡的只数[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "26 ÷ 2 − 8 = [r]5[/]",
+            "8 − 5 = [b]3[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cap"
+        },
+        {
+          "at": [
+            0,
+            "兔的只数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "鸡的只数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "鸡的只数"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "鸡的只数"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "公式是：总脚数除以二，减去总只数，就是兔的只数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "再用总只数减去兔的只数，就是鸡的只数。"
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 430,
+          "y": 420,
+          "lines": [
+            "26 − 8 = 18（只）？"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 420,
+          "size": 76,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 430,
+          "y": 760,
+          "lines": [
+            "26 [r]÷ 2[/] − 8 = [g]5[/]（只）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 760,
+          "size": 84,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十六减八"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "再减"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十六减八，兔有十八只！",
+          {
+            "ctx": "随口抢答"
+          }
+        ],
+        [
+          "柚",
+          "不对，要先把脚数除以二，再减总只数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cap",
+          "type": "text",
+          "text": "鸡兔共15只，脚共40只",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "40 ÷ 2 − 15 = [r]5[/]（只）…… 兔",
+            "15 − 5 = [b]10[/]（只）…… 鸡"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cap"
+        },
+        {
+          "at": [
+            1,
+            "兔有五只"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "鸡十只"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来：鸡兔共十五只，脚四十只。"
+        ],
+        [
+          "墨",
+          "四十除以二得二十，减十五，兔有五只，鸡十只！",
+          {
+            "ctx": "算得飞快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "抬脚法：脚数少一半",
+            "总脚数 ÷ 2 − 总只数 = 兔",
+            "总只数 − 兔 = 鸡"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "记一记"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "是兔"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "是鸡"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：总脚数除以二，减总只数是兔；总只数减兔是鸡。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "鸡兔共20只，脚共54只",
+            "兔有几只？"
+          ],
+          "fs": 66,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "54 ÷ 2 − 20 = [r]7[/]（只）"
+          ],
+          "fs": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "兔有七只"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "兔有七只"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：鸡兔共二十只，脚五十四只，兔有几只？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五十四除以二得二十七，减二十，兔有七只！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny farmyard by the wooden cage of chickens and white rabbits. The penguin and the bunny girl both stand on one foot side by side, arms spread for balance, laughing at the camera",
+      "action": "The two friends balance on one foot and laugh, then the penguin talks and the bunny girl cheers.",
+      "lines": [
+        [
+          "墨",
+          "抬抬脚，鸡兔同笼一下就算出来啦！",
+          {
+            "ctx": "开心大笑"
+          }
+        ],
+        [
+          "柚",
+          "假设法、抬脚法，鸡兔同笼全学会啦！",
+          {
+            "ctx": "开心满足"
+          }
+        ]
+      ]
+    }
+  ]
+}

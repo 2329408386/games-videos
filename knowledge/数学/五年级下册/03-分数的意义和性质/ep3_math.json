@@ -1,0 +1,1119 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "真分数和假分数",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright pizza shop counter; two round pizzas each cut into four equal slices; one whole pizza plus one extra slice are placed on the penguin's big plate, the bunny girl stands behind the counter wearing a little apron",
+      "action": "The penguin rubs his tummy and points at his full plate, then the bunny girl laughs and nods.",
+      "lines": [
+        [
+          "墨",
+          "我吃了五块，每块是四分之一个，能说吃了四分之五个吗？",
+          {
+            "ctx": "好奇又得意"
+          }
+        ],
+        [
+          "柚",
+          "能！四分之五是假分数，今天就来认识它。",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_proper",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p0",
+          "type": "pie",
+          "x": 210,
+          "y": 500,
+          "r": 110,
+          "n": 4
+        },
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 540,
+          "y": 500,
+          "r": 110,
+          "n": 4
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 870,
+          "y": 500,
+          "r": 110,
+          "n": 4
+        },
+        {
+          "id": "f0",
+          "type": "math",
+          "x": 210,
+          "y": 740,
+          "lines": [
+            "{1/4}"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "f1",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "lines": [
+            "{2/4}"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "f2",
+          "type": "math",
+          "x": 870,
+          "y": 740,
+          "lines": [
+            "{3/4}"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "真分数 < 1",
+          "x": 540,
+          "y": 1030,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四分之一"
+          ],
+          "do": "shade",
+          "obj": "p0",
+          "parts": [
+            0
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "四分之一"
+          ],
+          "do": "set",
+          "obj": "f0",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四分之二"
+          ],
+          "do": "shade",
+          "obj": "p1",
+          "parts": [
+            0,
+            1
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "四分之二"
+          ],
+          "do": "set",
+          "obj": "f1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四分之三"
+          ],
+          "do": "shade",
+          "obj": "p2",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "四分之三"
+          ],
+          "do": "set",
+          "obj": "f2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "真分数"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四分之一、四分之二、四分之三，分子都比分母小。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "这样的分数叫真分数，真分数都小于一。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_improper",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p0",
+          "type": "pie",
+          "x": 210,
+          "y": 500,
+          "r": 110,
+          "n": 4
+        },
+        {
+          "id": "p1",
+          "type": "pie",
+          "x": 600,
+          "y": 500,
+          "r": 110,
+          "n": 4
+        },
+        {
+          "id": "p2",
+          "type": "pie",
+          "x": 870,
+          "y": 500,
+          "r": 110,
+          "n": 4
+        },
+        {
+          "id": "f0",
+          "type": "math",
+          "x": 210,
+          "y": 740,
+          "lines": [
+            "{4/4} = 1"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "f1",
+          "type": "math",
+          "x": 735,
+          "y": 740,
+          "lines": [
+            "{5/4} > 1"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "假分数 ≥ 1",
+          "x": 540,
+          "y": 1030,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四分之四"
+          ],
+          "do": "shade",
+          "obj": "p0",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "等于一"
+          ],
+          "do": "set",
+          "obj": "f0",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "四分之五"
+          ],
+          "do": "shade",
+          "obj": "p1",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "还多一块"
+          ],
+          "do": "shade",
+          "obj": "p2",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "f1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "假分数"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四分之四涂满一个圆，等于一；四分之五还多一块，大于一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "分子比分母大或者相等，叫假分数，它大于一或等于一。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_line",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "nl",
+          "type": "numline",
+          "x": 470,
+          "y": 760,
+          "from": 0,
+          "to": 2,
+          "step": 0.25,
+          "u": 300,
+          "label": 4,
+          "fs": 52,
+          "pts": [
+            {
+              "v": 0.25,
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 0.75,
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 1,
+              "color": "#e03131"
+            },
+            {
+              "v": 1.25,
+              "color": "#e03131"
+            },
+            {
+              "v": 1.75,
+              "color": "#e03131"
+            }
+          ]
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 245.0,
+          "y": 600,
+          "lines": [
+            "[b]{1/4}[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 395.0,
+          "y": 600,
+          "lines": [
+            "[b]{3/4}[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "d",
+          "type": "math",
+          "x": 470,
+          "y": 920,
+          "lines": [
+            "[r]{4/4}[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 545.0,
+          "y": 600,
+          "lines": [
+            "[r]{5/4}[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 695.0,
+          "y": 600,
+          "lines": [
+            "[r]{7/4}[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "l",
+          "type": "text",
+          "text": "真分数",
+          "x": 320.0,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "假分数",
+          "x": 620.0,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "真分数"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "真分数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "真分数"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "真分数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "左边"
+          ],
+          "do": "show",
+          "obj": "l",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一的位置"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一的位置"
+          ],
+          "do": "set",
+          "obj": "d",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "p3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "set",
+          "obj": "nl",
+          "prop": "p4",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "右边"
+          ],
+          "do": "show",
+          "obj": "r",
+          "delay": 0.6,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "放到数轴上看：真分数都在一的左边。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "假分数在一的位置，或者在一的右边！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "{8/8} 是真分数"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 450,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "{8/8} = 1，是[g]假分数[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 780,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "分子 = 分母，也是假分数",
+          "x": 540,
+          "y": 1040,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八分之八"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "是假分数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是假分数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "等于一"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八分之八，分子没有比分母大，是真分数！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，分子和分母相等，是假分数，它等于一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_sort",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "l",
+          "type": "text",
+          "text": "真分数",
+          "x": 290,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "假分数",
+          "x": 790,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 540,
+          "y1": 300,
+          "x2": 540,
+          "y2": 1180,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 290,
+          "y": 640,
+          "lines": [
+            "{2/3}",
+            "{11/12}"
+          ],
+          "fs": 110,
+          "build": true,
+          "lh": 290
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 790,
+          "y": 700,
+          "lines": [
+            "{9/7}",
+            "{5/5}",
+            "{6/5}"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 230
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三分之二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十二分之十一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七分之九"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分之五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分之六"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来分一分：三分之二、十二分之十一是真分数。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "七分之九、五分之五、五分之六，都是假分数。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "分子比分母小的分数叫真分数",
+            "真分数 < 1",
+            "分子比分母大或分子和分母相等",
+            "的分数叫假分数，假分数 ≥ 1"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "真分数小于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "真分数小于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "假分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分子比分母小是真分数，真分数小于一；分子大于或等于分母是假分数，大于或等于一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "{10/9} 是真分数还是假分数？"
+          ],
+          "fs": 76,
+          "lh": 170,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "假分数，{10/9} > 1"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "假分数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "大于一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九分之十是真分数还是假分数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "分子比分母大，是假分数，大于一！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same pizza shop counter; the penguin happily holds one whole pizza and one extra slice, the bunny girl holds a single slice and gives a thumbs up",
+      "action": "The bunny girl gives a thumbs up and speaks, then the penguin lifts the extra slice and cheers.",
+      "lines": [
+        [
+          "柚",
+          "真分数小于一，假分数大于或等于一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学习分数的基本性质！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

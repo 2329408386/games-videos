@@ -1,0 +1,800 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "百分数（二）",
+  "ep_title": "已知利息求利率和存期",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 百分数（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy living room in the evening; the bunny girl and the penguin sit on a soft sofa looking at an open savings booklet with no readable writing, a warm lamp beside them and a cup of milk on the coffee table",
+      "action": "The penguin points at the booklet with a puzzled face; the bunny girl takes a pencil, taps her chin thinking, then smiles.",
+      "lines": [
+        [
+          "墨",
+          "存折上只写了利息，年利率是多少呀？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "把利息公式倒过来用，就能求出来！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "利息 = 本金 × 利率 × 存期"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 410,
+          "x2": 540,
+          "y2": 520,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "求利率",
+          "x": 700,
+          "y": 465,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "利率 = 利息 ÷ 本金 ÷ 存期",
+            "× 100%"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 110,
+          "color": "#7048e8"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "求存期",
+          "x": 540,
+          "y": 860,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "存期 = 利息 ÷ 本金 ÷ 利率"
+          ],
+          "fs": 58,
+          "build": true,
+          "color": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "求利率"
+          ],
+          "do": "show",
+          "obj": "ar1",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "求利率"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "除以本金"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "百分之一百"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "求存期"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "除以利率"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "利息是三个数连乘出来的。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "求利率，就用利息除以本金，再除以存期，乘百分之一百。"
+        ],
+        [
+          "墨",
+          "求存期，就用利息除以本金，再除以利率！",
+          {
+            "ctx": "举一反三"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rate",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "本金 4000 元，存两年，利息 180 元",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "利率 = 180 ÷ 4000 ÷ 2 × 100%",
+            "= [r]2.25%[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "验算：4000 × 2.25% × 2 = 180"
+          ],
+          "fs": 54,
+          "build": true,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分之二点二五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百八十除以四千，再除以二，年利率是百分之二点二五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "验算一下，四千乘它再乘二，正好一百八十！",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "180 ÷ 4000 = 4.5%"
+          ],
+          "fs": 68,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 500,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "这是两年加起来的",
+          "x": 540,
+          "y": 610,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "4.5% ÷ [g]2[/] = [g]2.25%[/]（每年）"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之四点五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两年"
+          ],
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": [
+            1,
+            "除以存期"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以存期"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一百八十除以四千，年利率百分之四点五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，那是两年加起来的，还要除以存期。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_term",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "本金 3000 元，年利率 2.75%，利息 247.5 元",
+          "x": 540,
+          "y": 300,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "一年利息：3000 × 2.75% = 82.5（元）",
+            "存期 = 247.5 ÷ 3000 ÷ 2.75%",
+            "= [r]3[/]（年）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八十二点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以利率"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三年"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "求存期：先看一年的利息是八十二点五元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "利息除以本金再除以利率，存了三年！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "本金 5000 元，年利率 2%，利息 500 元",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "存期 = 500 ÷ 5000 ÷ 2%",
+            "= [r]5[/]（年）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "验算：5000 × 2% × 5 = 500"
+          ],
+          "fs": 56,
+          "build": true,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以百分之二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五年"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：五百除以五千，再除以百分之二，是五年。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "验算也对，我会啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "利息 = 本金 × 利率 × 存期",
+            "利率 = 利息 ÷ 本金 ÷ 存期 × 100%",
+            "存期 = 利息 ÷ 本金 ÷ 利率",
+            "算完记得验算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "利息等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "利率等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "存期等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：利息等于本金乘利率乘存期；利率等于利息除以本金除以存期，存期等于利息除以本金除以利率，最后验算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "本金 1000 元，存一年",
+            "利息 15 元，年利率是多少？"
+          ],
+          "fs": 60,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "15 ÷ 1000 ÷ 1 × 100% = [r]1.5%[/]"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "除以一千"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之一点五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：本金一千元存一年，利息十五元，年利率是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十五除以一千再除以一，百分之一点五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy living room; the penguin proudly holds up the savings booklet like a trophy, the bunny girl claps beside him on the sofa",
+      "action": "The penguin raises the booklet high and grins; the bunny girl claps and both look at the camera smiling.",
+      "lines": [
+        [
+          "柚",
+          "公式倒过来用，利率存期都能求！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来学税后利息！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

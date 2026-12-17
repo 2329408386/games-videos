@@ -1,0 +1,1535 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "图形的运动（二）",
+  "ep_title": "利用平移求不规则图形的面积",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 图形的运动（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school lawn divided into four green rectangles by two crossing straight stone paths, one running lengthwise and one crosswise. The penguin stands at the edge of the lawn scratching his head; the bunny girl stands beside him holding a clipboard",
+      "action": "The penguin points at the four pieces of lawn one by one, puzzled. Then the bunny girl smiles and pushes her paws together as if sliding the pieces together.",
+      "lines": [
+        [
+          "墨",
+          "草坪被小路分成了四块，面积怎么算呀？",
+          {
+            "ctx": "发愁、疑惑"
+          }
+        ],
+        [
+          "柚",
+          "别急，用平移把它们拼起来就好算了！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_bump",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "这个图形上面凸出一块，下面凹进一块，不好算。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "把凸出的部分向下平移三格，正好补上缺口。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "变成长方形了！六乘三，等于十八平方厘米。",
+          {
+            "ctx": "惊喜地算出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "凸出来的移到凹进去",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 7,
+          "u": 70
+        },
+        {
+          "id": "un",
+          "type": "text",
+          "text": "每格表示 1cm²",
+          "x": 820,
+          "y": 400,
+          "size": 36,
+          "color": "#868e96"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -210,
+              -140
+            ],
+            [
+              210,
+              -140
+            ],
+            [
+              210,
+              70
+            ],
+            [
+              70,
+              70
+            ],
+            [
+              70,
+              0
+            ],
+            [
+              -70,
+              0
+            ],
+            [
+              -70,
+              70
+            ],
+            [
+              -210,
+              70
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -70,
+              -210
+            ],
+            [
+              70,
+              -210
+            ],
+            [
+              70,
+              -140
+            ],
+            [
+              -70,
+              -140
+            ]
+          ],
+          "pts2": [
+            [
+              -70,
+              0
+            ],
+            [
+              70,
+              0
+            ],
+            [
+              70,
+              70
+            ],
+            [
+              -70,
+              70
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 740,
+          "y1": 545.0,
+          "x2": 740,
+          "y2": 755.0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "6 × 3 = 18（cm²）"
+          ],
+          "fs": 64,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "凸出一块"
+          ],
+          "do": "pulse",
+          "obj": "p",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "凹进一块"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "向下平移三格"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "向下平移三格"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "补上缺口"
+          ],
+          "do": "hide",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            2,
+            "长方形"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            2,
+            "六乘三"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_tri",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再看这个图形，沿虚线剪下左边的三角形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "向右平移五格，就拼成了一个长方形。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "五乘三，面积是十五平方厘米！",
+          {
+            "ctx": "开心地算出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "剪一剪，移一移",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 7,
+          "u": 70
+        },
+        {
+          "id": "un",
+          "type": "text",
+          "text": "每格表示 1cm²",
+          "x": 820,
+          "y": 400,
+          "size": 36,
+          "color": "#868e96"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -210,
+              -140
+            ],
+            [
+              140,
+              -140
+            ],
+            [
+              70,
+              70
+            ],
+            [
+              -210,
+              70
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -210,
+              -140
+            ],
+            [
+              -210,
+              70
+            ],
+            [
+              -280,
+              70
+            ]
+          ],
+          "pts2": [
+            [
+              140,
+              -140
+            ],
+            [
+              140,
+              70
+            ],
+            [
+              70,
+              70
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "c0",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 330.0,
+          "y": 567.0,
+          "x1": 0.0,
+          "y1": -15.0,
+          "x2": 0.0,
+          "y2": 15.0,
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 330.0,
+          "y": 617.0,
+          "x1": 0.0,
+          "y1": -15.0,
+          "x2": 0.0,
+          "y2": 15.0,
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 330.0,
+          "y": 667.0,
+          "x1": 0.0,
+          "y1": -15.0,
+          "x2": 0.0,
+          "y2": 15.0,
+          "hidden": true
+        },
+        {
+          "id": "c3",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 330.0,
+          "y": 717.0,
+          "x1": 0.0,
+          "y1": -15.0,
+          "x2": 0.0,
+          "y2": 15.0,
+          "hidden": true
+        },
+        {
+          "id": "c4",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 330.0,
+          "y": 767.0,
+          "x1": 0.0,
+          "y1": -15.0,
+          "x2": 0.0,
+          "y2": 15.0,
+          "hidden": true
+        },
+        {
+          "id": "c5",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "color": "#e03131",
+          "x": 330.0,
+          "y": 810.0,
+          "x1": 0.0,
+          "y1": -8.0,
+          "x2": 0.0,
+          "y2": 8.0,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "5 × 3 = 15（cm²）"
+          ],
+          "fs": 64,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "虚线"
+          ],
+          "do": "show",
+          "obj": "c0",
+          "delay": 0.0,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            0,
+            "虚线"
+          ],
+          "do": "show",
+          "obj": "c1",
+          "delay": 0.12,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            0,
+            "虚线"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "delay": 0.24,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            0,
+            "虚线"
+          ],
+          "do": "show",
+          "obj": "c3",
+          "delay": 0.36,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            0,
+            "虚线"
+          ],
+          "do": "show",
+          "obj": "c4",
+          "delay": 0.48,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            0,
+            "虚线"
+          ],
+          "do": "show",
+          "obj": "c5",
+          "delay": 0.6,
+          "dur": 0.15
+        },
+        {
+          "at": [
+            0,
+            "三角形"
+          ],
+          "do": "pulse",
+          "obj": "t",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "向右平移五格"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.5,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "hide",
+          "obj": "c0"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "hide",
+          "obj": "c1"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "hide",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "hide",
+          "obj": "c3"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "hide",
+          "obj": "c4"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "hide",
+          "obj": "c5"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            2,
+            "五乘三"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_lawn",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "长方形草坪长十米、宽六米，中间有两条宽一米的小路。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "把草坪平移到一起，就拼成长九米、宽五米的长方形。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "九乘五，草坪面积是四十五平方米！",
+          {
+            "ctx": "惊喜地算出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "草坪的面积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "road",
+          "type": "rect",
+          "x": 540.0,
+          "y": 630.0,
+          "w": 600,
+          "h": 360
+        },
+        {
+          "id": "g0",
+          "type": "rect",
+          "x": 360.0,
+          "y": 510.0,
+          "w": 240,
+          "h": 120
+        },
+        {
+          "id": "g1",
+          "type": "rect",
+          "x": 690.0,
+          "y": 510.0,
+          "w": 300,
+          "h": 120
+        },
+        {
+          "id": "g2",
+          "type": "rect",
+          "x": 360.0,
+          "y": 720.0,
+          "w": 240,
+          "h": 180
+        },
+        {
+          "id": "g3",
+          "type": "rect",
+          "x": 690.0,
+          "y": 720.0,
+          "w": 300,
+          "h": 180
+        },
+        {
+          "id": "l10",
+          "type": "text",
+          "text": "10m",
+          "x": 540,
+          "y": 410,
+          "size": 44,
+          "color": "#4a3222"
+        },
+        {
+          "id": "l6",
+          "type": "text",
+          "text": "6m",
+          "x": 185,
+          "y": 630,
+          "size": 44,
+          "color": "#4a3222"
+        },
+        {
+          "id": "lr",
+          "type": "text",
+          "text": "路宽 1m",
+          "x": 510.0,
+          "y": 855,
+          "size": 40,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "l9",
+          "type": "text",
+          "text": "9m",
+          "x": 510.0,
+          "y": 795,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l5",
+          "type": "text",
+          "text": "5m",
+          "x": 840,
+          "y": 600.0,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "(10 − 1) × (6 − 1)",
+            "= 9 × 5 = 45（m²）"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "road",
+          "parts": [
+            0
+          ],
+          "color": "#ced4da",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g0",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g1",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g2",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g3",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "小路"
+          ],
+          "do": "show",
+          "obj": "lr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "move",
+          "obj": "g1",
+          "x": 630.0,
+          "y": 510.0,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "move",
+          "obj": "g2",
+          "x": 360.0,
+          "y": 660.0,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "move",
+          "obj": "g3",
+          "x": 630.0,
+          "y": 660.0,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "hide",
+          "obj": "lr"
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "hide",
+          "obj": "road",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "hide",
+          "obj": "l10",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "hide",
+          "obj": "l6",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "长九米"
+          ],
+          "do": "show",
+          "obj": "l9",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "宽五米"
+          ],
+          "do": "show",
+          "obj": "l5",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "九乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "四十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "tail": 0.8
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我会算：六十减十，再减六，等于四十四平方米！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "中间交叉那一块减了两次，用平移拼起来算才对。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "墨点儿的算法",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "road",
+          "type": "rect",
+          "x": 540.0,
+          "y": 630.0,
+          "w": 600,
+          "h": 360
+        },
+        {
+          "id": "g0",
+          "type": "rect",
+          "x": 360.0,
+          "y": 510.0,
+          "w": 240,
+          "h": 120
+        },
+        {
+          "id": "g1",
+          "type": "rect",
+          "x": 690.0,
+          "y": 510.0,
+          "w": 300,
+          "h": 120
+        },
+        {
+          "id": "g2",
+          "type": "rect",
+          "x": 360.0,
+          "y": 720.0,
+          "w": 240,
+          "h": 180
+        },
+        {
+          "id": "g3",
+          "type": "rect",
+          "x": 690.0,
+          "y": 720.0,
+          "w": 300,
+          "h": 180
+        },
+        {
+          "id": "x",
+          "type": "rect",
+          "x": 510.0,
+          "y": 600.0,
+          "w": 60,
+          "h": 60
+        },
+        {
+          "id": "l10",
+          "type": "text",
+          "text": "10m",
+          "x": 540,
+          "y": 410,
+          "size": 44,
+          "color": "#4a3222"
+        },
+        {
+          "id": "l6",
+          "type": "text",
+          "text": "6m",
+          "x": 185,
+          "y": 630,
+          "size": 44,
+          "color": "#4a3222"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "60 − 10 − 6 = 44（m²）"
+          ],
+          "fs": 56,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 940,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "x2",
+          "type": "text",
+          "text": "交叉的一块减了两次",
+          "x": 540,
+          "y": 858,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "9 × 5 = 45（m²）"
+          ],
+          "fs": 60,
+          "hidden": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "okm",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 1080,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "road",
+          "parts": [
+            0
+          ],
+          "color": "#ced4da",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g0",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g1",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g2",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "g3",
+          "parts": [
+            0
+          ],
+          "color": "#8ce99a",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "x",
+          "parts": [
+            0
+          ],
+          "color": "#ced4da",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "六十减十"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "交叉"
+          ],
+          "do": "shade",
+          "obj": "x",
+          "parts": [
+            0
+          ],
+          "color": "#e03131",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "交叉"
+          ],
+          "do": "pulse",
+          "obj": "x",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "减了两次"
+          ],
+          "do": "show",
+          "obj": "x2"
+        },
+        {
+          "at": [
+            1,
+            "减了两次"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "平移"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "才对"
+          ],
+          "do": "show",
+          "obj": "okm"
+        }
+      ],
+      "tail": 1.2
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：利用平移，把不规则图形拼成规则图形，再算面积。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 48,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "利用平移，可以求出不规则图形的面积",
+            "① 把凸出的部分移到凹进的地方",
+            "② 拼成长方形、正方形",
+            "③ 再计算面积"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "利用平移"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不规则图形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "拼成规则图形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再算面积"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：每格一平方厘米，这个图形的面积是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "凸出的一格平移到缺口，四乘三，十二平方厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 440,
+          "cols": 12,
+          "rows": 7,
+          "u": 70
+        },
+        {
+          "id": "un",
+          "type": "text",
+          "text": "每格表示 1cm²",
+          "x": 820,
+          "y": 400,
+          "size": 36,
+          "color": "#868e96"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -210,
+              -140
+            ],
+            [
+              70,
+              -140
+            ],
+            [
+              70,
+              70
+            ],
+            [
+              -210,
+              70
+            ],
+            [
+              -210,
+              0
+            ],
+            [
+              -140,
+              0
+            ],
+            [
+              -140,
+              -70
+            ],
+            [
+              -210,
+              -70
+            ]
+          ],
+          "fill": "#eebefa",
+          "color": "#9c36b5"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              70,
+              -70
+            ],
+            [
+              140,
+              -70
+            ],
+            [
+              140,
+              0
+            ],
+            [
+              70,
+              0
+            ]
+          ],
+          "pts2": [
+            [
+              -210,
+              -70
+            ],
+            [
+              -140,
+              -70
+            ],
+            [
+              -140,
+              0
+            ],
+            [
+              -210,
+              0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "12 cm²",
+          "x": 540,
+          "y": 1080,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1080,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "平移到"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny school lawn with the two crossing stone paths. The penguin and the bunny girl sit on the grass next to the path, giving each other a high five and smiling at the camera",
+      "action": "The penguin and the bunny girl give each other a high five, then the penguin talks proudly and the bunny girl waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "草坪面积算出来啦，四十五平方米！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "平移真好用，下次见！",
+          {
+            "ctx": "开心地挥手告别"
+          }
+        ]
+      ]
+    }
+  ]
+}

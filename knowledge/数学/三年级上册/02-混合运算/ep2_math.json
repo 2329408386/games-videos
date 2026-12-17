@@ -1,0 +1,694 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "混合运算",
+  "ep_title": "先乘除后加减",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 混合运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom corner. Next to a small easel with a completely blank green chalkboard (nothing written on it) the penguin stands proudly holding a piece of chalk; the bunny girl stands beside him with her head tilted, looking at him curiously",
+      "action": "The penguin waves the chalk and announces his answer proudly; then the bunny girl raises an eyebrow and gently asks him to check together.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，三十五减十四除以七，我算出来是三！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "嗯？你是怎么算的，我们一起看看！",
+          {
+            "ctx": "好奇、温和"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_wrong",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "[r]35 − 14[/] ÷ 7",
+            "= 21 ÷ 7",
+            "= 3"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 720,
+          "y": 745,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "有减法，也有除法",
+          "x": 540,
+          "y": 1050,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "再除以七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "再除以七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "有减法"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我从左往右，先算三十五减十四，再除以七。",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对哦！这个算式里，有减法也有除法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "35 [b]−[/] 14 [r]÷[/] 7"
+          ],
+          "fs": 120,
+          "hidden": false
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "减法",
+          "x": 395,
+          "y": 700,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "除法",
+          "x": 690,
+          "y": 700,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先乘除，后加减",
+          "x": 540,
+          "y": 920,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加减"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            0,
+            "乘除"
+          ],
+          "do": "show",
+          "obj": "l2"
+        },
+        {
+          "at": [
+            0,
+            "先算乘除"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十四除以七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "35 − [r]14 ÷ 7[/]",
+          "dur": 0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "既有加减、又有乘除，要先算乘除，后算加减。",
+          {
+            "ctx": "耐心讲解，在“先算乘除”上加重"
+          }
+        ],
+        [
+          "墨",
+          "所以要先算十四除以七！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "35 − [r]14 ÷ 7[/]",
+            "= 35 − 2",
+            "= 33"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 1080,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "old",
+          "type": "text",
+          "text": "3",
+          "x": 760,
+          "y": 1080,
+          "size": 90,
+          "color": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "等于二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三十五减二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "= [r]35 − 2[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "三十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "不是三"
+          ],
+          "do": "show",
+          "obj": "old"
+        },
+        {
+          "at": [
+            1,
+            "不是三"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十四除以七等于二，再用三十五减二，等于三十三。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "原来答案是三十三，不是三！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "6 + [r]4 × 5[/]",
+            "= 6 + 20",
+            "= 26"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 780,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那六加四乘五，我先算四乘五，等于二十！",
+          {
+            "ctx": "抢着回答"
+          }
+        ],
+        [
+          "柚",
+          "对！再加六，等于二十六。",
+          {
+            "ctx": "开心地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "既有加、减法，又有乘、除法",
+            "先算乘、除法",
+            "再算加、减法"
+          ],
+          "fs": 60,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "又有乘除"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先乘除"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "后加减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：既有加减又有乘除，要先乘除，后加减。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "40 + 18 ÷ 3",
+            "= 40 + 6",
+            "= 46"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 840,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "十八除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "40 + [r]18 ÷ 3[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "得六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四十加十八除以三，等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "先算十八除以三得六，四十加六等于四十六！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom corner next to a small easel with a completely blank green chalkboard (nothing written on it). The penguin jumps happily with both flippers up; the bunny girl claps and smiles",
+      "action": "The penguin jumps with joy and talks; then the bunny girl claps and smiles at the camera while talking.",
+      "lines": [
+        [
+          "墨",
+          "先乘除后加减，这回我算对了！",
+          {
+            "ctx": "开心、有成就感"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来看看带括号的算式！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

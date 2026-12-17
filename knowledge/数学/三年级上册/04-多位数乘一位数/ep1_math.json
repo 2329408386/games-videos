@@ -1,0 +1,710 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "多位数乘一位数",
+  "ep_title": "整十、整百数乘一位数",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 多位数乘一位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cheerful stationery shop. Wooden shelves full of colorful boxes of marker pens. The penguin holds three identical boxes of marker pens stacked in his flippers; the bunny girl stands beside him holding a small coin purse, both in front of the shop counter",
+      "action": "The penguin lifts the three boxes and asks a question with a puzzled face. The bunny girl smiles confidently and taps her head with one finger.",
+      "lines": [
+        [
+          "墨",
+          "一盒彩笔二十元，买三盒要多少钱呀？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "整十数乘一位数，口算一下就知道！",
+          {
+            "ctx": "自信、轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_20x3",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p1",
+          "type": "text",
+          "text": "20元",
+          "x": 300,
+          "y": 360,
+          "size": 56,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "text": "20元",
+          "x": 540,
+          "y": 360,
+          "size": 56,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "p3",
+          "type": "text",
+          "text": "20元",
+          "x": 780,
+          "y": 360,
+          "size": 56,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 100,
+          "lines": [
+            "20 × 3 = ？",
+            "2 × 3 = 6",
+            "20 × 3 = 6[b]0[/]"
+          ],
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p1"
+        },
+        {
+          "at": 0.15,
+          "do": "show",
+          "obj": "p2"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "p3"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "零前面"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r]2[/]0 × 3 = ？"
+        },
+        {
+          "at": [
+            0,
+            "等于六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "2[b]0[/] × 3 = ？"
+        },
+        {
+          "at": [
+            1,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "六十元"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先算零前面的二乘三，等于六。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十末尾有一个零，就在六后面添一个零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "是六十元！",
+          {
+            "ctx": "恍然大悟，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_200x4",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 100,
+          "lines": [
+            "200 × 4 = ？",
+            "2 × 4 = 8",
+            "200 × 4 = 8[b]00[/]"
+          ],
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "二乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r]2[/]00 × 4 = ？"
+        },
+        {
+          "at": [
+            1,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "2[b]00[/] × 4 = ？"
+        },
+        {
+          "at": [
+            1,
+            "八百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那二百乘四呢？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "二乘四得八，末尾两个零，添上就是八百。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_3000x3",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 100,
+          "lines": [
+            "3000 × 3 = ？",
+            "3 × 3 = 9",
+            "3000 × 3 = 9[b]000[/]"
+          ],
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "三乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r]3[/]000 × 3 = ？"
+        },
+        {
+          "at": [
+            0,
+            "得九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "3[b]000[/] × 3 = ？"
+        },
+        {
+          "at": [
+            1,
+            "九千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "整千数也一样：三千乘三，先算三乘三得九。",
+          {
+            "ctx": "轻快地讲解"
+          }
+        ],
+        [
+          "墨",
+          "末尾三个零，添上就是九千！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 100,
+          "lines": [
+            "500 × 4 = 200"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 640,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 96,
+          "lines": [
+            "5 × 4 = 2[o]0[/]",
+            "500 × 4 = 20[b]00[/]"
+          ],
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m2",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二十后面"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "二十后面"
+          ],
+          "do": "hide",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "二十后面"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两千"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "两千"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五百乘四：五乘四得二十，积里已经有零，就是两百！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，二十后面还要添两个零，是两千。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先用0前面的数乘一位数",
+            "② 看因数末尾有几个0",
+            "③ 积的末尾就添几个0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零前面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "末尾有几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积的末尾"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先用零前面的数乘一位数，末尾有几个零，积的末尾就添几个零。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "fs": 110,
+          "lines": [
+            "60 × 7 = ？"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "420",
+          "x": 480,
+          "y": 880,
+          "size": 120,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 880,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "四百二十"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "四百二十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六十乘七等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "六乘七得四十二，添一个零，是四百二十！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright stationery shop. At the counter the bunny girl hands over some paper money while the penguin happily hugs three boxes of marker pens, both smiling",
+      "action": "The bunny girl pays and talks happily, then the penguin hugs the boxes and cheers.",
+      "lines": [
+        [
+          "柚",
+          "三盒彩笔六十元，口算真方便！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学两位数乘一位数的口算！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

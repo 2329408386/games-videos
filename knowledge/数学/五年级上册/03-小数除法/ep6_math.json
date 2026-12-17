@@ -1,0 +1,1093 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数除法",
+  "ep_title": "商的近似数",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cheerful stationery shop counter; three identical colorful notebooks lie on the counter next to a small pile of coins. The penguin counts the coins on his flipper with a dizzy face; the bunny girl stands beside him holding a little piggy bank",
+      "action": "The penguin counts coins and spins his head dizzily, then the bunny girl giggles and pats his shoulder.",
+      "lines": [
+        [
+          "墨",
+          "十元买三本，每本三点三三三三……除不完啦！",
+          {
+            "ctx": "晕头转向"
+          }
+        ],
+        [
+          "柚",
+          "除不尽，就求商的近似数！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "x": 540,
+          "y": 430,
+          "type": "vdiv",
+          "a": "10.000",
+          "b": "3",
+          "q": "3.333",
+          "rows": [
+            {
+              "t": "9",
+              "col": 3,
+              "line": true
+            },
+            {
+              "t": "10",
+              "col": 2,
+              "down": 2
+            },
+            {
+              "t": "9",
+              "col": 2,
+              "line": true
+            },
+            {
+              "t": "10",
+              "col": 1,
+              "down": 1
+            },
+            {
+              "t": "9",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "10",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "9",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "1",
+              "col": 0
+            }
+          ],
+          "padA": 3,
+          "fs": 70,
+          "cw": 66
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1170,
+          "lines": [
+            "10 ÷ 3 ≈ [r]3.33[/]（元）"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "除到第三位",
+          "x": 830,
+          "y": 340,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "十除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q3",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "十除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "十除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            0,
+            "十除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "十除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.92
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.72
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r4",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L4",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r5",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.72
+        },
+        {
+          "at": [
+            1,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r6",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L6",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "第三位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r7",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "za",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除不尽"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "第三位"
+          ],
+          "do": "show",
+          "obj": "hl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "舍去"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十除以三，添零再除，怎么也除不尽。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "要保留两位小数，就除到第三位。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "商三点三三三，第三位是三，舍去！",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "4.7 ÷ 6（保留一位小数）",
+          "x": 540,
+          "y": 290,
+          "size": 58,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "x": 540,
+          "y": 520,
+          "type": "vdiv",
+          "a": "4.70",
+          "b": "6",
+          "q": "0.78",
+          "rows": [
+            {
+              "t": "42",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "50",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "48",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "2",
+              "col": 0
+            }
+          ],
+          "padA": 1,
+          "fs": 90,
+          "cw": 84
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1170,
+          "lines": [
+            "4.7 ÷ 6 ≈ [r]0.8[/]"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "za",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除到"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "除到"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "除到"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "除到"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.36
+        },
+        {
+          "at": [
+            1,
+            "除到"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "除到"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.72
+        },
+        {
+          "at": [
+            1,
+            "商是"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.35
+        },
+        {
+          "at": [
+            1,
+            "商是"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "商是"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "商是"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "零点七八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qd",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "百分位是八"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "零点八"
+          ],
+          "do": "set",
+          "obj": "ans",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四点七除以六，保留一位小数呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "除到百分位，商是零点七八。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "百分位是八，四舍五入，约等于零点八。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "4.7 ÷ 6 ≈ 0.7"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 480,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "0.7[r]8[/] → 8 ≥ 5，进一"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "4.7 ÷ 6 ≈ 0.8"
+          ],
+          "fs": 84,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 920,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "百分位是八"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "是零点八"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是零点八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我只除到十分位，商零点七，就写零点七！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，要看下一位，百分位是八，进一，是零点八。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "没有要求时，一般保留两位小数",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "2.5 ÷ 0.7 = 25 ÷ 7",
+            "= 3.57[r]1[/]……",
+            "≈ [r]3.57[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一般保留"
+          ],
+          "do": "show",
+          "obj": "p",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三点五七一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "约三点五七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "没有要求时，除不尽的一般保留两位小数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "二点五除以零点七，商三点五七一，约三点五七！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "保留到哪一位，",
+            "就除到它的下一位",
+            "再用“四舍五入”取近似数",
+            "没有要求：一般保留两位小数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "保留到哪一位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下一位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四舍五入"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两位小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：保留到哪一位，就除到它的下一位，再四舍五入；一般保留两位小数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "7 ÷ 9 ≈ ?",
+            "（保留一位小数）"
+          ],
+          "fs": 76,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "7 ÷ 9 = 0.77…… ≈ [r]0.8[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "零点七七"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "约等于"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七除以九，保留一位小数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "除到百分位是零点七七，约等于零点八！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same stationery shop counter; the penguin happily holds three colorful notebooks in his flippers, the bunny girl stands beside him waving goodbye to the camera",
+      "action": "The penguin hugs the notebooks happily, then both wave at the camera with big smiles.",
+      "lines": [
+        [
+          "柚",
+          "除不尽也不怕，四舍五入求近似数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "小数除法，我全学会啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

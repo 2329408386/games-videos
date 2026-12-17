@@ -1,0 +1,806 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "整十、整百、整千数除以一位数的口算",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy school reading corner with low wooden shelves. Six tall neat stacks of colorful picture books stand on a big rug. The penguin stands beside the stacks with his flippers spread wide in surprise; the bunny girl kneels next to three empty baskets",
+      "action": "The penguin points at the tall book stacks and asks a question with wide eyes. The bunny girl smiles, taps one of the three baskets and answers confidently.",
+      "lines": [
+        [
+          "墨",
+          "图书角有六百本书，平均分给三个班，每班几本？",
+          {
+            "ctx": "好奇、着急"
+          }
+        ],
+        [
+          "柚",
+          "这是整百数除以一位数，口算就能算出来！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_meaning",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "fs": 84,
+          "lines": [
+            "600 ÷ 3 = ?"
+          ]
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 840,
+          "h": 150,
+          "cols": 6,
+          "hidden": true
+        },
+        {
+          "id": "h0",
+          "type": "text",
+          "text": "100",
+          "x": 190,
+          "y": 600,
+          "size": 52,
+          "hidden": true
+        },
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "100",
+          "x": 330,
+          "y": 600,
+          "size": 52,
+          "hidden": true
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "100",
+          "x": 470,
+          "y": 600,
+          "size": 52,
+          "hidden": true
+        },
+        {
+          "id": "h3",
+          "type": "text",
+          "text": "100",
+          "x": 610,
+          "y": 600,
+          "size": 52,
+          "hidden": true
+        },
+        {
+          "id": "h4",
+          "type": "text",
+          "text": "100",
+          "x": 750,
+          "y": 600,
+          "size": 52,
+          "hidden": true
+        },
+        {
+          "id": "h5",
+          "type": "text",
+          "text": "100",
+          "x": 890,
+          "y": 600,
+          "size": 52,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 76,
+          "lines": [
+            "6个百 ÷ 3 = [o]2个百[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "fs": 84,
+          "lines": [
+            "600 ÷ 3 = [o]200[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "h0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "h1",
+          "delay": 0.1
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "h3",
+          "delay": 0.30000000000000004
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "h4",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "六个百"
+          ],
+          "do": "show",
+          "obj": "h5",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1
+          ],
+          "color": "#ffd8a8"
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            2,
+            3
+          ],
+          "color": "#a5d8ff",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            4,
+            5
+          ],
+          "color": "#b2f2bb",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "两个百"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六百就是六个百，平均分成三份。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "六个百除以三，得两个百，就是二百。",
+          {
+            "ctx": "清楚地讲"
+          }
+        ],
+        [
+          "墨",
+          "每班分到二百本书！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_method",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 92,
+          "lines": [
+            "6 ÷ 3 = 2",
+            "6[r]0[/] ÷ 3 = 2[r]0[/]",
+            "6[r]00[/] ÷ 3 = 2[r]00[/]",
+            "6[r]000[/] ÷ 3 = 2[r]000[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "末尾有几个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添几个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先算零前面的数，六除以三得二。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "被除数末尾有几个零，就在商的末尾添几个零。",
+          {
+            "ctx": "在“几个零”上加重"
+          }
+        ],
+        [
+          "墨",
+          "那六十除以三得二十，六千除以三得两千！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "fs": 92,
+          "lines": [
+            "900 ÷ 3 = ?"
+          ]
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "9 ÷ 3 = 3",
+          "x": 540,
+          "y": 560,
+          "size": 56,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "fs": 92,
+          "lines": [
+            "8000 ÷ 4 = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "8 ÷ 4 = 2",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "九除以三"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            0,
+            "三百"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "t0",
+          "v": "900 ÷ 3 = [o]3[/][r]00[/]",
+          "dur": 0,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "八千"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "八除以四"
+          ],
+          "do": "show",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            1,
+            "两千"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "t0",
+          "v": "8000 ÷ 4 = [o]2[/][r]000[/]",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再试试九百除以三：九除以三得三，添两个零，是三百。",
+          {
+            "ctx": "轻快"
+          }
+        ],
+        [
+          "墨",
+          "八千除以四：八除以四得二，添三个零，两千！",
+          {
+            "ctx": "抢着回答，得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 90,
+          "lines": [
+            "600 ÷ 3 = [r]20[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 965,
+          "y": 560,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 90,
+          "lines": [
+            "600 ÷ 3 = [g]200[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "600 末尾有 2 个 0，商也添 2 个 0",
+          "x": 540,
+          "y": 1080,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "漏了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "二百"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "二百"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六百除以三，我算出来是二十！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "漏了一个零！六百末尾有两个零，商是二百。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 先用 0 前面的数除以一位数",
+            "② 被除数末尾有几个 0",
+            "     商的末尾就添几个 0"
+          ],
+          "fs": 56,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零前面的数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "末尾有几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "就添几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先用零前面的数去除，被除数末尾有几个零，商的末尾就添几个零。",
+          {
+            "ctx": "认真总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 90,
+          "lines": [
+            "4000 ÷ 2 = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 90,
+          "lines": [
+            "4000 ÷ 2 = [o]2000[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "两千"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "两千"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四千除以二等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四除以二得二，添三个零，是两千！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy reading corner. Three baskets now each hold a neat pile of picture books. The bunny girl and the penguin sit on the rug between the baskets, each reading an open picture book, smiling",
+      "action": "The bunny girl closes her book and talks happily to the camera; the penguin raises his book high and cheers.",
+      "lines": [
+        [
+          "柚",
+          "先算零前面的数，再添上零，口算真简单！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学几十几除以一位数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

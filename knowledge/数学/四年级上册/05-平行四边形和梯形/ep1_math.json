@@ -1,0 +1,1359 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "平行四边形和梯形",
+  "ep_title": "平行线",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 平行四边形和梯形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "Standing beside a long straight railway track running across green countryside to the horizon on a sunny day, safely behind a low fence. The penguin points along the two rails; the bunny girl stands beside him",
+      "action": "The penguin points far along the rails, curious. Then the bunny girl smiles and shakes her head, explaining.",
+      "lines": [
+        [
+          "墨",
+          "铁轨的两条轨道一直往前，会碰到一起吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "永远不会！它们就像一对平行线。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "在同一个平面内，不相交的两条直线，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "叫做平行线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "也可以说，这两条直线互相平行。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平行线",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 600,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 860,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "a",
+          "x": 140,
+          "y": 540,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "b",
+          "x": 140,
+          "y": 800,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "互相平行",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两条直线"
+          ],
+          "do": "show",
+          "obj": "a",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "两条直线"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "两条直线"
+          ],
+          "do": "show",
+          "obj": "b",
+          "dur": 0.1,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两条直线"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.4,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "不相交"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "ext",
+          "v": 0.8,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "不相交"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "ext",
+          "v": 0.8,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "平行线"
+          ],
+          "do": "show",
+          "obj": "la"
+        },
+        {
+          "at": [
+            1,
+            "平行线"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "互相平行"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "03_sym",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "直线a和直线b平行，记作这样。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "读作：a平行于b！",
+          {
+            "ctx": "认真地读"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "记作 · 读作",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 560,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.8
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 780,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.8
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "a",
+          "x": 140,
+          "y": 500,
+          "size": 64,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "b",
+          "x": 140,
+          "y": 720,
+          "size": 64,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "a ∥ b",
+          "x": 540,
+          "y": 980,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "读作：a 平行于 b",
+          "x": 540,
+          "y": 1130,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "记作"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平行于"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_dist",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "在两条平行线之间画几条垂直的线段。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "量一量，每条都一样长。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "平行线间的距离处处相等！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "距离处处相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 560,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.8
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 860,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.8
+        },
+        {
+          "id": "s0",
+          "type": "geo",
+          "kind": "segment",
+          "x": 260,
+          "y": 560,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e8590c",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 560,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e8590c",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "geo",
+          "kind": "segment",
+          "x": 820,
+          "y": 560,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e8590c",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "m0",
+          "type": "text",
+          "text": "2cm",
+          "x": 330,
+          "y": 710,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m1",
+          "type": "text",
+          "text": "2cm",
+          "x": 610,
+          "y": 710,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "text": "2cm",
+          "x": 890,
+          "y": 710,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "处处相等",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "垂直的线段"
+          ],
+          "do": "show",
+          "obj": "s0",
+          "dur": 0.1,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "垂直的线段"
+          ],
+          "do": "set",
+          "obj": "s0",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.0,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "垂直的线段"
+          ],
+          "do": "show",
+          "obj": "s1",
+          "dur": 0.1,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "垂直的线段"
+          ],
+          "do": "set",
+          "obj": "s1",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.4,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "垂直的线段"
+          ],
+          "do": "show",
+          "obj": "s2",
+          "dur": 0.1,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "垂直的线段"
+          ],
+          "do": "set",
+          "obj": "s2",
+          "prop": "k",
+          "v": 1,
+          "delay": 0.8,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "一样长"
+          ],
+          "do": "show",
+          "obj": "m0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "一样长"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "一样长"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            2,
+            "处处相等"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这两条线在纸上没碰到，它们也平行吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "延长看看！在这里相交了，所以不平行。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "延长看看",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "geo",
+          "kind": "line",
+          "x": 560,
+          "y": 760,
+          "x1": -300,
+          "y1": -130,
+          "x2": 60,
+          "y2": -40,
+          "ext": 0,
+          "color": "#868e96"
+        },
+        {
+          "id": "d",
+          "type": "geo",
+          "kind": "line",
+          "x": 560,
+          "y": 760,
+          "x1": -300,
+          "y1": 130,
+          "x2": 60,
+          "y2": 40,
+          "ext": 0,
+          "color": "#868e96"
+        },
+        {
+          "id": "x",
+          "type": "text",
+          "text": "●",
+          "x": 780,
+          "y": 760,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "相交了，不平行",
+          "x": 540,
+          "y": 1080,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 470,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没碰到"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "没碰到"
+          ],
+          "do": "pulse",
+          "obj": "d"
+        },
+        {
+          "at": [
+            1,
+            "延长"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "ext",
+          "v": 0.8,
+          "sfx": "whoosh",
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "延长"
+          ],
+          "do": "set",
+          "obj": "d",
+          "prop": "ext",
+          "v": 0.8,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "相交了"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不平行"
+          ],
+          "do": "show",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "不平行"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "生活中找一找：长方形的上下两条边互相平行。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "左右两条边，也是一对平行线！",
+          {
+            "ctx": "开心地发现"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：找平行",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -300,
+              -200
+            ],
+            [
+              300,
+              -200
+            ],
+            [
+              300,
+              200
+            ],
+            [
+              -300,
+              200
+            ]
+          ],
+          "fill": "#fff3bf",
+          "color": "#868e96"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "上下边平行",
+          "x": 540,
+          "y": 450,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "左右边平行",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "上下两条边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "上下两条边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "互相平行"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "左右两条边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右两条边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右两条边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "左右两条边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "平行线"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再看这三组线，哪组互相平行？",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "第一组平行！第二组相交了。",
+          {
+            "ctx": "认真判断"
+          }
+        ],
+        [
+          "墨",
+          "第三组延长以后也会相交！",
+          {
+            "ctx": "认真判断"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：判一判",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 220,
+          "y": 480,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 540,
+          "y": 480,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 860,
+          "y": 480,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a1",
+          "type": "geo",
+          "kind": "line",
+          "x": 220,
+          "y": 640,
+          "x1": -110,
+          "y1": 0,
+          "x2": 110,
+          "y2": 0,
+          "ext": 0
+        },
+        {
+          "id": "a2",
+          "type": "geo",
+          "kind": "line",
+          "x": 220,
+          "y": 800,
+          "x1": -110,
+          "y1": 0,
+          "x2": 110,
+          "y2": 0,
+          "ext": 0
+        },
+        {
+          "id": "b1",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 720,
+          "x1": -110,
+          "y1": -110,
+          "x2": 110,
+          "y2": 110,
+          "ext": 0
+        },
+        {
+          "id": "b2",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 720,
+          "x1": -110,
+          "y1": 110,
+          "x2": 110,
+          "y2": -110,
+          "ext": 0
+        },
+        {
+          "id": "c1",
+          "type": "geo",
+          "kind": "line",
+          "x": 860,
+          "y": 720,
+          "x1": -110,
+          "y1": -110,
+          "x2": 110,
+          "y2": -40,
+          "ext": 0
+        },
+        {
+          "id": "c2",
+          "type": "geo",
+          "kind": "line",
+          "x": 860,
+          "y": 720,
+          "x1": -110,
+          "y1": 110,
+          "x2": 110,
+          "y2": 40,
+          "ext": 0
+        },
+        {
+          "id": "o1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 220,
+          "y": 980,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "x2",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 980,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "x3",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 980,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "第一组"
+          ],
+          "do": "show",
+          "obj": "o1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "相交"
+          ],
+          "do": "show",
+          "obj": "x2",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "第三组"
+          ],
+          "do": "pulse",
+          "obj": "c1"
+        },
+        {
+          "at": [
+            2,
+            "第三组"
+          ],
+          "do": "pulse",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            2,
+            "相交"
+          ],
+          "do": "show",
+          "obj": "x3",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：同一平面内不相交的两条直线叫平行线，它们之间的距离处处相等。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "同一平面内不相交的两条直线",
+            "叫做平行线，也叫互相平行",
+            "记作 a∥b，读作 a 平行于 b",
+            "平行线间的距离处处相等"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不相交"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "平行线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "平行线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "处处相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：平行线之间的这三条垂直线段，长度怎样？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "一样长！平行线间的距离处处相等！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 560,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.8
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 860,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "ext": 0.8
+        },
+        {
+          "id": "s0",
+          "type": "geo",
+          "kind": "segment",
+          "x": 260,
+          "y": 560,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e8590c"
+        },
+        {
+          "id": "s1",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 560,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e8590c"
+        },
+        {
+          "id": "s2",
+          "type": "geo",
+          "kind": "segment",
+          "x": 820,
+          "y": 560,
+          "x1": 0,
+          "y1": 0,
+          "x2": 0,
+          "y2": 300,
+          "color": "#e8590c"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "一样长",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny countryside railway, the long straight rails stretching to the horizon. The bunny girl and the penguin walk side by side along a path next to the fence, arms swinging in parallel",
+      "action": "The two friends walk side by side, keeping the same distance, then turn to the camera and wave happily.",
+      "lines": [
+        [
+          "柚",
+          "平行线永不相交，距离处处相等！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们看看相交成直角的线！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

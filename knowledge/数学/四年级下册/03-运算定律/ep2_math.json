@@ -1,0 +1,678 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "运算定律",
+  "ep_title": "加法简便计算",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 运算定律",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy reading corner. Three picture books of different thickness lie on a small round table. The penguin holds the thickest book up with both flippers and looks surprised; the bunny girl sits on a cushion beside the table with a pencil and notebook",
+      "action": "The penguin lifts the books one by one and asks. Then the bunny girl wags her pencil and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "三本书，一百六十五页、九十三页、三十五页，一共几页？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "别急，先找能凑整的数！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_main",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 720,
+          "lines": [
+            "[o]165[/] + 93 + [o]35[/]",
+            "= 93 + 165 + 35",
+            "= 93 + (165 + 35)",
+            "= 93 + 200",
+            "= [g]293[/]"
+          ],
+          "fs": 82,
+          "build": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "交换律",
+          "x": 900,
+          "y": 650,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "结合律",
+          "x": 900,
+          "y": 769,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "凑成二百"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先交换"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "先交换"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "结合"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "结合"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            2,
+            "九十三加二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "二百九十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一百六十五加三十五，个位五加五，正好凑成二百。",
+          {
+            "ctx": "眼睛一亮"
+          }
+        ],
+        [
+          "柚",
+          "先交换九十三和一百六十五，再把它和三十五结合。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "九十三加二百，等于二百九十三！",
+          {
+            "ctx": "开心地抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 275,
+          "y": 600,
+          "lines": [
+            "78 + (125 + 22)",
+            "= 78 + 147"
+          ],
+          "fs": 66,
+          "color": "#868e96"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 275,
+          "y": 820,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 805,
+          "y": 640,
+          "lines": [
+            "(78 + 22) + 125",
+            "= 100 + 125",
+            "= [g]225[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 805,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "凑不成整数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "凑成一百"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "凑成一百"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百二十五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百二十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七十八加一百二十五加二十二，先算后两个！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "后两个凑不成整数，七十八和二十二才凑成一百，结果是二百二十五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "37 + 64 + 63 + 36",
+            "= ([o]37 + 63[/]) + ([b]64 + 36[/])",
+            "= 100 + 100",
+            "= [g]200[/]"
+          ],
+          "fs": 78,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十七配六十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十四配三十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于二百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看：三十七加六十四加六十三加三十六。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "墨",
+          "三十七配六十三，六十四配三十六，等于二百！",
+          {
+            "ctx": "兴奋地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "258 + 140 + 42",
+            "= (258 + 42) + 140",
+            "= 300 + 140",
+            "= [g]440[/]"
+          ],
+          "fs": 84,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "凑成三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "凑成三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四百四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二百五十八加一百四十加四十二呢？",
+          {
+            "ctx": "俏皮地追问"
+          }
+        ],
+        [
+          "墨",
+          "二百五十八和四十二凑成三百，得四百四十！",
+          {
+            "ctx": "自信地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先找能凑成整十、整百的数",
+            "② 交换律和结合律一起用",
+            "③ 把凑整的数先加起来"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "凑成整十"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一起用"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一起用"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先找能凑成整十、整百的数，交换律和结合律一起用。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "254 + 89 + 46",
+            "= 89 + (254 + 46)",
+            "= 89 + 300",
+            "= [g]389[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 940,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "凑成三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "凑成三百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "三百八十九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三百八十九"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二百五十四加八十九加四十六，怎样简便？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二百五十四和四十六凑成三百，再加八十九，三百八十九！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy reading corner. The three picture books are stacked neatly on the small round table. The penguin gives a happy thumbs up with his flipper; the bunny girl smiles at the camera",
+      "action": "The penguin gives a thumbs up and talks happily; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "先凑整再计算，又快又对！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看看连续减两个数。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

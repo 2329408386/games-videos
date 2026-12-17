@@ -1,0 +1,715 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "用比例解决问题",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cheerful stationery shop; a cup of shiny fountain pens on the counter, the penguin holds three pens in one flipper and counts coins in the other, the bunny girl stands beside him with a small notebook",
+      "action": "The penguin looks at the three pens and then at more pens in the cup, thinking hard, then the bunny girl opens her notebook and smiles.",
+      "lines": [
+        [
+          "墨",
+          "买三支钢笔用十五元，买五支要多少元？",
+          {
+            "ctx": "掰着手指算"
+          }
+        ],
+        [
+          "柚",
+          "我们用比例来解决！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_steps",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "① 找不变的量",
+          "x": 540,
+          "y": 350,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "② 判断成正比例还是反比例",
+          "x": 540,
+          "y": 560,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "text": "③ 列比例方程，求解",
+          "x": 540,
+          "y": 770,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "正比例：[r]商相等[/]　　反比例：[b]积相等[/]"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不变的量"
+          ],
+          "do": "show",
+          "obj": "s1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正比例"
+          ],
+          "do": "show",
+          "obj": "s2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "列出比例"
+          ],
+          "do": "show",
+          "obj": "s3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积相等"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先找不变的量，再判断成正比例还是反比例。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "最后列出比例：正比例商相等，反比例积相等。"
+        ]
+      ]
+    },
+    {
+      "id": "03_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "单价一定：总价和数量成正比例",
+          "x": 540,
+          "y": 310,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 750,
+          "lines": [
+            "解：设买 5 支要 x 元。",
+            "{15/3} = {x/5}",
+            "3x = 15 × 5",
+            "x = [r]25[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "设"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "商相等"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三乘未知数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "单价一定，总价和数量成正比例，设买五支要未知数元，商相等。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "三乘未知数等于十五乘五，未知数是二十五元！",
+          {
+            "ctx": "跟着算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "一本书：每天 20 页，12 天看完",
+          "x": 540,
+          "y": 300,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "每天 30 页，几天看完？",
+          "x": 540,
+          "y": 400,
+          "size": 46,
+          "color": "#7048e8"
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "总页数一定：成反比例",
+          "x": 540,
+          "y": 520,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "lines": [
+            "解：设 x 天看完。",
+            "30x = 20 × 12",
+            "30x = 240",
+            "x = [r]8[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总页数一定"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积相等"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十乘未知数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八天"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "每天看二十页，十二天看完；每天看三十页呢？总页数一定，成反比例。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "积相等：三十乘未知数等于二十乘十二，等于二百四十，八天！",
+          {
+            "ctx": "跟着算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "20 : 12 = 30 : x",
+            "x = 18"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 460,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "每天看得多，天数应该变少",
+          "x": 540,
+          "y": 680,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "成反比例，要用积相等",
+          "x": 540,
+          "y": 860,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1040,
+          "lines": [
+            "30x = 20 × 12，x = [g]8[/]"
+          ],
+          "fs": 66,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十比十二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十八天"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "变少"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "变少"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "积相等"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "积相等"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我列成二十比十二等于三十比未知数，要十八天！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "每天看得多，天数该变少呀！它们成反比例，要用积相等。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "① 找出不变的量",
+            "② 判断正比例还是反比例",
+            "③ 正比例：商相等列方程",
+            "    反比例：积相等列方程"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不变的量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "判断"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先找不变的量，判断成什么比例；正比例用商相等，反比例用积相等，列方程求解。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "一辆车 4 小时行 240 千米，",
+            "照这样 7 小时行多少千米？"
+          ],
+          "fs": 62,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{240/4} = {x/7}",
+            "x = [r]420[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 945,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "速度一定"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四百二十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四百二十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一辆车四小时行二百四十千米，照这样七小时行多少千米？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "速度一定，成正比例，商相等，是四百二十千米！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cheerful stationery shop; the penguin holds five shiny fountain pens fanned out like a bouquet, the bunny girl gives him a thumbs-up",
+      "action": "The penguin waves the five pens happily, the bunny girl gives a thumbs-up and speaks, then the penguin bows to the camera.",
+      "lines": [
+        [
+          "柚",
+          "找准不变量，比例问题轻松解！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们去研究自行车里的数学！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1043 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "反比例",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy school store with stacks of colorful notebooks of different sizes on a wooden counter; the penguin holds a small coin purse with both flippers looking at the notebooks, the bunny girl stands next to him pointing at a fancy notebook and a plain notebook",
+      "action": "The penguin shakes his coin purse and compares the notebooks with a puzzled face, then the bunny girl smiles and explains.",
+      "lines": [
+        [
+          "墨",
+          "我有二十四元，本子越贵，买的本数就越少。",
+          {
+            "ctx": "掂着钱包，犹豫"
+          }
+        ],
+        [
+          "柚",
+          "单价和数量这样变化，藏着反比例关系！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_table",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 440,
+          "cw": [
+            200,
+            115,
+            115,
+            115,
+            115,
+            115,
+            115
+          ],
+          "rh": 130,
+          "fs": 46,
+          "rows": [
+            [
+              "单价/元",
+              "1",
+              "2",
+              "3",
+              "4",
+              "6",
+              "8"
+            ],
+            [
+              "数量/本",
+              "24",
+              "12",
+              "8",
+              "6",
+              "4",
+              "3"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "rel",
+          "type": "text",
+          "text": "两种相关联的量",
+          "x": 540,
+          "y": 760,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "单价变大，数量反而变小"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "变少"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "相关联"
+          ],
+          "do": "show",
+          "obj": "rel",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一元买二十四本，两元买十二本，三元买八本。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "单价变大，数量变少，也是相关联的量！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_prod",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 360,
+          "lines": [
+            "1 × 24 = 2 × 12 = 3 × 8",
+            "= 4 × 6 = … = [r]24[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 100
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "单价 × 数量 = 总价（一定）",
+          "x": 540,
+          "y": 560,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "积一定 → 成反比例的量",
+          "x": 540,
+          "y": 740,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "[b]x[/] × [b]y[/] = [r]k[/]（一定）"
+          ],
+          "fs": 84,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一乘二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "积都是"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "总价"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "成反比例"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "单价乘数量：一乘二十四，二乘十二，三乘八，积都是二十四。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "这个积就是总价，总价一定！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "两种相关联的量，对应数的积一定，就叫成反比例的量。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "用字母表示，就是两个量的积等于一个不变的数。"
+        ]
+      ]
+    },
+    {
+      "id": "04_plot",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "plot",
+          "x": 560,
+          "y": 600,
+          "w": 720,
+          "h": 600,
+          "xmax": 9,
+          "ymax": 26,
+          "xstep": 1,
+          "ystep": 4,
+          "fs": 40,
+          "yname": "数量/本",
+          "pts": [
+            [
+              1,
+              24
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              8,
+              3
+            ]
+          ],
+          "dash": true,
+          "inv": 24,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pxn",
+          "type": "text",
+          "text": "单价/元",
+          "x": 880.0,
+          "y": 992.0,
+          "size": 40
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "一条曲线，不是直线",
+          "x": 540,
+          "y": 1110,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "描点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "描点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "描点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "描点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6000000000000001
+        },
+        {
+          "at": [
+            0,
+            "描点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p4",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "描点"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p5",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            0,
+            "连线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "曲线"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "描点连线，反比例的图像是一条曲线。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "单价越高，数量越少，曲线一路往下走！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "cw": [
+            220,
+            150,
+            150,
+            150
+          ],
+          "rh": 120,
+          "fs": 46,
+          "rows": [
+            [
+              "白天/时",
+              "10",
+              "12",
+              "14"
+            ],
+            [
+              "黑夜/时",
+              "14",
+              "12",
+              "10"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 790,
+          "lines": [
+            "10 × 14 = 140",
+            "12 × 12 = 144",
+            "10 + 14 = 12 + 12 = [g]24[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 735,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "和一定，积不一定：不成反比例",
+          "x": 540,
+          "y": 1080,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "积不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "和一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不成反比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一个量增加，另一个减少，就成反比例！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不一定！白天和黑夜，积不一定，和一定，不成反比例。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 400,
+          "cw": [
+            240,
+            150,
+            150,
+            150
+          ],
+          "rh": 120,
+          "fs": 46,
+          "rows": [
+            [
+              "速度/(km/时)",
+              "30",
+              "40",
+              "60"
+            ],
+            [
+              "时间/时",
+              "4",
+              "3",
+              "2"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "30 × 4 = 40 × 3 = 60 × 2 = [r]120[/]",
+            "速度 × 时间 = 路程（一定）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "速度和时间成反比例",
+          "x": 540,
+          "y": 1050,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "路程一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成反比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "去一百二十千米外的地方，速度越快，时间越短。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "速度乘时间等于路程，路程一定，速度和时间成反比例。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "两种相关联的量",
+            "对应数的积一定",
+            "成反比例的量",
+            "x × y = k（一定）",
+            "图像：一条曲线"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相关联"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "积一定"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "成反比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "曲线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：两种相关联的量，积一定，就成反比例，用字母表示是积一定，图像是一条曲线。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "长方形面积一定，",
+            "长和宽成什么比例？"
+          ],
+          "fs": 72,
+          "lh": 120,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "长 × 宽 = 面积（一定）",
+            "[r]成反比例[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "长乘宽"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成反比例"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "成反比例"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：长方形面积一定，长和宽成什么比例？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "长乘宽等于面积，积一定，成反比例！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy school store; the penguin happily holds a small stack of notebooks, the bunny girl holds one fancy notebook, both smiling at the counter",
+      "action": "The penguin lifts his stack of notebooks proudly, the bunny girl speaks, then the penguin nods and waves.",
+      "lines": [
+        [
+          "柚",
+          "积一定，就成反比例！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，教你一眼判断正比例还是反比例！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

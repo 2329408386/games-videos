@@ -1,0 +1,1157 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "比例的意义和各部分名称",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; on the wall a cork board pins two photos of the same green hill with a red-roofed cottage, one small photo and one exactly twice as big, same shape; the penguin points at the two photos, the bunny girl stands beside him holding a pointer stick",
+      "action": "The penguin points from the small photo to the big one with a surprised face, then the bunny girl smiles and nods, tapping the board with her pointer.",
+      "lines": [
+        [
+          "墨",
+          "这两张照片一大一小，看着却一模一样！",
+          {
+            "ctx": "惊奇"
+          }
+        ],
+        [
+          "柚",
+          "因为它们长和宽的比相等，这里藏着比例！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_two",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "s",
+          "type": "rect",
+          "x": 300,
+          "y": 470,
+          "w": 270,
+          "h": 180,
+          "cols": 3,
+          "rows": 2
+        },
+        {
+          "id": "sl",
+          "type": "text",
+          "text": "长 3 cm",
+          "x": 300,
+          "y": 340,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "sw",
+          "type": "text",
+          "text": "宽 2 cm",
+          "x": 300,
+          "y": 610,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 740,
+          "y": 470,
+          "w": 420,
+          "h": 280,
+          "cols": 6,
+          "rows": 4
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "长 6 cm",
+          "x": 740,
+          "y": 290,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "bw",
+          "type": "text",
+          "text": "宽 4 cm",
+          "x": 740,
+          "y": 660,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "小照片  3 : 2 = [r]1.5[/]",
+            "大照片  6 : 4 = [r]1.5[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三比二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三比二"
+          ],
+          "do": "pulse",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "六比四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六比四"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "一点五"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小照片长三宽二，长和宽的比是三比二，比值一点五。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "大照片长六宽四，六比四，比值也是一点五！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "3 : 2 = 1.5",
+            "6 : 4 = 1.5"
+          ],
+          "fs": 56,
+          "lh": 90
+        },
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "3",
+          "x": 208.5,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ":",
+          "x": 319.0,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "2",
+          "x": 429.5,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "text": "=",
+          "x": 540.0,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "text": "6",
+          "x": 650.5,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "text": ":",
+          "x": 761.0,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "text": "4",
+          "x": 871.5,
+          "y": 520,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "表示两个比相等的式子，叫做比例",
+          "x": 540,
+          "y": 800,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1040,
+          "lines": [
+            "也可以写成  {3/2} = {6/4}"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "等号"
+          ],
+          "do": "show",
+          "obj": "r0"
+        },
+        {
+          "at": [
+            0,
+            "等号"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "等号"
+          ],
+          "do": "show",
+          "obj": "r2",
+          "delay": 0.24
+        },
+        {
+          "at": [
+            0,
+            "等号"
+          ],
+          "do": "show",
+          "obj": "r3",
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "连起来"
+          ],
+          "do": "show",
+          "obj": "r4"
+        },
+        {
+          "at": [
+            0,
+            "连起来"
+          ],
+          "do": "show",
+          "obj": "r5",
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "连起来"
+          ],
+          "do": "show",
+          "obj": "r6",
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "比例"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "分数"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个比的比值相等，就能用等号连起来。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "表示两个比相等的式子，叫做比例。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "也能写成分数形式。"
+        ]
+      ]
+    },
+    {
+      "id": "04_names",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "3",
+          "x": 183.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ":",
+          "x": 302.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "2",
+          "x": 421.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "text": "=",
+          "x": 540.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "text": "6",
+          "x": 659.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "text": ":",
+          "x": 778.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "text": "4",
+          "x": 897.0,
+          "y": 480,
+          "size": 140
+        },
+        {
+          "id": "x",
+          "type": "text",
+          "text": "项",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "w0",
+          "type": "text",
+          "text": "外项",
+          "x": 183.0,
+          "y": 660,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "text": "外项",
+          "x": 897.0,
+          "y": 660,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "内项",
+          "x": 421.0,
+          "y": 660,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "内项",
+          "x": 659.0,
+          "y": 660,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "两端：[r]外项[/]　　中间：[b]内项[/]"
+          ],
+          "fs": 62,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四个数"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四个数"
+          ],
+          "do": "pulse",
+          "obj": "r0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "四个数"
+          ],
+          "do": "pulse",
+          "obj": "r2",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "四个数"
+          ],
+          "do": "pulse",
+          "obj": "r4",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "四个数"
+          ],
+          "do": "pulse",
+          "obj": "r6",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            1,
+            "外项"
+          ],
+          "do": "show",
+          "obj": "w0"
+        },
+        {
+          "at": [
+            1,
+            "外项"
+          ],
+          "do": "show",
+          "obj": "w1",
+          "delay": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "内项"
+          ],
+          "do": "show",
+          "obj": "n0"
+        },
+        {
+          "at": [
+            1,
+            "内项"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "delay": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "组成比例的四个数，叫做比例的项。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "两端的三和四叫外项，中间的二和六叫内项。",
+          {
+            "ctx": "清楚地指出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "2 : 3 = 4 : 5 ?"
+          ],
+          "fs": 96,
+          "lh": 160
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "2 : 3 = [b]{2/3}[/]",
+            "4 : 5 = [r]{4/5}[/]"
+          ],
+          "fs": 78,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ne",
+          "type": "text",
+          "text": "比值不相等",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 380,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "比值相等，才能组成比例",
+          "x": 540,
+          "y": 1120,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三分之二"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分之四"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不相等"
+          ],
+          "do": "show",
+          "obj": "ne"
+        },
+        {
+          "at": [
+            1,
+            "不相等"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "比值相等"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两个比用等号一连就是比例，二比三等于四比五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "先算比值：二比三是三分之二，四比五是五分之四，不相等。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "比值相等，才能组成比例。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "能组成比例吗？",
+          "x": 540,
+          "y": 290,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "0.5 : 0.2 = [r]2.5[/]",
+            "10 : 4 = [r]2.5[/]",
+            "[g]0.5 : 0.2 = 10 : 4[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "k1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 630,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "6 : 9 = [r]{2/3}[/]",
+            "8 : 12 = [r]{2/3}[/]",
+            "[g]6 : 9 = 8 : 12[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "k2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1090,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点五比零点二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十比四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "六比九"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "八比十二"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "也能"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "也能"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点五比零点二，和十比四呢？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "比值都是二点五，能组成比例。",
+          {
+            "ctx": "肯定"
+          }
+        ],
+        [
+          "墨",
+          "六比九和八比十二，比值都是三分之二！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "对，它们也能组成比例。"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "表示两个比相等的式子叫比例",
+            "组成比例的四个数叫比例的项",
+            "两端：外项    中间：内项",
+            "比值相等才能组成比例"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "叫做比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "项"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "外项"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比值相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：两个比相等的式子叫做比例，四个数叫做项。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "两端是外项，中间是内项，比值相等才能组成比例。"
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 890,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "4 : 5 和 12 : 15",
+            "能组成比例吗？"
+          ],
+          "fs": 80,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 890,
+          "lines": [
+            "比值都是 0.8",
+            "[r]4 : 5 = 12 : 15[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "零点八"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四比五和十二比十五，能组成比例吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "比值都是零点八，能组成比例！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the cork board and the two photos of the hill; the penguin and the bunny girl stand in front of it giving each other a high five",
+      "action": "The two friends high-five happily, the bunny girl speaks, then the penguin waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "比值相等的两个比，就能组成比例！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们找找比例里的秘密！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

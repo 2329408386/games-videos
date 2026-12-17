@@ -89,7 +89,8 @@ def asr(shots):
             if sh.get("video") and not (os.path.exists(sh["video"] + ".asr.json") and
                                         os.path.getmtime(sh["video"] + ".asr.json") >= os.path.getmtime(sh["video"]))]
     if todo:
-        subprocess.run([os.path.join(ROOT, ".venv-asr", "bin", "python"), "-c", ASR_PY, FFMPEG, json.dumps(todo)], check=True)
+        subprocess.run([os.path.join(ROOT, ".venv-asr", "bin", "python"), "-c", ASR_PY, FFMPEG, json.dumps(todo)], check=True,
+                       env={**{k: v for k, v in os.environ.items() if k.lower() != "all_proxy"}, "HF_HUB_OFFLINE": "1"})  # 模型已缓存；环境里 ALL_PROXY=socks5 会让 hf 联网检查报错
     for sh in shots:
         if sh.get("video"):
             sh["asr"] = json.load(open(sh["video"] + ".asr.json"))
@@ -100,11 +101,15 @@ def asr(shots):
 
 def cast_ok():
     """定妆图链接失效时提示（远程链接可能过期）。"""
-    import urllib.request
-    try:
-        urllib.request.urlopen(urllib.request.Request(CAST["ref_url"], method="HEAD"), timeout=20)
-    except Exception as e:
-        raise SystemExit(f"定妆图链接不可用（{e}），需要重新生成 knowledge/_cast 的 ref_url")
+    import urllib.request, time
+    for k in range(5):  # 网络偶发握手超时（2026-12-10 二上两集因此白白失败），重试几次再报错
+        try:
+            urllib.request.urlopen(urllib.request.Request(CAST["ref_url"], method="HEAD"), timeout=20)
+            return
+        except Exception as e:
+            err = e
+            time.sleep(15 * (k + 1))
+    raise SystemExit(f"定妆图链接不可用（{err}），需要重新生成 knowledge/_cast 的 ref_url")
 
 
 # ---------------- 卡片（HTML → 透明 PNG） ----------------
@@ -352,8 +357,8 @@ def main():
     rel = os.path.relpath(os.path.dirname(kdir), os.path.join(ROOT, "knowledge"))
     out = os.path.join(ROOT, "output", "知识点", rel, f"{os.path.basename(kdir)}_{a.ep}{cfg['ep_title']}_3D竖屏.mp4")
     assemble(kdir, cfg, work, out)
-    import cover  # 封面：<视频名>_封面.png，并嵌进 mp4 当缩略图
-    print("  ✔", cover.make_cover(kdir, a.ep, out))
+    # 不再做封面（用户 2026-12-03：以后只要视频，不要封面；需要时可手动 engine/kp3d/cover.py）
+    print("  ✔", out)
 
 
 if __name__ == "__main__":

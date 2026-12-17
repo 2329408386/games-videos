@@ -1,0 +1,889 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "时间在哪里",
+  "ep_title": "时、分、秒",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 时间在哪里",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny school playground. The penguin holds a jump rope and looks up curiously; the bunny girl stands next to him holding a small round alarm clock in both hands, smiling",
+      "action": "The penguin swings the jump rope a little and asks a question. Then the bunny girl lifts the small clock and answers cheerfully.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，一分钟到底有多长呀？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "看看钟面上的针怎么走，你就知道啦！",
+          {
+            "ctx": "轻快、有信心"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_sec",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 680,
+          "r": 300,
+          "h": 3,
+          "m": 0,
+          "sec": 0,
+          "hl": [
+            0,
+            1
+          ],
+          "hk": 0,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "秒针走 1 小格 = 1 秒",
+          "x": 540,
+          "y": 290,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "一小格"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "一小格"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一秒"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "滴答",
+            0
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 2,
+          "dur": 0.25,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "滴答",
+            1
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 3,
+          "dur": 0.25,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一秒一秒"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 4,
+          "dur": 0.25,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "地走"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 5,
+          "dur": 0.25,
+          "sfx": "tick"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "秒针走一小格，就是一秒。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "滴答、滴答，一秒一秒地走！",
+          {
+            "ctx": "跟着节奏、俏皮"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_min",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 660,
+          "r": 300,
+          "h": 3,
+          "m": 0,
+          "sec": 0,
+          "hl": [
+            0,
+            1
+          ],
+          "hk": 0
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "分针走 1 小格 = 1 分",
+          "x": 540,
+          "y": 290,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "1 分 = 60 秒",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一小格"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "一分"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "这时"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "m",
+          "v": 1,
+          "dur": 4.0
+        },
+        {
+          "at": [
+            1,
+            "这时"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 60,
+          "dur": 4.0
+        },
+        {
+          "at": [
+            2,
+            "六十秒"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "分针走一小格，是一分。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这时，秒针正好转了一圈。",
+          {
+            "ctx": "慢慢地说，让大家看"
+          }
+        ],
+        [
+          "墨",
+          "所以一分就是六十秒！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_hour",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 660,
+          "r": 300,
+          "h": 2,
+          "m": 0,
+          "hl": [
+            0,
+            60
+          ],
+          "hk": 0
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "分针转 1 圈 = 60 分",
+          "x": 540,
+          "y": 290,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "时针走 1 大格 = 1 时",
+          "x": 540,
+          "y": 290,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "1 时 = 60 分",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "转一圈"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "m",
+          "v": 60,
+          "dur": 4.0
+        },
+        {
+          "at": [
+            0,
+            "转一圈"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 0.998,
+          "dur": 4.0
+        },
+        {
+          "at": [
+            0,
+            "六十分"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "时针"
+          ],
+          "do": "hide",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "一大格"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一大格"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "六十分"
+          ],
+          "do": "show",
+          "obj": "eq",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "分针转一圈，是六十分。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "时针正好走了一大格，就是一时。",
+          {
+            "ctx": "指着时针"
+          }
+        ],
+        [
+          "墨",
+          "原来一时等于六十分！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_round",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 660,
+          "r": 300,
+          "h": 12,
+          "m": 0
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "时针转 1 圈 = 12 小时",
+          "x": 540,
+          "y": 1120,
+          "size": 68,
+          "color": "#fff",
+          "bg": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "转一圈"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "m",
+          "v": 720,
+          "dur": 5.0
+        },
+        {
+          "at": [
+            1,
+            "十二个小时"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "时针转一圈，要走十二个大格，",
+          {
+            "ctx": "慢慢地讲"
+          }
+        ],
+        [
+          "柚",
+          "就是过了十二个小时。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "哇，那要好久好久！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "clock",
+          "x": 540,
+          "y": 660,
+          "r": 300,
+          "h": 4,
+          "m": 0,
+          "sec": 0,
+          "hl": [
+            0,
+            30
+          ],
+          "hk": 0
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "秒针 12 → 6",
+          "x": 540,
+          "y": 290,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "30 小格 = 30 秒",
+          "x": 540,
+          "y": 1120,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "十二走到六"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "sec",
+          "v": 30,
+          "dur": 3.0
+        },
+        {
+          "at": [
+            0,
+            "十二走到六"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 3.0
+        },
+        {
+          "at": [
+            1,
+            "三十秒"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "跳绳时，秒针从十二走到六，是几秒？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "走了三十个小格，就是三十秒。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "1 时 = 100 分",
+            "1 时 = [r]60[/] 分"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 555,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 725,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一时等于六十分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一时等于六十分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一时等于一百分，对吧？",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，分针转一圈是六十分，一时等于六十分。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "时针走 1 大格：1 时",
+            "分针走 1 小格：1 分",
+            "秒针走 1 小格：1 秒",
+            "1 时 = 60 分   1 分 = 60 秒"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "时针"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分针"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "秒针"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一时等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "时针一大格一时，分针一小格一分，秒针一小格一秒；一时等于六十分，一分等于六十秒。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "1 分 = ？秒",
+          "x": 540,
+          "y": 640,
+          "size": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "60 秒",
+          "x": 540,
+          "y": 900,
+          "size": 100,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "六十秒"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "六十秒"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一分等于多少秒？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "秒针转一圈，六十秒！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The sunny school playground. The penguin happily skips with the jump rope while the bunny girl holds up the small round clock and cheers",
+      "action": "The penguin jumps rope happily, then the bunny girl smiles and waves to the camera.",
+      "lines": [
+        [
+          "墨",
+          "一分钟原来是六十秒，我要跳好多下！",
+          {
+            "ctx": "开心、兴奋"
+          }
+        ],
+        [
+          "柚",
+          "下次我们学认钟面上的时间！",
+          {
+            "ctx": "开心收尾，预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

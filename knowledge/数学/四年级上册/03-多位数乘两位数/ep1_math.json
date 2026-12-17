@@ -1,0 +1,766 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "多位数乘两位数",
+  "ep_title": "口算乘法",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 多位数乘两位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright small stationery shop. On the wooden counter sit three identical boxes of colored markers in a neat row. The penguin holds one marker box up with both flippers, looking excited; the bunny girl stands beside him with a small coin purse",
+      "action": "The penguin lifts the marker box and asks a question curiously. The bunny girl smiles, taps her temple with one paw as if thinking quickly.",
+      "lines": [
+        [
+          "墨",
+          "一盒彩笔二十四元，买三盒要多少钱呀？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "数不大，我们不用笔，直接口算！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_split",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "24 × 3 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "fs": 84,
+          "lines": [
+            "24 = [b]20[/] + [o]4[/]",
+            "[b]20 × 3 = 60[/]",
+            "[o]4 × 3 = 12[/]",
+            "60 + 12 = [r]72[/]"
+          ],
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "方法一：利用数的组成",
+          "x": 540,
+          "y": 1130,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "拆成"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "合起来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "七十二"
+          ],
+          "do": "text",
+          "obj": "tt",
+          "text": "24 × 3 = 72",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tag"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十四可以拆成二十和四。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十乘三得六十，四乘三得十二。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "合起来，六十加十二等于七十二。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_turn",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "120 × 4 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 90,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "fs": 84,
+          "lines": [
+            "想：[b]12 × 4 = 48[/]",
+            "120 是 [b]12[/] 个十",
+            "48 个十是 [r]480[/]"
+          ],
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "方法二：转换成两位数乘一位数",
+          "x": 540,
+          "y": 1130,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十二乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十二个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "四百八十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            3,
+            "四百八十"
+          ],
+          "do": "text",
+          "obj": "tt",
+          "text": "120 × 4 = 480",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tag"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那一百二十乘四，怎么口算呢？",
+          {
+            "ctx": "挠挠头"
+          }
+        ],
+        [
+          "柚",
+          "先想十二乘四，等于四十八。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一百二十是十二个十，乘四就是四十八个十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四十八个十，就是四百八十。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 460,
+          "fs": 80,
+          "lines": [
+            "6 × 3[o]0[/] = ?",
+            "6 × 3 = 18",
+            "6 × 3[o]0[/] = 18[o]0[/]"
+          ],
+          "build": true,
+          "lh": 115
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "fs": 80,
+          "lines": [
+            "23 × 3[o]0[/] = ?",
+            "23 × 3 = 69",
+            "23 × 3[o]0[/] = 69[o]0[/]"
+          ],
+          "build": true,
+          "lh": 115
+        },
+        {
+          "id": "z1",
+          "type": "text",
+          "text": "添 1 个 0",
+          "x": 540,
+          "y": 665,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "text": "添 1 个 0",
+          "x": 540,
+          "y": 1145,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "六乘三得"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "添一个零"
+          ],
+          "do": "show",
+          "obj": "z1"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十三乘三"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "添一个零"
+          ],
+          "do": "show",
+          "obj": "z2"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六乘三十：先算六乘三得十八，再在末尾添一个零，是一百八十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "两位数也一样：二十三乘三十，先算二十三乘三。",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "墨",
+          "得六十九，末尾添一个零，就是六百九十！",
+          {
+            "ctx": "抢着回答，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "32 × 20 = 64",
+          "x": 500,
+          "y": 520,
+          "size": 90
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 930,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "fs": 100,
+          "lines": [
+            "32 × 2[o]0[/] = 64[o]0[/]"
+          ],
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "零"
+          ],
+          "do": "set",
+          "obj": "r2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六百四十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十二乘二十：三十二乘二得六十四，答案六十四！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，二十末尾的零忘了添，应该是六百四十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 56,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 拆开算：24×3=20×3+4×3",
+            "② 转换：想12×4，再算120×4",
+            "③ 乘整十数：先乘0前面的数",
+            "　 再在积的末尾添上1个0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拆开算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两位数乘一位数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零前面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添上一个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：可以拆开算，也可以转换成两位数乘一位数。",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "柚",
+          "乘整十数，先乘零前面的数，再添上一个零。",
+          {
+            "ctx": "节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "14 × 20 = ?",
+          "x": 540,
+          "y": 620,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "280",
+          "x": 540,
+          "y": 900,
+          "size": 130,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "二百八十"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百八十"
+          ],
+          "do": "text",
+          "obj": "m",
+          "text": "14 × 20 = 280"
+        },
+        {
+          "at": [
+            1,
+            "二百八十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十四乘二十，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十四乘二得二十八，添一个零，是二百八十！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright stationery shop. The penguin happily hugs three boxes of colored markers stacked in his flippers; the bunny girl stands beside him at the counter, smiling and giving a thumbs-up",
+      "action": "The bunny girl gives a thumbs-up and talks happily, then the penguin bounces with joy holding the boxes.",
+      "lines": [
+        [
+          "柚",
+          "三盒彩笔七十二元，口算又快又准！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下次，我们学笔算乘两位数！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

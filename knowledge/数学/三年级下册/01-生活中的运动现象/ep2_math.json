@@ -1,0 +1,1691 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "生活中的运动现象",
+  "ep_title": "平移",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 生活中的运动现象",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom floor. A long straight toy railway track runs across a light wooden floor, and a white toy high-speed train sits on it. The penguin kneels behind the train, about to push it; the bunny girl crouches beside the track, watching",
+      "action": "The penguin pushes the toy train straight forward along the track and talks excitedly. The bunny girl points along the straight track and explains.",
+      "lines": [
+        [
+          "墨",
+          "看，小火车沿着直直的轨道往前开！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "火车这样移动，就叫平移哦。",
+          {
+            "ctx": "温柔地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "物体沿着某一方向，移动一定的距离，就是平移。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "小火车向右开，就是在平移！",
+          {
+            "ctx": "恍然大悟、很开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平移",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "track",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 762,
+          "x1": -440,
+          "y1": 0,
+          "x2": 440,
+          "y2": 0,
+          "color": "#868e96"
+        },
+        {
+          "id": "tb",
+          "type": "poly",
+          "x": 300,
+          "y": 650,
+          "pts": [
+            [
+              -200,
+              -70
+            ],
+            [
+              140,
+              -70
+            ],
+            [
+              230,
+              30
+            ],
+            [
+              230,
+              70
+            ],
+            [
+              -200,
+              70
+            ]
+          ],
+          "fill": "#e7f5ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "tw",
+          "type": "rect",
+          "x": 270,
+          "y": 630,
+          "w": 300,
+          "h": 56,
+          "cols": 4
+        },
+        {
+          "id": "w1",
+          "type": "pie",
+          "x": 190,
+          "y": 732,
+          "r": 26
+        },
+        {
+          "id": "w2",
+          "type": "pie",
+          "x": 430,
+          "y": 732,
+          "r": 26
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 200,
+          "y1": 460,
+          "x2": 880,
+          "y2": 460,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "沿直线 · 向右移动",
+          "x": 540,
+          "y": 1000,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "某一方向"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "某一方向"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "移动"
+          ],
+          "do": "move",
+          "obj": "tb",
+          "x": 740,
+          "dur": 1.8
+        },
+        {
+          "at": [
+            0,
+            "移动"
+          ],
+          "do": "move",
+          "obj": "tw",
+          "x": 710,
+          "dur": 1.8
+        },
+        {
+          "at": [
+            0,
+            "移动"
+          ],
+          "do": "move",
+          "obj": "w1",
+          "x": 630,
+          "dur": 1.8
+        },
+        {
+          "at": [
+            0,
+            "移动"
+          ],
+          "do": "move",
+          "obj": "w2",
+          "x": 870,
+          "dur": 1.8
+        },
+        {
+          "at": [
+            0,
+            "平移"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "move",
+          "obj": "tb",
+          "x": 300,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "move",
+          "obj": "tw",
+          "x": 270,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "move",
+          "obj": "w1",
+          "x": 190,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "move",
+          "obj": "w2",
+          "x": 430,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "向右开"
+          ],
+          "do": "move",
+          "obj": "tb",
+          "x": 740,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "向右开"
+          ],
+          "do": "move",
+          "obj": "tw",
+          "x": 710,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "向右开"
+          ],
+          "do": "move",
+          "obj": "w1",
+          "x": 630,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "向右开"
+          ],
+          "do": "move",
+          "obj": "w2",
+          "x": 870,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "03_feature",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "小箭头向右平移，只是位置变了。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "它的形状、大小和方向，都没有改变。",
+          {
+            "ctx": "清楚地强调“都没有改变”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平移的特点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 140,
+          "y": 380,
+          "cols": 10,
+          "rows": 6,
+          "u": 80
+        },
+        {
+          "id": "h0",
+          "type": "poly",
+          "x": 140,
+          "y": 380,
+          "pts": [
+            [
+              160,
+              80
+            ],
+            [
+              320,
+              240
+            ],
+            [
+              240,
+              240
+            ],
+            [
+              240,
+              400
+            ],
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 140,
+          "y": 380,
+          "pts": [
+            [
+              160,
+              80
+            ],
+            [
+              320,
+              240
+            ],
+            [
+              240,
+              240
+            ],
+            [
+              240,
+              400
+            ],
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "pts2": [
+            [
+              560,
+              80
+            ],
+            [
+              720,
+              240
+            ],
+            [
+              640,
+              240
+            ],
+            [
+              640,
+              400
+            ],
+            [
+              480,
+              400
+            ],
+            [
+              480,
+              240
+            ],
+            [
+              400,
+              240
+            ]
+          ],
+          "mt": 0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "fs": 58,
+          "build": true,
+          "lines": [
+            "位置：[r]变了[/]",
+            "形状、大小、方向：[g]不变[/]"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "向右平移"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "位置变了"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "形状"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "没有改变"
+          ],
+          "do": "pulse",
+          "obj": "h",
+          "hold": 1.0
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "两个箭头中间只空了一格，平移了一格！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，要数对应点之间的距离。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平移了几格？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 140,
+          "y": 380,
+          "cols": 10,
+          "rows": 6,
+          "u": 80
+        },
+        {
+          "id": "h0",
+          "type": "poly",
+          "x": 140,
+          "y": 380,
+          "pts": [
+            [
+              160,
+              80
+            ],
+            [
+              320,
+              240
+            ],
+            [
+              240,
+              240
+            ],
+            [
+              240,
+              400
+            ],
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 140,
+          "y": 380,
+          "pts": [
+            [
+              160,
+              80
+            ],
+            [
+              320,
+              240
+            ],
+            [
+              240,
+              240
+            ],
+            [
+              240,
+              400
+            ],
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "pts2": [
+            [
+              560,
+              80
+            ],
+            [
+              720,
+              240
+            ],
+            [
+              640,
+              240
+            ],
+            [
+              640,
+              400
+            ],
+            [
+              480,
+              400
+            ],
+            [
+              480,
+              240
+            ],
+            [
+              400,
+              240
+            ]
+          ],
+          "mt": 1
+        },
+        {
+          "id": "gap",
+          "type": "rect",
+          "x": 500.0,
+          "y": 620,
+          "w": 80,
+          "h": 320,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1040,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "da",
+          "type": "text",
+          "text": "●",
+          "x": 300,
+          "y": 460,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "db",
+          "type": "text",
+          "text": "●",
+          "x": 700,
+          "y": 460,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "空了一格"
+          ],
+          "do": "show",
+          "obj": "gap",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "对应点"
+          ],
+          "do": "hide",
+          "obj": "gap"
+        },
+        {
+          "at": [
+            1,
+            "对应点"
+          ],
+          "do": "show",
+          "obj": "da",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "对应点"
+          ],
+          "do": "show",
+          "obj": "db",
+          "delay": 0.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "05_count",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先找一组对应点，比如两个箭头尖。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "从这个箭头尖数到那个：一、二、三、四、五。",
+          {
+            "ctx": "一个一个慢慢数"
+          }
+        ],
+        [
+          "墨",
+          "原来是向右平移了五格！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "数对应点",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 140,
+          "y": 380,
+          "cols": 10,
+          "rows": 6,
+          "u": 80
+        },
+        {
+          "id": "h0",
+          "type": "poly",
+          "x": 140,
+          "y": 380,
+          "pts": [
+            [
+              160,
+              80
+            ],
+            [
+              320,
+              240
+            ],
+            [
+              240,
+              240
+            ],
+            [
+              240,
+              400
+            ],
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 140,
+          "y": 380,
+          "pts": [
+            [
+              160,
+              80
+            ],
+            [
+              320,
+              240
+            ],
+            [
+              240,
+              240
+            ],
+            [
+              240,
+              400
+            ],
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              240
+            ],
+            [
+              0,
+              240
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "pts2": [
+            [
+              560,
+              80
+            ],
+            [
+              720,
+              240
+            ],
+            [
+              640,
+              240
+            ],
+            [
+              640,
+              400
+            ],
+            [
+              480,
+              400
+            ],
+            [
+              480,
+              240
+            ],
+            [
+              400,
+              240
+            ]
+          ],
+          "mt": 1
+        },
+        {
+          "id": "da",
+          "type": "text",
+          "text": "●",
+          "x": 300,
+          "y": 460,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "db",
+          "type": "text",
+          "text": "●",
+          "x": 700,
+          "y": 460,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 448,
+          "x2": 690,
+          "y2": 448,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 340.0,
+          "y": 414.0,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 420.0,
+          "y": 414.0,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "3",
+          "x": 500.0,
+          "y": 414.0,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "4",
+          "x": 580.0,
+          "y": 414.0,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n4",
+          "type": "text",
+          "text": "5",
+          "x": 660.0,
+          "y": 414.0,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "向右平移了5格",
+          "x": 540,
+          "y": 1030,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "箭头尖"
+          ],
+          "do": "pulse",
+          "obj": "da",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            0,
+            "箭头尖"
+          ],
+          "do": "pulse",
+          "obj": "db",
+          "hold": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 2.6,
+          "e": "lin"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "五"
+          ],
+          "do": "show",
+          "obj": "n4",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "五格"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_down",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个三角形向下平移了几格？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "看右下角这个点，往下数：一、二、三。",
+          {
+            "ctx": "一个一个慢慢数"
+          }
+        ],
+        [
+          "柚",
+          "向下平移了三格。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：向下平移",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 260,
+          "y": 390,
+          "cols": 8,
+          "rows": 7,
+          "u": 70
+        },
+        {
+          "id": "t0",
+          "type": "poly",
+          "x": 260,
+          "y": 390,
+          "pts": [
+            [
+              70,
+              0
+            ],
+            [
+              70,
+              210
+            ],
+            [
+              280,
+              210
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 260,
+          "y": 390,
+          "pts": [
+            [
+              70,
+              0
+            ],
+            [
+              70,
+              210
+            ],
+            [
+              280,
+              210
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44",
+          "pts2": [
+            [
+              70,
+              210
+            ],
+            [
+              70,
+              420
+            ],
+            [
+              280,
+              420
+            ]
+          ]
+        },
+        {
+          "id": "da",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 600,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "db",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 810,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 574,
+          "y1": 600,
+          "x2": 574,
+          "y2": 800,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "1",
+          "x": 620,
+          "y": 635.0,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "2",
+          "x": 620,
+          "y": 705.0,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "3",
+          "x": 620,
+          "y": 775.0,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "向下平移了3格",
+          "x": 540,
+          "y": 1010,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "向下平移"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "这个点"
+          ],
+          "do": "show",
+          "obj": "da",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "这个点"
+          ],
+          "do": "show",
+          "obj": "db",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.6,
+          "e": "lin"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：平移只改变位置，形状、大小、方向都不变，数格子要找对应点。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 60,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "沿某一方向移动一定距离",
+            "只有位置改变",
+            "形状、大小、方向不变",
+            "数格子：找对应点"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平移"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "改变位置"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "形状"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对应点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：这面小旗向右平移了几格？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "看旗杆顶这个点，向右平移了四格！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 140,
+          "y": 390,
+          "cols": 10,
+          "rows": 6,
+          "u": 80
+        },
+        {
+          "id": "f0",
+          "type": "poly",
+          "x": 140,
+          "y": 390,
+          "pts": [
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              80
+            ],
+            [
+              240,
+              160
+            ],
+            [
+              80,
+              240
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#adb5bd"
+        },
+        {
+          "id": "f",
+          "type": "poly",
+          "x": 140,
+          "y": 390,
+          "pts": [
+            [
+              80,
+              400
+            ],
+            [
+              80,
+              80
+            ],
+            [
+              240,
+              160
+            ],
+            [
+              80,
+              240
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131",
+          "pts2": [
+            [
+              400,
+              400
+            ],
+            [
+              400,
+              80
+            ],
+            [
+              560,
+              160
+            ],
+            [
+              400,
+              240
+            ]
+          ]
+        },
+        {
+          "id": "da",
+          "type": "text",
+          "text": "●",
+          "x": 220,
+          "y": 470,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "db",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 470,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "向右平移了4格",
+          "x": 520,
+          "y": 1000,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "f",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "向右平移"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "旗杆顶"
+          ],
+          "do": "show",
+          "obj": "da",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "旗杆顶"
+          ],
+          "do": "show",
+          "obj": "db",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "四格"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom floor with the long straight toy railway track. The white toy high-speed train has arrived at the far end of the track. The bunny girl and the penguin sit beside the track, smiling and clapping",
+      "action": "The penguin pushes the train a little further along the straight track and cheers. The bunny girl claps and talks happily.",
+      "lines": [
+        [
+          "墨",
+          "原来电梯上下、推拉窗户，也都是平移！",
+          {
+            "ctx": "兴奋地发现"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来认识会转圈的旋转！",
+          {
+            "ctx": "开心地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

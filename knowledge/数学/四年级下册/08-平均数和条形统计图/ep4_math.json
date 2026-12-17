@@ -1,0 +1,1113 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "平均数和条形统计图",
+  "ep_title": "画横向复式条形统计图",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 平均数和条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom desk with a sheet of white drawing paper, a ruler, a pencil, an eraser and a box of colored pencils neatly laid out. The bunny girl sits at the desk holding the ruler; the penguin stands beside her holding up the pencil and the eraser",
+      "action": "The bunny girl places the ruler on the paper and talks cheerfully. Then the penguin proudly holds up the pencil and eraser, nodding.",
+      "lines": [
+        [
+          "柚",
+          "今天我们自己动手，画横向复式条形统计图！",
+          {
+            "ctx": "轻快、有活力"
+          }
+        ],
+        [
+          "墨",
+          "尺子、铅笔、橡皮，我都准备好啦！",
+          {
+            "ctx": "兴奋、举手"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_data",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "这是两个班图书角借书的本数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "数都在一百多，图要画得很长吗？",
+          {
+            "ctx": "担心地问"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "两个班图书角借书本数",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            [
+              "",
+              "三月",
+              "四月",
+              "五月"
+            ],
+            [
+              "一班",
+              "130",
+              "150",
+              "145"
+            ],
+            [
+              "二班",
+              "120",
+              "160",
+              "140"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200,
+            200
+          ],
+          "rh": 110,
+          "fs": 50,
+          "build": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "单位：本",
+          "x": 800,
+          "y": 880,
+          "size": 40,
+          "color": "#868e96"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0.1,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0.4,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0.7,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百多"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百多"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "03_axes",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先画纵轴和横轴，写上月份、单位，横轴上别忘了写零。",
+          {
+            "ctx": "一步一步、清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "数据都超过一百，就在零后面画折断线，再从一百开始。",
+          {
+            "ctx": "清楚地强调“折断线”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "画轴，写单位和 0",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "bars",
+          "x": 250,
+          "y": 1000,
+          "w": 620,
+          "h": 520,
+          "horiz": true,
+          "cats": [
+            "三月",
+            "四月",
+            "五月"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                130,
+                150,
+                145
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#1c7ed6",
+              "hatch": true,
+              "vals": [
+                120,
+                160,
+                140
+              ]
+            }
+          ],
+          "max": 170,
+          "from": 100,
+          "step": 10,
+          "unit": "数量/本",
+          "xname": "月份",
+          "fs": 38,
+          "title": "两个班图书角借书情况统计图",
+          "titleBelow": true,
+          "tt": 0,
+          "build": true
+        },
+        {
+          "id": "z",
+          "type": "text",
+          "text": "◯",
+          "x": 250,
+          "y": 1034,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "zl",
+          "type": "text",
+          "text": "别忘了 0",
+          "x": 250,
+          "y": 1110,
+          "size": 40,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "纵轴"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "ax",
+          "v": 1,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "零"
+          ],
+          "do": "show",
+          "obj": "z",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零"
+          ],
+          "do": "show",
+          "obj": "zl"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "hide",
+          "obj": "z"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "hide",
+          "obj": "zl"
+        },
+        {
+          "at": [
+            1,
+            "折断线"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "brk",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "从一百开始"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 0.6
+        }
+      ]
+    },
+    {
+      "id": "04_bars",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一班涂满颜色，二班没有色笔，可以画斜线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每个月的两根直条挨在一起，标上数据。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "画直条",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "bars",
+          "x": 250,
+          "y": 1000,
+          "w": 620,
+          "h": 520,
+          "horiz": true,
+          "cats": [
+            "三月",
+            "四月",
+            "五月"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                130,
+                150,
+                145
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#1c7ed6",
+              "hatch": true,
+              "vals": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "max": 170,
+          "from": 100,
+          "step": 10,
+          "unit": "数量/本",
+          "xname": "月份",
+          "fs": 38,
+          "title": "两个班图书角借书情况统计图",
+          "titleBelow": true,
+          "tt": 0,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 250,
+          "y": 1000,
+          "w": 620,
+          "h": 520,
+          "horiz": true,
+          "cats": [
+            "三月",
+            "四月",
+            "五月"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "none",
+              "vals": [
+                130,
+                150,
+                145
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#1c7ed6",
+              "hatch": true,
+              "vals": [
+                120,
+                160,
+                140
+              ]
+            }
+          ],
+          "max": 170,
+          "from": 100,
+          "step": 10,
+          "unit": "数量/本",
+          "xname": "月份",
+          "fs": 38,
+          "title": "两个班图书角借书情况统计图",
+          "titleBelow": true,
+          "tt": 0,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "涂满"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "涂满"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "涂满"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "斜线"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "斜线"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "斜线"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "挨在一起"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "标上数据"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "标上数据"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "05_legend",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "最后画上图例，在图的下方写上标题。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "标题写在下面，一眼就看懂！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "图例和标题",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "bars",
+          "x": 250,
+          "y": 1000,
+          "w": 620,
+          "h": 520,
+          "horiz": true,
+          "cats": [
+            "三月",
+            "四月",
+            "五月"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                130,
+                150,
+                145
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#1c7ed6",
+              "hatch": true,
+              "vals": [
+                120,
+                160,
+                140
+              ]
+            }
+          ],
+          "max": 170,
+          "from": 100,
+          "step": 10,
+          "unit": "数量/本",
+          "xname": "月份",
+          "fs": 38,
+          "title": "两个班图书角借书情况统计图",
+          "titleBelow": true,
+          "tt": 0,
+          "v": 1
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "图例"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "leg",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "标题"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "tt",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一眼"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 0.6
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我也画好了，是不是很漂亮？",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "没有图例和标题，谁知道哪根是哪个班呢？",
+          {
+            "ctx": "温和地指出"
+          }
+        ],
+        [
+          "墨",
+          "我马上补上图例和标题！",
+          {
+            "ctx": "不好意思地挠头"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "墨点儿画的图",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "c",
+          "type": "bars",
+          "x": 250,
+          "y": 1000,
+          "w": 620,
+          "h": 520,
+          "horiz": true,
+          "cats": [
+            "三月",
+            "四月",
+            "五月"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                130,
+                150,
+                145
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#1c7ed6",
+              "hatch": true,
+              "vals": [
+                120,
+                160,
+                140
+              ]
+            }
+          ],
+          "max": 170,
+          "from": 100,
+          "step": 10,
+          "unit": "数量/本",
+          "xname": "月份",
+          "fs": 38,
+          "title": "两个班图书角借书情况统计图",
+          "titleBelow": true,
+          "tt": 0,
+          "v": 1
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "哪根是哪个班？",
+          "x": 560,
+          "y": 390,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 390,
+          "size": 60,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1,
+            "没有图例"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "没有图例"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "补上"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "补上"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "图例"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "leg",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "标题"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "tt",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：写好单位和零，数大画折断线，两组用不同颜色或斜线，下方写标题。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 46,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 准备尺子、铅笔、橡皮",
+            "② 画两条轴，写单位、名称和 0",
+            "③ 数据大：0 后面画折断线",
+            "④ 两种颜色，或斜线和涂满",
+            "⑤ 图的下方写标题"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "单位和零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "折断线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "斜线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下方写标题"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：数据都从一百多开始，零后面要画什么？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "要在零后面画一条折断线！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "bars",
+          "x": 250,
+          "y": 930,
+          "w": 620,
+          "h": 470,
+          "horiz": true,
+          "cats": [
+            "三月",
+            "四月",
+            "五月"
+          ],
+          "series": [
+            {
+              "name": "一班",
+              "color": "#ff922b",
+              "vals": [
+                130,
+                150,
+                145
+              ]
+            },
+            {
+              "name": "二班",
+              "color": "#1c7ed6",
+              "hatch": true,
+              "vals": [
+                120,
+                160,
+                140
+              ]
+            }
+          ],
+          "max": 170,
+          "from": 100,
+          "step": 10,
+          "unit": "数量/本",
+          "xname": "月份",
+          "fs": 38,
+          "tt": 0,
+          "v": 1,
+          "leg": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "折断线",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 740,
+          "y": 1110,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "折断线"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "brk",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "折断线"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom desk. The bunny girl and the penguin hold up their finished drawing together: a horizontal chart with pairs of orange bars and striped blue bars, no readable text. Both smile at the camera",
+      "action": "The two friends lift the finished chart proudly and show it to the camera, then the penguin waves happily.",
+      "lines": [
+        [
+          "墨",
+          "我们的横向复式条形统计图画好啦！",
+          {
+            "ctx": "开心、自豪"
+          }
+        ],
+        [
+          "柚",
+          "这个单元学完啦，我们下次见！",
+          {
+            "ctx": "开心地挥手告别"
+          }
+        ]
+      ]
+    }
+  ]
+}

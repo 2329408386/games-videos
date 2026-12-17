@@ -1,0 +1,1091 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "角的度量",
+  "ep_title": "用三角尺拼角",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 角的度量",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table by a sunny window. Two transparent plastic set square triangle rulers lie on the table, one long thin one and one isosceles one. The penguin holds one in each flipper and puts their corners together",
+      "action": "The penguin tries putting the corners of the two set squares together, puzzled. Then the bunny girl helps him line them up and smiles.",
+      "lines": [
+        [
+          "墨",
+          "一副三角尺就这几个角，能画出七十五度吗？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "能！把两个三角尺的角拼一拼就行。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_set",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一副三角尺，一块有三十度、六十度和九十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "另一块有两个四十五度和一个九十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "一副三角尺",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t1",
+          "type": "poly",
+          "x": 540,
+          "y": 540,
+          "pts": [
+            [
+              -203,
+              117
+            ],
+            [
+              203,
+              117
+            ],
+            [
+              -203,
+              -117
+            ]
+          ],
+          "hidden": true,
+          "labels": [
+            "90°",
+            "30°",
+            "60°"
+          ],
+          "right": [
+            0
+          ],
+          "fs": 50
+        },
+        {
+          "id": "t2",
+          "type": "poly",
+          "x": 540,
+          "y": 1000,
+          "pts": [
+            [
+              -150,
+              130
+            ],
+            [
+              150,
+              130
+            ],
+            [
+              -150,
+              -170
+            ]
+          ],
+          "hidden": true,
+          "labels": [
+            "90°",
+            "45°",
+            "45°"
+          ],
+          "right": [
+            0
+          ],
+          "fs": 50,
+          "fill": "#ffe8cc",
+          "color": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一块"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "另一块"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "03_75",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "四十五度的角和三十度的角拼在一起。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四十五加三十，就拼出七十五度！",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "拼出 75°",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "pt",
+          "type": "angle",
+          "x": 360,
+          "y": 940,
+          "rot": 0,
+          "deg": 75,
+          "len": 500,
+          "hidden": true,
+          "fill": 1,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "pa",
+          "type": "angle",
+          "x": 360,
+          "y": 940,
+          "rot": 0,
+          "deg": 45,
+          "len": 500,
+          "arc": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pb",
+          "type": "angle",
+          "x": 360,
+          "y": 940,
+          "rot": 45,
+          "deg": 30,
+          "len": 500,
+          "arc": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "45° + 30° = 75°"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四十五度"
+          ],
+          "do": "pulse",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            0,
+            "三十度"
+          ],
+          "do": "pulse",
+          "obj": "pb"
+        },
+        {
+          "at": [
+            1,
+            "七十五度"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "七十五度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "四十五度加六十度，是一百零五度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三十度加九十度，是一百二十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "再拼一拼",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "pt",
+          "type": "angle",
+          "x": 500,
+          "y": 640,
+          "rot": 0,
+          "deg": 105,
+          "len": 270,
+          "hidden": true,
+          "fill": 1,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "pa",
+          "type": "angle",
+          "x": 500,
+          "y": 640,
+          "rot": 0,
+          "deg": 45,
+          "len": 270,
+          "arc": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pb",
+          "type": "angle",
+          "x": 500,
+          "y": 640,
+          "rot": 45,
+          "deg": 60,
+          "len": 270,
+          "arc": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "qt",
+          "type": "angle",
+          "x": 500,
+          "y": 1030,
+          "rot": 0,
+          "deg": 120,
+          "len": 270,
+          "hidden": true,
+          "fill": 1,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "qa",
+          "type": "angle",
+          "x": 500,
+          "y": 1030,
+          "rot": 0,
+          "deg": 30,
+          "len": 270,
+          "arc": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "qb",
+          "type": "angle",
+          "x": 500,
+          "y": 1030,
+          "rot": 30,
+          "deg": 90,
+          "len": 270,
+          "arc": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 540,
+          "y": 710,
+          "lines": [
+            "45° + 60° = 105°"
+          ],
+          "fs": 58,
+          "build": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "30° + 90° = 120°"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百零五度"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "一百零五度"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "一百二十度"
+          ],
+          "do": "show",
+          "obj": "qt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一百二十度"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "05_more2",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "那四十五加九十、六十加九十呢？",
+          {
+            "ctx": "好奇地追问"
+          }
+        ],
+        [
+          "柚",
+          "是一百三十五度和一百五十度，也能拼出来！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "还能拼",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "pt",
+          "type": "angle",
+          "x": 500,
+          "y": 640,
+          "rot": 0,
+          "deg": 135,
+          "len": 270,
+          "hidden": true,
+          "fill": 1,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "pa",
+          "type": "angle",
+          "x": 500,
+          "y": 640,
+          "rot": 0,
+          "deg": 45,
+          "len": 270,
+          "arc": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pb",
+          "type": "angle",
+          "x": 500,
+          "y": 640,
+          "rot": 45,
+          "deg": 90,
+          "len": 270,
+          "arc": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "qt",
+          "type": "angle",
+          "x": 500,
+          "y": 1030,
+          "rot": 0,
+          "deg": 150,
+          "len": 270,
+          "hidden": true,
+          "fill": 1,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "qa",
+          "type": "angle",
+          "x": 500,
+          "y": 1030,
+          "rot": 0,
+          "deg": 60,
+          "len": 270,
+          "arc": 0,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "qb",
+          "type": "angle",
+          "x": 500,
+          "y": 1030,
+          "rot": 60,
+          "deg": 90,
+          "len": 270,
+          "arc": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 540,
+          "y": 710,
+          "lines": [
+            "45° + 90° = 135°"
+          ],
+          "fs": 58,
+          "build": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "60° + 90° = 150°"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四十五加九十"
+          ],
+          "do": "pulse",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            0,
+            "六十加九十"
+          ],
+          "do": "pulse",
+          "obj": "qa"
+        },
+        {
+          "at": [
+            1,
+            "一百三十五度"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一百三十五度"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "一百五十度"
+          ],
+          "do": "show",
+          "obj": "qt",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一百五十度"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我用三角尺拼一个八十度的角！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "八十度拼不出来，用量角器画才行。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "80° 能拼吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "三角尺的角：30°  45°  60°  90°",
+            "怎么拼都得不到 80°"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 950,
+          "size": 140,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "80° 用量角器画",
+          "x": 540,
+          "y": 1130,
+          "size": 70,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "八十度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "拼不出来"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "拼不出来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "量角器"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_table",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把拼法列成表，一目了然。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "七十五、一百零五、一百二十、一百三十五、一百五十！",
+          {
+            "ctx": "一口气读出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "拼法表",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 760,
+          "rows": [
+            [
+              "拼法",
+              "度数"
+            ],
+            [
+              "30° + 45°",
+              "75°"
+            ],
+            [
+              "45° + 60°",
+              "105°"
+            ],
+            [
+              "30° + 90°",
+              "120°"
+            ],
+            [
+              "45° + 90°",
+              "135°"
+            ],
+            [
+              "60° + 90°",
+              "150°"
+            ]
+          ],
+          "cw": [
+            400,
+            260
+          ],
+          "rh": 120,
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "列成表"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "delay": 0.3,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "列成表"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "delay": 0.6,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "列成表"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "delay": 0.8999999999999999,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "列成表"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l4",
+          "v": 1,
+          "delay": 1.2,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "列成表"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l5",
+          "v": 1,
+          "delay": 1.5,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七十五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百零五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百二十"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h3",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百三十五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h4",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一百五十"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h5",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：三角尺的角拼一拼，能得到七十五度、一百二十度、一百五十度这些角。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "三角尺的角：30° 45° 60° 90°",
+            "拼一拼：75° 105° 120°",
+            "135° 150° 都能拼出来"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三角尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百二十度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百五十度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：用哪两个角能拼出一百二十度？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三十度加九十度，就是一百二十度！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "? + ? = 120°",
+          "x": 540,
+          "y": 620,
+          "size": 100,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "30° + 90°",
+          "x": 540,
+          "y": 1000,
+          "size": 90,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom table by a sunny window. The two set squares are placed corner to corner on the paper, forming a wide combined angle traced in pencil. Both friends smile at it",
+      "action": "The bunny girl slides the two set squares together and nods, then the penguin cheers with both flippers up.",
+      "lines": [
+        [
+          "柚",
+          "两块三角尺，能拼出好多角！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "角的度量，我全学会啦！",
+          {
+            "ctx": "骄傲又开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

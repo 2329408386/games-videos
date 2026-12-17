@@ -1,0 +1,1869 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "20 以内的进位加法",
+  "ep_title": "9加几：点数和接着数",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 20 以内的进位加法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny orchard picnic: a small open wooden crate full of red apples sits on the grass, and a few loose red apples lie on the grass next to it; the penguin kneels beside the crate, the bunny girl sits next to the loose apples",
+      "action": "The penguin points into the crate and then at the loose apples, puzzled; the bunny girl picks up one loose apple and smiles.",
+      "lines": [
+        [
+          "墨",
+          "箱子里九个苹果，外面还有四个。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "一共多少个？我们数一数！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_point",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 300,
+          "y": 540,
+          "pts": [
+            [
+              -190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              190.0
+            ],
+            [
+              -190.0,
+              190.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 428.0
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 428.0
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 428.0
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 540.0
+        },
+        {
+          "id": "a4",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 540.0
+        },
+        {
+          "id": "a5",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 540.0
+        },
+        {
+          "id": "a6",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 652.0
+        },
+        {
+          "id": "a7",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 652.0
+        },
+        {
+          "id": "a8",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 652.0
+        },
+        {
+          "id": "b0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 700.0,
+          "y": 480.0
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 860.0,
+          "y": 480.0
+        },
+        {
+          "id": "b2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 700.0,
+          "y": 640.0
+        },
+        {
+          "id": "b3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 860.0,
+          "y": 640.0
+        },
+        {
+          "id": "cnt",
+          "type": "text",
+          "text": "1",
+          "x": 540,
+          "y": 900,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "lines": [
+            "9 + 4 = [r]13[/]"
+          ],
+          "fs": 110,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "show",
+          "obj": "cnt"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a0",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a1",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 0.6,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "3",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a3",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 0.9,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "4",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a4",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 1.2,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "5",
+          "delay": 1.2
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a5",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 1.5,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "6",
+          "delay": 1.5
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a6",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 1.8,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "7",
+          "delay": 1.8
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a7",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 2.1,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "8",
+          "delay": 2.1
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "a8",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 2.4,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "9",
+          "delay": 2.4
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "b0",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 2.7,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "10",
+          "delay": 2.7
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 3.0,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "11",
+          "delay": 3.0
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 3.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "12",
+          "delay": 3.3
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "set",
+          "obj": "b3",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "delay": 3.6,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "一个一个"
+          ],
+          "do": "text",
+          "obj": "cnt",
+          "text": "13",
+          "delay": 3.6
+        },
+        {
+          "at": [
+            2,
+            "一共十三个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "箱子里九个，外面四个。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "第一种，一个一个点着数。"
+        ],
+        [
+          "墨",
+          "一、二、三……一共十三个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_on",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 300,
+          "y": 540,
+          "pts": [
+            [
+              -190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              190.0
+            ],
+            [
+              -190.0,
+              190.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 428.0
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 428.0
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 428.0
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 540.0
+        },
+        {
+          "id": "a4",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 540.0
+        },
+        {
+          "id": "a5",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 540.0
+        },
+        {
+          "id": "a6",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 652.0
+        },
+        {
+          "id": "a7",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 652.0
+        },
+        {
+          "id": "a8",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 652.0
+        },
+        {
+          "id": "b0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 700.0,
+          "y": 480.0
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 860.0,
+          "y": 480.0
+        },
+        {
+          "id": "b2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 700.0,
+          "y": 640.0
+        },
+        {
+          "id": "b3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 860.0,
+          "y": 640.0
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "9 个",
+          "x": 300,
+          "y": 790,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#8d5a3b"
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "10",
+          "x": 700.0,
+          "y": 402.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "11",
+          "x": 860.0,
+          "y": 402.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "12",
+          "x": 700.0,
+          "y": 562.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "13",
+          "x": 860.0,
+          "y": 562.0,
+          "size": 50,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "9 + 4 = [r]13[/]"
+          ],
+          "fs": 120,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "记在心里"
+          ],
+          "do": "pulse",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            1,
+            "记在心里"
+          ],
+          "do": "pulse",
+          "obj": "bl"
+        },
+        {
+          "at": [
+            2,
+            "十"
+          ],
+          "do": "set",
+          "obj": "b0",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十"
+          ],
+          "do": "show",
+          "obj": "n0"
+        },
+        {
+          "at": [
+            2,
+            "十一"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十一"
+          ],
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": [
+            2,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十二"
+          ],
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": [
+            2,
+            "十三"
+          ],
+          "do": "set",
+          "obj": "b3",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十三"
+          ],
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第二种，接着数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "箱子里有九个，记在心里。"
+        ],
+        [
+          "墨",
+          "接着数：十、十一、十二、十三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 300,
+          "y": 540,
+          "pts": [
+            [
+              -190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              190.0
+            ],
+            [
+              -190.0,
+              190.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 428.0
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 428.0
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 428.0
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 540.0
+        },
+        {
+          "id": "a4",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 540.0
+        },
+        {
+          "id": "a5",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 540.0
+        },
+        {
+          "id": "a6",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 652.0
+        },
+        {
+          "id": "a7",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 652.0
+        },
+        {
+          "id": "a8",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 652.0
+        },
+        {
+          "id": "b0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 700.0,
+          "y": 480.0
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 860.0,
+          "y": 480.0
+        },
+        {
+          "id": "b2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 700.0,
+          "y": 640.0
+        },
+        {
+          "id": "b3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 860.0,
+          "y": 640.0
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "9 个",
+          "x": 300,
+          "y": 790,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#8d5a3b"
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "9",
+          "x": 700.0,
+          "y": 402.0,
+          "size": 50,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "10",
+          "x": 860.0,
+          "y": 402.0,
+          "size": 50,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "11",
+          "x": 700.0,
+          "y": 562.0,
+          "size": 50,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "12",
+          "x": 860.0,
+          "y": 562.0,
+          "size": 50,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 780,
+          "y": 830,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "9 已经数过了，从 10 开始",
+          "x": 540,
+          "y": 1000,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十一"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "数过了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "text",
+          "obj": "n0",
+          "text": "10",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "text",
+          "obj": "n1",
+          "text": "11",
+          "delay": 0.85
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "text",
+          "obj": "n2",
+          "text": "12",
+          "delay": 1.1
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "text",
+          "obj": "n3",
+          "text": "13",
+          "delay": 1.35
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "hide",
+          "obj": "no",
+          "delay": 1.6
+        },
+        {
+          "at": [
+            1,
+            "要从十开始"
+          ],
+          "do": "pulse",
+          "obj": "n3",
+          "delay": 1.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我接着数：九、十、十一、十二！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "九已经数过了，要从十开始数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 300,
+          "y": 540,
+          "pts": [
+            [
+              -190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              -190.0
+            ],
+            [
+              190.0,
+              190.0
+            ],
+            [
+              -190.0,
+              190.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "a0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 428.0
+        },
+        {
+          "id": "a1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 428.0
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 428.0
+        },
+        {
+          "id": "a3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 540.0
+        },
+        {
+          "id": "a4",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 540.0
+        },
+        {
+          "id": "a5",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 540.0
+        },
+        {
+          "id": "a6",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 188.0,
+          "y": 652.0
+        },
+        {
+          "id": "a7",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 300.0,
+          "y": 652.0
+        },
+        {
+          "id": "a8",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 40,
+          "x": 412.0,
+          "y": 652.0
+        },
+        {
+          "id": "b0",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 620.0,
+          "y": 480.0
+        },
+        {
+          "id": "b1",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 780.0,
+          "y": 480.0
+        },
+        {
+          "id": "b2",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 940.0,
+          "y": 480.0
+        },
+        {
+          "id": "b3",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 620.0,
+          "y": 640.0
+        },
+        {
+          "id": "b4",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 780.0,
+          "y": 640.0
+        },
+        {
+          "id": "b5",
+          "type": "items",
+          "kind": "apple",
+          "n": 1,
+          "cols": 1,
+          "size": 42,
+          "x": 940.0,
+          "y": 640.0
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "9 个",
+          "x": 300,
+          "y": 790,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#8d5a3b"
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "10",
+          "x": 620,
+          "y": 402.0,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "11",
+          "x": 780,
+          "y": 402.0,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "12",
+          "x": 940,
+          "y": 402.0,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "13",
+          "x": 620,
+          "y": 562.0,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n4",
+          "type": "text",
+          "text": "14",
+          "x": 780,
+          "y": 562.0,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n5",
+          "type": "text",
+          "text": "15",
+          "x": 940,
+          "y": 562.0,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "9 + 6 = [r]15[/]"
+          ],
+          "fs": 120,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "set",
+          "obj": "b0",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十"
+          ],
+          "do": "show",
+          "obj": "n0"
+        },
+        {
+          "at": [
+            1,
+            "十一"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十一"
+          ],
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "set",
+          "obj": "b3",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": [
+            1,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "b4",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十四"
+          ],
+          "do": "show",
+          "obj": "n4"
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "b5",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "show",
+          "obj": "n5"
+        },
+        {
+          "at": [
+            2,
+            "等于十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九加六，我也来接着数！",
+          {
+            "ctx": "自信"
+          }
+        ],
+        [
+          "墨",
+          "十、十一、十二、十三、十四、十五！"
+        ],
+        [
+          "柚",
+          "对啦，九加六等于十五。",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 68,
+          "lines": [
+            "9 加几：",
+            "可以一个一个点数，",
+            "也可以从 9 接着往后数。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九加几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "点数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "接着往后数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：九加几，可以点数，也可以从九接着往后数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "9 + 3 = ？"
+          ],
+          "fs": 140,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "9 + 3 = [r]12[/]"
+          ],
+          "fs": 140,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 980,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "等于十二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九加三，等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十、十一、十二，等于十二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny orchard picnic; all the apples are now inside the wooden crate; the bunny girl and the penguin sit beside the crate, each holding a shiny red apple",
+      "action": "The penguin takes a happy bite of his apple, the bunny girl waves to the camera.",
+      "lines": [
+        [
+          "墨",
+          "接着数，比点数快多啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，学一个更快的办法：凑十法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

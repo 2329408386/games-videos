@@ -1,0 +1,967 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "线段射线直线",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school playground at dusk with a soft purple sky. The bunny girl holds a short jump rope pulled straight and tight between her two paws. The penguin stands beside her holding a small flashlight pointing up into the sky, a bright straight beam of light shooting into the sky",
+      "action": "The penguin waves the flashlight beam proudly toward the sky and talks excitedly. Then the bunny girl lifts the straight tight rope and talks with a smile.",
+      "lines": [
+        [
+          "墨",
+          "柚柚快看，我的手电筒光照到天上啦！",
+          {
+            "ctx": "兴奋又得意"
+          }
+        ],
+        [
+          "柚",
+          "这道光和拉直的绳子，都藏着数学里的线。",
+          {
+            "ctx": "神秘又亲切"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_segment",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "拉直的绳子就像线段，有两个端点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "线段不能延伸，可以测量长度。",
+          {
+            "ctx": "清楚地强调特点"
+          }
+        ],
+        [
+          "墨",
+          "能量出多长，我记住了！",
+          {
+            "ctx": "开心地复述"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "sg",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 560,
+          "x1": -330,
+          "y1": 0,
+          "x2": 330,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "线段",
+          "x": 540,
+          "y": 360,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 760,
+          "x2": 225,
+          "y2": 600,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 750,
+          "y1": 760,
+          "x2": 855,
+          "y2": 600,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "端点",
+          "x": 330,
+          "y": 810,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "端点",
+          "x": 750,
+          "y": 810,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "fs": 60,
+          "lines": [
+            "[b]两个端点[/]  不能延伸",
+            "[g]可以测量[/]"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "sg",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "f",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sg"
+        },
+        {
+          "at": [
+            0,
+            "拉直"
+          ],
+          "do": "set",
+          "obj": "sg",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "线段"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "两个端点"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "两个端点"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            0,
+            "两个端点"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            0,
+            "两个端点"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "不能延伸"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "可以测量"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "03_ray",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "手电筒射出的光，就像一条射线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "射线只有一个端点，可以向一端无限延伸。",
+          {
+            "ctx": "清楚地强调，在“无限延伸”上加重"
+          }
+        ],
+        [
+          "墨",
+          "那它量不出有多长吧？",
+          {
+            "ctx": "好奇地追问"
+          }
+        ],
+        [
+          "柚",
+          "对，射线不能测量。",
+          {
+            "ctx": "肯定地点头"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ry",
+          "type": "geo",
+          "kind": "ray",
+          "x": 540,
+          "y": 580,
+          "x1": -380,
+          "y1": 0,
+          "x2": 160,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "射线",
+          "x": 540,
+          "y": 360,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 260,
+          "y1": 780,
+          "x2": 175,
+          "y2": 620,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "一个端点",
+          "x": 300,
+          "y": 830,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "无限延伸 →",
+          "x": 780,
+          "y": 700,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "fs": 60,
+          "lines": [
+            "[r]不能测量[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ry",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ry"
+        },
+        {
+          "at": [
+            0,
+            "射出"
+          ],
+          "do": "set",
+          "obj": "ry",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "射线"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "无限延伸"
+          ],
+          "do": "set",
+          "obj": "ry",
+          "prop": "ext",
+          "v": 1,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "无限延伸"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            3,
+            "不能测量"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "04_line",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把线段向两端无限延伸，就得到直线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "直线没有端点，不能测量。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "两头都能一直伸下去呀！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 580,
+          "x1": -200,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "arrows": true,
+          "hidden": true
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "直线",
+          "x": 540,
+          "y": 360,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "← 无限延伸 →",
+          "x": 540,
+          "y": 720,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 60,
+          "lines": [
+            "[r]没有端点[/]  不能测量"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ln"
+        },
+        {
+          "at": [
+            0,
+            "两端"
+          ],
+          "do": "set",
+          "obj": "ln",
+          "prop": "ext",
+          "v": 1,
+          "dur": 1.3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "两端"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            0,
+            "直线"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "没有端点"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这条直线我量出来有十厘米！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，直线无限延伸，没法量。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "三种线里，只有线段能测量。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ln",
+          "type": "geo",
+          "kind": "line",
+          "x": 540,
+          "y": 520,
+          "x1": -250,
+          "y1": 0,
+          "x2": 250,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "say",
+          "type": "text",
+          "text": "10厘米？",
+          "x": 540,
+          "y": 380,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 380,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "sg",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 880,
+          "x1": -250,
+          "y1": 0,
+          "x2": 250,
+          "y2": 0,
+          "label": "线段",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 880,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ln",
+          "prop": "ext",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ln"
+        },
+        {
+          "at": [
+            0,
+            "十厘米"
+          ],
+          "do": "show",
+          "obj": "say"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "无限延伸"
+          ],
+          "do": "set",
+          "obj": "ln",
+          "prop": "ext",
+          "v": 1.2,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "线段"
+          ],
+          "do": "show",
+          "obj": "sg"
+        },
+        {
+          "at": [
+            2,
+            "能测量"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住啦：线段两个端点，射线一个端点，直线没有端点。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "线段：两个端点，能测量",
+            "射线：一个端点，不能测量",
+            "直线：没有端点，不能测量"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "线段"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "射线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "直线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080,
+      "lines": [
+        [
+          "柚",
+          "考考你：这三条线里，哪一条是射线？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "第二条！它只有一个端点，是射线！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：哪条是射线？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 110,
+          "y": 480,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "g1",
+          "type": "geo",
+          "kind": "line",
+          "x": 580,
+          "y": 480,
+          "x1": -200,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 110,
+          "y": 700,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "g2",
+          "type": "geo",
+          "kind": "ray",
+          "x": 580,
+          "y": 700,
+          "x1": -330,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 110,
+          "y": 920,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "g3",
+          "type": "geo",
+          "kind": "segment",
+          "x": 580,
+          "y": 920,
+          "x1": -330,
+          "y1": 0,
+          "x2": 330,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "② 是射线",
+          "x": 540,
+          "y": 1080,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "g1",
+          "prop": "ext",
+          "v": 0.5
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "g2",
+          "prop": "ext",
+          "v": 0.5
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "g1"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "g2"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "g3"
+        },
+        {
+          "at": [
+            1,
+            "第二条"
+          ],
+          "do": "text",
+          "obj": "n2",
+          "text": "②",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same school playground at dusk with a soft purple sky. The bunny girl and the penguin stand side by side, the penguin holding a small flashlight with a straight beam going up into the sky, the bunny girl holding a short jump rope pulled straight",
+      "action": "The bunny girl lifts the straight rope and talks happily, then the penguin waves the flashlight beam and cheers.",
+      "lines": [
+        [
+          "柚",
+          "拉直的绳子是线段，光是射线！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们来比一比线段谁更长！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

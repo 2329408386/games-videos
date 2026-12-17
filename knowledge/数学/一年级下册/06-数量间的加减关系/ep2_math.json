@@ -1,0 +1,1218 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "数量间的加减关系",
+  "ep_title": "求另一部分和剩余数用减法",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 数量间的加减关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen table with a plate of colorful wrapped candies; the bunny girl hides both hands behind her back with a playful smile, the penguin leans forward curiously",
+      "action": "The bunny girl brings one closed hand forward and opens it to show some candies, keeping the other hand closed; the penguin tilts his head, guessing.",
+      "lines": [
+        [
+          "柚",
+          "我两只手一共有十二颗糖，",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "左手五颗，右手几颗呢？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_part",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "candy",
+          "n": 5,
+          "cols": 3,
+          "size": 40,
+          "gap": 115,
+          "x": 270,
+          "y": 590
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "candy",
+          "n": 7,
+          "cols": 4,
+          "size": 40,
+          "gap": 115,
+          "x": 760,
+          "y": 590
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "左手 5 颗",
+          "x": 270,
+          "y": 430,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "右手 ? 颗",
+          "x": 760,
+          "y": 430,
+          "size": 54,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "br",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 110,
+          "y1": 740,
+          "x2": 990,
+          "y2": 740,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bra",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 110,
+          "y1": 712,
+          "x2": 110,
+          "y2": 740,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "brb",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 990,
+          "y1": 712,
+          "x2": 990,
+          "y2": 740,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "brt",
+          "type": "text",
+          "text": "一共 12 颗",
+          "x": 550.0,
+          "y": 792,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "12 − 5 = [r]7[/]（颗）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "求另一部分，用减法",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一共十二颗"
+          ],
+          "do": "show",
+          "obj": "br"
+        },
+        {
+          "at": [
+            0,
+            "一共十二颗"
+          ],
+          "do": "show",
+          "obj": "bra"
+        },
+        {
+          "at": [
+            0,
+            "一共十二颗"
+          ],
+          "do": "show",
+          "obj": "brb"
+        },
+        {
+          "at": [
+            0,
+            "一共十二颗"
+          ],
+          "do": "show",
+          "obj": "brt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "左手五颗"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "左手五颗"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "lb"
+        },
+        {
+          "at": [
+            1,
+            "知道总数"
+          ],
+          "do": "pulse",
+          "obj": "brt"
+        },
+        {
+          "at": [
+            1,
+            "一部分"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            2,
+            "用减法"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "十二减五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "七颗"
+          ],
+          "do": "text",
+          "obj": "lb",
+          "text": "右手 7 颗"
+        },
+        {
+          "at": [
+            3,
+            "七颗"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一共十二颗，左手五颗。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "知道总数和一部分，"
+        ],
+        [
+          "柚",
+          "求另一部分，用减法。"
+        ],
+        [
+          "墨",
+          "十二减五，右手七颗！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 540,
+          "y": 420,
+          "top": "12",
+          "parts": [
+            "5",
+            "?"
+          ],
+          "w": 380,
+          "h": 220,
+          "fs": 110,
+          "k": 0
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "总数",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "一部分",
+          "x": 350,
+          "y": 780,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "另一部分",
+          "x": 730,
+          "y": 780,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "总数 − 一部分 = 另一部分"
+          ],
+          "fs": 72,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总数"
+          ],
+          "do": "show",
+          "obj": "tt"
+        },
+        {
+          "at": [
+            0,
+            "减去"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "一部分"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一部分"
+          ],
+          "do": "show",
+          "obj": "pa"
+        },
+        {
+          "at": [
+            1,
+            "另一部分"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "另一部分"
+          ],
+          "do": "show",
+          "obj": "pb"
+        },
+        {
+          "at": [
+            1,
+            "另一部分"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "7",
+          "dur": 0,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "总数减去一部分，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "就得到另一部分。"
+        ]
+      ]
+    },
+    {
+      "id": "04_left",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "还剩几个？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "apple",
+          "n": 14,
+          "cols": 7,
+          "size": 44,
+          "gap": 120,
+          "x": 540,
+          "y": 600
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "14 − 6 = [r]8[/]（个）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "去掉一些，求剩下的，用减法",
+          "x": 540,
+          "y": 1110,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s4",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s5",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s6",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "吃掉六个"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "s7",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "用减法"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十四减六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "还剩八个"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十四个苹果，吃掉六个。",
+          {
+            "ctx": "讲故事"
+          }
+        ],
+        [
+          "柚",
+          "还剩几个？用减法。",
+          {
+            "ctx": "提示"
+          }
+        ],
+        [
+          "墨",
+          "十四减六，还剩八个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "还剩多少个？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "35 个气球，飞走 12 个",
+          "x": 540,
+          "y": 440,
+          "size": 54
+        },
+        {
+          "id": "r0",
+          "type": "poly",
+          "x": 540,
+          "y": 590,
+          "pts": [
+            [
+              -420.0,
+              -40.0
+            ],
+            [
+              420.0,
+              -40.0
+            ],
+            [
+              420.0,
+              40.0
+            ],
+            [
+              -420.0,
+              40.0
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r1",
+          "type": "poly",
+          "x": 264,
+          "y": 590,
+          "pts": [
+            [
+              -144.0,
+              -40.0
+            ],
+            [
+              144.0,
+              -40.0
+            ],
+            [
+              144.0,
+              40.0
+            ],
+            [
+              -144.0,
+              40.0
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "v1",
+          "type": "text",
+          "text": "飞走 12",
+          "x": 264,
+          "y": 590,
+          "size": 44,
+          "color": "#495057",
+          "hidden": true
+        },
+        {
+          "id": "v2",
+          "type": "text",
+          "text": "剩 ?",
+          "x": 744,
+          "y": 590,
+          "size": 50,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "br",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 120,
+          "y1": 680,
+          "x2": 960,
+          "y2": 680,
+          "color": "#7048e8"
+        },
+        {
+          "id": "bra",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 120,
+          "y1": 652,
+          "x2": 120,
+          "y2": 680,
+          "color": "#7048e8"
+        },
+        {
+          "id": "brb",
+          "type": "geo",
+          "kind": "line",
+          "arrows": false,
+          "x": 0,
+          "y": 0,
+          "x1": 960,
+          "y1": 652,
+          "x2": 960,
+          "y2": 680,
+          "color": "#7048e8"
+        },
+        {
+          "id": "brt",
+          "type": "text",
+          "text": "35 个",
+          "x": 540.0,
+          "y": 732,
+          "size": 56,
+          "color": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "35 − 12 = [r]23[/]（个）"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "飞走十二个"
+          ],
+          "do": "show",
+          "obj": "r1",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "飞走十二个"
+          ],
+          "do": "show",
+          "obj": "v1"
+        },
+        {
+          "at": [
+            1,
+            "还剩"
+          ],
+          "do": "show",
+          "obj": "v2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十五减十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二十三个"
+          ],
+          "do": "text",
+          "obj": "v2",
+          "text": "剩 23"
+        },
+        {
+          "at": [
+            2,
+            "二十三个"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十五个气球，飞走十二个。",
+          {
+            "ctx": "讲故事"
+          }
+        ],
+        [
+          "墨",
+          "还剩多少？三十五减十二，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "墨",
+          "还剩二十三个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "走了 3 人，还剩几人？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 420,
+          "y": 560,
+          "lines": [
+            "10 + 3 = 13"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 820,
+          "lines": [
+            "10 − 3 = [r]7[/]（人）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 820,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "“走了”是去掉，用减法",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十加三"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "去掉"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "去掉"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十减三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十个小朋友，走了三个，十加三！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "走了是去掉，用减法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "十减三，还剩七个。"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "知道总数和一部分，",
+            "求另一部分用减法",
+            "用掉、去掉，求还剩，也用减法"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "总数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用减法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还剩"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：知道总数和一部分，求另一部分用减法；",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "用掉去掉求还剩，也用减法！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 870,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "停车场有 18 辆车，",
+            "开走 9 辆，",
+            "还剩几辆？"
+          ],
+          "fs": 72
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "18 − 9 = 9（辆）",
+          "x": 540,
+          "y": 870,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 870,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "九辆"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "九辆"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十八辆车，开走九辆，还剩几辆？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "开走是去掉，十八减九，还剩九辆！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table; the bunny girl opens both hands full of candies and shares them with the penguin, the plate of candies beside them",
+      "action": "The penguin happily takes a candy, they both laugh and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "求另一部分和还剩，用减法！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，比一比谁多谁少！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

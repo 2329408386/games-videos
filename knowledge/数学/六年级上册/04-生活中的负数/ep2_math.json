@@ -1,0 +1,1136 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "生活中的负数",
+  "ep_title": "数轴和负数的应用",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 生活中的负数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy classroom corner with a long paper strip taped along the wall like a ribbon and a basket of colorful number cards without readable writing; the penguin holds two cards in his flippers looking confused, the bunny girl stands by the paper strip",
+      "action": "The penguin looks back and forth between the two cards; the bunny girl laughs and slides her finger along the paper strip.",
+      "lines": [
+        [
+          "墨",
+          "正数负数放在一起，谁大谁小呢？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "画一条数轴，一眼就看清楚啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_axis",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 560,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 0,
+          "pts": [],
+          "jumps": []
+        },
+        {
+          "id": "neg",
+          "type": "text",
+          "text": "负数",
+          "x": 290,
+          "y": 700,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "pos",
+          "type": "text",
+          "text": "正数",
+          "x": 790,
+          "y": 700,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 880,
+          "x2": 800,
+          "y2": 880,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "big",
+          "type": "text",
+          "text": "越往右，数越大",
+          "x": 540,
+          "y": 980,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "画一条直线"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            0,
+            "零"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "右边是正数"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "hp",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "右边是正数"
+          ],
+          "do": "show",
+          "obj": "pos",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "左边是负数"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "hn",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "左边是负数"
+          ],
+          "do": "show",
+          "obj": "neg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "越往右"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "数越大"
+          ],
+          "do": "show",
+          "obj": "big",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "画一条直线，标出零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "零的右边是正数，左边是负数。"
+        ],
+        [
+          "墨",
+          "数轴上越往右，数越大！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_cmp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 560,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [
+            {
+              "v": -3,
+              "label": "−3",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": -1,
+              "label": "−1",
+              "color": "#e03131"
+            },
+            {
+              "v": 2,
+              "label": "2",
+              "color": "#2f9e44"
+            }
+          ],
+          "jumps": [],
+          "hn": 1,
+          "hp": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "−3 < −1",
+            "−1 < 0 < 2"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "负三"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负一"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负一大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "正数"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "正数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "负三和负一比，负一在右边，负一大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "负数都比零小，正数都比零大。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 560,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [
+            {
+              "v": -4,
+              "label": "−4",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": -2,
+              "label": "−2",
+              "color": "#e03131"
+            }
+          ],
+          "jumps": [],
+          "hn": 1,
+          "hp": 1
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 830,
+          "lines": [
+            "−4 > −2"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 830,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "−4 [g]<[/] −2"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 1010,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "负四比负二大"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "负四在负二左边"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "负四在负二左边"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "更小"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "更小"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "负四比负二大，因为四比二大！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，负四在负二左边，负四更小。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_temp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 640,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [
+            {
+              "v": -3,
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 4,
+              "color": "#e03131"
+            }
+          ],
+          "jumps": [
+            {
+              "a": -3,
+              "b": 0,
+              "label": "3℃",
+              "color": "#1c7ed6"
+            },
+            {
+              "a": 0,
+              "b": 4,
+              "label": "4℃",
+              "color": "#e03131"
+            }
+          ],
+          "h0": 1
+        },
+        {
+          "id": "lo",
+          "type": "text",
+          "text": "最低 −3℃",
+          "x": 294,
+          "y": 750,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "hi",
+          "type": "text",
+          "text": "最高 4℃",
+          "x": 868,
+          "y": 750,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "温差：3 + 4 = [r]7[/]（℃）"
+          ],
+          "fs": 68,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高四度"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "最高四度"
+          ],
+          "do": "show",
+          "obj": "hi"
+        },
+        {
+          "at": [
+            0,
+            "零下三度"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零下三度"
+          ],
+          "do": "show",
+          "obj": "lo"
+        },
+        {
+          "at": [
+            1,
+            "三度"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j0",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "四度"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j1",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "温差七度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "白天最高四度，夜里最低零下三度。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "柚",
+          "从负三到零是三度，从零到四是四度，温差七度。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_money",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "cw": [
+            300,
+            300
+          ],
+          "rh": 100,
+          "fs": 50,
+          "build": true,
+          "rows": [
+            [
+              "收支",
+              "记作"
+            ],
+            [
+              "收入 200 元",
+              "+200 元"
+            ],
+            [
+              "支出 80 元",
+              "−80 元"
+            ],
+            [
+              "支出 50 元",
+              "−50 元"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "200 − 80 − 50 = [r]70[/]（元）"
+          ],
+          "fs": 66,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "收入"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "支出"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "再支出"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还剩"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记账：收入二百元记作正二百元，支出八十元记作负八十元。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "再支出五十元，还剩七十元！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_sea",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 640,
+          "from": -200,
+          "to": 600,
+          "u": 1.1,
+          "k": 1,
+          "pts": [
+            {
+              "v": -100,
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 500,
+              "color": "#2f9e44"
+            }
+          ],
+          "jumps": [
+            {
+              "a": -100,
+              "b": 500,
+              "label": "相差 600 米",
+              "color": "#e8590c"
+            }
+          ],
+          "step": 100,
+          "fs": 38,
+          "h0": 1
+        },
+        {
+          "id": "sea",
+          "type": "text",
+          "text": "0 = 海平面",
+          "x": 320.0,
+          "y": 830,
+          "size": 44,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "lk",
+          "type": "text",
+          "text": "湖面 −100 米",
+          "x": 210.0,
+          "y": 740,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "mt",
+          "type": "text",
+          "text": "山顶 +500 米",
+          "x": 870.0,
+          "y": 740,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "500 + 100 = [r]600[/]（米）"
+          ],
+          "fs": 68,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "海平面"
+          ],
+          "do": "show",
+          "obj": "sea"
+        },
+        {
+          "at": [
+            0,
+            "正五百米"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正五百米"
+          ],
+          "do": "show",
+          "obj": "mt"
+        },
+        {
+          "at": [
+            0,
+            "负一百米"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负一百米"
+          ],
+          "do": "show",
+          "obj": "lk"
+        },
+        {
+          "at": [
+            1,
+            "相差"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j0",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "六百米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "以海平面为零，山顶海拔正五百米，湖面海拔负一百米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "相差五百加一百，六百米！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "数轴：0 左边是负数，右边是正数",
+            "数轴上越往右，数越大",
+            "负数 < 0 < 正数",
+            "温差、收支、海拔都能用正负数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零左边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "越往右"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负数都比零小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "温差"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：零左边是负数，右边是正数，越往右越大，负数都比零小，温差、收支、海拔都能用正负数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "某天最高气温 6℃",
+            "最低气温 −4℃，温差多少？"
+          ],
+          "fs": 60,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "6 + 4 = [r]10[/]（℃）"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "六加四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十度"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：最高六度，最低零下四度，温差多少度？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "六加四，温差十度！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom corner with the long paper strip on the wall; the penguin and the bunny girl stand side by side in front of it, the penguin pointing far to the right end of the strip",
+      "action": "The penguin points to the right and nods proudly; the bunny girl gives a thumbs up and both smile at the camera.",
+      "lines": [
+        [
+          "墨",
+          "越往右越大，我记住啦！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "生活中处处都有负数，多留心哦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

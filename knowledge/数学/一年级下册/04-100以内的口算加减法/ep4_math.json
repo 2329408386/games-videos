@@ -1,0 +1,1009 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100 以内的口算加减法",
+  "ep_title": "退位减法口算",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100 以内的口算加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy classroom art corner with a big cup full of colorful pencils on a wooden table; the bunny girl stands by the table, the penguin holds a small handful of pencils",
+      "action": "The penguin happily takes some pencils out of the cup to give to friends; the bunny girl looks at the cup and thinks.",
+      "lines": [
+        [
+          "墨",
+          "我有四十二支铅笔，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "送给同学七支，还剩几支？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_borrow",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "42 − 7 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 4,
+          "cols": 4,
+          "size": 80,
+          "gap": 128.0,
+          "x": 477.0,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 2,
+          "cols": 2,
+          "size": 80,
+          "gap": 40.0,
+          "x": 823.0,
+          "y": 560
+        },
+        {
+          "id": "cb",
+          "type": "items",
+          "kind": "bundle",
+          "n": 3,
+          "cols": 3,
+          "size": 70,
+          "gap": 112.0,
+          "x": 333.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "cs",
+          "type": "items",
+          "kind": "stick",
+          "n": 12,
+          "cols": 12,
+          "size": 70,
+          "gap": 30,
+          "x": 736.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "12 − 7 = 5",
+            "30 + 5 = [r]35[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "个位不够减，从十位退 1",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二减七"
+          ],
+          "do": "pulse",
+          "obj": "as"
+        },
+        {
+          "at": [
+            0,
+            "不够减"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "hide",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "hide",
+          "obj": "as"
+        },
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "show",
+          "obj": "cb",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "show",
+          "obj": "cs",
+          "delay": 0.3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "十二减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "十二减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "十二减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "十二减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "十二减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s4",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            2,
+            "十二减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            2,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "个位二减七，不够减。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "拆开一捆，变成十二根。"
+        ],
+        [
+          "墨",
+          "十二减七，得五！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "三十加五，是三十五。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "50 − 8 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 5,
+          "cols": 5,
+          "size": 80,
+          "gap": 128.0,
+          "x": 540.0,
+          "y": 560
+        },
+        {
+          "id": "cb",
+          "type": "items",
+          "kind": "bundle",
+          "n": 4,
+          "cols": 4,
+          "size": 70,
+          "gap": 112.0,
+          "x": 363.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "cs",
+          "type": "items",
+          "kind": "stick",
+          "n": 10,
+          "cols": 10,
+          "size": 70,
+          "gap": 30,
+          "x": 792.0,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "10 − 8 = 2",
+            "40 + 2 = [r]42[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "hide",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "show",
+          "obj": "cb",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "拆开一捆"
+          ],
+          "do": "show",
+          "obj": "cs",
+          "delay": 0.3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "十减八"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "十减八"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "十减八"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十减八呢？个位是零！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "也拆开一捆，十减八得二。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "四十加二，是四十二。"
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "34 − 6 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 520,
+          "lines": [
+            "34 − 6 = 32"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 470,
+          "y": 850,
+          "lines": [
+            "14 − 6 = 8",
+            "20 + 8 = [r]28[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 930,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "不能倒过来用 6 − 4",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三十二"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不够减"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "倒过来"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二十八"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十四减六，等于三十二！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "四减六不够减，不能倒过来！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "十四减六得八，是二十八。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "61 − 7 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 6,
+          "cols": 6,
+          "size": 66,
+          "gap": 105.60000000000001,
+          "x": 498.4,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 1,
+          "cols": 1,
+          "size": 66,
+          "gap": 33.0,
+          "x": 885.2,
+          "y": 560
+        },
+        {
+          "id": "cb",
+          "type": "items",
+          "kind": "bundle",
+          "n": 5,
+          "cols": 5,
+          "size": 58,
+          "gap": 92.80000000000001,
+          "x": 369.2,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "cs",
+          "type": "items",
+          "kind": "stick",
+          "n": 11,
+          "cols": 11,
+          "size": 58,
+          "gap": 26,
+          "x": 801.2,
+          "y": 560,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "11 − 7 = 4",
+            "50 + 4 = [r]54[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "hide",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "hide",
+          "obj": "as"
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "show",
+          "obj": "cb",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "show",
+          "obj": "cs",
+          "delay": 0.3,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "十一减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十一减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十一减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.1,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十一减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "s3",
+          "v": 1,
+          "dur": 0.1,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十一减七"
+          ],
+          "do": "set",
+          "obj": "cs",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十一减七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            2,
+            "五十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题，六十一减七。",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "一减七不够，退一，十一减七得四，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "墨",
+          "五十加四，是五十四！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 70,
+          "lines": [
+            "个位不够减，",
+            "从十位退 1，",
+            "拆开一捆当 10 个一"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不够减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "拆开一捆"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：个位不够减，从十位退一，拆开一捆当十个一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "73 − 9 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "64",
+          "x": 540,
+          "y": 800,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 800,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "六十四"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "六十四"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七十三减九等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十三减九得四，六十加四，六十四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same classroom art corner; the bunny girl and the penguin hand colorful pencils to a row of little drawing papers on the table, the cup of pencils beside them",
+      "action": "They finish sharing the pencils, high-five each other and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "不够减，就从十位退一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "口算加减法，我们都会啦！",
+          {
+            "ctx": "自豪"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1130 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "平行四边形和梯形",
+  "ep_title": "平行四边形和它的特征",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 平行四边形和梯形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "In front of a school gate with a long silver retractable lattice gate made of crisscrossing metal bars, sunny morning. The penguin pushes the end of the lattice gate, the bunny girl watches beside him",
+      "action": "The penguin gently pushes and pulls the end of the retractable gate so the diamond lattice stretches and shrinks, amazed. The bunny girl points at the lattice and explains.",
+      "lines": [
+        [
+          "墨",
+          "学校的伸缩门一推一拉，就变长变短，好神奇！",
+          {
+            "ctx": "惊奇"
+          }
+        ],
+        [
+          "柚",
+          "因为它用了好多平行四边形！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "两组对边分别平行的四边形，叫做平行四边形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "上下这组对边平行，左右这组对边也平行。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "平行四边形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "k": 0,
+          "labels": [
+            "D",
+            "C",
+            "B",
+            "A"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四边形"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "上下"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "上下"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "03_side",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "量一量边，平行四边形的对边相等。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "上下都是六厘米，左右都是四厘米！",
+          {
+            "ctx": "认真地读"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对边相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "sides": {
+            "0": "6cm",
+            "1": "4cm",
+            "2": "6cm",
+            "3": "4cm"
+          },
+          "labels": [
+            "D",
+            "C",
+            "B",
+            "A"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "对边相等"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "sl",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "上下"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "上下"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "左右"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "04_ang",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再量一量角，相对的两个角也相等。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这两个都是六十度，那两个都是一百二十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "对角相等",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ]
+        },
+        {
+          "id": "aA",
+          "type": "text",
+          "text": "60°",
+          "x": 294,
+          "y": 860,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "aC",
+          "type": "text",
+          "text": "60°",
+          "x": 786,
+          "y": 620,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "aD",
+          "type": "text",
+          "text": "120°",
+          "x": 418,
+          "y": 624,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "aB",
+          "type": "text",
+          "text": "120°",
+          "x": 662,
+          "y": 856,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "六十度"
+          ],
+          "do": "show",
+          "obj": "aA",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六十度"
+          ],
+          "do": "show",
+          "obj": "aC",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "一百二十度"
+          ],
+          "do": "show",
+          "obj": "aD",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百二十度"
+          ],
+          "do": "show",
+          "obj": "aB",
+          "delay": 0.2
+        }
+      ]
+    },
+    {
+      "id": "05_move",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "拉一拉平行四边形，形状就变了。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这叫不稳定性，伸缩门就利用了这个特点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "容易变形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -186,
+              -156
+            ],
+            [
+              366,
+              -156
+            ],
+            [
+              186,
+              156
+            ],
+            [
+              -366,
+              156
+            ]
+          ],
+          "pts2": [
+            [
+              -126,
+              -100
+            ],
+            [
+              426,
+              -100
+            ],
+            [
+              126,
+              100
+            ],
+            [
+              -426,
+              100
+            ]
+          ]
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "不稳定性",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拉一拉"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "mt",
+          "v": 1,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            0,
+            "变了"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "mt",
+          "v": 0.3,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "不稳定性"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "不稳定性"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "伸缩门"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "mt",
+          "v": 0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个四边形有一组对边平行，也是平行四边形吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "要两组对边都平行才行，它只有一组。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "是平行四边形吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 740,
+          "pts": [
+            [
+              -120,
+              -150
+            ],
+            [
+              200,
+              -150
+            ],
+            [
+              320,
+              150
+            ],
+            [
+              -320,
+              150
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 460,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一组对边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一组对边"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "两组"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "只有一组"
+          ],
+          "do": "pulse",
+          "obj": "p",
+          "parts": []
+        }
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "找一找：哪些是平行四边形？",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一号和三号，两组对边都平行！",
+          {
+            "ctx": "认真判断"
+          }
+        ],
+        [
+          "墨",
+          "二号只有一组对边平行，不是。",
+          {
+            "ctx": "认真判断"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：找一找",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 220,
+          "y": 520,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 540,
+          "y": 520,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "③",
+          "x": 860,
+          "y": 520,
+          "size": 60,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 220,
+          "y": 720,
+          "pts": [
+            [
+              -70,
+              -110
+            ],
+            [
+              130,
+              -110
+            ],
+            [
+              70,
+              110
+            ],
+            [
+              -130,
+              110
+            ]
+          ]
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 540,
+          "y": 720,
+          "pts": [
+            [
+              -60,
+              -110
+            ],
+            [
+              60,
+              -110
+            ],
+            [
+              120,
+              110
+            ],
+            [
+              -120,
+              110
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "c",
+          "type": "poly",
+          "x": 860,
+          "y": 720,
+          "pts": [
+            [
+              -110,
+              -60
+            ],
+            [
+              110,
+              -120
+            ],
+            [
+              110,
+              60
+            ],
+            [
+              -110,
+              120
+            ]
+          ]
+        },
+        {
+          "id": "o1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 220,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "x2",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "o3",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一号"
+          ],
+          "do": "show",
+          "obj": "o1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三号"
+          ],
+          "do": "show",
+          "obj": "o3",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "不是"
+          ],
+          "do": "show",
+          "obj": "x2",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：两组对边分别平行，对边相等，对角相等，还容易变形。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "两组对边分别平行的四边形",
+            "对边平行且相等",
+            "对角相等",
+            "容易变形，有不稳定性"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分别平行"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "对边相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "对角相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "变形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：平行四边形一个角是七十度，它的对角是多少度？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "对角相等，也是七十度！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              -180,
+              -140
+            ],
+            [
+              330,
+              -140
+            ],
+            [
+              180,
+              140
+            ],
+            [
+              -330,
+              140
+            ]
+          ]
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "70°",
+          "x": 320,
+          "y": 806,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "?",
+          "x": 770,
+          "y": 600,
+          "size": 60,
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "70°",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 700,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1080
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same school gate with the retractable lattice gate in the sunshine. The bunny girl and the penguin stand in front of it holding hands and smiling",
+      "action": "The penguin pulls the lattice gate a little to show it stretching, then both friends wave happily at the camera.",
+      "lines": [
+        [
+          "柚",
+          "两组对边平行，就是平行四边形！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，去找平行四边形的高！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

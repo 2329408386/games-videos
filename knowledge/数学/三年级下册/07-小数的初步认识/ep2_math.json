@@ -1,0 +1,788 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "小数的初步认识",
+  "ep_title": "小数的读法和写法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 小数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom with a small blank whiteboard on an easel. The penguin holds a marker and proudly faces the bunny girl as if reading aloud; the bunny girl stands with her arms crossed, tilting her head with a gentle smile",
+      "action": "The penguin reads proudly with a big gesture. Then the bunny girl shakes her head gently and wags one finger, smiling.",
+      "lines": [
+        [
+          "墨",
+          "三点四五，我读成三点四十五，对吧？",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，我们来学怎么读小数、写小数。",
+          {
+            "ctx": "温柔地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_read",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "读小数，整数部分按整数的读法读，小数点读作点。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "小数部分，依次读出每一位上的数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "二十五点三六，读作二十五点三六！",
+          {
+            "ctx": "认真地读"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "25.36",
+          "x": 540,
+          "y": 480,
+          "cw": 150,
+          "lfs": 52,
+          "groups": [
+            [
+              0,
+              1,
+              "二十五",
+              "#e8590c"
+            ],
+            [
+              2,
+              2,
+              "点",
+              "#e03131"
+            ],
+            [
+              3,
+              4,
+              "三 六",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "读作：[o]二十五[/][r]点[/][b]三六[/]"
+          ],
+          "x": 540,
+          "y": 930,
+          "fs": 78,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数的读法"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "读作点"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "依次"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "每一位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "每一位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "读作"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_zero",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "整数部分是零，就读零：零点八五。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "小数部分的零也要读出来：二点六零。",
+          {
+            "ctx": "清楚地读"
+          }
+        ],
+        [
+          "墨",
+          "一百零五点零七，我也会读！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "0.85 读作 [b]零[/]点八五",
+            "2.60 读作 二点六[b]零[/]",
+            "105.07 读作 一百零五点[b]零[/]七"
+          ],
+          "x": 540,
+          "y": 700,
+          "fs": 70,
+          "lh": 170,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点八五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二点六零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百零五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "那三点四五，就读作三点四十五！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，小数部分不能按整数读，要读三点四五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "3.45",
+          "x": 540,
+          "y": 450,
+          "size": 140
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "三点四十五",
+          "x": 540,
+          "y": 700,
+          "size": 72,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 700,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "三点四五",
+          "x": 540,
+          "y": 900,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四十五"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "三点四五"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三点四五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_write",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "写小数，先写整数部分，再在个位右下角点上小数点。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "最后依次写出小数部分。十二点零五，就写成这样。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "十二点零五",
+          "x": 540,
+          "y": 360,
+          "size": 64,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "12",
+          "x": 540,
+          "y": 680,
+          "size": 200,
+          "hidden": true
+        },
+        {
+          "id": "s1",
+          "type": "text",
+          "text": "① 写整数部分",
+          "x": 540,
+          "y": 920,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "text": "② 个位右下角点小数点",
+          "x": 540,
+          "y": 1030,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "text": "③ 依次写小数部分",
+          "x": 540,
+          "y": 1140,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "show",
+          "obj": "s1"
+        },
+        {
+          "at": [
+            0,
+            "点上小数点"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "12.",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "点上小数点"
+          ],
+          "do": "show",
+          "obj": "s2"
+        },
+        {
+          "at": [
+            1,
+            "依次"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "12.0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "依次"
+          ],
+          "do": "show",
+          "obj": "s3"
+        },
+        {
+          "at": [
+            1,
+            "小数部分"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "12.05",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "写成这样"
+          ],
+          "do": "pulse",
+          "obj": "n",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_example",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "零点三，先写零，点上小数点，再写三！",
+          {
+            "ctx": "认真地写"
+          }
+        ],
+        [
+          "柚",
+          "写对啦，整数部分是零也要写零。",
+          {
+            "ctx": "表扬"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "零点三",
+          "x": 540,
+          "y": 380,
+          "size": 64,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "0",
+          "x": 540,
+          "y": 680,
+          "size": 220,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 680,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先写零"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "点上"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "0.",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "再写三"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "0.3",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "写对"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：读小数，小数点读作点，小数部分依次读；写小数，小数点点在个位右下角。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "fs": 48,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "读：整数部分按整数读，“.”读作点",
+            "小数部分依次读出每一位",
+            "写：先写整数部分",
+            "个位右下角点小数点，再依次写"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "读小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "依次读"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "写小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "右下角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：屏幕上这个小数怎么读？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "读作二十点零八，中间的零也要读！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "20.08",
+          "x": 540,
+          "y": 620,
+          "size": 160
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "二十点零八",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "二十点零八"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十点零八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom with the blank whiteboard on an easel. The penguin and the bunny girl stand side by side holding markers, smiling and giving each other a high five",
+      "action": "The two friends give each other a high five; the penguin talks proudly, then the bunny girl waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "小数部分一位一位读，我记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们用小数表示长度。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

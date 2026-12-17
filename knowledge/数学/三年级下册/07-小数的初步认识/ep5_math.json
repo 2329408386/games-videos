@@ -1,0 +1,759 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "小数的初步认识",
+  "ep_title": "比较小数的大小",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 小数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school sports field with a sandy long-jump pit. The penguin stands proudly next to the sand pit with his flippers on his hips; the bunny girl stands beside the pit holding a soft measuring tape and smiling",
+      "action": "The penguin puffs out his chest and talks proudly. Then the bunny girl smiles and holds up the measuring tape.",
+      "lines": [
+        [
+          "墨",
+          "我跳了二点一五米，你跳了二点五米，我比你远吧？",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "学会比较小数的大小，就知道谁远啦！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_int",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "比较小数，先比整数部分，整数部分大的就大。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三点六和二点九，三比二大，所以三点六大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "① 先比整数部分",
+          "x": 540,
+          "y": 320,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "b1",
+          "type": "boxes",
+          "text": "3.6",
+          "x": 540,
+          "y": 560,
+          "cw": 150
+        },
+        {
+          "id": "b2",
+          "type": "boxes",
+          "text": "2.9",
+          "x": 540,
+          "y": 800,
+          "cw": 150
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "3.6 [r]>[/] 2.9"
+          ],
+          "x": 540,
+          "y": 1030,
+          "fs": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分大"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "整数部分大"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三比二"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三点六大"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_dec",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "整数部分相同，就比小数点后第一位。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四点三五和四点五三，三比五小，四点三五小。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "那第一位也相同呢？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "再比第二位，零点六八比零点六五大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "b1",
+          "type": "boxes",
+          "text": "4.35",
+          "x": 540,
+          "y": 350,
+          "cw": 120
+        },
+        {
+          "id": "b2",
+          "type": "boxes",
+          "text": "4.53",
+          "x": 540,
+          "y": 515,
+          "cw": 120
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "lines": [
+            "4.35 [r]<[/] 4.53"
+          ],
+          "x": 540,
+          "y": 665,
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "b3",
+          "type": "boxes",
+          "text": "0.68",
+          "x": 540,
+          "y": 815,
+          "cw": 120,
+          "hidden": true
+        },
+        {
+          "id": "b4",
+          "type": "boxes",
+          "text": "0.65",
+          "x": 540,
+          "y": 980,
+          "cw": 120,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "lines": [
+            "0.68 [r]>[/] 0.65"
+          ],
+          "x": 540,
+          "y": 1130,
+          "fs": 72,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "第一位"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "第一位"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四点三五小"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "第一位"
+          ],
+          "do": "show",
+          "obj": "b3"
+        },
+        {
+          "at": [
+            2,
+            "第一位"
+          ],
+          "do": "show",
+          "obj": "b4"
+        },
+        {
+          "at": [
+            3,
+            "第二位"
+          ],
+          "do": "set",
+          "obj": "b3",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "第二位"
+          ],
+          "do": "set",
+          "obj": "b4",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "大"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "二点一五比二点五大，因为十五比五大！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，先比第一位，一比五小，所以二点一五比二点五小。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "b1",
+          "type": "boxes",
+          "text": "2.15",
+          "x": 540,
+          "y": 400,
+          "cw": 150
+        },
+        {
+          "id": "b2",
+          "type": "boxes",
+          "text": "2.5",
+          "x": 465,
+          "y": 630,
+          "cw": 150
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "2.15 > 2.5 ？",
+          "x": 540,
+          "y": 830,
+          "size": 72,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 850,
+          "y": 830,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "lines": [
+            "2.15 [r]<[/] 2.5"
+          ],
+          "x": 540,
+          "y": 1010,
+          "fs": 84,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 1010,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五比五"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "第一位"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d3",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一比五"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二点五小"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "二点五小"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我懂了：五点零九和五点一，零比一小，五点零九小！",
+          {
+            "ctx": "认真地比"
+          }
+        ],
+        [
+          "柚",
+          "完全正确！",
+          {
+            "ctx": "开心地表扬"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "b1",
+          "type": "boxes",
+          "text": "5.09",
+          "x": 540,
+          "y": 460,
+          "cw": 150
+        },
+        {
+          "id": "b2",
+          "type": "boxes",
+          "text": "5.1",
+          "x": 465,
+          "y": 690,
+          "cw": 150
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "5.09 [r]<[/] 5.1"
+          ],
+          "x": 540,
+          "y": 920,
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 920,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零比一"
+          ],
+          "do": "set",
+          "obj": "b1",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "零比一"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "五点零九小"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：先比整数部分；整数相同比第一位；第一位相同，再比第二位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "fs": 50,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先比整数部分",
+            "② 整数部分相同，比小数点后第一位",
+            "③ 第一位相同，再比第二位……"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "整数相同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再比第二位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：零点九和一点零二，哪个大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "整数部分一比零大，一点零二大！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "math",
+          "lines": [
+            "0.9 ○ 1.02"
+          ],
+          "x": 540,
+          "y": 600,
+          "fs": 100
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "1.02 > 0.9",
+          "x": 540,
+          "y": 1000,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "一点零二大"
+          ],
+          "do": "set",
+          "obj": "qq",
+          "prop": "t0",
+          "v": "0.9 [r]<[/] 1.02",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "一点零二大"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一点零二大"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny sports field with the sandy long-jump pit. The penguin laughs and scratches his head, the bunny girl pats his shoulder kindly, both smiling at the camera",
+      "action": "The penguin laughs a little shyly and talks, then the bunny girl pats his shoulder and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "原来柚柚跳得比我远，我要多练练！",
+          {
+            "ctx": "不好意思又有干劲"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学小数加法。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

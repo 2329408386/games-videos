@@ -1,0 +1,848 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "植树问题",
+  "ep_title": "分段计费问题",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 植树问题",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny city street corner; a bright yellow taxi is parked at the curb. The penguin stands beside the taxi holding a small coin purse and looks puzzled; the bunny girl stands next to him holding a little map",
+      "action": "The penguin opens his coin purse and scratches his head, then the bunny girl smiles and points at the taxi.",
+      "lines": [
+        [
+          "墨",
+          "坐出租车，车费是怎么算的呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "分成标准部分和超出部分，分开算！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "出租车收费标准",
+          "x": 540,
+          "y": 330,
+          "size": 58,
+          "color": "#4a3222"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            [
+              "里程",
+              "收费"
+            ],
+            [
+              "3 千米以内",
+              "8 元"
+            ],
+            [
+              "超过 3 千米的部分",
+              "每千米 2 元"
+            ]
+          ],
+          "cw": [
+            480,
+            340
+          ],
+          "rh": 130,
+          "fs": 52,
+          "build": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "坐 7 千米要多少钱？"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三千米以内"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "标准部分"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "超过三千米"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "七千米"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三千米以内收八元，这是标准部分。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "超过三千米，每千米再收两元。"
+        ],
+        [
+          "墨",
+          "那坐七千米要多少钱？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "坐 7 千米",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 470,
+          "w": 840,
+          "h": 80,
+          "parts": [
+            [
+              0,
+              0,
+              0.42857142857142855,
+              1
+            ],
+            [
+              0.42857142857142855,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "b1",
+          "type": "text",
+          "text": "3 千米：8 元",
+          "x": 300.0,
+          "y": 560,
+          "size": 40,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b2",
+          "type": "text",
+          "text": "超出 4 千米",
+          "x": 720.0,
+          "y": 560,
+          "size": 40,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "超出：7 − 3 = 4（千米）",
+            "4 × 2 = 8（元）",
+            "8 + 8 = [r]16[/]（元）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "color": "#a5d8ff"
+        },
+        {
+          "at": [
+            0,
+            "超出部分"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#ffc078"
+        },
+        {
+          "at": [
+            0,
+            "四千米"
+          ],
+          "do": "show",
+          "obj": "b2"
+        },
+        {
+          "at": [
+            0,
+            "七减三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十六元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先算超出部分：七减三，四千米。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "四乘二，八元。"
+        ],
+        [
+          "墨",
+          "再加标准部分八元，一共十六元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 480,
+          "lines": [
+            "7 × 2 = 14（元）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 480,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "前 3 千米已经算在 [o]8 元[/] 里"
+          ],
+          "fs": 58,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "8 + (7 − 3) × 2 = 16（元）"
+          ],
+          "fs": 68,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十四元"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "按八元算"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "超出的部分"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两元算"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七乘二等于十四元！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，前三千米按八元算，只有超出的部分按每千米两元算。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_water",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "用水 14 吨",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 500,
+          "rows": [
+            [
+              "10 吨以内",
+              "每吨 3 元"
+            ],
+            [
+              "超出的部分",
+              "每吨 5 元"
+            ]
+          ],
+          "cw": [
+            400,
+            340
+          ],
+          "rh": 110,
+          "fs": 50
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "10 × 3 = 30（元）",
+            "(14 − 10) × 5 = 20（元）",
+            "30 + 20 = [r]50[/]（元）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "十吨以内"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "超出的"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "用水也分段：十吨以内每吨三元，超出的每吨五元。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "用了十四吨：十乘三是三十，四乘五是二十。",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "墨",
+          "一共五十元！",
+          {
+            "ctx": "得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05b_reverse",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "出租车：付了 20 元，坐了多少千米？",
+          "x": 540,
+          "y": 330,
+          "size": 50,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "超出部分的钱：20 − 8 = 12（元）",
+            "超出的路程：12 ÷ 2 = 6（千米）",
+            "一共：3 + 6 = [r]9[/]（千米）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "二十减八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，付了二十元，坐了多少千米？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "二十减八是十二，十二除以二是六，三加六，九千米！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "分成标准部分和超出部分",
+            "分别计算，再相加"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "标准部分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再相加"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分成标准部分和超出部分，分别计算，再相加。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "3 千米以内 8 元，超出每千米 2 元",
+            "坐 10 千米要多少钱？"
+          ],
+          "fs": 52,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "8 + (10 − 3) × 2 = [r]22[/]（元）"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "八加十四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十二元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：还是这个出租车，坐十千米要多少钱？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "超出七千米，八加十四，二十二元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny city street corner; the yellow taxi drives away in the background; the bunny girl and the penguin stand on the sidewalk waving goodbye happily",
+      "action": "Both wave at the departing taxi, then turn to the camera smiling; the bunny girl speaks first, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "植树问题多画图，具体问题具体分析！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "这一单元，我全学会啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

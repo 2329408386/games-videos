@@ -1,0 +1,801 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "毫米、分米和千米",
+  "ep_title": "长度单位换算",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 毫米、分米和千米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy study corner at home in the evening with a warm desk lamp. The penguin sits at a small wooden desk with an open blank notebook and a pencil, scratching his head with the pencil, looking puzzled. The bunny girl stands beside the desk, leaning over to look, smiling kindly",
+      "action": "The penguin scratches his head with the pencil and sighs while talking. The bunny girl pats his shoulder and raises one finger as if sharing a secret trick.",
+      "lines": [
+        [
+          "墨",
+          "三米等于多少厘米？我老是添错零！",
+          {
+            "ctx": "苦恼、有点泄气"
+          }
+        ],
+        [
+          "柚",
+          "别急，我教你一句换算口诀。",
+          {
+            "ctx": "温柔、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_ladder",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "u0",
+          "type": "text",
+          "text": "米",
+          "x": 330,
+          "y": 330,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "u1",
+          "type": "text",
+          "text": "分米",
+          "x": 330,
+          "y": 530,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "u2",
+          "type": "text",
+          "text": "厘米",
+          "x": 330,
+          "y": 730,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "u3",
+          "type": "text",
+          "text": "毫米",
+          "x": 330,
+          "y": 930,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 395,
+          "x2": 330,
+          "y2": 465,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 595,
+          "x2": 330,
+          "y2": 665,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 795,
+          "x2": 330,
+          "y2": 865,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "10",
+          "x": 430,
+          "y": 430,
+          "size": 54,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "10",
+          "x": 430,
+          "y": 630,
+          "size": 54,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "10",
+          "x": 430,
+          "y": 830,
+          "size": 54,
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "b1",
+          "type": "arrow",
+          "x1": 620,
+          "y1": 340,
+          "x2": 620,
+          "y2": 710,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m1",
+          "type": "text",
+          "text": "100",
+          "x": 710,
+          "y": 530,
+          "size": 58,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b2",
+          "type": "arrow",
+          "x1": 830,
+          "y1": 340,
+          "x2": 830,
+          "y2": 910,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "text": "1000",
+          "x": 925,
+          "y": 630,
+          "size": 58,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "u0"
+        },
+        {
+          "at": 0.1,
+          "do": "show",
+          "obj": "u1"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "u2"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "u3"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "delay": 0.6,
+          "do": "show",
+          "obj": "a3"
+        },
+        {
+          "at": [
+            0,
+            "相邻"
+          ],
+          "delay": 0.6,
+          "do": "show",
+          "obj": "n3"
+        },
+        {
+          "at": [
+            1,
+            "隔一个"
+          ],
+          "do": "show",
+          "obj": "b1"
+        },
+        {
+          "at": [
+            1,
+            "一百"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "隔两个"
+          ],
+          "do": "show",
+          "obj": "b2"
+        },
+        {
+          "at": [
+            1,
+            "一千"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "米、分米、厘米、毫米，相邻的两个，进率是十。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "隔一个，进率是一百；隔两个，进率是一千。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 72,
+          "lh": 150,
+          "lines": [
+            "3米 = ？厘米",
+            "米 → 厘米：隔一个，进率 100",
+            "3 × 100 = 300",
+            "3米 = [r]300[/]厘米"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "隔一个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添两个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三百厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "大单位换小单位，要添零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "米到厘米隔一个，进率一百，添两个零。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "三米就是三百厘米！",
+          {
+            "ctx": "恍然大悟，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_small",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 72,
+          "lh": 150,
+          "lines": [
+            "40毫米 = ？厘米",
+            "毫米 → 厘米：相邻，进率 10",
+            "4[u]0[/] → 去掉 1 个 0",
+            "40毫米 = [r]4[/]厘米"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "进率是十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "去掉"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，小单位换大单位，要去零。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "毫米换厘米，进率是十，去掉一个零。",
+          {
+            "ctx": "认真地跟着算"
+          }
+        ],
+        [
+          "柚",
+          "所以四十毫米等于四厘米。",
+          {
+            "ctx": "开心地肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 100,
+          "lines": [
+            "2分米 = 200厘米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二十厘米"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "二十厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "2分米 = [g]20[/]厘米"
+        },
+        {
+          "at": [
+            1,
+            "二十厘米"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "二十厘米"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我会了！二分米等于两百厘米！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，分米和厘米相邻，进率是十，是二十厘米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "换算口诀",
+          "build": true,
+          "lines": [
+            "大换小，要添 0",
+            "小换大，要去 0",
+            "几个 0，看进率"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大换小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小换大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几个零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住口诀：大换小，要添零；小换大，要去零；几个零，看进率。",
+          {
+            "ctx": "有节奏地念口诀"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "fs": 104,
+          "lines": [
+            "6分米 = ？毫米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "600毫米",
+          "x": 480,
+          "y": 880,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 880,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "六百毫米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "六百毫米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六分米等于多少毫米？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "分米到毫米隔一个，进率一百，是六百毫米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy study corner at home with the warm desk lamp. The penguin holds up his closed notebook proudly with both flippers, beaming; the bunny girl stands beside him clapping",
+      "action": "The bunny girl claps and talks happily, then the penguin hugs his notebook and cheers.",
+      "lines": [
+        [
+          "柚",
+          "大换小添零，小换大去零，你也记住了吧！",
+          {
+            "ctx": "开心地问观众"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们看看生活中的长度！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

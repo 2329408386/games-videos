@@ -1,0 +1,808 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "分数单位",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen table; a chocolate bar with four equal square pieces lies on a plate, three of the pieces are pushed a little apart; the penguin points at the three pieces, the bunny girl stands beside with a small notebook",
+      "action": "The penguin points at the chocolate pieces and scratches his head, then the bunny girl smiles and counts the pieces with her finger.",
+      "lines": [
+        [
+          "墨",
+          "四分之三块巧克力，到底是由什么组成的？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "数一数它里面有几个分数单位就知道啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "u",
+          "type": "text",
+          "text": "单位“1”",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 500,
+          "w": 880,
+          "h": 200,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 248,
+          "y": 730,
+          "lines": [
+            "[r]{1/4}[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 210
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "分数单位",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "表示其中一份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "四分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "分数单位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把单位一平均分成四份，表示其中一份的数是四分之一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "像这样的数，就叫做分数单位。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_count",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 440,
+          "w": 880,
+          "h": 200,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "f0",
+          "type": "math",
+          "x": 210,
+          "y": 660,
+          "lines": [
+            "{1/4}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "f1",
+          "type": "math",
+          "x": 430,
+          "y": 660,
+          "lines": [
+            "{1/4}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "f2",
+          "type": "math",
+          "x": 650,
+          "y": 660,
+          "lines": [
+            "{1/4}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "{3/4} 里有 3 个 {1/4}"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "四分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0.01
+        },
+        {
+          "at": [
+            1,
+            "一个"
+          ],
+          "do": "set",
+          "obj": "f0",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两个"
+          ],
+          "do": "set",
+          "obj": "f1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三个"
+          ],
+          "do": "set",
+          "obj": "f2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "分数单位"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四分之三的分数单位，也是四分之一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "一个、两个、三个，它有三个这样的分数单位！",
+          {
+            "ctx": "数着手指，兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "{5/8}"
+          ],
+          "fs": 150,
+          "lh": 300
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "分母 8 → 分数单位 [r]{1/8}[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "分子 5 → 有 5 个 {1/8}"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分数单位"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看分母就知道分数单位：八分之五的分数单位是八分之一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "分子是五，就有五个八分之一。",
+          {
+            "ctx": "明白了"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 450,
+          "w": 880,
+          "h": 200,
+          "cols": 5,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "{4/5} + [g]{1/5}[/] = 1"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "n",
+          "type": "math",
+          "x": 540,
+          "y": 1010,
+          "lines": [
+            "1 = 5 个 {1/5}"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "五个五分之一"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "再添一个"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            4
+          ],
+          "sfx": "pop",
+          "color": "#51cf66"
+        },
+        {
+          "at": [
+            1,
+            "就够了"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五分之四再添几个这样的分数单位，就等于一？",
+          {
+            "ctx": "思考"
+          }
+        ],
+        [
+          "柚",
+          "一里面有五个五分之一，再添一个就够了。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "{3/5} 的分数单位是 {1/3}"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 450,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "{3/5} 的分数单位是 [g]{1/5}[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 780,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "分数单位看分母",
+          "x": 540,
+          "y": 1040,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三分之一"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五分之一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五分之一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "看分母"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五分之三的分数单位，是三分之一！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，分数单位看分母，是五分之一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "把单位“1”平均分成若干份",
+            "表示其中一份的数叫分数单位",
+            "分母是几，分数单位就是几分之一",
+            "分子是几，就有几个分数单位"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分成若干份"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "叫分数单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：把单位一平均分成若干份，表示其中一份的数叫分数单位；分母定单位，分子定个数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "{7/9}"
+          ],
+          "fs": 130,
+          "lh": 260,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "分数单位 [r]{1/9}[/]，有 7 个"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "九分之一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九分之七的分数单位是多少？有几个？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "分数单位是九分之一，有七个！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table; the chocolate bar pieces are lined up one by one on the plate; the bunny girl and the penguin each hold one chocolate piece and smile",
+      "action": "The bunny girl holds up one chocolate piece and speaks, then the penguin nods and raises his piece happily.",
+      "lines": [
+        [
+          "柚",
+          "分母定分数单位，分子告诉我们有几个！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，认识真分数和假分数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

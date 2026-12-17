@@ -11,12 +11,21 @@
   - 文生图：`POST /images/generations`，模型 agnes-image-2.5-flash，720x1280。
   - 视频：`POST /videos`，查询用 `GET /videos/{id}`，完成后视频地址在 `metadata.url`。
   - 视频参数：`mode=keyframe` 加 `first_frame` 是图生视频；`seconds` 是 "4"–"12" 的字符串；`size` 只能是 "720P"；`aspect_ratio` 用 "9:16"（**keyframe 模式不能带 aspect_ratio**，2026-11-26 起接口报 400；agnes.py 已自动去掉，输出 720x1260 跟随首帧）。
+  - 本机 mihomo 是 TUN 全局模式（clash-update-sub 每天 04:36 强制 mode=global），代理出口连 api.agnes-ai.cn 报
+    `SSL: WRONG_VERSION_NUMBER`（2026-12-02 起）。`.env` 写 `AGNES_DIRECT_HOSTS=agnes-ai.cn`，agnes.py 对这些域名用阿里 DoH
+    解析真实 IP、绑 eth0 直连，其余流量照旧走代理；不要去改 mihomo 配置。
+    shell 环境带 `HTTPS_PROXY=127.0.0.1:7890` 时 urllib 会先连代理、直连补丁失效（同样报 WRONG_VERSION_NUMBER，2026-12-03）：agnes.py 已自动把直连域名加进 no_proxy。
+    shell 环境还带 `ALL_PROXY=socks5://…` 时，faster-whisper 加载模型会让 huggingface 联网检查、报缺 socksio（2026-12-03）：
+    kp3d 的 ASR 直接失败；build_ai 的 speechscan 失败不报错，但整课环境音变成 0/N（看合成日志“环境音：x/N”）。
+    两处调用已去掉 all_proxy 并设 HF_HUB_OFFLINE=1（模型在 ~/.cache/huggingface）。
   - 免费通道经常返回 video_queue_full，脚本每 45 秒自动重试。
   - 每个镜头约 4 分钟。一课 26 个镜头，单账号约 2 小时。
   - 结果按请求 hash 缓存在 `<课>/.cache/gen/`，任何模型生成过的都会复用。
 - 分镜：`<课>/shots.json`——`style`/`video_style` 统一画风，`cast` 是固定角色描述（保证各镜头人物一致，
   用 `{han}` 这类占位引用），`shots[]` 每个镜头 `at`（句序号+词 或 秒；负数=距结尾）、`clip`(5/10 秒)、
   `image`（首帧图提示词）、`motion`（运动提示词）；单个镜头可写 `image_style` 覆盖统一画风（如室内课里的户外自然镜头）。画面里不出现文字。儿童服装要得体、不露腰。
+  文生图审核：提示词含 “Tibet/Tibetan” 会被整课拒绝（六下《藏戏》，2026-12-04），改写 “Xizang plateau / Zang opera / Zang monk” 可过；
+  泛泛的 “Soldiers standing solemnly” 也可能被拒，写具体（服装、地点、动作）。
 - 出片：`python3 engine/build_ai.py <课目录>`；`--images` 只出首帧图 + 联系表（先检查再花钱生成视频）；
   `--no-video` 用首帧图慢推占位预览节奏；`--regen id1,id2` 重做镜头；`--regen-video id` 只重做视频；`--wait-quota` 额度不足或排队时自动等待重试（批量时都加上）。
 - 合成临时文件：`<课>/.cache/ai_build` 是指向 `/root/data/disk/gv-build/<学科>/<册>/<课>` 的软链接（系统盘紧张，新课也要这样建）。
@@ -67,9 +76,11 @@
   每个 key 同时跑 2 个任务（AGNES_WORKERS=2），多开 key 也能提速；同一用户的多个 key 不要叠加（会一起被限流）。
   提交闸门跨进程共享（`/run/lock/agnes_gate_<keyhash>` + flock，2026-11-22），可以同时开 2 个生成进程（gen.sh + gen2.sh 共用队列）：
   课小、镜头少于“key 数 × 2”时单进程大部分账号空闲。生成和合成一直是并行的（生成完一课立刻开始下一课，合成在另一条队列里串行）。
-  **夜间不限流（0–6 点）**：提交间隔 `AGNES_NIGHT_INTERVAL=30` 秒、每个 key 并发 `AGNES_NIGHT_WORKERS=4`（试过 10 秒 / 8 并发：头一小时 113 个镜头，之后被全账号限流到每小时十几个，2026-11-23 下调）；这两个值每次现读 .env，改了不用重启；白天 90 秒、并发 `AGNES_WORKERS=3`。
-  并发上限是跨进程的槽位锁（`/run/lock/agnes_slot_<keyhash>_<i>`，`agnes.slot`），`--wait-quota` 时镜头按空闲槽位动态分配账号；
-  到点自动切换，不用重启（2026-11-22）。
+  **夜间策略已取消（2026-12-03 用户要求全天同一策略）**：`.env` 里 `AGNES_NIGHT_HOURS=0-0`（没有夜间时段），
+  `AGNES_NIGHT_INTERVAL=90`、`AGNES_NIGHT_WORKERS=3` 也改成和白天一样（已在跑的旧进程现读这两个值）。全天提交间隔 90 秒、每个 key 并发 `AGNES_WORKERS=3`。
+  并发上限是跨进程的槽位锁（`/run/lock/agnes_slot_<keyhash>_<i>`，`agnes.slot`），`--wait-quota` 时镜头按空闲槽位动态分配账号。
+  **插队**：进程带环境变量 `AGNES_PRIORITY=1` 运行时，在 /run/lock 写 `agnes_prio_<pid>`，其他进程不再占新槽（已占的做完才放），
+  优先进程独占全部账号；进程退出自动恢复（2026-12-02 加；已在跑的旧进程要重启才认，build_ai 有断点续跑，重启不浪费）。
 
 下面的 SVG 动画流程（scene.html + build.py 渲染）保留作备用，横屏也暂不做。
 
@@ -86,9 +97,39 @@
 - 出片：`python3 engine/kp3d/build_kp3d.py <目录> --ep N [--images | --gen-only] [--regen id] [--regen-video id]`。
   生成后自动用 `.venv-asr` 转写打“台词吻合度”（<0.6 提示重做；ASR 常把同音字认错，要人工看是不是真的念错/漏句），
   并出 `contact_videos.png`。临时文件在 `/root/data/disk/gv-build/知识点3d/`。输出 `output/知识点/<学科>/<册>/<目录名>_<集><标题>_3D竖屏.mp4`。
-- 封面：出片后自动生成 `<视频名>_封面.png`（片头镜头首帧 + 课名/集名/要点词，标题在 3:4 安全区），并嵌进 mp4 当缩略图。补做：`python3 engine/kp3d/cover.py --all`；穿越集等用 ep 配置的 `cover_shot` 换背景镜头，`cover_keys` 指定要点词。
+- **不做封面（2026-12-03 用户要求）**：只出视频，build_kp3d 不再生成 `_封面.png`；NAS 上原有 33 张封面已删。`engine/kp3d/cover.py` 留着备用，别再自动调用。
 - 一集 9–15 个镜头，约 70–130 秒；一课 1–2 集（西沙=字词/词句两集），园地按专题一集一个知识点。
 - 知识内容逐字取自 `source.md`（用户给的资料转录），串场台词可以自由写。
+
+## 数学知识点视频（`engine/kpmath/`，2026-12-06 起）
+用户定的：**3D 情境（柚柚/墨点儿，Agnes）+ 程序化精确动画演示**（math.js：pie/rect/frac/text/mark/board/arrow，步骤按台词逐字时刻触发），一集一个知识点。
+- 脚本 `knowledge/数学/<册>/<NN>-<知识点>/epN_math.json`（beats：3d / anim；lines 第三项 `{"ctx":"语气"}`；3d 镜头写死 `clip` 才能复用已生成视频）。
+- **配音：视频模型原生对白 + 画中画**（2026-12-07 用户定；edge、千问 TTS 都嫌不自然，语文 kp3d 的原生对白才自然）。
+  每段台词按 ≤38 字分组，每组生成一个 3D 配音镜头（两人坐在教室书桌后对镜头说，共用一张首帧图）：3d beat 整屏播放，
+  anim beat 缩成底部画中画小窗（PIP 480×340，取景中心 PIP_CROP_Y=0.5），动画整体缩到 0.9 上移让位，小窗上沿名牌显示谁在说。
+  `engine/align_asr.py`（faster-whisper）对齐逐字时刻 → 动画步骤照常卡词；镜头按说话区间裁切后首尾相接；吻合度 <0.75 提示 `--regen-video <beat>_v<k>`。
+  数字用 `say` 换汉字（写2→写二）。字幕 58 号、每行 16 字，最多两行，免得压住小窗。tts.py 的千问后端（qwen:<模型>:<音色>）留作备用。
+- 出片：`python3 engine/kpmath/build_kpmath.py <目录> --ep N [--stills | --images | --no-3d]`；输出 `output/知识点/数学/<册>/<目录>_<集><标题>_竖屏.mp4`。
+- 批量：`setsid nohup python3 -u engine/kpmath/run_queue.py <册或单元目录…> --gen 4 > /root/data/disk/logs/<名>.log 2>&1 < /dev/null &`
+  （4 集并行生成、串行合成；**多个单元写进同一个 run_queue，别同时开多条队列**：2026-12-08 三条队列=3 路合成+11 路生成把 8GB 机器 OOM，内核杀进程连带 ttyd-tmux 整组被杀、白停 4 小时。长队列用 `systemd-run --unit=kpmath-xx --collect --working-directory=… /bin/bash -c "exec python3 -u engine/kpmath/run_queue.py … >> log 2>&1"` 独立成服务，不受终端服务连坐；已出片/已推 NAS 的集跳过；每集日志 `/root/data/disk/logs/kpmath/`，结尾汇总低吻合度镜头）。
+- **教材来源**：三上起按用户 NAS `原始物料/数学/<册>/` 的 PDF 知识点总结做（新人教版内容，用户指定，优先于上面“数学北师大版”）。
+  一个小知识点一集；每个单元目录的 source.md 是 PDF 转录 + 分集表，清单见 `knowledge/数学/<册>/知识点清单.md`。
+  编写说明（给子代理）：标题牌 “三上数学 · <单元>”，title_tag “三年级上册 · 数学”；台词里的数字写汉字；画面内容放在 y 230–1230。
+  2026-12-07 修：① Agnes 返回 `upload_failed` 的任务会从 meta 清掉并重新提交（以前留在缓存里，每次续跑都读到同一失败结果）；
+  ② `align_asr.py` 带原文提示时 whisper 偶尔整段不出字，覆盖率 <75% 会去掉提示再转一次（以前把好镜头误判为 0 分而白白重做）；
+  ③ 对齐缓存键带视频大小+修改时间（以前 `--regen-video` 后仍用旧时间戳）；④ 生成后吻合度 <0.4 的镜头自动重做，最多两轮。
+  四下新增组件（2026-12-08）：vadd 小数加减竖式、cubes 小正方体立体、grid 方格纸、bars 横向/折断线/斜线条纹、items 鸡兔（lift 抬脚），用法见 math.js 开头注释。
+  2026-12-10 修：同单元几集并行生成时会同时生成同一张课桌首帧图、互相覆盖，先提交的配音镜头合成时 hash 对不上被全部重做；`agnes.image` 已加文件锁（`<图>.png.lock`）。
+  二上新增 compass 方向盘（东南西北，2026-12-10）。
+  五上新增（2026-12-11）：vmul/lmul/vdiv 的数可带小数点（点不占列，rd 积的小数点、qd 商的小数点、vdiv padA 补 0），items kind tree 树、color 改球/树颜色。
+  一上/一下/五下/六下新增（2026-12-13）：split 分合图、counter 计数器、cylnet 圆柱展开、tank 水槽、balance 天平、plot 坐标图（inv 反比例）、solid cone、items stick/bundle/coin/note。
+  已完成册的 gv-build/知识点数学/<册> 移到系统盘 /root/gv-archive/知识点数学/数学/<册>，原位置是软链接（数据盘 50G 不够）。
+  二下新增（2026-12-13）：clock 秒针 sec、hl+hk 涂刻度；abacus 算盘。数据盘满过两次：完成的册删 gv-build/知识点数学/<册>/*/ep*/{stills,mix.wav,voice.wav} 和 anim/（可重建，不删 gen）。
+  六上新增（2026-12-12）：math 行内分数 {3/4}（[r]{3/10}[/] 上色，lh≥fs×2）、circcut 圆切拼长方形、numline 数轴。
+  五上 PDF ④“除以大于0的数商变小”是错的（应为大于1），source.md 已标勘误。build_kp3d.cast_ok 偶发握手超时会重试（2026-12-10 二上两集因此失败）。
+  三下新增组件（2026-12-09）：vdiv 除法竖式（厂字形，逐位商/乘/减/落）、clock 钟面（inner 内圈 13–0）、任何对象 spin 旋转 / sx 水平镜像、items pinwheel 风车。
+  三下 PDF 是新版教材（分数已移到三上）：旧三下《认识分数》样片已移到 `knowledge/数学/_样片/`（NAS 上那集保留）。
+  图形比例要对：圆柱主视/侧视是明显的长方形（solid 圆柱 `hr` 设 1.5，视图长方形 110×165，俯视圆直径与长方形宽一致）。
 
 ## 旧版知识点视频（备用：卡通 SVG + 课文实拍虚化底）
 - 源：`/root/candy/games/knowledge/<册>知识点/NN-课题.md` → 复制成 `knowledge/<学科>/<册>/<NN>-<课题>/source.md`；
@@ -112,6 +153,8 @@
   记录在 `output/.pushed.tsv`，日志在 `/root/data/disk/logs/push_nas.log`。只推修改超过 5 分钟的文件；`--dry-run` / `--keep` / `PUSH_ONLY=子路径:…` / `PUSH_EXCLUDE=通配`。
   push-nas.service 不设排除，所有册出片后自动推送（合成中的文件 mtime 一直在变，5 分钟门槛会跳过）。重做已推送的课，新成片 sha 不同会覆盖 NAS 旧版。
 - UGOS 的 rsync / sftp 不认 ssh 传来的 `/volume1/...` 路径，所以脚本用 `ssh nas "cat > x.part && mv"` 流式写入。跨境大约 200KB/s。
+  单条 TCP 晚高峰会掉到约 25KB/s（2026-12-05，丢包限速；Tailscale 已是直连）：push_nas.sh 对 >16MB 的文件分 4MB 块、8 条独立 ssh 连接并行上传
+  （不复用 ControlMaster），块存在 NAS 的 `.<文件名>.chunks/`，断点续传，到齐后在 NAS 上拼回再 sha256 校验；6 路实测合计约 135KB/s。`PUSH_PAR` 调并行数。
 - **中间产物也推到 NAS（2026-12-02 起）**：systemd `push-cache.timer`（每 30 分钟）调用 `engine/push_cache.sh`，把各课 `.cache`
   （gen 镜头、tts、ai_build、联系表、mix.wav、日志，软链接指向的数据盘文件也算）打成 `<时间>_<gen|tts|ai_build|misc>.tar.zst`
   推到 `/volume1/教学视频/中间产物/<学科>/<册>/<课>/`，sha256 一致后删本地。条件：成片已被 push_nas.sh 推走、

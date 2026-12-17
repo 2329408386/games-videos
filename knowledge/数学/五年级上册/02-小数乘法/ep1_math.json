@@ -1,0 +1,944 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "小数乘整数",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A small stationery and toy shop with colorful kites hanging on the wall. The penguin points up at a bright kite, the bunny girl holds a small coin purse",
+      "action": "The penguin points at the kites and asks excitedly; the bunny girl opens her coin purse and smiles thoughtfully.",
+      "lines": [
+        [
+          "墨",
+          "一个风筝三点五元，买三个要多少钱？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "这是小数乘整数，我们换个思路来想。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_jiao",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "3.5元 × 3 = ？",
+          "x": 540,
+          "y": 330,
+          "size": 76,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "3.5元 = [o]35角[/]",
+            "35 × 3 = [r]105[/]（角）",
+            "105角 = [r]10.5元[/]"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 900,
+          "x2": 540,
+          "y2": 1010,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "一共 10.5 元",
+          "x": 540,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三十五角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百零五角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十点五元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十点五元"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三点五元是三十五角，三十五乘三得一百零五角。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "一百零五角，就是十点五元！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_vmul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 560,
+          "a": "3.5",
+          "b": "3",
+          "res": "10.5",
+          "fs": 110,
+          "cw": 96,
+          "carries": {
+            "1": "1"
+          }
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "先按 35 × 3 算",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "因数 1 位小数 → 积 1 位小数",
+          "x": 540,
+          "y": 1000,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 740,
+          "y1": 830,
+          "x2": 640,
+          "y2": 830,
+          "hidden": true,
+          "color": "#e03131"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            0,
+            "三十五乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三十五乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.25,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三十五乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.5,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三十五乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "delay": 0.3,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一位小数"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            2,
+            "数一位"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            2,
+            "点上"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十点五"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 0.9
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "竖式里先不看小数点，按三十五乘三来算。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "得一百零五。因数有一位小数，积也要一位。",
+          {
+            "ctx": "强调“一位”"
+          }
+        ],
+        [
+          "墨",
+          "从右往左数一位，点上小数点：十点五！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "3.5 [r]×10[/] → 35",
+            "35 × 3 = 105",
+            "105 [b]÷10[/] → 10.5"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先扩大，再缩回来",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "积也"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "除以十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "十点五",
+            0
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "为什么能先不看小数点呀？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "三点五乘十变成三十五，积也跟着乘了十。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "柚",
+          "所以再把一百零五除以十，就是十点五。",
+          {
+            "ctx": "清楚地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 540,
+          "a": "1.25",
+          "b": "3",
+          "res": "3.75",
+          "fs": 110,
+          "cw": 96,
+          "carries": {
+            "1": "1"
+          }
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "37.5",
+          "x": 540,
+          "y": 960,
+          "size": 96,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 760,
+          "y": 960,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "1.25 有 2 位小数 → 积也 2 位",
+          "x": 540,
+          "y": 1110,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 700,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.24,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            2,
+            "三点七五"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "三点七五"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            2,
+            "三点七五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "三点七五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一点二五乘三，我算出三十七点五！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，一点二五有两位小数，积也要两位。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "从右往左数两位，是三点七五。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 540,
+          "a": "2.06",
+          "b": "4",
+          "res": "8.24",
+          "fs": 110,
+          "cw": 96,
+          "carries": {
+            "1": "2"
+          }
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "再来一题",
+          "x": 540,
+          "y": 290,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "206 × 4 = 824",
+          "x": 540,
+          "y": 1000,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 700,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "八百二十四"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "八百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.24,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "点两位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八点二四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：二点零六乘四。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "墨",
+          "二百零六乘四得八百二十四，点两位，八点二四！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 先按整数乘法算出积",
+            "② 因数有几位小数，",
+            "　 就从积的右边数出几位",
+            "③ 点上小数点"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "几位小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "数出几位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "点上"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先按整数乘；因数有几位小数，就从积的右边数出几位，点上小数点。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "x": 540,
+          "y": 560,
+          "a": "4.6",
+          "b": "7",
+          "res": "32.2",
+          "fs": 110,
+          "cw": 96,
+          "carries": {
+            "1": "4"
+          },
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 760,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "三百二十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "delay": 0.0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三百二十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "delay": 0.12,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三百二十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "delay": 0.24,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三十二点二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "rd",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三十二点二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四点六乘七，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十六乘七得三百二十二，积是三十二点二！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 760
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same stationery shop. The penguin happily holds three colorful kites, the bunny girl stands beside him smiling at the camera",
+      "action": "The penguin lifts the kites happily and talks, then the bunny girl smiles and nods.",
+      "lines": [
+        [
+          "墨",
+          "先按整数乘，再数小数位，真简单！",
+          {
+            "ctx": "开心得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来算小数乘小数。",
+          {
+            "ctx": "温柔地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

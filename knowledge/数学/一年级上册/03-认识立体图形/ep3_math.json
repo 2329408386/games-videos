@@ -1,0 +1,1055 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "认识立体图形",
+  "ep_title": "立体图形的拼摆",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 认识立体图形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy playroom carpet; colorful wooden toy blocks (cubes and long rectangular blocks) are stacked into a small house shape; the penguin proudly puts the last block on top, the bunny girl kneels beside it",
+      "action": "The penguin places the last block and raises his flippers proudly; the bunny girl leans to look at the house from the side and from behind.",
+      "lines": [
+        [
+          "墨",
+          "我用积木，搭了一座小房子！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "我们看看用了几块积木。",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_build",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ]
+          ],
+          "u": 120,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 520.0,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "u": 120,
+          "color": "#74c0fc",
+          "x": 540.0,
+          "y": 560.0,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "像小火车",
+          "x": 540,
+          "y": 820,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "像小台阶",
+          "x": 540,
+          "y": 900,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "正方体能拼出不同的形状",
+          "x": 540,
+          "y": 290,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不同的形状"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "排成一排"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小火车"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            2,
+            "台阶"
+          ],
+          "do": "hide",
+          "obj": "a"
+        },
+        {
+          "at": [
+            2,
+            "台阶"
+          ],
+          "do": "hide",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            2,
+            "台阶"
+          ],
+          "do": "show",
+          "obj": "b",
+          "delay": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "台阶"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "正方体可以拼出不同的形状。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "排成一排，像小火车！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "还能搭成小台阶。"
+        ]
+      ]
+    },
+    {
+      "id": "03_hidden",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "full",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "u": 110,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 840.0
+        },
+        {
+          "id": "hid",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "u": 110,
+          "color": "#ffe066",
+          "x": 485.0,
+          "y": 895.0,
+          "hidden": true
+        },
+        {
+          "id": "bot",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "u": 110,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 895.0,
+          "hidden": true
+        },
+        {
+          "id": "top",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "u": 110,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 575.0,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "看到7块",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 780,
+          "y": 290,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "一共8块",
+          "x": 540,
+          "y": 1080,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "七块"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "藏着"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "藏着"
+          ],
+          "do": "hide",
+          "obj": "full",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "藏着"
+          ],
+          "do": "show",
+          "obj": "top",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "藏着"
+          ],
+          "do": "show",
+          "obj": "bot",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "藏着"
+          ],
+          "do": "show",
+          "obj": "hid",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "一块"
+          ],
+          "do": "pulse",
+          "obj": "hid",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "八块"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我数了，一共七块！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "把上面拿开，后面下面还藏着一块！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "墨",
+          "原来是八块！要多角度看。",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_cuboid",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c1",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "u": 150,
+          "color": "#ffa94d",
+          "x": 260.0,
+          "y": 560.0
+        },
+        {
+          "id": "c2",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "u": 150,
+          "color": "#ffa94d",
+          "x": 820.0,
+          "y": 560.0
+        },
+        {
+          "id": "cb",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "u": 150,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 560.0,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "拼成了长方体",
+          "x": 540,
+          "y": 880,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拼在一起"
+          ],
+          "do": "move",
+          "obj": "c1",
+          "x": 465.0,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "拼在一起"
+          ],
+          "do": "move",
+          "obj": "c2",
+          "x": 615.0,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "变成"
+          ],
+          "do": "show",
+          "obj": "cb",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "变成"
+          ],
+          "do": "hide",
+          "obj": "c1",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "变成"
+          ],
+          "do": "hide",
+          "obj": "c2",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "长方体"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两个一样的正方体，拼在一起。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "变成了一个长方体！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_cyl",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "y0",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 220,
+          "hr": 0.35,
+          "color": "#63e6be",
+          "x": 540,
+          "y": 760
+        },
+        {
+          "id": "y1",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 220,
+          "hr": 0.35,
+          "color": "#74c0fc",
+          "x": 240,
+          "y": 430
+        },
+        {
+          "id": "y2",
+          "type": "solid",
+          "kind": "cylinder",
+          "size": 220,
+          "hr": 0.35,
+          "color": "#ffa94d",
+          "x": 840,
+          "y": 430
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "拼成一个大圆柱",
+          "x": 540,
+          "y": 1000,
+          "size": 66,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个一个"
+          ],
+          "do": "move",
+          "obj": "y1",
+          "x": 540,
+          "y": 683.0,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "摞起来"
+          ],
+          "do": "move",
+          "obj": "y2",
+          "x": 540,
+          "y": 606.0,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "大圆柱"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "高高的"
+          ],
+          "do": "pulse",
+          "obj": "y1"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小圆柱，一个一个摞起来。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "变成一个高高的大圆柱！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "长方体、正方体能拼出不同形状。",
+            "有的地方看不到，",
+            "要从多个角度观察。",
+            "小圆柱能拼成大圆柱。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "拼好的"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "看不到"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "多角度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大圆柱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：拼好的积木，有的地方看不到，要多角度观察。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "小圆柱还能拼成大圆柱。"
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1060,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "u": 110,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 800.0
+        },
+        {
+          "id": "qh",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "u": 110,
+          "color": "#ffe066",
+          "x": 485.0,
+          "y": 855.0,
+          "hidden": true
+        },
+        {
+          "id": "qb",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "u": 110,
+          "color": "#ffa94d",
+          "x": 540.0,
+          "y": 855.0,
+          "hidden": true
+        },
+        {
+          "id": "qt",
+          "type": "cubes",
+          "cells": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "u": 110,
+          "color": "#ffa94d",
+          "x": 485.0,
+          "y": 565.0,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "5块",
+          "x": 540,
+          "y": 1060,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "下面"
+          ],
+          "do": "hide",
+          "obj": "q",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "下面"
+          ],
+          "do": "show",
+          "obj": "qt",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "下面"
+          ],
+          "do": "show",
+          "obj": "qb",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "下面"
+          ],
+          "do": "show",
+          "obj": "qh",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "还有一块"
+          ],
+          "do": "pulse",
+          "obj": "qh",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五块"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五块"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这堆积木，一共几块？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "上面那块下面还有一块，五块！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy playroom carpet with the toy block house; the bunny girl and the penguin walk around the house looking at it from different sides",
+      "action": "The penguin peeks at the house from behind and gives a thumbs up; the bunny girl waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "多换几个角度，才看得清楚！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一单元，认识十一到二十！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

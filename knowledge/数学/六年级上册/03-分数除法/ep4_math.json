@@ -1,0 +1,725 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数除法",
+  "ep_title": "商与被除数的大小关系",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; the penguin stands at a green chalkboard with a confident face, holding a piece of chalk up high; the bunny girl stands beside him shaking her head gently with a smile",
+      "action": "The penguin puffs up his chest and speaks proudly, then the bunny girl wags her finger playfully and smiles.",
+      "lines": [
+        [
+          "墨",
+          "除法嘛，越除越小，对吧？",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不一定！除以一个分数，商还可能变大呢。",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_cmp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "12 ÷ 3 = 4　　[g]商 < 12[/]",
+            "12 ÷ 1 = 12　　[b]商 = 12[/]",
+            "12 ÷ {1/3} = 36　　[r]商 > 12[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 220
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二除以三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十二除以一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十二除以三等于四，十二除以一还是十二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "十二除以三分之一，等于三十六，商变大了！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 440,
+          "w": 600,
+          "h": 170,
+          "cols": 3,
+          "rows": 1
+        },
+        {
+          "id": "one",
+          "type": "text",
+          "text": "1",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "1 里面有 3 个 {1/3}",
+            "12 里面有 36 个 {1/3}"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三个三分之一"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "hold": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三个三分之一"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "parts": [
+            1
+          ],
+          "hold": 0.5,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三个三分之一"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "parts": [
+            2
+          ],
+          "hold": 0.5,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三个三分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十六个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "除法怎么会越除越大呢？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "一里面有三个三分之一，十二里面就有三十六个。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "被除数不为 0 时",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "rows": [
+            [
+              "除数",
+              "商"
+            ],
+            [
+              "大于 1",
+              "商 < 被除数"
+            ],
+            [
+              "等于 1",
+              "商 = 被除数"
+            ],
+            [
+              "小于 1",
+              "商 > 被除数"
+            ]
+          ],
+          "cw": [
+            320,
+            480
+          ],
+          "rh": 130,
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于一"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "被除数不是零时，除数大于一，商比被除数小；",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "除数等于一，商等于被除数；除数小于一，商比被除数大。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "{4/5} ÷ {5/4}  商一定变大？"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 580,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "{5/4} > 1",
+            "{4/5} ÷ {5/4} = {16/25} < {4/5}"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一定变大"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "看清楚"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "变小"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四分之五是分数，除以它商一定变大！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "看清楚，四分之五大于一，商反而变小。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 460,
+          "lines": [
+            "{3/7} ÷ {2/3} > {3/7}"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "{3/7} ÷ {3/2} < {3/7}"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大于被除数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于被除数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "除以三分之二，它小于一，商就大于被除数。",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "除以二分之三，它大于一，商就小于被除数。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "被除数不为0时：",
+            "除以大于1的数，商<被除数",
+            "除以1，商=被除数",
+            "除以小于1的数，商>被除数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小于一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：除以大于一的数，商变小；除以一，商不变；除以小于一的数，商变大。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "25 ÷ {5/6} ○ 25"
+          ],
+          "fs": 100,
+          "lh": 210,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "25 ÷ {5/6} > 25"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ex",
+          "type": "text",
+          "text": "25 ÷ 5/6 = 30",
+          "x": 540,
+          "y": 1060,
+          "size": 52,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "大于"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三十"
+          ],
+          "do": "show",
+          "obj": "ex"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十五除以六分之五，和二十五比，谁大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "六分之五小于一，商大于二十五，是三十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom; the penguin and the bunny girl stand in front of the chalkboard giving each other a high five",
+      "action": "The two friends give a high five, the bunny girl speaks, then the penguin nods and cheers.",
+      "lines": [
+        [
+          "柚",
+          "看除数和一比大小，就知道商变大还是变小。",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学分数除法解决问题！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

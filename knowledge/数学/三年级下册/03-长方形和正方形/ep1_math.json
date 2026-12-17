@@ -1,0 +1,1094 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "长方形和正方形",
+  "ep_title": "认识多边形",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 长方形和正方形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. On a wooden desk, colorful plastic sticks are laid out flat to form a triangle, a four-sided shape and a five-sided shape. The penguin points at the stick shapes proudly; the bunny girl sits beside him smiling",
+      "action": "The penguin adds one more stick to close a shape and talks proudly. Then the bunny girl smiles and points at each shape.",
+      "lines": [
+        [
+          "墨",
+          "我用小棒摆了好多图形，它们都叫什么呀？",
+          {
+            "ctx": "好奇又得意"
+          }
+        ],
+        [
+          "柚",
+          "这些都是多边形，我们一起来认识吧！",
+          {
+            "ctx": "温柔地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一些线段首尾顺次连接，围成一个封闭图形，",
+          {
+            "ctx": "耐心讲解，一边比划"
+          }
+        ],
+        [
+          "柚",
+          "这样的图形就叫作多边形。",
+          {
+            "ctx": "加重“多边形”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "什么是多边形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 700,
+          "pts": [
+            [
+              0.0,
+              -270.0
+            ],
+            [
+              256.8,
+              -83.4
+            ],
+            [
+              158.7,
+              218.4
+            ],
+            [
+              -158.7,
+              218.4
+            ],
+            [
+              -256.8,
+              -83.4
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44",
+          "k": 0
+        },
+        {
+          "id": "st",
+          "type": "text",
+          "text": "●",
+          "x": 540,
+          "y": 430,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "封闭图形 → 多边形",
+          "x": 540,
+          "y": 1110,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "st",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "首尾"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "dur": 3.0,
+          "e": "lin",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "封闭图形"
+          ],
+          "do": "pulse",
+          "obj": "p",
+          "hold": 1.0,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "多边形"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_name",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "多边形有几条边，就叫几边形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四条边是四边形，五条边是五边形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "六条边是六边形，三条边就是三角形！",
+          {
+            "ctx": "抢着说，很开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "几边形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p3",
+          "type": "poly",
+          "x": 300,
+          "y": 540,
+          "pts": [
+            [
+              0.0,
+              -150.0
+            ],
+            [
+              129.9,
+              75.0
+            ],
+            [
+              -129.9,
+              75.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "np3",
+          "type": "text",
+          "text": "三角形",
+          "x": 300,
+          "y": 730,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "p4",
+          "type": "poly",
+          "x": 780,
+          "y": 540,
+          "pts": [
+            [
+              -150,
+              -110
+            ],
+            [
+              120,
+              -140
+            ],
+            [
+              150,
+              120
+            ],
+            [
+              -130,
+              110
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "np4",
+          "type": "text",
+          "text": "四边形",
+          "x": 780,
+          "y": 730,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "p5",
+          "type": "poly",
+          "x": 300,
+          "y": 920,
+          "pts": [
+            [
+              0.0,
+              -145.0
+            ],
+            [
+              137.9,
+              -44.8
+            ],
+            [
+              85.2,
+              117.3
+            ],
+            [
+              -85.2,
+              117.3
+            ],
+            [
+              -137.9,
+              -44.8
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "np5",
+          "type": "text",
+          "text": "五边形",
+          "x": 300,
+          "y": 1110,
+          "size": 56,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "p6",
+          "type": "poly",
+          "x": 780,
+          "y": 920,
+          "pts": [
+            [
+              72.5,
+              -125.6
+            ],
+            [
+              145.0,
+              -0.0
+            ],
+            [
+              72.5,
+              125.6
+            ],
+            [
+              -72.5,
+              125.6
+            ],
+            [
+              -145.0,
+              0.0
+            ],
+            [
+              -72.5,
+              -125.6
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "np6",
+          "type": "text",
+          "text": "六边形",
+          "x": 780,
+          "y": 1110,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1,
+            "四条边"
+          ],
+          "do": "pulse",
+          "obj": "p4",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "四边形"
+          ],
+          "do": "show",
+          "obj": "np4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五条边"
+          ],
+          "do": "pulse",
+          "obj": "p5",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "五边形"
+          ],
+          "do": "show",
+          "obj": "np5",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六条边"
+          ],
+          "do": "pulse",
+          "obj": "p6",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "六边形"
+          ],
+          "do": "show",
+          "obj": "np6",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三条边"
+          ],
+          "do": "pulse",
+          "obj": "p3",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "三角形"
+          ],
+          "do": "show",
+          "obj": "np3",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_count",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个拐弯的图形，是几边形呢？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "来数数它的边：一、二、三、四、五、六。",
+          {
+            "ctx": "一条一条慢慢数"
+          }
+        ],
+        [
+          "墨",
+          "六条边，是六边形！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "数一数边",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 320,
+          "y": 420,
+          "pts": [
+            [
+              0,
+              0
+            ],
+            [
+              220,
+              0
+            ],
+            [
+              220,
+              220
+            ],
+            [
+              440,
+              220
+            ],
+            [
+              440,
+              440
+            ],
+            [
+              0,
+              440
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c"
+        },
+        {
+          "id": "c0",
+          "type": "text",
+          "text": "1",
+          "x": 430,
+          "y": 376.0,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "2",
+          "x": 584.0,
+          "y": 530,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "3",
+          "x": 650,
+          "y": 596.0,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "text": "4",
+          "x": 804.0,
+          "y": 750,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "text": "5",
+          "x": 540,
+          "y": 904.0,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c5",
+          "type": "text",
+          "text": "6",
+          "x": 276.0,
+          "y": 640,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "六边形",
+          "x": 540,
+          "y": 1080,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "c0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "c1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "c3",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "五"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五"
+          ],
+          "do": "show",
+          "obj": "c4",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "六"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "e5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六"
+          ],
+          "do": "show",
+          "obj": "c5",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "六边形"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "缺了个口的三角形，也是多边形吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "没有封闭，不是多边形。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "圆是曲线围成的，也不是多边形。",
+          {
+            "ctx": "耐心解释"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "是多边形吗？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tr",
+          "type": "poly",
+          "x": 290,
+          "y": 640,
+          "pts": [
+            [
+              0.0,
+              -170.0
+            ],
+            [
+              147.2,
+              85.0
+            ],
+            [
+              -147.2,
+              85.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6",
+          "k": 0.86
+        },
+        {
+          "id": "c",
+          "type": "pie",
+          "x": 790,
+          "y": 650,
+          "r": 150
+        },
+        {
+          "id": "no1",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "no2",
+          "type": "mark",
+          "kind": "no",
+          "x": 790,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "没有封闭",
+          "x": 290,
+          "y": 1030,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "曲线围成",
+          "x": 790,
+          "y": 1030,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "缺了个口"
+          ],
+          "do": "pulse",
+          "obj": "tr",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "没有封闭"
+          ],
+          "do": "show",
+          "obj": "no1",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "没有封闭"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            2,
+            "曲线"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "也不是"
+          ],
+          "do": "show",
+          "obj": "no2",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "也不是"
+          ],
+          "do": "show",
+          "obj": "l2"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：线段首尾顺次连接围成的封闭图形是多边形，几条边就叫几边形。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 60,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "线段首尾顺次连接",
+            "围成封闭图形 → 多边形",
+            "几条边就叫几边形"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "首尾"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "封闭图形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "几条边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1010,
+      "lines": [
+        [
+          "柚",
+          "考考你：这个图形是几边形？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "数一数，一共八条边，是八边形！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              91.8,
+              -221.7
+            ],
+            [
+              221.7,
+              -91.8
+            ],
+            [
+              221.7,
+              91.8
+            ],
+            [
+              91.8,
+              221.7
+            ],
+            [
+              -91.8,
+              221.7
+            ],
+            [
+              -221.7,
+              91.8
+            ],
+            [
+              -221.7,
+              -91.8
+            ],
+            [
+              -91.8,
+              -221.7
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "八边形",
+          "x": 500,
+          "y": 1010,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 700,
+          "y": 1010,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "八条边"
+          ],
+          "do": "pulse",
+          "obj": "p",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "八边形"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "八边形"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. On the wooden desk, colorful plastic sticks now form many closed shapes: triangles, four-sided and six-sided shapes. The bunny girl and the penguin sit behind the desk, smiling and clapping",
+      "action": "The penguin happily counts the sticks of a shape with his flipper, then the bunny girl gives a thumbs up and talks.",
+      "lines": [
+        [
+          "墨",
+          "数一数边，我就知道是几边形啦！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来看长方形和正方形的特点！",
+          {
+            "ctx": "开心地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

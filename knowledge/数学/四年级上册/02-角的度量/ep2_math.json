@@ -1,0 +1,985 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "角的度量",
+  "ep_title": "用量角器量角",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 角的度量",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table by a sunny window. On the table lies a plain transparent half-circle protractor and a sheet of paper with a big pencil angle drawn on it. The penguin holds the protractor upside down and looks puzzled; the bunny girl leans in, smiling",
+      "action": "The penguin turns the half-circle protractor around in his flippers, confused. Then the bunny girl gently takes it and holds it up, explaining with a smile.",
+      "lines": [
+        [
+          "墨",
+          "这个半圆形的尺子上，怎么有两圈数字？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "它叫量角器，量角的大小就靠它！",
+          {
+            "ctx": "开心地介绍"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_tool",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "量角用量角器，单位是度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "这个点是中心，这条线是零度刻度线。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "里圈零度在右，外圈零度在左！",
+          {
+            "ctx": "认真观察"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "认识量角器",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 880,
+          "R": 330
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "单位：度（°）",
+          "x": 540,
+          "y": 400,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "i",
+          "type": "text",
+          "text": "内圈 0° 在右",
+          "x": 780,
+          "y": 990,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "o",
+          "type": "text",
+          "text": "外圈 0° 在左",
+          "x": 300,
+          "y": 990,
+          "size": 54,
+          "color": "#1971c2",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "度"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "中心"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "cen",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零度刻度线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "base",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "里圈"
+          ],
+          "do": "show",
+          "obj": "i"
+        },
+        {
+          "at": [
+            2,
+            "外圈"
+          ],
+          "do": "show",
+          "obj": "o"
+        }
+      ]
+    },
+    {
+      "id": "03_step1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "量角第一步：量角器的中心和角的顶点重合。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "零度刻度线和角的一条边重合。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第一步：两重合",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 35,
+          "len": 430,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 680,
+          "R": 330,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "量角器"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "重合"
+          ],
+          "do": "move",
+          "obj": "p",
+          "y": 880,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "重合"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "cen",
+          "v": 1,
+          "delay": 1.0,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零度刻度线"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "base",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "04_step2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "第二步：看另一条边对着几。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "边从右边零度起，读内圈。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "对着三十五，是三十五度！",
+          {
+            "ctx": "开心地读出来"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "第二步：读刻度",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 35,
+          "len": 430,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 880,
+          "R": 330,
+          "base": 1
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "∠1 = 35°",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "另一条边"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "读内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 35
+        },
+        {
+          "at": [
+            1,
+            "读内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "三十五度"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我看到的是一百四十五度！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "看错圈啦！这个角比直角小呀。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "边从右边零度起，读内圈三十五度。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "小心看错圈",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 35,
+          "len": 430,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 880,
+          "R": 330,
+          "base": 1
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "外圈 145°",
+          "x": 260,
+          "y": 1080,
+          "size": 60,
+          "color": "#1971c2",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 440,
+          "y": 1080,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "内圈 35°",
+          "x": 690,
+          "y": 1080,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1080,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百四十五"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "看错圈"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "读内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 35
+        },
+        {
+          "at": [
+            2,
+            "读内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "三十五度"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "三十五度"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再量一个大一点的角，还是先两重合。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "另一条边对着内圈一百二十五，是一百二十五度！",
+          {
+            "ctx": "认真地读"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 125,
+          "len": 430,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 680,
+          "R": 330,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "125°",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两重合"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "两重合"
+          ],
+          "do": "move",
+          "obj": "p",
+          "y": 880,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "两重合"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "base",
+          "v": 1,
+          "delay": 0.9,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百二十五"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 125
+        },
+        {
+          "at": [
+            1,
+            "一百二十五"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "角斜着放，就把量角器转一转。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "零度线对齐一条边，读内圈。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "另一条边对着五十，是五十度！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 910,
+          "rot": 30,
+          "deg": 50,
+          "len": 430,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 910,
+          "R": 330
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "50°",
+          "x": 540,
+          "y": 1140,
+          "size": 90,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "转一转"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "rot",
+          "v": 30,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "base",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 50
+        },
+        {
+          "at": [
+            2,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "五十度"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：中心对顶点，零度线对一边，再看另一条边对着几度。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 740,
+          "w": 960,
+          "title": "量角的方法",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "① 中心和顶点重合",
+            "② 0°刻度线和一条边重合",
+            "③ 看另一条边对着的刻度",
+            "从哪边的 0° 起，读哪一圈"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "几度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "几度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：这个角是多少度？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "从右边零度读内圈，是七十度！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 70,
+          "len": 430,
+          "arc": 0
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 880,
+          "R": 330,
+          "base": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "70°",
+          "x": 540,
+          "y": 1100,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 700,
+          "y": 1100,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "读内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 70
+        },
+        {
+          "at": [
+            1,
+            "读内圈"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom table by a sunny window. The protractor lies neatly on a paper with a pencil angle. The bunny girl and the penguin give each other a high five",
+      "action": "The two friends high-five happily, then the penguin holds up the protractor proudly toward the camera.",
+      "lines": [
+        [
+          "柚",
+          "两重合，一看数，量角就是这么简单！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来给角分分类！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "校园小导游",
+  "ep_title": "认识东南西北",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 校园小导游",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "An empty school playground in the early morning. A big warm orange sun is rising low over the trees at the far end of the playground. The bunny girl and the penguin stand on the running track, the bunny girl facing the rising sun with her arms stretched out to both sides",
+      "action": "The penguin looks around in all directions, puzzled, and asks a question; then the bunny girl points straight ahead at the rising sun and answers happily.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，在操场上，怎么分清东南西北呀？",
+          {
+            "ctx": "东张西望，有点迷糊"
+          }
+        ],
+        [
+          "柚",
+          "早晨看太阳就知道啦！",
+          {
+            "ctx": "开心、有把握"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_sun",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 760,
+          "r": 200,
+          "labels": [
+            "东",
+            "南",
+            "西",
+            "北"
+          ],
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        },
+        {
+          "id": "me",
+          "type": "text",
+          "text": "我",
+          "x": 540,
+          "y": 760,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#ffb703"
+        },
+        {
+          "id": "sun",
+          "type": "text",
+          "text": "早晨的太阳",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#ff922b",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "前",
+          "x": 540,
+          "y": 395,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "后",
+          "x": 540,
+          "y": 1130,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "左",
+          "x": 150,
+          "y": 760,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "rt",
+          "type": "text",
+          "text": "右",
+          "x": 930,
+          "y": 760,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sun"
+        },
+        {
+          "at": [
+            0,
+            "面向太阳"
+          ],
+          "do": "pulse",
+          "obj": "sun"
+        },
+        {
+          "at": [
+            1,
+            "前面是东"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "前面是东"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "后面是西"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "后面是西"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "左面是北"
+          ],
+          "do": "show",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            2,
+            "左面是北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "右面是南"
+          ],
+          "do": "show",
+          "obj": "rt"
+        },
+        {
+          "at": [
+            2,
+            "右面是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "早晨起来，面向太阳站好。",
+          {
+            "ctx": "轻快"
+          }
+        ],
+        [
+          "柚",
+          "前面是东，后面是西，",
+          {
+            "ctx": "一个一个指"
+          }
+        ],
+        [
+          "柚",
+          "左面是北，右面是南。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_one",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 760,
+          "r": 200,
+          "l0": 1,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        },
+        {
+          "id": "me",
+          "type": "text",
+          "text": "我",
+          "x": 540,
+          "y": 760,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#ffb703"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "先确定一个方向",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "一个方向"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "后面就是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "左面是西"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "右面是东"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先确定一个方向，就能找出其他三个。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "我面向北，后面就是南！",
+          {
+            "ctx": "抢着说"
+          }
+        ],
+        [
+          "柚",
+          "对！左面是西，右面是东。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 600,
+          "r": 160,
+          "labels": [
+            "东",
+            "南",
+            "西",
+            "北"
+          ],
+          "l0": 1,
+          "l1": 0,
+          "l2": 1,
+          "l3": 0
+        },
+        {
+          "id": "me",
+          "type": "text",
+          "text": "我",
+          "x": 540,
+          "y": 600,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#ffb703"
+        },
+        {
+          "id": "sun",
+          "type": "text",
+          "text": "早晨的太阳",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#ff922b"
+        },
+        {
+          "id": "wl",
+          "type": "text",
+          "text": "南？",
+          "x": 310,
+          "y": 600,
+          "size": 58,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "wr",
+          "type": "text",
+          "text": "北？",
+          "x": 770,
+          "y": 600,
+          "size": 58,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 990,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 990,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "左面是南"
+          ],
+          "do": "show",
+          "obj": "wl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "右面是北"
+          ],
+          "do": "show",
+          "obj": "wr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "说反啦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "左面是北"
+          ],
+          "do": "hide",
+          "obj": "wl"
+        },
+        {
+          "at": [
+            1,
+            "左面是北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "左面是北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右面是南"
+          ],
+          "do": "hide",
+          "obj": "wr"
+        },
+        {
+          "at": [
+            1,
+            "右面是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右面是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右面是南"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "右面是南"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "面向太阳，左面是南，右面是北！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "说反啦！左面是北，右面是南。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_evening",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 760,
+          "r": 200,
+          "labels": [
+            "西",
+            "北",
+            "东",
+            "南"
+          ],
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        },
+        {
+          "id": "me",
+          "type": "text",
+          "text": "我",
+          "x": 540,
+          "y": 760,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#ffb703"
+        },
+        {
+          "id": "sun",
+          "type": "text",
+          "text": "傍晚的太阳",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#f76707",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "前",
+          "x": 540,
+          "y": 395,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "后",
+          "x": 540,
+          "y": 1130,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "text": "左",
+          "x": 150,
+          "y": 760,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "rt",
+          "type": "text",
+          "text": "右",
+          "x": 930,
+          "y": 760,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "sun"
+        },
+        {
+          "at": [
+            1,
+            "前面是西"
+          ],
+          "do": "show",
+          "obj": "f"
+        },
+        {
+          "at": [
+            1,
+            "前面是西"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "后面是东"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "后面是东"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "左面是南"
+          ],
+          "do": "show",
+          "obj": "lt"
+        },
+        {
+          "at": [
+            2,
+            "左面是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "右面是北"
+          ],
+          "do": "show",
+          "obj": "rt"
+        },
+        {
+          "at": [
+            2,
+            "右面是北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "傍晚太阳在西边，面向太阳呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "前面是西，后面是东，",
+          {
+            "ctx": "一个一个指"
+          }
+        ],
+        [
+          "柚",
+          "左面是南，右面是北。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "lines": [
+            "先确定一个方向，",
+            "再辨认其他三个方向。",
+            "早晨面向太阳：",
+            "前东  后西  左北  右南"
+          ],
+          "fs": 60,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先确定一个方向"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "其他三个"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "面向太阳"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "前东后西"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先确定一个方向，再找其他三个；早晨面向太阳，前东后西，左北右南。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "sun",
+          "type": "text",
+          "text": "早晨的太阳",
+          "x": 540,
+          "y": 400,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#ff922b",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 720,
+          "r": 160,
+          "labels": [
+            "东",
+            "南",
+            "西",
+            "北"
+          ],
+          "l0": 1,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0,
+          "hidden": true
+        },
+        {
+          "id": "me",
+          "type": "text",
+          "text": "我",
+          "x": 540,
+          "y": 720,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#ffb703"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "右面是南",
+          "x": 540,
+          "y": 1100,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1100,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "sun"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "右面就是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右面就是南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "右面就是南"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "右面就是南"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：早晨面向太阳，你的右面是哪个方向？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "左面是北，右面就是南！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same school playground in the bright morning sunshine. The bunny girl and the penguin stand side by side facing the sun, both stretching their arms out to the sides, smiling",
+      "action": "The two friends turn their heads left and right, pointing in different directions and laughing; the bunny girl talks to the camera, then the penguin waves.",
+      "lines": [
+        [
+          "柚",
+          "先找准一个方向，其他三个就都知道啦！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们看指南针和地图！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

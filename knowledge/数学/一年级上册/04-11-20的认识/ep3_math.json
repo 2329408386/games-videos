@@ -1,0 +1,872 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "11–20 的认识",
+  "ep_title": "数位：个位和十位",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 11–20 的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom desk with a wooden bead counter toy that has two thin upright rods and a small pile of round colorful wooden beads beside it; the bunny girl sits behind the desk, the penguin leans in curiously",
+      "action": "The penguin picks up a bead and looks at the two rods, puzzled; the bunny girl points at the rods and explains with a friendly smile.",
+      "lines": [
+        [
+          "墨",
+          "这两根杆子，有什么不一样呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "它们是不同的数位，我们一起看！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_pos",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            0,
+            0
+          ],
+          "u": 240,
+          "fs": 60
+        },
+        {
+          "id": "g1",
+          "type": "text",
+          "text": "第一位",
+          "x": 750.0,
+          "y": 260,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "g2",
+          "type": "text",
+          "text": "第二位",
+          "x": 330.0,
+          "y": 260,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 960,
+          "y1": 1000,
+          "x2": 640,
+          "y2": 1000,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "fr",
+          "type": "text",
+          "text": "从右边起",
+          "x": 820,
+          "y": 1080,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "从右边起"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "从右边起"
+          ],
+          "do": "show",
+          "obj": "fr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "第一位"
+          ],
+          "do": "show",
+          "obj": "g1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "第二位"
+          ],
+          "do": "show",
+          "obj": "g2",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这是计数器，杆子下面写着数位。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "从右边起，第一位是个位。"
+        ],
+        [
+          "柚",
+          "第二位是十位。"
+        ]
+      ]
+    },
+    {
+      "id": "03_14",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            0,
+            0
+          ],
+          "u": 240,
+          "fs": 60
+        },
+        {
+          "id": "d0",
+          "type": "text",
+          "text": "1",
+          "x": 420.0,
+          "y": 1050,
+          "size": 150,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "4",
+          "x": 660.0,
+          "y": 1050,
+          "size": 150,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m0",
+          "type": "text",
+          "text": "1 个十",
+          "x": 250.0,
+          "y": 260,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m1",
+          "type": "text",
+          "text": "4 个一",
+          "x": 830.0,
+          "y": 260,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "十位拨一颗"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位拨四颗"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v1",
+          "v": 4,
+          "dur": 1.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十位上的一"
+          ],
+          "do": "show",
+          "obj": "d0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一个十"
+          ],
+          "do": "show",
+          "obj": "m0"
+        },
+        {
+          "at": [
+            2,
+            "个位上的四"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四个一"
+          ],
+          "do": "show",
+          "obj": "m1"
+        },
+        {
+          "at": [
+            2,
+            "是十四"
+          ],
+          "do": "pulse",
+          "obj": "d0"
+        },
+        {
+          "at": [
+            2,
+            "是十四"
+          ],
+          "do": "pulse",
+          "obj": "d1",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十位拨一颗，个位拨四颗。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "十位上的一，表示一个十。"
+        ],
+        [
+          "柚",
+          "个位上的四，表示四个一，是十四。"
+        ]
+      ]
+    },
+    {
+      "id": "04_20",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            0,
+            0
+          ],
+          "u": 240,
+          "fs": 60
+        },
+        {
+          "id": "d0",
+          "type": "text",
+          "text": "2",
+          "x": 420.0,
+          "y": 1050,
+          "size": 150,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "0",
+          "x": 660.0,
+          "y": 1050,
+          "size": 150,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m0",
+          "type": "text",
+          "text": "2 个十",
+          "x": 250.0,
+          "y": 260,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "十位拨两颗"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v0",
+          "v": 2,
+          "dur": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位不拨"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "show",
+          "obj": "m0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十"
+          ],
+          "do": "show",
+          "obj": "d0"
+        },
+        {
+          "at": [
+            1,
+            "二十"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "delay": 0.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十位拨两颗，个位不拨。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "两个十，就是二十！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 360,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            1,
+            2
+          ],
+          "u": 240,
+          "fs": 60
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "3",
+          "x": 850,
+          "y": 420,
+          "size": 110,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 850,
+          "y": 600,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "12",
+          "x": 850,
+          "y": 830,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 1010,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "是十二"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "是十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一颗加两颗，这是三！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对，十位上的一颗，表示一个十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "一个十和两个一，是十二。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            0,
+            0
+          ],
+          "u": 240,
+          "fs": 60
+        },
+        {
+          "id": "d0",
+          "type": "text",
+          "text": "1",
+          "x": 420.0,
+          "y": 1050,
+          "size": 150,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "7",
+          "x": 660.0,
+          "y": 1050,
+          "size": 150,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "十位拨一颗"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十位拨一颗"
+          ],
+          "do": "show",
+          "obj": "d0"
+        },
+        {
+          "at": [
+            1,
+            "个位拨七颗"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v1",
+          "v": 7,
+          "dur": 1.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "个位拨七颗"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "delay": 1.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十七在计数器上，怎么拨呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十位拨一颗，个位拨七颗。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 72,
+          "lines": [
+            "从右边起：",
+            "第一位是个位，",
+            "第二位是十位。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从右边起"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "第一位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "第二位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：从右边起，第一位是个位，第二位是十位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "16",
+          "x": 540,
+          "y": 520,
+          "size": 160,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "十位上是 1，个位上是 6",
+          "x": 540,
+          "y": 820,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 990,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "十位上是一"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "个位上是六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十六的十位和个位上各是几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十位上是一，个位上是六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom desk with the wooden bead counter toy, now with a few beads stacked on the rods; the bunny girl and the penguin sit side by side smiling",
+      "action": "The penguin slides one more bead onto the right rod and cheers, the bunny girl claps and waves to the camera.",
+      "lines": [
+        [
+          "墨",
+          "右边是个位，左边是十位！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学读数和写数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

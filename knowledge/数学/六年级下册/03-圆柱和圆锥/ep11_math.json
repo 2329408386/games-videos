@@ -1,0 +1,946 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "等体积转换问题",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A craft table with colorful modeling clay; the penguin holds a round cylinder made of green modeling clay, the bunny girl holds a pointy cone made of the same green clay",
+      "action": "The penguin squeezes and reshapes his clay cylinder into a pointy cone and looks at it puzzled; the bunny girl holds her cone next to his and smiles.",
+      "lines": [
+        [
+          "墨",
+          "把圆柱橡皮泥捏成圆锥，体积变了吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "形状变了，体积可没变！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "形状变，体积不变",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 260,
+          "y": 680,
+          "size": 240,
+          "hr": 1.0,
+          "color": "#b2f2bb"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 420,
+          "y1": 680,
+          "x2": 580,
+          "y2": 680,
+          "color": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 780,
+          "y": 640,
+          "size": 300,
+          "hr": 1.2,
+          "color": "#b2f2bb",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "V柱 = V锥",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "捏成"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "没多也没少"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "体积不变"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把圆柱形橡皮泥捏成圆锥，形状变了，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "可橡皮泥没多也没少，体积不变！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：熔铸",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 260,
+          "y": 640,
+          "size": 160,
+          "hr": 1.5,
+          "color": "#ced4da"
+        },
+        {
+          "id": "ra",
+          "type": "text",
+          "text": "r = 2cm  h = 6cm",
+          "x": 260,
+          "y": 900,
+          "size": 42,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 400,
+          "y1": 640,
+          "x2": 520,
+          "y2": 640,
+          "color": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 760,
+          "y": 640,
+          "size": 240,
+          "hr": 1.3333333333333333,
+          "color": "#ced4da"
+        },
+        {
+          "id": "rc",
+          "type": "text",
+          "text": "r = 3cm  h = ?",
+          "x": 760,
+          "y": 900,
+          "size": 42,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "V = 3.14 × 2² × 6 = [o]75.36[/]（cm³）"
+          ],
+          "fs": 54,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "钢块"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "高六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "圆锥"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "高是多少"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hk",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆柱形钢块，半径二厘米，高六厘米，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "柚",
+          "熔铸成底面半径三厘米的圆锥，高是多少？",
+          {
+            "ctx": "引导"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_eq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "体积不变，列等式",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 560,
+          "size": 240,
+          "hr": 1.3333333333333333,
+          "color": "#ced4da",
+          "hk": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "{1/3} × 3.14 × 3² × h = 75.36",
+            "9.42h = 75.36",
+            "h = 75.36 ÷ 9.42 = [r]8[/]（cm）"
+          ],
+          "fs": 54,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "等式"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九点四二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "高八厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "体积不变，就列一个等式！",
+          {
+            "ctx": "认真地说"
+          }
+        ],
+        [
+          "柚",
+          "三分之一乘三点一四乘九，是九点四二，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "七十五点三六除以九点四二，高八厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_pour",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：倒水",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 260,
+          "y": 640,
+          "size": 240,
+          "hr": 1.2,
+          "color": "#74c0fc"
+        },
+        {
+          "id": "cs",
+          "type": "text",
+          "text": "S = 18dm²  h = 10dm",
+          "x": 260,
+          "y": 870,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 420,
+          "y1": 640,
+          "x2": 540,
+          "y2": 640,
+          "color": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 770,
+          "y": 640,
+          "w": 196,
+          "h": 300,
+          "lv": 0
+        },
+        {
+          "id": "ts",
+          "type": "text",
+          "text": "S = 12dm²",
+          "x": 770,
+          "y": 870,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 1040,
+          "lines": [
+            "18 × 10 ÷ 12 = 15（dm）"
+          ],
+          "fs": 52,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 1040,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "倒进"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.48,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            2,
+            "一百八十"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆锥形容器装满水，底面积十八平方分米，高十分米，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "柚",
+          "倒进底面积十二平方分米的圆柱容器，水多深？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "十八乘十，一百八十，除以十二，十五分米！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "别忘了三分之一",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 260,
+          "y": 600,
+          "size": 240,
+          "hr": 1.2,
+          "color": "#74c0fc"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 770,
+          "y": 600,
+          "w": 196,
+          "h": 300,
+          "lv": 0.48
+        },
+        {
+          "id": "dp",
+          "type": "text",
+          "text": "水深 5dm",
+          "x": 770,
+          "y": 820,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 380,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "V = {1/3} × 18 × 10 = [o]60[/]（dm³）",
+            "60 ÷ 12 = [r]5[/]（dm）"
+          ],
+          "fs": 52,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三分之一"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            0,
+            "六十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五分米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "五分米"
+          ],
+          "do": "show",
+          "obj": "dp"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆锥要乘三分之一，水只有六十立方分米，深五分米。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_sand",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例三：沙堆铺沙坑",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 300,
+          "y": 560,
+          "size": 300,
+          "hr": 0.45,
+          "color": "#ffd43b"
+        },
+        {
+          "id": "cs",
+          "type": "text",
+          "text": "S = 12m²  h = 1.5m",
+          "x": 300,
+          "y": 720,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "pit",
+          "type": "poly",
+          "x": 770,
+          "y": 560,
+          "pts": [
+            [
+              -170,
+              -35
+            ],
+            [
+              170,
+              -35
+            ],
+            [
+              170,
+              35
+            ],
+            [
+              -170,
+              35
+            ]
+          ],
+          "fill": "#ffe8cc",
+          "color": "#e8590c"
+        },
+        {
+          "id": "ps",
+          "type": "text",
+          "text": "长 10m  宽 3m",
+          "x": 770,
+          "y": 650,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "V = {1/3} × 12 × 1.5 = 6（m³）",
+            "厚 = 6 ÷（10 × 3）= [r]0.2[/]（m）"
+          ],
+          "fs": 50,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "铺进"
+          ],
+          "do": "pulse",
+          "obj": "pit"
+        },
+        {
+          "at": [
+            1,
+            "六立方米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零点二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "沙堆底面积十二平方米、高一点五米，铺进长十宽三米的沙坑，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "六立方米除以三十，厚零点二米！",
+          {
+            "ctx": "思考后回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "形状改变，体积不变",
+            "V前 = V后，列等式求高或底面积",
+            "圆锥别忘了乘 1/3"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "体积不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等式"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三分之一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：形状改变，体积不变；前后体积相等，列等式求高或底面积，圆锥别忘了乘三分之一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：三十六立方厘米的橡皮泥，捏成高六厘米的圆锥，底面积多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "三十六乘三除以六，十八平方厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cone",
+          "x": 540,
+          "y": 680,
+          "size": 300,
+          "hr": 1.0,
+          "color": "#b2f2bb"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "V = 36cm³   h = 6cm",
+          "x": 540,
+          "y": 450,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "S = 36 × 3 ÷ 6 = 18（cm²）",
+          "x": 480,
+          "y": 1100,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 979,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same craft table; a row of colorful modeling clay shapes: cylinders and cones, the penguin and the bunny girl sit behind them proudly",
+      "action": "The penguin rolls a clay cone back into a cylinder with a grin; the bunny girl gives a thumbs up, and both wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "形状变来变去，体积始终不变！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "圆柱和圆锥，我们全学会啦！",
+          {
+            "ctx": "兴奋、自豪"
+          }
+        ]
+      ]
+    }
+  ]
+}

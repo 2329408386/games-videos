@@ -1,0 +1,752 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "小数的性质",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy little stationery shop with wooden shelves of pencils and notebooks. On the counter lie two identical pink erasers side by side, each with a small blank white price card (nothing written) in front of it. The penguin looks back and forth between the two erasers, puzzled; the bunny girl stands behind the counter smiling",
+      "action": "The penguin points at one eraser, then the other, looking puzzled while talking. Then the bunny girl laughs softly and explains.",
+      "lines": [
+        [
+          "墨",
+          "一个标零点三元，一个标零点三零元，哪个贵？",
+          {
+            "ctx": "困惑地比来比去"
+          }
+        ],
+        [
+          "柚",
+          "其实一样贵！这里面藏着小数的性质。",
+          {
+            "ctx": "笑眯眯、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_grid",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 290,
+          "y": 560,
+          "w": 380,
+          "h": 380,
+          "cols": 10,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 790,
+          "y": 560,
+          "w": 380,
+          "h": 380,
+          "rows": 10,
+          "cols": 10,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "math",
+          "x": 290,
+          "y": 840,
+          "lines": [
+            "0.3"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "lb",
+          "type": "math",
+          "x": 790,
+          "y": 840,
+          "lines": [
+            "0.30"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "0.3 [r]=[/] 0.30"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "涂三份"
+          ],
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            0,
+            "涂三份"
+          ],
+          "do": "set",
+          "obj": "la",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百份"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "涂三十份"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "at": [
+            1,
+            "涂三十份"
+          ],
+          "do": "set",
+          "obj": "lb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一样大"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "hold": 1.0,
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            2,
+            "一样大"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "零点三，是把正方形平均分成十份，涂三份。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "零点三零，是平均分成一百份，涂三十份。"
+        ],
+        [
+          "墨",
+          "涂色部分一样大，零点三等于零点三零！",
+          {
+            "ctx": "惊喜地发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_len",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "0.1 m = 1 dm",
+            "0.1[o]0[/] m = 10 cm = 1 dm",
+            "0.1[o]00[/] m = 100 mm = 1 dm"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "0.1 [r]=[/] 0.1[o]0[/] [r]=[/] 0.1[o]00[/]"
+          ],
+          "fs": 88,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一分米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百毫米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "相等"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看长度：零点一米是一分米。"
+        ],
+        [
+          "柚",
+          "零点一零米是十厘米，零点一零零米是一百毫米。"
+        ],
+        [
+          "墨",
+          "都是一分米，这三个数都相等！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 420,
+          "lines": [
+            "0.[u]0[/]5 = 0.5 ？"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 420,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "mid",
+          "type": "text",
+          "text": "中间的0不能去",
+          "x": 540,
+          "y": 600,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 450,
+          "y": 900,
+          "lines": [
+            "3.05[r]0[/] = 3.05"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "去掉零"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "中间的零"
+          ],
+          "do": "show",
+          "obj": "mid"
+        },
+        {
+          "at": [
+            2,
+            "三点零五零"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "才是"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那零点零五去掉零，就变成零点五啦！",
+          {
+            "ctx": "得意地抢答"
+          }
+        ],
+        [
+          "柚",
+          "不对！只能去掉末尾的零，中间的零可不能去。",
+          {
+            "ctx": "认真地纠正"
+          }
+        ],
+        [
+          "柚",
+          "三点零五零去掉末尾的零，才是三点零五。"
+        ]
+      ]
+    },
+    {
+      "id": "05_use",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "化简",
+          "x": 200,
+          "y": 400,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 600,
+          "y": 400,
+          "lines": [
+            "4.5[r]00[/] = 4.5"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "改写成两位小数",
+          "x": 540,
+          "y": 700,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "2 = 2[o].00[/]"
+          ],
+          "fs": 110,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            0,
+            "化简成"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "添两个零"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四点五零零去掉末尾的零，化简成四点五。"
+        ],
+        [
+          "墨",
+          "把二改写成两位小数，先点上小数点，再添两个零！",
+          {
+            "ctx": "举一反三，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "在小数的末尾添上0或去掉0",
+            "小数的大小不变",
+            "这叫小数的性质"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "末尾"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大小不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "性质"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：在小数的末尾添上零或去掉零，小数的大小不变，这叫小数的性质。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "化简：0.700"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "0.7[r]00[/] = [r]0.7[/]"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "两个零"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "零点七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：零点七零零化简后是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "去掉末尾的两个零，是零点七！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy stationery shop. The penguin happily holds up the two identical pink erasers, one in each flipper; the bunny girl stands beside him smiling at the camera",
+      "action": "The penguin lifts both erasers and talks happily, then the bunny girl nods and claps.",
+      "lines": [
+        [
+          "墨",
+          "原来两块橡皮一样贵，末尾的零不改变大小！",
+          {
+            "ctx": "开心明白"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们来比一比小数的大小！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

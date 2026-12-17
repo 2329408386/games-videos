@@ -1,0 +1,1548 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "多边形的面积",
+  "ep_title": "圆木、钢管堆的根数",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 多边形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny lumber yard with a neat pile of round logs stacked in layers like a trapezoid, fewer logs on top and more at the bottom; the penguin stands in front of the pile pointing at the logs one by one, the bunny girl holds a notebook",
+      "action": "The penguin tries to count the logs one by one and gets dizzy, the bunny girl laughs and shows him her notebook.",
+      "lines": [
+        [
+          "墨",
+          "这堆圆木这么多，一根一根数，头都晕了！",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "有个好办法，一算就知道！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_count",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "一层一层数",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p0",
+          "type": "items",
+          "x": 360,
+          "y": 520,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p1",
+          "type": "items",
+          "x": 360,
+          "y": 583,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p2",
+          "type": "items",
+          "x": 360,
+          "y": 646,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p3",
+          "type": "items",
+          "x": 360,
+          "y": 709,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p4",
+          "type": "items",
+          "x": 360,
+          "y": 772,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "3",
+          "x": 213.0,
+          "y": 520,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "4",
+          "x": 177.0,
+          "y": 583,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "5",
+          "x": 141.0,
+          "y": 646,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "6",
+          "x": 105.0,
+          "y": 709,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n4",
+          "type": "text",
+          "text": "7",
+          "x": 69.0,
+          "y": 772,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "3 + 4 + 5 + 6 + 7 = [r]25[/]（根）"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "五"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "六"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "七"
+          ],
+          "do": "show",
+          "obj": "n4",
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从上往下，一层一层数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "三、四、五、六、七，加起来二十五根！",
+          {
+            "ctx": "一层一层地数"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_flip",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "倒过来拼一拼",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p0",
+          "type": "items",
+          "x": 360,
+          "y": 520,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p1",
+          "type": "items",
+          "x": 360,
+          "y": 583,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p2",
+          "type": "items",
+          "x": 360,
+          "y": 646,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p3",
+          "type": "items",
+          "x": 360,
+          "y": 709,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p4",
+          "type": "items",
+          "x": 360,
+          "y": 772,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "c0",
+          "type": "items",
+          "x": 720,
+          "y": 520,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#74c0fc",
+          "gap": 72,
+          "size": 36.0,
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "items",
+          "x": 720,
+          "y": 583,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#74c0fc",
+          "gap": 72,
+          "size": 36.0,
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "items",
+          "x": 720,
+          "y": 646,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#74c0fc",
+          "gap": 72,
+          "size": 36.0,
+          "hidden": true
+        },
+        {
+          "id": "c3",
+          "type": "items",
+          "x": 720,
+          "y": 709,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#74c0fc",
+          "gap": 72,
+          "size": 36.0,
+          "hidden": true
+        },
+        {
+          "id": "c4",
+          "type": "items",
+          "x": 720,
+          "y": 772,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#74c0fc",
+          "gap": 72,
+          "size": 36.0,
+          "hidden": true
+        },
+        {
+          "id": "ten",
+          "type": "text",
+          "text": "每层 10 根，共 5 层",
+          "x": 540,
+          "y": 900,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "(3 + 7) × 5 = 50",
+            "50 ÷ 2 = [r]25[/]（根）"
+          ],
+          "fs": 58,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "倒过来"
+          ],
+          "do": "show",
+          "obj": "c0",
+          "delay": 0.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "倒过来"
+          ],
+          "do": "show",
+          "obj": "c1",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "倒过来"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "倒过来"
+          ],
+          "do": "show",
+          "obj": "c3",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            0,
+            "倒过来"
+          ],
+          "do": "show",
+          "obj": "c4",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "十根"
+          ],
+          "do": "show",
+          "obj": "ten",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再拿一堆一样的，倒过来拼在旁边。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "每层都是三加七，十根，一共五层！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "十乘五是五十，一半就是二十五根。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "公式",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "p0",
+          "type": "items",
+          "x": 540,
+          "y": 480,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p1",
+          "type": "items",
+          "x": 540,
+          "y": 543,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p2",
+          "type": "items",
+          "x": 540,
+          "y": 606,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p3",
+          "type": "items",
+          "x": 540,
+          "y": 669,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "p4",
+          "type": "items",
+          "x": 540,
+          "y": 732,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "top",
+          "type": "text",
+          "text": "顶层",
+          "x": 342.0,
+          "y": 480,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "bot",
+          "type": "text",
+          "text": "底层",
+          "x": 198.0,
+          "y": 732,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ly",
+          "type": "text",
+          "text": "层数",
+          "x": 880,
+          "y": 606,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "根数 = [r](顶层 + 底层) × 层数 ÷ 2[/]"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶层"
+          ],
+          "do": "show",
+          "obj": "top",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "底层"
+          ],
+          "do": "show",
+          "obj": "bot",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "层数"
+          ],
+          "do": "show",
+          "obj": "ly",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "所以根数等于顶层加底层的和，乘层数，除以二。",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "和梯形面积的算法一模一样！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：钢管堆",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "s0",
+          "type": "items",
+          "x": 540,
+          "y": 450,
+          "n": 2,
+          "cols": 2,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s1",
+          "type": "items",
+          "x": 540,
+          "y": 513,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s2",
+          "type": "items",
+          "x": 540,
+          "y": 576,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s3",
+          "type": "items",
+          "x": 540,
+          "y": 639,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s4",
+          "type": "items",
+          "x": 540,
+          "y": 702,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s5",
+          "type": "items",
+          "x": 540,
+          "y": 765,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s6",
+          "type": "items",
+          "x": 540,
+          "y": 828,
+          "n": 8,
+          "cols": 8,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "(2 + 8) × 7 ÷ 2 = [r]35[/]（根）"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顶层两根"
+          ],
+          "do": "pulse",
+          "obj": "s0"
+        },
+        {
+          "at": [
+            0,
+            "底层八根"
+          ],
+          "do": "pulse",
+          "obj": "s6"
+        },
+        {
+          "at": [
+            1,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这堆钢管，顶层两根，底层八根，有七层。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "二加八的和乘七，再除以二，三十五根！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "层数怎么算？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "s0",
+          "type": "items",
+          "x": 500,
+          "y": 450,
+          "n": 2,
+          "cols": 2,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s1",
+          "type": "items",
+          "x": 500,
+          "y": 513,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s2",
+          "type": "items",
+          "x": 500,
+          "y": 576,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s3",
+          "type": "items",
+          "x": 500,
+          "y": 639,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s4",
+          "type": "items",
+          "x": 500,
+          "y": 702,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s5",
+          "type": "items",
+          "x": 500,
+          "y": 765,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "s6",
+          "type": "items",
+          "x": 500,
+          "y": 828,
+          "n": 8,
+          "cols": 8,
+          "kind": "ball",
+          "color": "#adb5bd",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "k0",
+          "type": "text",
+          "text": "1",
+          "x": 940,
+          "y": 450,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "text": "2",
+          "x": 940,
+          "y": 513,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "text": "3",
+          "x": 940,
+          "y": 576,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "text": "4",
+          "x": 940,
+          "y": 639,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "text": "5",
+          "x": 940,
+          "y": 702,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k5",
+          "type": "text",
+          "text": "6",
+          "x": 940,
+          "y": 765,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "k6",
+          "type": "text",
+          "text": "7",
+          "x": 940,
+          "y": 828,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "8 − 2 = 6（层）"
+          ],
+          "fs": 56,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 960,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "[g]8 − 2 + 1 = 7（层）[/]"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六层"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "数一数"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k0",
+          "delay": 0.0
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k3",
+          "delay": 0.44999999999999996
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k4",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k5",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            1,
+            "七层"
+          ],
+          "do": "show",
+          "obj": "k6",
+          "delay": 0.8999999999999999
+        },
+        {
+          "at": [
+            2,
+            "再加一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "层数就是八减二，六层！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "数一数，其实是七层。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "每层多一根，层数是八减二再加一。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：顶层只有1根",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t0",
+          "type": "items",
+          "x": 540,
+          "y": 450,
+          "n": 1,
+          "cols": 1,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "t1",
+          "type": "items",
+          "x": 540,
+          "y": 513,
+          "n": 2,
+          "cols": 2,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "t2",
+          "type": "items",
+          "x": 540,
+          "y": 576,
+          "n": 3,
+          "cols": 3,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "t3",
+          "type": "items",
+          "x": 540,
+          "y": 639,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "t4",
+          "type": "items",
+          "x": 540,
+          "y": 702,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "t5",
+          "type": "items",
+          "x": 540,
+          "y": 765,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "(1 + 6) × 6 ÷ 2 = [r]21[/]（根）"
+          ],
+          "fs": 60,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一根"
+          ],
+          "do": "pulse",
+          "obj": "t0"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "顶层只有一根，底层六根，有六层。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "一加六的和乘六除以二，二十一根！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "根数 = (顶层 + 底层) × 层数 ÷ 2",
+            "每层多一根时",
+            "层数 = 底层 − 顶层 + 1"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：根数等于顶层加底层的和，乘层数，再除以二。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：顶层四根，底层九根，一共六层，有多少根？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "四加九的和乘六除以二，三十九根！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q0",
+          "type": "items",
+          "x": 540,
+          "y": 460,
+          "n": 4,
+          "cols": 4,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "q1",
+          "type": "items",
+          "x": 540,
+          "y": 523,
+          "n": 5,
+          "cols": 5,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "q2",
+          "type": "items",
+          "x": 540,
+          "y": 586,
+          "n": 6,
+          "cols": 6,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "q3",
+          "type": "items",
+          "x": 540,
+          "y": 649,
+          "n": 7,
+          "cols": 7,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "q4",
+          "type": "items",
+          "x": 540,
+          "y": 712,
+          "n": 8,
+          "cols": 8,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "q5",
+          "type": "items",
+          "x": 540,
+          "y": 775,
+          "n": 9,
+          "cols": 9,
+          "kind": "ball",
+          "color": "#c8915a",
+          "gap": 72,
+          "size": 36.0
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "(4 + 9) × 6 ÷ 2 = 39（根）",
+          "x": 480,
+          "y": 1100,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 990,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same sunny lumber yard; a second identical pile of logs stands upside down next to the first pile, the penguin and the bunny girl stand proudly in front",
+      "action": "The penguin points at the two piles and gives a big thumbs up, the bunny girl claps and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "倒过来拼一拼，根数一算就出来！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "多边形的面积，我们都学会啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

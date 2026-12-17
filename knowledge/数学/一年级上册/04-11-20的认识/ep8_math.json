@@ -1,0 +1,1126 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "11–20 的认识",
+  "ep_title": "求两个数之间有几个数",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 11–20 的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny school playground with a row of small potted flowers lined up along a low wall; the penguin stands at one end of the row and the bunny girl stands a few pots away, both looking at the pots between them",
+      "action": "The penguin points at the flower pots between himself and the bunny girl, puzzled; the bunny girl smiles and raises three fingers like a little teacher.",
+      "lines": [
+        [
+          "墨",
+          "十三和十七之间，有几个数呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们用三种办法找一找！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_count",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "数数法",
+          "x": 540,
+          "y": 300,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 560,
+          "from": 10,
+          "to": 20,
+          "u": 84,
+          "fs": 56,
+          "pts": [
+            {
+              "v": 13,
+              "label": "",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 17,
+              "label": "",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 14,
+              "label": "14",
+              "color": "#e8590c"
+            },
+            {
+              "v": 15,
+              "label": "15",
+              "color": "#e8590c"
+            },
+            {
+              "v": 16,
+              "label": "16",
+              "color": "#e8590c"
+            }
+          ]
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3 个数",
+          "x": 540,
+          "y": 900,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "数数法"
+          ],
+          "do": "show",
+          "obj": "tt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "数数法"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "数数法"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十六"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p4",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一共三个"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第一种，数数法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "从十三往后数：十四、十五、十六。"
+        ],
+        [
+          "墨",
+          "数到十七就停，一共三个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_draw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -260.0,
+              -85.0
+            ],
+            [
+              260.0,
+              -85.0
+            ],
+            [
+              260.0,
+              85.0
+            ],
+            [
+              -260.0,
+              85.0
+            ]
+          ],
+          "fill": "#fff3bf",
+          "color": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "画图法",
+          "x": 540,
+          "y": 300,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "size": 62,
+          "x": 200,
+          "y": 560,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "l0",
+          "type": "text",
+          "text": "13",
+          "x": 200,
+          "y": 680,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "c1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "size": 62,
+          "x": 370,
+          "y": 560,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "14",
+          "x": 370,
+          "y": 680,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "size": 62,
+          "x": 540,
+          "y": 560,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "15",
+          "x": 540,
+          "y": 680,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "c3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "size": 62,
+          "x": 710,
+          "y": 560,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "16",
+          "x": 710,
+          "y": 680,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "c4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "size": 62,
+          "x": 880,
+          "y": 560,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "l4",
+          "type": "text",
+          "text": "17",
+          "x": 880,
+          "y": 680,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3 个数",
+          "x": 540,
+          "y": 900,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "画图法"
+          ],
+          "do": "show",
+          "obj": "tt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "c0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "l0"
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "c1",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "c3",
+          "delay": 0.8999999999999999
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "l3",
+          "delay": 0.8999999999999999
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "c4",
+          "delay": 1.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "从十三画到十七"
+          ],
+          "do": "show",
+          "obj": "l4",
+          "delay": 1.2
+        },
+        {
+          "at": [
+            1,
+            "中间有三个圈"
+          ],
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            1,
+            "中间有三个圈"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第二种，画图法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一个圈表示一个数，从十三画到十七，中间有三个圈。"
+        ]
+      ]
+    },
+    {
+      "id": "04_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "计算法",
+          "x": 540,
+          "y": 300,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "17 − 13 − 1 = [r]3[/]"
+          ],
+          "fs": 120,
+          "build": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "大数 − 小数 − 1",
+          "x": 540,
+          "y": 860,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "计算法"
+          ],
+          "do": "show",
+          "obj": "tt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大数减小数"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第三种，计算法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "用大数减小数，再减一。"
+        ],
+        [
+          "墨",
+          "十七减十三再减一，等于三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 310,
+          "lines": [
+            "17 − 13 = 4"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 310,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 640,
+          "from": 10,
+          "to": 20,
+          "u": 84,
+          "fs": 56,
+          "pts": [
+            {
+              "v": 13,
+              "label": "",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 17,
+              "label": "17",
+              "color": "#e03131"
+            }
+          ],
+          "jumps": [
+            {
+              "a": 13,
+              "b": 14,
+              "color": "#2f9e44"
+            },
+            {
+              "a": 14,
+              "b": 15,
+              "color": "#2f9e44"
+            },
+            {
+              "a": 15,
+              "b": 16,
+              "color": "#2f9e44"
+            },
+            {
+              "a": 16,
+              "b": 17,
+              "color": "#2f9e44"
+            }
+          ]
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "17 − 13 − 1 = [g]3[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1100,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个里"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j0",
+          "v": 1,
+          "dur": 0.35,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四个里"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j1",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.35,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四个里"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j2",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 0.7,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四个里"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j3",
+          "v": 1,
+          "dur": 0.35,
+          "delay": 1.0499999999999998,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "算上了十七"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "要再减一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "要再减一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十七减十三等于四，有四个数！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对，四个里算上了十七，要再减一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 480,
+          "from": 10,
+          "to": 20,
+          "u": 84,
+          "fs": 56,
+          "pts": [
+            {
+              "v": 11,
+              "label": "",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 15,
+              "label": "",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 12,
+              "label": "12",
+              "color": "#e8590c"
+            },
+            {
+              "v": 13,
+              "label": "13",
+              "color": "#e8590c"
+            },
+            {
+              "v": 14,
+              "label": "14",
+              "color": "#e8590c"
+            }
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "15 − 11 − 1 = [r]3[/]"
+          ],
+          "fs": 110,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十一和十五"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十一和十五"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十四"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p4",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十五减十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那十一和十五之间呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十二、十三、十四，有三个。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "墨",
+          "十五减十一再减一，也是三！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "求两个数之间有几个数：",
+            "可以数一数、画一画，",
+            "也可以算：大数 − 小数 − 1。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个数之间"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "画一画"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大数减小数再减一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求两个数之间有几个数，可以数一数、画一画，也可以用大数减小数再减一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "12 和 18 之间有几个数？",
+          "x": 540,
+          "y": 520,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "18 − 12 − 1 = [r]5[/]"
+          ],
+          "fs": 110,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 980,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "十八减十二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五个数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十二和十八之间，有几个数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十八减十二再减一，有五个数！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground with the row of small potted flowers; the bunny girl and the penguin stand together at the end of the row, smiling",
+      "action": "The penguin waters a flower pot with a tiny watering can, the bunny girl gives a thumbs up to the camera.",
+      "lines": [
+        [
+          "墨",
+          "数一数、画一画、算一算，都能行！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "十一到二十的认识，我们学完啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ]
+      ]
+    }
+  ]
+}

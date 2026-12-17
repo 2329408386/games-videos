@@ -1,0 +1,1408 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "长方体和正方体",
+  "ep_title": "棱长变化与体积的比较",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 长方体和正方体",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A playroom rug with plain orange wooden cube blocks: one single small cube and next to it a bigger cube built from eight small cubes. The penguin holds one small cube, the bunny girl kneels by the big cube",
+      "action": "The penguin compares the single small cube with the big cube, tilting his head, the bunny girl taps the big cube and smiles.",
+      "lines": [
+        [
+          "墨",
+          "正方体棱长变成两倍，体积也变两倍吧？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们用小正方体摆一摆，就知道啦！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_double",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "棱长扩大 2 倍",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "cubes",
+          "x": 250,
+          "y": 700,
+          "u": 120,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "id": "b",
+          "type": "cubes",
+          "x": 700,
+          "y": 680,
+          "u": 120,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "棱长 1",
+          "x": 250,
+          "y": 830,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "棱长 2",
+          "x": 700,
+          "y": 830,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "一个面：1 格 → 4 格　表面积 × 4",
+          "x": 540,
+          "y": 970,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "text": "体积：1 个 → 8 个　体积 × 8",
+          "x": 540,
+          "y": 1100,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一个面"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四个"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "体积"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "体积"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "八个"
+          ],
+          "do": "show",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "棱长扩大二倍，一个面从一个小方格变成四个，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "体积从一个小正方体，变成了八个！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_triple",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "棱长扩大 3 倍",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "cubes",
+          "x": 230,
+          "y": 760,
+          "u": 100,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "id": "b",
+          "type": "cubes",
+          "x": 680,
+          "y": 720,
+          "u": 100,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "棱长 1",
+          "x": 230,
+          "y": 860,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "棱长 3",
+          "x": 680,
+          "y": 860,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "一个面：1 格 → 9 格　表面积 × 9",
+          "x": 540,
+          "y": 985,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "text": "体积：1 个 → 27 个　体积 × 27",
+          "x": 540,
+          "y": 1100,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一个面"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "九个"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "体积"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "体积"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二十七倍"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "二十七"
+          ],
+          "do": "show",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "棱长扩大三倍，一个面变成九个小方格，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "体积变成二十七个，扩大二十七倍！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "为什么？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "cw": [
+            220,
+            200,
+            200,
+            200
+          ],
+          "rh": 100,
+          "fs": 48,
+          "rows": [
+            [
+              "棱长",
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "表面积",
+              "6",
+              "24",
+              "54"
+            ],
+            [
+              "体积",
+              "1",
+              "8",
+              "27"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "表面积 = 棱长 × 棱长 × 6　→　[b]× 2 × 2 = × 4[/]",
+            "体积 = 棱长 × 棱长 × 棱长　→　[o]× 2 × 2 × 2 = × 8[/]"
+          ],
+          "fs": 42,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "表面积"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四倍"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "体积"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八倍"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "表面积是棱长乘棱长，扩大二乘二，四倍；",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "体积是三个棱长相乘，扩大二乘二乘二，八倍。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "棱长扩大 3 倍",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 520,
+          "lines": [
+            "体积扩大 9 倍"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "表面积：3 × 3 = [b]9 倍[/]",
+            "体积：3 × 3 × 3 = [o]27 倍[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九倍"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "表面积"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "表面积"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十七倍"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "棱长扩大三倍，体积扩大九倍！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "九倍是表面积，体积是三乘三乘三，二十七倍。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "棱长总和相等，体积呢？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "axEF",
+          "type": "poly",
+          "x": 230,
+          "y": 600,
+          "pts": [
+            [
+              -67.9,
+              74.6
+            ],
+            [
+              152.1,
+              74.6
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "axAE",
+          "type": "poly",
+          "x": 230,
+          "y": 600,
+          "pts": [
+            [
+              -152.1,
+              145.4
+            ],
+            [
+              -67.9,
+              74.6
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "axEH",
+          "type": "poly",
+          "x": 230,
+          "y": 600,
+          "pts": [
+            [
+              -67.9,
+              74.6
+            ],
+            [
+              -67.9,
+              -145.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "aft",
+          "type": "poly",
+          "x": 230,
+          "y": 600,
+          "pts": [
+            [
+              -152.1,
+              145.4
+            ],
+            [
+              67.9,
+              145.4
+            ],
+            [
+              67.9,
+              -74.6
+            ],
+            [
+              -152.1,
+              -74.6
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "atp",
+          "type": "poly",
+          "x": 230,
+          "y": 600,
+          "pts": [
+            [
+              -152.1,
+              -74.6
+            ],
+            [
+              67.9,
+              -74.6
+            ],
+            [
+              152.1,
+              -145.4
+            ],
+            [
+              -67.9,
+              -145.4
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "art",
+          "type": "poly",
+          "x": 230,
+          "y": 600,
+          "pts": [
+            [
+              67.9,
+              145.4
+            ],
+            [
+              152.1,
+              74.6
+            ],
+            [
+              152.1,
+              -145.4
+            ],
+            [
+              67.9,
+              -74.6
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "cxEF",
+          "type": "poly",
+          "x": 750,
+          "y": 620,
+          "pts": [
+            [
+              -134.0,
+              21.4
+            ],
+            [
+              226.0,
+              21.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "cxAE",
+          "type": "poly",
+          "x": 750,
+          "y": 620,
+          "pts": [
+            [
+              -226.0,
+              98.6
+            ],
+            [
+              -134.0,
+              21.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "cxEH",
+          "type": "poly",
+          "x": 750,
+          "y": 620,
+          "pts": [
+            [
+              -134.0,
+              21.4
+            ],
+            [
+              -134.0,
+              -98.6
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "cft",
+          "type": "poly",
+          "x": 750,
+          "y": 620,
+          "pts": [
+            [
+              -226.0,
+              98.6
+            ],
+            [
+              134.0,
+              98.6
+            ],
+            [
+              134.0,
+              -21.4
+            ],
+            [
+              -226.0,
+              -21.4
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "ctp",
+          "type": "poly",
+          "x": 750,
+          "y": 620,
+          "pts": [
+            [
+              -226.0,
+              -21.4
+            ],
+            [
+              134.0,
+              -21.4
+            ],
+            [
+              226.0,
+              -98.6
+            ],
+            [
+              -134.0,
+              -98.6
+            ]
+          ],
+          "fill": "#ffe8cc",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "crt",
+          "type": "poly",
+          "x": 750,
+          "y": 620,
+          "pts": [
+            [
+              134.0,
+              98.6
+            ],
+            [
+              226.0,
+              21.4
+            ],
+            [
+              226.0,
+              -98.6
+            ],
+            [
+              134.0,
+              -21.4
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "4cm",
+          "x": 187.9,
+          "y": 790.4,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "dL",
+          "type": "text",
+          "text": "6cm",
+          "x": 704.0,
+          "y": 758.5,
+          "size": 42,
+          "color": "#e03131"
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "4cm",
+          "x": 982.5,
+          "y": 703.1,
+          "size": 42,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "dH",
+          "type": "text",
+          "text": "2cm",
+          "x": 469.4,
+          "y": 658.6,
+          "size": 42,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "棱长总和：4 × 12 = 48　(6 + 4 + 2) × 4 = 48"
+          ],
+          "fs": 44,
+          "build": true
+        },
+        {
+          "id": "v",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "体积：4³ = [r]64[/]（cm³）　6 × 4 × 2 = [r]48[/]（cm³）"
+          ],
+          "fs": 44,
+          "build": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "棱长总和相等，体积不一定相等",
+          "x": 540,
+          "y": 1130,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "四十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "不一样"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "棱长四厘米的正方体，和长六宽四高二的长方体，",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "柚",
+          "棱长总和都是四十八厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "体积一个六十四，一个四十八，不一样！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "棱长扩大 2 倍：表面积 × 4，体积 × 8",
+            "棱长扩大 3 倍：表面积 × 9，体积 × 27",
+            "棱长总和相等，体积不一定相等"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四倍"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八倍"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不一定"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：棱长扩大二倍，表面积扩大四倍，体积扩大八倍；棱长总和相等，体积不一定相等。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：正方体棱长扩大四倍，体积扩大几倍？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "四乘四乘四，六十四倍！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "cubes",
+          "x": 300,
+          "y": 640,
+          "u": 110,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "id": "ar",
+          "type": "text",
+          "text": "→",
+          "x": 470,
+          "y": 640,
+          "size": 90,
+          "color": "#e03131"
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "棱长 × 4",
+          "x": 720,
+          "y": 640,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4 × 4 × 4 = 64 倍",
+          "x": 480,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 888,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "99_outro",
+      "type": "3d",
+      "scene": "The same playroom rug; the bunny girl and the penguin have built a big cube from twenty-seven small orange wooden cubes",
+      "action": "They put the last small cube on top of the big cube, jump up cheering, give a high five and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "棱长变了，表面积和体积变得更多！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "长方体和正方体，我全都学会啦！",
+          {
+            "ctx": "骄傲、开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

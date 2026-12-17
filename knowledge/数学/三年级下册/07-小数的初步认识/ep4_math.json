@@ -1,0 +1,956 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "小数的初步认识",
+  "ep_title": "用小数表示钱数：元、角、分",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 小数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy little stationery shop with shelves of colorful pencils, notebooks and erasers. The penguin holds a shiny blue pen and a few coins in his flipper, looking puzzled; the bunny girl stands at the counter smiling",
+      "action": "The penguin shows the pen and coins and asks with a puzzled look. Then the bunny girl smiles and counts on her paw.",
+      "lines": [
+        [
+          "墨",
+          "这支笔三元五角，价签上怎么写成小数呢？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "元、角、分和小数一一对应，我教你！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_map",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "元对应整数部分，角对应第一位，分对应第二位。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三元五角零分，就写成三点五零元。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 480,
+          "rows": [
+            [
+              "元",
+              "角",
+              "分"
+            ],
+            [
+              "3",
+              "5",
+              "0"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200
+          ],
+          "rh": 110,
+          "fs": 60
+        },
+        {
+          "id": "a0",
+          "type": "arrow",
+          "x1": 340,
+          "y1": 600,
+          "x2": 330,
+          "y2": 790,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 600,
+          "x2": 610,
+          "y2": 790,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 740,
+          "y1": 600,
+          "x2": 750,
+          "y2": 790,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "3.50",
+          "x": 540,
+          "y": 880,
+          "cw": 140,
+          "hidden": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "元",
+          "x": 900,
+          "y": 880,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "元对应"
+          ],
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "元对应"
+          ],
+          "do": "show",
+          "obj": "u"
+        },
+        {
+          "at": [
+            0,
+            "元对应"
+          ],
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            0,
+            "元对应"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "角对应"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "角对应"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "第一位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "分对应"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            0,
+            "分对应"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "第二位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三点五零元"
+          ],
+          "do": "pulse",
+          "obj": "bx",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_zero",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "四元八分，没有角，角这一位写零，是四点零八元。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "七角五分没有元，就是零点七五元！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 430,
+          "rows": [
+            [
+              "元",
+              "角",
+              "分"
+            ],
+            [
+              "4",
+              "",
+              "8"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200
+          ],
+          "rh": 100,
+          "fs": 58
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "lines": [
+            "4 元 8 分 = 4.[r]0[/]8 元"
+          ],
+          "x": 540,
+          "y": 700,
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "table",
+          "x": 540,
+          "y": 930,
+          "rows": [
+            [
+              "元",
+              "角",
+              "分"
+            ],
+            [
+              "0",
+              "7",
+              "5"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200
+          ],
+          "rh": 100,
+          "fs": 58,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "lines": [
+            "7 角 5 分 = [r]0[/].75 元"
+          ],
+          "x": 540,
+          "y": 1150,
+          "fs": 66,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "角这一位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "0",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "角这一位"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "四点零八元"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "没有元"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "没有元"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零点七五元"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_reverse",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "反过来，十二点六五元，整数部分十二就是十二元。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "第一位六是六角，第二位五是五分。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "合起来是十二元六角五分！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "12.65",
+          "x": 540,
+          "y": 560,
+          "cw": 150,
+          "lfs": 50,
+          "groups": [
+            [
+              0,
+              1,
+              "12 元",
+              "#e8590c"
+            ],
+            [
+              3,
+              3,
+              "6 角",
+              "#1c7ed6"
+            ],
+            [
+              4,
+              4,
+              "5 分",
+              "#2f9e44"
+            ]
+          ]
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "元",
+          "x": 960,
+          "y": 560,
+          "size": 70
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "12.65 元 = 12 元 6 角 5 分"
+          ],
+          "x": 540,
+          "y": 960,
+          "fs": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二元"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六角"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "合起来"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "五点零八元，就是五元八角！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，八在第二位，是八分，五点零八元是五元八分。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "5.08",
+          "x": 540,
+          "y": 450,
+          "cw": 150,
+          "lfs": 50,
+          "groups": [
+            [
+              3,
+              3,
+              "分",
+              "#2f9e44"
+            ]
+          ]
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "5 元 8 角",
+          "x": 540,
+          "y": 750,
+          "size": 72,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 750,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "5 元 8 分",
+          "x": 540,
+          "y": 950,
+          "size": 80,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 950,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五元八角"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "第二位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "八分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五元八分"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五元八分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再看零点五元：没有元，第一位是五，就是五角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "原来五角也能写成零点五元！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "0.5",
+          "x": 540,
+          "y": 560,
+          "cw": 170,
+          "fs": 120,
+          "lfs": 50,
+          "groups": [
+            [
+              0,
+              0,
+              "0 元",
+              "#e8590c"
+            ],
+            [
+              2,
+              2,
+              "5 角",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "元",
+          "x": 880,
+          "y": 560,
+          "size": 80
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "0.5 元 = 5 角"
+          ],
+          "x": 540,
+          "y": 950,
+          "fs": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有元"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五角"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五角"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：元对应整数部分，角对应第一位，分对应第二位，哪一位没有就写零。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "元 → 整数部分",
+            "角 → 小数点后第一位",
+            "分 → 小数点后第二位",
+            "哪一位是 0，就写 0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "元对应"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "角对应"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分对应"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "写零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：八点三零元是几元几角？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "整数部分八元，第一位三角，是八元三角！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "8.30 元 = ？",
+          "x": 540,
+          "y": 600,
+          "size": 100
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "8 元 3 角",
+          "x": 540,
+          "y": 1000,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "八元三角"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八元三角"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy stationery shop. The penguin happily holds the shiny blue pen in a small paper bag, the bunny girl waves goodbye at the shop door, both smiling",
+      "action": "The penguin lifts his paper bag and talks happily, then the bunny girl waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "三元五角，就是三点五零元，我买到笔啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们学比较小数的大小。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

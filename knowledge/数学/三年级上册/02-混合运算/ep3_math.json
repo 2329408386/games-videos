@@ -1,0 +1,758 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "混合运算",
+  "ep_title": "先算括号里面",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 混合运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cheerful playroom with a small wooden toy fruit stand with baskets of red apples and yellow pears. The penguin holds up a small blank card and scratches his head, puzzled; the bunny girl stands beside him with a knowing smile, one finger raised",
+      "action": "The penguin looks at the card, puzzled, and asks; then the bunny girl smiles, raises her finger and explains playfully.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，算式里多了一对弯弯的括号，它是干什么的？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "括号可厉害了，它在说：先算我里面的！",
+          {
+            "ctx": "俏皮、神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_paren",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "25 ÷ (32 − 27)"
+          ],
+          "fs": 110,
+          "hidden": false
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先算括号里面的",
+          "x": 540,
+          "y": 880,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "括号"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "25 ÷ [r](32 − 27)[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "先算括号"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三十二减二十七"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "有括号的算式，要先算括号里面的。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "那就先算三十二减二十七，等于五！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 660,
+          "lines": [
+            "25 ÷ [r](32 − 27)[/]",
+            "= 25 ÷ 5",
+            "= 5"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 805,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再算"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "= [r]25 ÷ 5[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "等于五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "等于五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "对，括号里得五，再算二十五除以五，等于五。",
+          {
+            "ctx": "肯定地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "6 + [r]4 × 5[/] = 26"
+          ],
+          "fs": 90,
+          "hidden": false
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "[r](6 + 4)[/] × 5",
+            "= 10 × 5",
+            "= 50"
+          ],
+          "fs": 90,
+          "hidden": false,
+          "lh": 125
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "加了括号，结果不一样",
+          "x": 540,
+          "y": 1140,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "加上括号"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得十"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五十"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "大不一样"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六加四乘五等于二十六，加上括号呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "先算六加四得十，再乘五，等于五十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "加了括号，结果大不一样！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 460,
+          "lines": [
+            "(20 + [r]8) × 3[/]",
+            "= 20 + 24",
+            "= 44"
+          ],
+          "fs": 80,
+          "hidden": false,
+          "lh": 112
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 460,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "[g](20 + 8)[/] × 3",
+            "= 28 × 3",
+            "= 84"
+          ],
+          "fs": 80,
+          "hidden": true,
+          "lh": 112
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 920,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "先算八乘三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "四十四"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "括号里"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "八十四"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "八十四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十加八的和乘三，我先算八乘三，得四十四！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦！有括号，要先算括号里的二十加八。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "二十八乘三，等于八十四。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "有括号的算式",
+            "先算括号里面的",
+            "再算括号外面的"
+          ],
+          "fs": 60,
+          "hidden": false
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "有括号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "括号里面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "括号外面"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记住：有括号，先算括号里面的，再算括号外面的。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "(9 − 3) × 7",
+            "= 6 × 7",
+            "= 42"
+          ],
+          "fs": 100,
+          "hidden": false
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 840,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "括号里"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "[r](9 − 3)[/] × 7",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "得六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九减三的差乘七，等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "先算括号里九减三得六，六乘七等于四十二！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cheerful playroom with a small wooden toy fruit stand with baskets of red apples and yellow pears. The bunny girl and the penguin each hold a red apple and smile at each other",
+      "action": "The penguin holds up his apple happily and talks; then the bunny girl smiles at the camera and talks.",
+      "lines": [
+        [
+          "墨",
+          "看到括号，先算里面，我记住啦！",
+          {
+            "ctx": "开心、有成就感"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们来看看添括号的小秘密！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

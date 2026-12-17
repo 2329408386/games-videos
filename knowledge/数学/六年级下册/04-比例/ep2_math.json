@@ -1,0 +1,1105 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "比例的基本性质和比与比例的区别",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy study corner with a wooden desk, a small chalk slate and four wooden number blocks without visible digits laid in a row; the penguin holds a magnifying glass over the blocks, the bunny girl sits beside him with a notebook",
+      "action": "The penguin peers through the magnifying glass at the blocks curiously, then the bunny girl smiles and taps the notebook with her pencil.",
+      "lines": [
+        [
+          "墨",
+          "比例里的四个数，藏着什么秘密吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "有！我们算算外项和内项的乘积。",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "3",
+          "x": 208.5,
+          "y": 400,
+          "size": 130,
+          "color": "#e03131"
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ":",
+          "x": 319.0,
+          "y": 400,
+          "size": 130
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "2",
+          "x": 429.5,
+          "y": 400,
+          "size": 130,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "text": "=",
+          "x": 540.0,
+          "y": 400,
+          "size": 130
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "text": "6",
+          "x": 650.5,
+          "y": 400,
+          "size": 130,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "text": ":",
+          "x": 761.0,
+          "y": 400,
+          "size": 130
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "text": "4",
+          "x": 871.5,
+          "y": 400,
+          "size": 130,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "外项积：[r]3 × 4 = 12[/]",
+            "内项积：[b]2 × 6 = 12[/]",
+            "3 × 4 = 2 × 6"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三乘四"
+          ],
+          "do": "pulse",
+          "obj": "r0"
+        },
+        {
+          "at": [
+            0,
+            "三乘四"
+          ],
+          "do": "pulse",
+          "obj": "r6"
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二乘六"
+          ],
+          "do": "pulse",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "二乘六"
+          ],
+          "do": "pulse",
+          "obj": "r4"
+        },
+        {
+          "at": [
+            1,
+            "也是十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三比二等于六比四，外项三乘四得十二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "内项二乘六，也是十二！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "外项积等于内项积。"
+        ]
+      ]
+    },
+    {
+      "id": "03_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "0.5 : 0.2 = 10 : 4",
+            "[r]0.5 × 4 = 2[/]",
+            "[b]0.2 × 10 = 2[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "{3/2} = {6/4}",
+            "[r]3 × 4[/] = [b]2 × 6[/]"
+          ],
+          "fs": 78,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "x",
+          "type": "text",
+          "text": "交叉相乘",
+          "x": 860,
+          "y": 820,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零点五乘四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零点二乘十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "分数"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "交叉相乘"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "交叉相乘"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "零点五比零点二等于十比四：零点五乘四，零点二乘十，都等于二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "分数形式就是交叉相乘。"
+        ]
+      ]
+    },
+    {
+      "id": "04_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "在比例里，两个外项的积等于两个内项的积",
+          "x": 540,
+          "y": 320,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "比例的基本性质",
+          "x": 540,
+          "y": 450,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "用它判断：2 : 3 和 4 : 5",
+          "x": 540,
+          "y": 650,
+          "size": 52,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "[r]2 × 5 = 10[/]",
+            "[b]3 × 4 = 12[/]",
+            "10 ≠ 12，不能组成比例"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0
+          ],
+          "do": "show",
+          "obj": "d",
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "基本性质"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "四比五"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            2,
+            "二乘五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三乘四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "不能"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "在比例里，两个外项的积等于两个内项的积。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "这叫做比例的基本性质。"
+        ],
+        [
+          "墨",
+          "二比三和四比五呢？二乘五是十，三乘四是十二。",
+          {
+            "ctx": "边算边说"
+          }
+        ],
+        [
+          "柚",
+          "积不相等，不能组成比例。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "3",
+          "x": 234.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ":",
+          "x": 336.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "2",
+          "x": 438.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "text": "=",
+          "x": 540.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "text": "6",
+          "x": 642.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "text": ":",
+          "x": 744.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "text": "4",
+          "x": 846.0,
+          "y": 380,
+          "size": 120
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "3 × 6 = 18",
+            "2 × 4 = 8"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "外项 × 外项：[r]3 × 4[/]",
+            "内项 × 内项：[b]2 × 6[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三乘六"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二乘四"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不相等"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "外项乘外项"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "内项乘内项"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我记成前项乘前项：三乘六，二乘四！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "十八和八不相等呀，要外项乘外项、内项乘内项。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_diff",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "cw": [
+            200,
+            360,
+            360
+          ],
+          "rh": 150,
+          "fs": 42,
+          "build": true,
+          "rows": [
+            [
+              "",
+              "比",
+              "比例"
+            ],
+            [
+              "意义",
+              "两个量相除的关系",
+              "两个比相等的式子"
+            ],
+            [
+              "项数",
+              "两项\n前项、后项",
+              "四项\n外项、内项"
+            ],
+            [
+              "性质\n用来",
+              "比的基本性质\n化简比",
+              "比例的基本性质\n解比例"
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "相除"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两项"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "化简比"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "解比例"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c3_2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "比和比例有什么不同？",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "比是两个量相除，有两项；比例是两个比相等的式子，有四项。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "比的基本性质用来化简比，比例的基本性质用来解比例。"
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "1.2 : 0.4 和 6 : 2",
+          "x": 540,
+          "y": 330,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "[r]1.2 × 2 = 2.4[/]",
+            "[b]0.4 × 6 = 2.4[/]",
+            "[g]1.2 : 0.4 = 6 : 2[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1050,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一点二乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零点四乘六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一点二比零点四和六比二呢？一点二乘二得二点四。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "零点四乘六也是二点四，能组成比例。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "两个外项的积 = 两个内项的积",
+            "这叫比例的基本性质",
+            "比有两项，比例有四项",
+            "化简比 ←比的基本性质",
+            "解比例 ←比例的基本性质"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "外项积"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "基本性质"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四项"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "化简比"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "解比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：外项积等于内项积，是比例的基本性质。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "比有两项、比例有四项；一个化简比，一个解比例。"
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "2.5 : 5 和 4 : 8",
+            "能组成比例吗？"
+          ],
+          "fs": 80,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "2.5 × 8 = 20",
+            "5 × 4 = 20",
+            "[r]能组成比例[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 990,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二点五乘八"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五乘四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "能组成比例"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二点五比五和四比八，能组成比例吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二点五乘八是二十，五乘四也是二十，能组成比例！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same cozy study corner; the penguin and the bunny girl sit at the wooden desk, the four wooden blocks now stacked into a neat little tower, both look happy",
+      "action": "The penguin claps his flippers, the bunny girl gives a thumbs-up and speaks, then the penguin waves goodbye.",
+      "lines": [
+        [
+          "柚",
+          "外项积等于内项积，判断比例真方便！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们用它来解比例！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

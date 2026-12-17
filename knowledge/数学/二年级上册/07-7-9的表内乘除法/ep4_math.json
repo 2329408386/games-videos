@@ -1,0 +1,672 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "7–9 的表内乘、除法",
+  "ep_title": "用7–9的乘法口诀求商",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 7–9 的表内乘、除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy kitchen table. On the table there is a big glass bowl full of colorful wrapped candies and a neat row of small empty paper gift bags. The penguin holds one empty gift bag and looks at the candy bowl, thinking hard; the bunny girl stands beside him smiling, one paw raised like a little teacher",
+      "action": "The penguin looks from the candy bowl to the empty bags and scratches his head. Then the bunny girl smiles and raises one paw confidently.",
+      "lines": [
+        [
+          "墨",
+          "二十八颗糖，每袋装七颗，能装几袋？",
+          {
+            "ctx": "认真地发愁"
+          }
+        ],
+        [
+          "柚",
+          "用乘法口诀求商，一下就算出来！",
+          {
+            "ctx": "自信满满"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_method",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "items",
+          "kind": "candy",
+          "n": 28,
+          "cols": 7,
+          "group": 7,
+          "gap": 110,
+          "size": 32,
+          "x": 540,
+          "y": 440,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "fs": 70,
+          "lines": [
+            "28 ÷ 7 = ？",
+            "想：（　）× 7 = 28",
+            "四七二十八",
+            "28 ÷ 7 = [r]4[/]（袋）"
+          ],
+          "lh": 95,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "几乘七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四七二十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四七二十八"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "商是四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "想：（[r]4[/]）× 7 = 28"
+        },
+        {
+          "at": [
+            2,
+            "能装四袋"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "算二十八除以七，就想几乘七等于二十八。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四七二十八，所以商是四。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "二十八除以七等于四，能装四袋！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_blank",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "fs": 100,
+          "lines": [
+            "28 ÷ （　）= 7"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "fs": 84,
+          "lines": [
+            "想：4 × 7 = 28"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "四七二十八"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "填四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "28 ÷ （[r]4[/]）= 7",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "等于七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看这道：二十八除以几，等于七？",
+          {
+            "ctx": "俏皮地提问"
+          }
+        ],
+        [
+          "柚",
+          "还是想四七二十八，括号里填四。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "二十八除以四，正好等于七！",
+          {
+            "ctx": "开心地验证"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_eight",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 96,
+          "lines": [
+            "56 ÷ 8 = ？",
+            "56 ÷ 7 = ？"
+          ],
+          "lh": 220,
+          "build": true
+        },
+        {
+          "id": "kj",
+          "type": "text",
+          "text": "七八五十六",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "七八五十六"
+          ],
+          "do": "show",
+          "obj": "kj",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商是七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "56 ÷ 8 = [r]7[/]",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五十六除以七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "这句"
+          ],
+          "do": "pulse",
+          "obj": "kj",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "商是八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t1",
+          "v": "56 ÷ 7 = [r]8[/]",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五十六除以八呢？想七八五十六，商是七。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "那五十六除以七，也想这句，商是八！",
+          {
+            "ctx": "举一反三，很得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 110,
+          "lines": [
+            "45 ÷ 9 = 4"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 80,
+          "lines": [
+            "四九三十六"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 700,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 80,
+          "lines": [
+            "五九四十五",
+            "45 ÷ 9 = [g]5[/]"
+          ],
+          "lh": 120,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            0,
+            "四九三十六"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五九四十五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商是五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "商是五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十五除以九，我想四九三十六，商是四！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，三十六不是四十五。要想五九四十五，商是五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "求商：想 除数 ×（　）= 被除数",
+            "再用乘法口诀，算出商"
+          ],
+          "fs": 56,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "想"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘法口诀"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求商时，想除数乘几等于被除数，再用乘法口诀算出商。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 120,
+          "lines": [
+            "63 ÷ 9 = ？"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 450,
+          "y": 900,
+          "fs": 110,
+          "lines": [
+            "63 ÷ 9 = [r]7[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 900,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "商是七"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "商是七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六十三除以九等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "想七九六十三，商是七！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table. Now four small paper gift bags stand in a neat row, each filled with colorful candies, and the glass bowl is empty. The bunny girl and the penguin stand behind the table, high-fiving happily",
+      "action": "The bunny girl and the penguin give a high five over the candy bags, then wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "求商想口诀，又快又准！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，用除法解决问题！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

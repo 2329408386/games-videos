@@ -1,0 +1,977 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "解比例",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright library table; a puzzle card game with four cards in a row, one card turned face down with a question-mark pattern on its back (no numbers), the penguin scratches his head looking at the face-down card, the bunny girl sits across holding a pencil",
+      "action": "The penguin taps the face-down card and tilts his head, then the bunny girl smiles confidently and raises her pencil.",
+      "lines": [
+        [
+          "墨",
+          "比例里有一项不知道，能把它找回来吗？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "能！用比例的基本性质，这叫解比例。",
+          {
+            "ctx": "自信地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_solve",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "x",
+          "x": 234.0,
+          "y": 360,
+          "size": 120,
+          "color": "#e03131"
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ":",
+          "x": 336.0,
+          "y": 360,
+          "size": 120
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "4",
+          "x": 438.0,
+          "y": 360,
+          "size": 120,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "text": "=",
+          "x": 540.0,
+          "y": 360,
+          "size": 120
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "text": "3",
+          "x": 642.0,
+          "y": 360,
+          "size": 120,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "text": ":",
+          "x": 744.0,
+          "y": 360,
+          "size": 120
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "text": "6",
+          "x": 846.0,
+          "y": 360,
+          "size": 120,
+          "color": "#e03131"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "外项",
+          "x": 234.0,
+          "y": 480,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "text": "外项",
+          "x": 846.0,
+          "y": 480,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "内项",
+          "x": 438.0,
+          "y": 480,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "内项",
+          "x": 642.0,
+          "y": 480,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "lines": [
+            "解：[r]6x[/] = [b]4 × 3[/]",
+            "6x = 12",
+            "x = 12 ÷ 6",
+            "x = [r]2[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "外项"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "外项"
+          ],
+          "do": "show",
+          "obj": "w2",
+          "delay": 0.12
+        },
+        {
+          "at": [
+            0,
+            "内项"
+          ],
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            0,
+            "内项"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "delay": 0.12,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写成"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "两边同时除以六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "等于二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "未知数比四等于三比六，未知数和六是外项，四和三是内项。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "外项积等于内项积，写成方程：六乘未知数等于四乘三。"
+        ],
+        [
+          "墨",
+          "六乘未知数等于十二，两边同时除以六，未知数等于二！",
+          {
+            "ctx": "跟着算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_check",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "验算",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "2 : 4 = 3 : 6",
+            "[r]2 × 6 = 12[/]",
+            "[b]4 × 3 = 12[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 980,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "把比例转化成方程，求出未知项，叫解比例",
+          "x": 540,
+          "y": 1130,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "放回去"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二乘六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "解比例"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "把二放回去验算：二乘六，四乘三，都是十二！",
+          {
+            "ctx": "高兴"
+          }
+        ],
+        [
+          "柚",
+          "像这样求比例中的未知项，叫做解比例。",
+          {
+            "ctx": "总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_frac",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{x/2.4} = {5/4}",
+            "解：[r]4x[/] = [b]2.4 × 5[/]",
+            "4x = 12",
+            "x = [r]3[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "x",
+          "type": "text",
+          "text": "交叉相乘",
+          "x": 860,
+          "y": 450,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "交叉相乘"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四乘未知数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "分数形式也一样，交叉相乘：四乘未知数等于二点四乘五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "等于十二，未知数等于三！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r0",
+          "type": "text",
+          "text": "3",
+          "x": 259.5,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "text": ":",
+          "x": 353.0,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "text": "x",
+          "x": 446.5,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "text": "=",
+          "x": 540.0,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "text": "6",
+          "x": 633.5,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "text": ":",
+          "x": 727.0,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "text": "8",
+          "x": 820.5,
+          "y": 340,
+          "size": 110
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "3 × 6 = 8x"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 890,
+          "lines": [
+            "外项：3 和 8　　内项：x 和 6",
+            "6x = 3 × 8",
+            "6x = 24",
+            "x = [r]4[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 115
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三乘六"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "外项"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六乘未知数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三比未知数等于六比八，我写三乘六等于八乘未知数！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，三和八才是外项：六乘未知数等于二十四，未知数等于四。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "再解一个",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "0.8 : x = 4 : 15",
+            "解：4x = 0.8 × 15",
+            "4x = 12",
+            "x = [r]3[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四乘未知数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "等于三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点八比未知数等于四比十五呢？",
+          {
+            "ctx": "边想边说"
+          }
+        ],
+        [
+          "柚",
+          "四乘未知数等于零点八乘十五，未知数等于三。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "解比例：求比例中的未知项",
+            "外项积 = 内项积",
+            "把比例写成方程",
+            "解方程，再验算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "解比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "外项积"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "方程"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：解比例，就是根据外项积等于内项积，把比例写成方程，求出未知项，最好再验算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 500,
+          "lines": [
+            "x : 5 = 1.2 : 3"
+          ],
+          "fs": 96,
+          "lh": 160,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "3x = 5 × 1.2",
+            "x = [r]2[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 935,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "三乘未知数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "等于二"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：未知数比五等于一点二比三，未知数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三乘未知数等于六，未知数等于二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same library table; all four puzzle cards are now turned face up showing simple colorful star patterns, the penguin cheers with both flippers up, the bunny girl claps",
+      "action": "The penguin flips the last card and cheers, the bunny girl claps and speaks, then the penguin waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "外项积等于内项积，未知项跑不掉！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们认识正比例！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数除法",
+  "ep_title": "已知一个数的几分之几是多少，求这个数",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy bedroom desk; two piggy banks stand side by side, a small blue one and a bigger pink one; the penguin hugs the small blue piggy bank, the bunny girl stands beside the pink one",
+      "action": "The penguin pats his small piggy bank and speaks, then the bunny girl points at her pink piggy bank and smiles mysteriously.",
+      "lines": [
+        [
+          "墨",
+          "我存了十八元，正好是柚柚存钱的五分之三。",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "猜猜我存了多少？画线段图找单位一！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_bar",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ua",
+          "type": "text",
+          "text": "柚柚的钱：单位“1”",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 470,
+          "w": 900,
+          "h": 140,
+          "cols": 5,
+          "rows": 1
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "？元",
+          "x": 540,
+          "y": 600,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 300,
+          "y1": 790,
+          "x2": 300,
+          "y2": 560,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "墨点儿 18 元 = 其中的 3 份",
+          "x": 540,
+          "y": 850,
+          "size": 56,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分成五份"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "其中的三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "其中的三份"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "其中的三份"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把柚柚的钱看成单位一，平均分成五份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "墨点儿的十八元，就是其中的三份。"
+        ]
+      ]
+    },
+    {
+      "id": "03_calc",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 400,
+          "w": 900,
+          "h": 140,
+          "cols": 5,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "18 ÷ 3 = 6（元）",
+            "6 × 5 = 30（元）",
+            "18 ÷ {3/5} = 30（元）"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            0,
+            "一份是六元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            3,
+            4
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            0,
+            "三十元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八除以五分之三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一份是六元，五份就是三十元！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "合起来就是十八除以五分之三，等于三十元。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_eq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "列方程：设柚柚存了 x 元",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{3/5} x = 18",
+            "x = 18 ÷ {3/5}",
+            "x = [r]30[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "v",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "验算：{3/5} × 30 = 18"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 140,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五分之三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "解出来"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "还是三十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "乘三十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "列方程也行：五分之三乘这个数等于十八，解出来还是三十。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "验算一下，五分之三乘三十，正好十八！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "18 × {3/5}"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 400,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "单位“1”已知 → 用乘法",
+          "x": 540,
+          "y": 640,
+          "size": 58,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "单位“1”未知 → 用除法",
+          "x": 540,
+          "y": 820,
+          "size": 58,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "18 ÷ {3/5}"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 180,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 1030,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十八乘五分之三"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "单位一不知道"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "知道单位一"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "看到几分之几就乘，十八乘五分之三！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，单位一不知道，要用除法。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "知道单位一才用乘法。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "math",
+          "x": 540,
+          "y": 300,
+          "lines": [
+            "看了 120 页，是全书的 {3/4}"
+          ],
+          "fs": 60,
+          "lh": 130
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 470,
+          "w": 880,
+          "h": 130,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "全书：单位“1”",
+          "x": 540,
+          "y": 590,
+          "size": 48,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "120 ÷ {3/4} = 160（页）"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "全书"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "一百六十页"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "看了一百二十页，是全书的四分之三，全书是单位一。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "一百二十除以四分之三，全书一百六十页。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "已知一个数的几分之几是多少，求这个数",
+            "已知量 ÷ 几分之几 = 单位“1”的量",
+            "单位“1”未知，用除法或方程"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "已知量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "方程"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：已知量除以几分之几，就是单位一的量；也可以列方程。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "一个数的 {4/5} 是 20，",
+            "这个数是多少？"
+          ],
+          "fs": 76,
+          "lh": 170,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "20 ÷ {4/5} = [r]25[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "除以五分之四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一个数的五分之四是二十，这个数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二十除以五分之四，等于二十五！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy bedroom desk; the bunny girl and the penguin each hold their piggy bank up and smile at each other",
+      "action": "The bunny girl shakes her piggy bank happily and speaks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "单位一不知道，就用除法求！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学工程问题！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1311 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "观察物体（二）",
+  "ep_title": "从前面、上面、左面观察",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 观察物体（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright playroom. On a low wooden table stands a small structure built from orange wooden toy cubes. The penguin kneels proudly next to it with one flipper on the blocks; the bunny girl crouches down in front of the table, looking at the blocks at eye level",
+      "action": "The penguin proudly shows his block structure and asks. Then the bunny girl moves her head to look from the front and from above, and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "我用小方块搭了个城堡，你从前面看是啥样？",
+          {
+            "ctx": "得意、好奇"
+          }
+        ],
+        [
+          "柚",
+          "从前面、上面、左面看，形状可不一样哦！",
+          {
+            "ctx": "亲切、神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_front",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "cubes",
+          "x": 540,
+          "y": 600,
+          "u": 140,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "gf",
+          "type": "grid",
+          "x": 125.0,
+          "y": 860.0,
+          "cols": 3,
+          "rows": 2,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              1,
+              "#ffa94d"
+            ],
+            [
+              1,
+              1,
+              "#ffa94d"
+            ],
+            [
+              2,
+              1,
+              "#ffa94d"
+            ],
+            [
+              0,
+              0,
+              "#ffa94d"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "lb0",
+          "type": "text",
+          "text": "前面",
+          "x": 230,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从前面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "下面一层"
+          ],
+          "do": "show",
+          "obj": "gf",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下面一层"
+          ],
+          "do": "show",
+          "obj": "lb0"
+        },
+        {
+          "at": [
+            1,
+            "四个正方形"
+          ],
+          "do": "pulse",
+          "obj": "gf",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从前面看，下面一层三个，上面一层左边一个。",
+          {
+            "ctx": "指着讲解"
+          }
+        ],
+        [
+          "墨",
+          "前面看到的是四个正方形！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_topleft",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "cubes",
+          "x": 540,
+          "y": 600,
+          "u": 140,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "gf",
+          "type": "grid",
+          "x": 125.0,
+          "y": 860.0,
+          "cols": 3,
+          "rows": 2,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              1,
+              "#ffa94d"
+            ],
+            [
+              1,
+              1,
+              "#ffa94d"
+            ],
+            [
+              2,
+              1,
+              "#ffa94d"
+            ],
+            [
+              0,
+              0,
+              "#ffa94d"
+            ]
+          ]
+        },
+        {
+          "id": "gt",
+          "type": "grid",
+          "x": 435.0,
+          "y": 895.0,
+          "cols": 3,
+          "rows": 1,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              0,
+              "#74c0fc"
+            ],
+            [
+              1,
+              0,
+              "#74c0fc"
+            ],
+            [
+              2,
+              0,
+              "#74c0fc"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "gl",
+          "type": "grid",
+          "x": 815.0,
+          "y": 860.0,
+          "cols": 1,
+          "rows": 2,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              0,
+              "#69db7c"
+            ],
+            [
+              0,
+              1,
+              "#69db7c"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "eye",
+          "type": "eye",
+          "x": 140,
+          "y": 560,
+          "dir": 0,
+          "len": 70,
+          "size": 50,
+          "hidden": true
+        },
+        {
+          "id": "lb0",
+          "type": "text",
+          "text": "前面",
+          "x": 230,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": false
+        },
+        {
+          "id": "lb1",
+          "type": "text",
+          "text": "上面",
+          "x": 540,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lb2",
+          "type": "text",
+          "text": "左面",
+          "x": 850,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从上面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一排三个"
+          ],
+          "do": "show",
+          "obj": "gt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一排三个"
+          ],
+          "do": "show",
+          "obj": "lb1"
+        },
+        {
+          "at": [
+            1,
+            "从左面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从左面看"
+          ],
+          "do": "show",
+          "obj": "eye"
+        },
+        {
+          "at": [
+            1,
+            "上下两个"
+          ],
+          "do": "show",
+          "obj": "gl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "上下两个"
+          ],
+          "do": "show",
+          "obj": "lb2"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从上面看，是一排三个正方形；",
+          {
+            "ctx": "指着讲解"
+          }
+        ],
+        [
+          "柚",
+          "从左面看，只有上下两个正方形。",
+          {
+            "ctx": "指着讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "cubes",
+          "x": 540,
+          "y": 600,
+          "u": 130,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "gw",
+          "type": "grid",
+          "x": 195.0,
+          "y": 895.0,
+          "cols": 3,
+          "rows": 1,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              0,
+              "#ced4da"
+            ],
+            [
+              1,
+              0,
+              "#ced4da"
+            ],
+            [
+              2,
+              0,
+              "#ced4da"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 300,
+          "y": 1090,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "gr",
+          "type": "grid",
+          "x": 675.0,
+          "y": 860.0,
+          "cols": 3,
+          "rows": 2,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              1,
+              "#74c0fc"
+            ],
+            [
+              1,
+              1,
+              "#74c0fc"
+            ],
+            [
+              2,
+              1,
+              "#74c0fc"
+            ],
+            [
+              2,
+              0,
+              "#74c0fc"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 1100,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一排三个"
+          ],
+          "do": "show",
+          "obj": "gw"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "后面右边"
+          ],
+          "do": "pulse",
+          "obj": "c",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "四个正方形"
+          ],
+          "do": "show",
+          "obj": "gr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个正方形"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这个从上面看，还是一排三个！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，后面右边还有一个，上面看是四个正方形。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "cubes",
+          "x": 540,
+          "y": 600,
+          "u": 130,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "gf",
+          "type": "grid",
+          "x": 225.0,
+          "y": 860.0,
+          "cols": 3,
+          "rows": 2,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              1,
+              "#ffa94d"
+            ],
+            [
+              1,
+              1,
+              "#ffa94d"
+            ],
+            [
+              2,
+              1,
+              "#ffa94d"
+            ],
+            [
+              2,
+              0,
+              "#ffa94d"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "gt",
+          "type": "grid",
+          "x": 645.0,
+          "y": 860.0,
+          "cols": 3,
+          "rows": 2,
+          "u": 70,
+          "cells": [
+            [
+              0,
+              1,
+              "#74c0fc"
+            ],
+            [
+              1,
+              1,
+              "#74c0fc"
+            ],
+            [
+              2,
+              1,
+              "#74c0fc"
+            ],
+            [
+              0,
+              0,
+              "#74c0fc"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l0",
+          "type": "text",
+          "text": "前面",
+          "x": 330,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "上面",
+          "x": 750,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从前面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "上面右边一个"
+          ],
+          "do": "show",
+          "obj": "gf",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "上面右边一个"
+          ],
+          "do": "show",
+          "obj": "l0"
+        },
+        {
+          "at": [
+            1,
+            "从上面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "从上面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "后面左边一个"
+          ],
+          "do": "show",
+          "obj": "gt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "后面左边一个"
+          ],
+          "do": "show",
+          "obj": "l1"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看这个：从前面看，下面三个，上面右边一个。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "墨",
+          "从上面看，前面一排三个，后面左边一个！",
+          {
+            "ctx": "认真观察后回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "cubes",
+          "x": 540,
+          "y": 600,
+          "u": 110,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "gf",
+          "type": "grid",
+          "x": 140.0,
+          "y": 840.0,
+          "cols": 3,
+          "rows": 3,
+          "u": 60,
+          "cells": [
+            [
+              0,
+              2,
+              "#ffa94d"
+            ],
+            [
+              1,
+              2,
+              "#ffa94d"
+            ],
+            [
+              2,
+              2,
+              "#ffa94d"
+            ],
+            [
+              2,
+              1,
+              "#ffa94d"
+            ],
+            [
+              2,
+              0,
+              "#ffa94d"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "gt",
+          "type": "grid",
+          "x": 450.0,
+          "y": 900.0,
+          "cols": 3,
+          "rows": 1,
+          "u": 60,
+          "cells": [
+            [
+              0,
+              0,
+              "#74c0fc"
+            ],
+            [
+              1,
+              0,
+              "#74c0fc"
+            ],
+            [
+              2,
+              0,
+              "#74c0fc"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "gl",
+          "type": "grid",
+          "x": 820.0,
+          "y": 840.0,
+          "cols": 1,
+          "rows": 3,
+          "u": 60,
+          "cells": [
+            [
+              0,
+              0,
+              "#69db7c"
+            ],
+            [
+              0,
+              1,
+              "#69db7c"
+            ],
+            [
+              0,
+              2,
+              "#69db7c"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "lb0",
+          "type": "text",
+          "text": "前面",
+          "x": 230,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb1",
+          "type": "text",
+          "text": "上面",
+          "x": 540,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lb2",
+          "type": "text",
+          "text": "左面",
+          "x": 850,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从前面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "摞到三层"
+          ],
+          "do": "show",
+          "obj": "gf",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "摞到三层"
+          ],
+          "do": "show",
+          "obj": "lb0"
+        },
+        {
+          "at": [
+            1,
+            "上面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "上面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一排三个"
+          ],
+          "do": "show",
+          "obj": "gt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一排三个"
+          ],
+          "do": "show",
+          "obj": "lb1"
+        },
+        {
+          "at": [
+            1,
+            "左面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "竖着三个"
+          ],
+          "do": "show",
+          "obj": "gl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "竖着三个"
+          ],
+          "do": "show",
+          "obj": "lb2"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这个从前面看，下面三个，右边摞到三层；",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "上面看一排三个，左面看是竖着三个！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 56,
+          "title": "观察诀窍",
+          "build": true,
+          "lines": [
+            "① 先数：看到几个正方形",
+            "② 再看：它们怎样排列",
+            "③ 画图：分清上下几层，每层几个"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再看排列"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分清上下几层"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "观察有诀窍：先数看到几个面，再看排列，分清上下几层、每层几个。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "cubes",
+          "x": 540,
+          "y": 660,
+          "u": 120,
+          "cells": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 460.0,
+          "y": 880.0,
+          "cols": 2,
+          "rows": 2,
+          "u": 80,
+          "cells": [
+            [
+              0,
+              0,
+              "#74c0fc"
+            ],
+            [
+              0,
+              1,
+              "#74c0fc"
+            ],
+            [
+              1,
+              1,
+              "#74c0fc"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            0,
+            "从上面看"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三个正方形"
+          ],
+          "do": "show",
+          "obj": "g",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三个正方形"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这个立体从上面看，是什么形状？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "前面一排两个，后面左边一个，一共三个正方形！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 960
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright playroom. The penguin and the bunny girl sit on the floor next to the low table with the orange wooden toy cubes, both smiling at the camera",
+      "action": "The penguin happily stacks one more cube and talks; then the bunny girl smiles and waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "先数个数，再看排列，我会画啦！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们换不同的位置来观察。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

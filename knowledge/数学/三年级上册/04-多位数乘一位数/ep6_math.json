@@ -1,0 +1,928 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "多位数乘一位数",
+  "ep_title": "因数中间有0的乘法",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 多位数乘一位数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy classroom by a sunny window. The penguin sits at a wooden desk with an open blank notebook, tapping his pencil on his beak with a sly, lazy grin; the bunny girl stands beside the desk with her paws on her hips, smiling and shaking her head",
+      "action": "The penguin grins slyly and asks a question as if looking for a shortcut. The bunny girl shakes her head with a smile and wags one finger.",
+      "lines": [
+        [
+          "墨",
+          "二百零六乘四，中间的零，可以跳过不算吧？",
+          {
+            "ctx": "想偷懒，狡黠地问"
+          }
+        ],
+        [
+          "柚",
+          "零也要乘哦，我们列竖式看看！",
+          {
+            "ctx": "笑着摇头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_ones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "206",
+          "b": "4",
+          "res": "824",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "1": "2"
+          },
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1050,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "六乘四"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            0,
+            "六乘四"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "6 × 4 = 24"
+        },
+        {
+          "at": [
+            0,
+            "写四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "进二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "个位六乘四得二十四，写四，向十位进二。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "206",
+          "b": "4",
+          "res": "824",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "1": "2"
+          }
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1050,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "十位是零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "零乘四"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            0,
+            "零乘四"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "0 × 4 = 0"
+        },
+        {
+          "at": [
+            0,
+            "再加"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "0 + 2 = 2"
+        },
+        {
+          "at": [
+            0,
+            "写二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "二乘四"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": "2 × 4 = 8"
+        },
+        {
+          "at": [
+            1,
+            "得八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "h2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "没有零"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十位是零，零乘四得零，再加进位的二，写二。",
+          {
+            "ctx": "一步一步讲，在“再加”上加重"
+          }
+        ],
+        [
+          "柚",
+          "百位二乘四得八。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "积的中间没有零耶！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "vmul",
+          "a": "206",
+          "b": "4",
+          "res": "824",
+          "x": 290,
+          "y": 660,
+          "fs": 120,
+          "cw": 105,
+          "carries": {
+            "1": "2"
+          }
+        },
+        {
+          "id": "b",
+          "type": "vmul",
+          "a": "203",
+          "b": "3",
+          "res": "609",
+          "x": 790,
+          "y": 660,
+          "fs": 120,
+          "cw": 105
+        },
+        {
+          "id": "ta",
+          "type": "text",
+          "text": "中间没有 0",
+          "x": 290,
+          "y": 960,
+          "size": 54,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "tb",
+          "type": "text",
+          "text": "中间有 0",
+          "x": 790,
+          "y": 960,
+          "size": 54,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "fs": 60,
+          "lines": [
+            "因数中间有 0，积的中间[r]不一定[/]有 0"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "r0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "r1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "r2",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "a",
+          "prop": "c1",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "三乘三"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "零乘三"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "十位写零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "所以"
+          ],
+          "do": "show",
+          "obj": "ta"
+        },
+        {
+          "at": [
+            1,
+            "所以"
+          ],
+          "do": "show",
+          "obj": "tb",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看二百零三乘三：三乘三得九，零乘三得零，十位写零。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以因数中间有零，积的中间不一定有零。",
+          {
+            "ctx": "认真地强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "vmul",
+          "a": "206",
+          "b": "4",
+          "res": "804",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "1": "2"
+          },
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "206",
+          "b": "4",
+          "res": "824",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "1": "2"
+          },
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1030,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1030,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "r0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "r2",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "c1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "忘了"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "忘了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "进位的二"
+          ],
+          "do": "pulse",
+          "obj": "w",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "应该写二"
+          ],
+          "do": "hide",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "应该写二"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "应该写二"
+          ],
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "应该写二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八百二十四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零乘四得零，十位就写零，是八百零四！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "忘了加进位的二！十位应该写二，是八百二十四。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 因数中间的 0 也要乘",
+            "② 有进位，要加上进位数",
+            "③ 积的中间不一定有 0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "也要乘"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "有进位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不一定"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：中间的零也要乘，有进位要加上，积的中间不一定有零。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "hidden": true,
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vmul",
+          "a": "405",
+          "b": "2",
+          "res": "810",
+          "x": 540,
+          "y": 640,
+          "fs": 160,
+          "cw": 150,
+          "carries": {
+            "1": "1"
+          },
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "写零进一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写零进一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "tick",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "再写八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八百一十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四百零五乘二等于多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "写零进一，零乘二加一得一，再写八，是八百一十！",
+          {
+            "ctx": "自信、一口气说完"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy classroom by the sunny window. The penguin proudly holds up his closed notebook with both flippers; the bunny girl stands beside him giving a big thumbs up, both smiling",
+      "action": "The bunny girl gives a thumbs up and talks happily, then the penguin hugs his notebook and cheers.",
+      "lines": [
+        [
+          "柚",
+          "零也要参加运算，有进位别忘了加！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学因数末尾有零的乘法！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

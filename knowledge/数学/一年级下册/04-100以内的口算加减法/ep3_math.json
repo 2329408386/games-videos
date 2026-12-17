@@ -1,0 +1,953 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100 以内的口算加减法",
+  "ep_title": "不退位减法口算",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100 以内的口算加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A colorful balloon stall in a sunny park with a big bunch of bright balloons tied to a cart; the penguin stands behind the cart like a seller, the bunny girl holds a few balloons she just bought",
+      "action": "The bunny girl takes three balloons and waves them; the penguin looks at the remaining bunch and scratches his head.",
+      "lines": [
+        [
+          "墨",
+          "我有四十五个气球，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "我买走三个，还剩几个？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_ones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "45 − 3 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 4,
+          "cols": 4,
+          "size": 80,
+          "gap": 128.0,
+          "x": 417.0,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 5,
+          "cols": 5,
+          "size": 80,
+          "gap": 40.0,
+          "x": 823.0,
+          "y": 560
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "5 − 3 = 2",
+            "40 + 2 = [r]42[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "个位减个位",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四个十"
+          ],
+          "do": "pulse",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            0,
+            "五个一"
+          ],
+          "do": "pulse",
+          "obj": "as"
+        },
+        {
+          "at": [
+            1,
+            "五减三"
+          ],
+          "do": "set",
+          "obj": "as",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "五减三"
+          ],
+          "do": "set",
+          "obj": "as",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "五减三"
+          ],
+          "do": "set",
+          "obj": "as",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "个位减个位"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四十五是四个十和五个一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "五减三，得二，"
+        ],
+        [
+          "柚",
+          "四十加二，是四十二。"
+        ],
+        [
+          "墨",
+          "个位减个位，我懂啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_tens",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "45 − 20 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 4,
+          "cols": 4,
+          "size": 80,
+          "gap": 128.0,
+          "x": 417.0,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 5,
+          "cols": 5,
+          "size": 80,
+          "gap": 40.0,
+          "x": 823.0,
+          "y": 560
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "40 − 20 = 20",
+            "20 + 5 = [r]25[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "十位减十位",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "减两个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "减两个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "减两个十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "两个十"
+          ],
+          "do": "show",
+          "obj": "h",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            2,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十五减二十呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "四个十减两个十，剩两个十。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "二十加五，是二十五。"
+        ]
+      ]
+    },
+    {
+      "id": "04_split",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "48 − 23 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "sp",
+          "type": "split",
+          "x": 540,
+          "y": 500,
+          "top": "23",
+          "parts": [
+            "20",
+            "3"
+          ],
+          "w": 360,
+          "h": 200,
+          "k": 0,
+          "fs": 110
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "48 − 20 = 28",
+            "28 − 3 = [r]25[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "二十和"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "和三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四十八减二十三，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "把二十三分成二十和三。"
+        ],
+        [
+          "柚",
+          "先减二十，得二十八，"
+        ],
+        [
+          "墨",
+          "再减三，是二十五！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "57 − 4 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 520,
+          "lines": [
+            "57 − 4 = 17"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 470,
+          "y": 850,
+          "lines": [
+            "7 − 4 = 3",
+            "50 + 3 = [r]53[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 930,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "4 是 4 个一，要和个位相减",
+          "x": 540,
+          "y": 1110,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十七"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "四个一"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "五十三"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十七减四，等于十七！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "四是四个一，要和个位的七减。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "七减四得三，是五十三。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "86 − 50 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "ab",
+          "type": "items",
+          "kind": "bundle",
+          "n": 8,
+          "cols": 8,
+          "size": 52,
+          "gap": 83.2,
+          "x": 439.8,
+          "y": 560
+        },
+        {
+          "id": "as",
+          "type": "items",
+          "kind": "stick",
+          "n": 6,
+          "cols": 6,
+          "size": 52,
+          "gap": 24,
+          "x": 902.6,
+          "y": 560
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "80 − 50 = 30",
+            "30 + 6 = [r]36[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "八十减五十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s0",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "八十减五十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s1",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "八十减五十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "s2",
+          "v": 1,
+          "dur": 0.1
+        },
+        {
+          "at": [
+            1,
+            "八十减五十"
+          ],
+          "do": "set",
+          "obj": "ab",
+          "prop": "dim",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "得三十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题，八十六减五十。",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "八十减五十，得三十，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "墨",
+          "再加六，是三十六！"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 72,
+          "lines": [
+            "相同数位相减",
+            "个位减个位",
+            "十位减十位"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同数位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位减个位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十位减十位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：相同数位相减，个位减个位，十位减十位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "69 − 35 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "34",
+          "x": 540,
+          "y": 800,
+          "size": 150,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 800,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "三十四"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三十四"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六十九减三十五等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "个位九减五得四，十位剩三，三十四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny park balloon stall; the bunny girl and the penguin each hold a bunch of colorful balloons and walk along the path happily",
+      "action": "The balloons bob in the breeze; they turn to the camera, smile and wave.",
+      "lines": [
+        [
+          "柚",
+          "个位减个位，十位减十位！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学退位减法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

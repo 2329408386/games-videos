@@ -1,0 +1,1049 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "万以上数的认识",
+  "ep_title": "改写成用万或亿作单位的数",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 万以上数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. The penguin stands at a blank green chalkboard holding a piece of chalk, his arm stretched very far to the right as if he has been writing a very long row, looking tired; the bunny girl stands beside him holding a small blackboard eraser, smiling",
+      "action": "The penguin sighs and talks to the bunny girl, then the bunny girl answers brightly and wipes the air with the eraser as if making it shorter.",
+      "lines": [
+        [
+          "墨",
+          "四千五百万要写好多零，能不能写短一点？",
+          {
+            "ctx": "累坏了，有点撒娇"
+          }
+        ],
+        [
+          "柚",
+          "能！整万、整亿的数，可以改写成用万或亿作单位的数。",
+          {
+            "ctx": "开心、有把握"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_wan",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "450000",
+          "cw": 100,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              2,
+              5,
+              "四个0",
+              "#868e96"
+            ],
+            [
+              0,
+              1,
+              "万级",
+              "#1c7ed6"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "450000 [r]=[/] 45[b]万[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "准确数，用“=”",
+          "x": 540,
+          "y": 1020,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "整万数"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "万字"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "等号"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四十五万写出来是四五零零零零，是个整万数。"
+        ],
+        [
+          "柚",
+          "把万位后面的四个零去掉，换成一个万字。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "这样就写成了四十五万！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "改写前后大小不变，所以用等号。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_yi",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "3200000000",
+          "cw": 82,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              2,
+              9,
+              "八个0",
+              "#868e96"
+            ],
+            [
+              0,
+              1,
+              "亿级",
+              "#e8590c"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "3200000000 [r]=[/] 32[o]亿[/]"
+          ],
+          "fs": 80,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d7",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d8",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "八个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d9",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿字"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "亿级"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "没变"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "整亿数也一样：三十二亿，亿位后面有八个零。"
+        ],
+        [
+          "柚",
+          "去掉这八个零，换成亿字，就是三十二亿。"
+        ],
+        [
+          "墨",
+          "亿级上的三十二一点都没变！",
+          {
+            "ctx": "发现秘密"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "1080000",
+          "cw": 100,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              3,
+              6,
+              "四个0",
+              "#868e96"
+            ],
+            [
+              0,
+              2,
+              "万级",
+              "#1c7ed6"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "1080000 [r]=[/] 108[b]万[/]"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1010,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "万字"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "万级"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "不变"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我也会！一百零八万，去掉万位后面的四个零。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "写成一零八，再加个万字！"
+        ],
+        [
+          "柚",
+          "没错，万级上的数不变。",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "70000000000",
+          "cw": 74,
+          "x": 540,
+          "y": 430,
+          "groups": [
+            [
+              3,
+              10,
+              "八个0",
+              "#868e96"
+            ],
+            [
+              0,
+              2,
+              "亿级",
+              "#e8590c"
+            ]
+          ]
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 440,
+          "y": 760,
+          "lines": [
+            "= 7亿"
+          ],
+          "fs": 88,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 720,
+          "y": 760,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 440,
+          "y": 1010,
+          "lines": [
+            "= 700[o]亿[/]"
+          ],
+          "fs": 88,
+          "build": true,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1010,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "七亿"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d7",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d8",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d9",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "亿位后面"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d10",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "七百"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "七百亿"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "七百亿"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七百亿零太多了，全去掉，写七亿！",
+          {
+            "ctx": "图省事、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不行，只能去掉亿位后面的零。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "亿级上的七百不变，是七百亿。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 46,
+          "lines": [
+            "① 整万数：去掉万位后面的0，加“万”",
+            "② 整亿数：去掉亿位后面的0，加“亿”",
+            "③ 改写后大小不变，用“=”"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加万字"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加亿字"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等号"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：整万数去掉万位后面的零加万字，整亿数去掉亿位后面的零加亿字，用等号。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "boxes",
+          "text": "6030000",
+          "cw": 100,
+          "x": 540,
+          "y": 560,
+          "groups": [],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "6030000 [r]=[/] 603[b]万[/]"
+          ],
+          "fs": 88,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四个零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "d6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六百零三万"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六百零三万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：把这个数改写成用万作单位的数。",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "去掉四个零，等于六百零三万！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. The green chalkboard is now almost empty with just a short neat chalk mark; the penguin and the bunny girl stand in front of it side by side, high-fiving and smiling",
+      "action": "The bunny girl talks happily, then the penguin cheers and gives a thumbs up.",
+      "lines": [
+        [
+          "柚",
+          "整万整亿去掉零，写个万或亿，又短又清楚！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学用四舍五入求近似数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

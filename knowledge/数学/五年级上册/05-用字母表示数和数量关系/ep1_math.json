@@ -1,0 +1,753 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "用字母表示数和数量关系",
+  "ep_title": "用字母表示数",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 用字母表示数和数量关系",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom on a sunny morning. The penguin and the bunny girl stand by a classroom desk looking at an open class photo album together",
+      "action": "The penguin points at the photo album and asks curiously; the bunny girl turns a page and smiles.",
+      "lines": [
+        [
+          "墨",
+          "老师比柚柚大二十五岁，柚柚每长一岁，老师的年龄怎么写？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "用一个字母，就能一下子写清楚！",
+          {
+            "ctx": "神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_age",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "rows": [
+            [
+              "柚柚的年龄（岁）",
+              "老师的年龄（岁）"
+            ],
+            [
+              "1",
+              "1 + 25 = 26"
+            ],
+            [
+              "2",
+              "2 + 25 = 27"
+            ],
+            [
+              "3",
+              "3 + 25 = 28"
+            ],
+            [
+              "a",
+              "a + 25"
+            ]
+          ],
+          "cw": [
+            400,
+            440
+          ],
+          "rh": 110,
+          "fs": 54,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.1,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一岁"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两岁"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "三岁"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "a 岁"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l4",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "加二十五"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h4",
+          "v": 1,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "我一岁时老师二十六岁，两岁时二十七岁，三岁时二十八岁。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "那柚柚 a 岁时，老师就是 a 加二十五岁！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "f",
+          "type": "text",
+          "text": "a + 25",
+          "x": 540,
+          "y": 380,
+          "size": 120,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "表示老师的年龄（一个数）",
+          "x": 540,
+          "y": 620,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "也表示：老师比柚柚大 25 岁（数量关系）",
+          "x": 540,
+          "y": 800,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "text": "字母可以表示数，也可以表示数量关系",
+          "x": 540,
+          "y": 1040,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "老师的年龄"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大二十五岁"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "数量关系"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "a 加二十五，既表示老师的年龄，又能看出老师比我大二十五岁。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "字母不光能表示数，还能表示数量关系！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "f",
+          "type": "text",
+          "text": "a + 25",
+          "x": 540,
+          "y": 340,
+          "size": 100,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "a = 200？",
+          "x": 540,
+          "y": 560,
+          "size": 96,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 560,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "text": "老师 225 岁？",
+          "x": 540,
+          "y": 720,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "字母的取值要符合实际情况",
+          "x": 540,
+          "y": 950,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "两百二十五"
+          ],
+          "do": "show",
+          "obj": "w2"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "符合实际"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "a 可以是任何数吧？比如两百！",
+          {
+            "ctx": "调皮"
+          }
+        ],
+        [
+          "柚",
+          "那老师就两百二十五岁啦，不对！",
+          {
+            "ctx": "笑着纠正"
+          }
+        ],
+        [
+          "柚",
+          "a 是年龄，取值要符合实际情况。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "rect",
+          "x": 540,
+          "y": 400,
+          "w": 720,
+          "h": 100,
+          "cols": 12,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "bx",
+          "type": "text",
+          "text": "一盒 12 支",
+          "x": 540,
+          "y": 530,
+          "size": 54,
+          "color": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "1 盒：12 × 1 = 12（支）",
+            "2 盒：12 × 2 = 24（支）",
+            "n 盒：[r]12 × n[/]（支）"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "n 表示盒数，只能是整数",
+          "x": 540,
+          "y": 1060,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一盒"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两盒"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "n 盒"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "整数"
+          ],
+          "do": "show",
+          "obj": "t"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一盒彩笔有十二支，两盒就是二十四支。",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "那 n 盒就是十二乘 n 支！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "对，n 是盒数，只能取整数。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_law",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "a + b = b + a",
+            "a × b = b × a"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "字母还能表示运算定律",
+          "x": 540,
+          "y": 900,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "a 加 b"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "a 乘 b"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "运算定律"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "字母还能表示任意的数：a 加 b 等于 b 加 a。",
+          {
+            "ctx": "讲道理"
+          }
+        ],
+        [
+          "墨",
+          "a 乘 b 等于 b 乘 a，这是运算定律！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "字母可以表示数",
+            "含有字母的式子能表示数量关系",
+            "字母的取值要符合实际情况"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "表示数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "数量关系"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "符合实际"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：字母可以表示数，也能表示数量关系；字母的取值要符合实际情况。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 280,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "有 x 颗糖，吃了 3 颗，还剩？",
+          "x": 540,
+          "y": 520,
+          "size": 62,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "x − 3（颗）",
+          "x": 540,
+          "y": 800,
+          "size": 100,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 800,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "x 减三"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "x 减三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：墨点儿有 x 颗糖，吃了三颗，还剩多少颗？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "还剩 x 减三颗！x 至少是三才行！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. The penguin happily holds up a box of colored pencils, the bunny girl stands beside him smiling at the camera",
+      "action": "The penguin shakes the pencil box happily and talks, then the bunny girl nods and smiles.",
+      "lines": [
+        [
+          "墨",
+          "一个字母，能表示好多数呢！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学含有字母的式子怎么简写。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

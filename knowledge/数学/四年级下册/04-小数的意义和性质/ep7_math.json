@@ -1,0 +1,787 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "小数点移动引起小数大小的变化",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny little garden with green bushes and flowers. A tiny red ladybug sits on a big green leaf. The penguin bends over the leaf looking at the ladybug through a big round magnifying glass, which makes it look huge; the bunny girl kneels beside him, smiling",
+      "action": "The penguin moves the magnifying glass closer and farther, amazed, while talking. Then the bunny girl nods and explains.",
+      "lines": [
+        [
+          "墨",
+          "放大镜一挪，小瓢虫就变大了！小数点挪一挪会怎样？",
+          {
+            "ctx": "惊奇、好奇"
+          }
+        ],
+        [
+          "柚",
+          "小数点一移动，小数的大小也会变哦！",
+          {
+            "ctx": "笑着、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_right",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "big",
+          "type": "text",
+          "text": "0.005",
+          "x": 540,
+          "y": 420,
+          "size": 160
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "右移一位 ×10",
+          "x": 540,
+          "y": 610,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "0.005 × 10 = [r]0.05[/]",
+            "0.005 × 100 = [r]0.5[/]",
+            "0.005 × 1000 = [r]5[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一位"
+          ],
+          "do": "text",
+          "obj": "big",
+          "text": "0.05",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "一位"
+          ],
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": [
+            0,
+            "十倍"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两位"
+          ],
+          "do": "text",
+          "obj": "big",
+          "text": "0.5",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "两位"
+          ],
+          "do": "text",
+          "obj": "tg",
+          "text": "右移两位 ×100"
+        },
+        {
+          "at": [
+            1,
+            "乘一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三位"
+          ],
+          "do": "text",
+          "obj": "big",
+          "text": "5",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "三位"
+          ],
+          "do": "text",
+          "obj": "tg",
+          "text": "右移三位 ×1000"
+        },
+        {
+          "at": [
+            1,
+            "乘一千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一千倍"
+          ],
+          "do": "pulse",
+          "obj": "big",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小数点向右移动一位，相当于乘十，扩大到原数的十倍。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "移动两位乘一百，移动三位乘一千。"
+        ],
+        [
+          "墨",
+          "零点零零五变成了五，扩大到原数的一千倍！",
+          {
+            "ctx": "惊叹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_left",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "big",
+          "type": "text",
+          "text": "36",
+          "x": 540,
+          "y": 420,
+          "size": 160
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "左移一位 ÷10",
+          "x": 540,
+          "y": 610,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "36 ÷ 10 = [b]3.6[/]",
+            "36 ÷ 100 = [b]0.36[/]",
+            "36 ÷ 1000 = [b]0.036[/]"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 125
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一位"
+          ],
+          "do": "text",
+          "obj": "big",
+          "text": "3.6",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "一位"
+          ],
+          "do": "show",
+          "obj": "tg"
+        },
+        {
+          "at": [
+            0,
+            "十分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两位"
+          ],
+          "do": "text",
+          "obj": "big",
+          "text": "0.36",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "两位"
+          ],
+          "do": "text",
+          "obj": "tg",
+          "text": "左移两位 ÷100"
+        },
+        {
+          "at": [
+            1,
+            "百分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三位"
+          ],
+          "do": "text",
+          "obj": "big",
+          "text": "0.036",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "三位"
+          ],
+          "do": "text",
+          "obj": "tg",
+          "text": "左移三位 ÷1000"
+        },
+        {
+          "at": [
+            2,
+            "千分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小数点向左移动一位，相当于除以十，缩小到原来的十分之一。"
+        ],
+        [
+          "柚",
+          "移动两位除以一百，缩小到原来的百分之一。"
+        ],
+        [
+          "墨",
+          "移动三位，就缩小到原来的千分之一！",
+          {
+            "ctx": "抢着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 540,
+          "y": 440,
+          "lines": [
+            "2.5 × 100 = 25[o]0[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "位数不够，用0补足",
+          "x": 540,
+          "y": 640,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "lines": [
+            "3 ÷ 100 = [o]0.0[/]3"
+          ],
+          "fs": 96,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二点五乘一百"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二点五乘一百"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "t0",
+          "v": "2.5 × 100 = ?"
+        },
+        {
+          "at": [
+            1,
+            "用零补足"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百五十"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "t0",
+          "v": "2.5 × 100 = 25[o]0[/]",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三除以一百"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "三除以一百"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "t0",
+          "v": "3 ÷ 100 = ?"
+        },
+        {
+          "at": [
+            2,
+            "零点零三"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "t0",
+          "v": "3 ÷ 100 = [o]0.0[/]3",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二点五乘一百，小数点右移两位，位数不够怎么办？",
+          {
+            "ctx": "犯难"
+          }
+        ],
+        [
+          "柚",
+          "用零补足，得二百五十。"
+        ],
+        [
+          "柚",
+          "三除以一百，左移两位，前面也用零补足，得零点零三。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 420,
+          "lines": [
+            "0.4 × 10 = 0.04 ？"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 420,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 470,
+          "y": 820,
+          "lines": [
+            "0.4 × 10 = [g]4[/]",
+            "0.4 ÷ 10 = [b]0.04[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 735,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点零四"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "零点零四"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零点四乘十，小数点向左移一位，得零点零四！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对，乘十要向右移，零点四乘十得四。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "除以十才向左移，得零点零四。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 48,
+          "lines": [
+            "右移一、二、三位：×10、×100、×1000",
+            "左移一、二、三位：÷10、÷100、÷1000",
+            "位数不够，用0补足"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "向右移"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "向左移"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用零补"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：向右移，乘十、一百、一千；向左移，除以十、一百、一千，位数不够用零补。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "0.08 × 100 = ？"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "0.08 × 100 = [r]8[/]"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "等于八"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "等于八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：零点零八乘一百，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "小数点向右移动两位，等于八！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny little garden. The penguin and the bunny girl sit on the grass side by side, the penguin holding the magnifying glass up to his eye so it looks huge and funny, both laughing at the camera",
+      "action": "The penguin peeks through the magnifying glass and laughs, then the bunny girl talks happily and waves.",
+      "lines": [
+        [
+          "墨",
+          "向右移变大，向左移变小，我记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，用小数点移动来换算单位！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

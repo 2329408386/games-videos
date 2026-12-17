@@ -1,0 +1,800 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "年、月、日的秘密",
+  "ep_title": "24时计时法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 年、月、日的秘密",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy railway station waiting hall with big windows and wooden benches. The penguin holds a small train ticket and looks at a big round wall clock with a puzzled face; the bunny girl sits on the bench with a little backpack, smiling",
+      "action": "The penguin waves the ticket and asks, confused. Then the bunny girl stands up and points at the wall clock, explaining with a smile.",
+      "lines": [
+        [
+          "墨",
+          "车票上写十五时开车，可钟面上没有十五呀？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "这是二十四时计时法，下午三时就是十五时！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_rounds",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一天里，时针正好走两圈，一共二十四时。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "第一圈从零时走到中午十二时，第二圈再走到夜里零时。",
+          {
+            "ctx": "慢慢地讲"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 600,
+          "r": 240,
+          "h": 0,
+          "m": 0,
+          "inner": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "一天 = 24 时",
+          "x": 540,
+          "y": 290,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 1010,
+          "w": 860,
+          "h": 70,
+          "cols": 2
+        },
+        {
+          "id": "b1",
+          "type": "text",
+          "text": "第一圈",
+          "x": 325,
+          "y": 1010,
+          "size": 40
+        },
+        {
+          "id": "b2",
+          "type": "text",
+          "text": "第二圈",
+          "x": 755,
+          "y": 1010,
+          "size": 40
+        },
+        {
+          "id": "x0",
+          "type": "text",
+          "text": "0 时",
+          "x": 110,
+          "y": 1100,
+          "size": 44
+        },
+        {
+          "id": "x1",
+          "type": "text",
+          "text": "12 时",
+          "x": 540,
+          "y": 1100,
+          "size": 44
+        },
+        {
+          "id": "x2",
+          "type": "text",
+          "text": "24 时（0 时）",
+          "x": 900,
+          "y": 1100,
+          "size": 44
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ck",
+          "prop": "inner",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "二十四时"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "第一圈"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "m",
+          "v": 720,
+          "dur": 2.4
+        },
+        {
+          "at": [
+            1,
+            "第一圈"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ],
+          "dur": 2.4
+        },
+        {
+          "at": [
+            1,
+            "第二圈"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "m",
+          "v": 1440,
+          "dur": 2.4
+        },
+        {
+          "at": [
+            1,
+            "第二圈"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#74c0fc",
+          "dur": 2.4
+        }
+      ]
+    },
+    {
+      "id": "03_inner",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "钟面里圈的红色数字，就是下午和晚上的时刻。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "下午一时，就是十三时！",
+          {
+            "ctx": "发现了，开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 600,
+          "r": 280,
+          "h": 12,
+          "m": 0,
+          "inner": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "下午 1 时 = 13 时",
+          "x": 540,
+          "y": 1060,
+          "size": 70,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "ck",
+          "prop": "inner",
+          "v": 0,
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "红色数字"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "inner",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "下午"
+          ],
+          "do": "pulse",
+          "obj": "ck"
+        },
+        {
+          "at": [
+            1,
+            "下午一时"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "h",
+          "v": 13,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "十三时"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "04_convert",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "下午或晚上的时刻，加上十二，就是二十四时计时法。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "下午三时，三加十二，是十五时。",
+          {
+            "ctx": "清楚地算"
+          }
+        ],
+        [
+          "墨",
+          "晚上八时，八加十二，是二十时！",
+          {
+            "ctx": "抢着算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 580,
+          "r": 210,
+          "h": 3,
+          "m": 0,
+          "inner": true,
+          "label": "下午 3 时"
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "下午、晚上：+ 12",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "下午 3 时：3 + 12 = [r]15[/] 时",
+            "晚上 8 时：8 + 12 = [r]20[/] 时"
+          ],
+          "x": 540,
+          "y": 1020,
+          "fs": 64,
+          "lh": 110,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加上十二"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三加十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "晚上八时"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "h",
+          "v": 8,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            2,
+            "晚上八时"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "label",
+          "v": "晚上 8 时",
+          "dur": 0
+        },
+        {
+          "at": [
+            2,
+            "八加十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_morning",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "上午的时刻不用变，上午九时就是九时。",
+          {
+            "ctx": "轻松地讲"
+          }
+        ],
+        [
+          "柚",
+          "反过来，十七时减去十二，就是下午五时。",
+          {
+            "ctx": "清楚地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 560,
+          "r": 220,
+          "h": 9,
+          "m": 0,
+          "inner": true,
+          "label": "上午 9 时"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "lines": [
+            "上午 9 时 → [r]9[/] 时",
+            "17 时：17 − 12 = 5 → [r]下午 5 时[/]"
+          ],
+          "x": 540,
+          "y": 1020,
+          "fs": 60,
+          "lh": 110,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九时就是"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十七时"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "h",
+          "v": 17,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "十七时"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "label",
+          "v": "17 时",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "减去十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "下午五时"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "label",
+          "v": "下午 5 时",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "晚上九时，九加十二，是二十二时！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "算错啦，九加十二等于二十一，是二十一时。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 500,
+          "r": 200,
+          "h": 21,
+          "m": 0,
+          "inner": true,
+          "label": "晚上 9 时"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "lines": [
+            "9 + 12 = 22"
+          ],
+          "x": 540,
+          "y": 900,
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 900,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "lines": [
+            "9 + 12 = [r]21[/] → 21 时"
+          ],
+          "x": 540,
+          "y": 1060,
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 970,
+          "y": 1060,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九加十二"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "算错"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "二十一时"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：一天时针走两圈，共二十四时；上午不变，下午和晚上加十二。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 52,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "一天：时针走 2 圈，共 24 时",
+            "上午：时刻不变",
+            "下午、晚上：普通时刻 + 12"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两圈"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "上午"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加十二"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1060,
+      "lines": [
+        [
+          "柚",
+          "考考你：晚上七时半，用二十四时计时法怎么说？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "七加十二是十九，是十九时三十分！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 600,
+          "r": 230,
+          "h": 19,
+          "m": 30,
+          "inner": true,
+          "label": "晚上 7 时半"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "19 时 30 分",
+          "x": 540,
+          "y": 1060,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "十九时"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same railway station waiting hall. A cute small train waits at the platform behind the big windows. The bunny girl and the penguin walk toward it hand in hand with little backpacks, looking back at the camera and smiling",
+      "action": "The penguin waves his ticket happily and talks, then the bunny girl waves goodbye to the camera.",
+      "lines": [
+        [
+          "墨",
+          "十五时就是下午三时，我们赶上火车啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "年、月、日的秘密，我们都学会啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ]
+      ]
+    }
+  ]
+}

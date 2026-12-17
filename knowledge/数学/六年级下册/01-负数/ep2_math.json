@@ -1,0 +1,1008 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "负数",
+  "ep_title": "正数、负数和0",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 负数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; on a low table there are two woven baskets, one with a red ribbon and one with a blue ribbon, and a pile of plain colorful paper cards without writing; the penguin holds one card and looks puzzled, the bunny girl kneels beside the baskets",
+      "action": "The penguin lifts a card over the red basket, hesitates, then moves it over the blue basket; the bunny girl laughs softly and points to the middle of the table.",
+      "lines": [
+        [
+          "墨",
+          "正数放红筐，负数放蓝筐，可是零放哪个筐呀？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "零哪个筐都不放，我们来弄明白！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_pos",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 420,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [],
+          "jumps": [],
+          "hp": 0
+        },
+        {
+          "id": "pt",
+          "type": "text",
+          "text": "大于 0 的数叫正数",
+          "x": 540,
+          "y": 600,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "5、+2.5、[r]{3/4}[/]、100……"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "+2.5 = 2.5"
+          ],
+          "fs": 70,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "比零大"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "hp",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "叫正数"
+          ],
+          "do": "show",
+          "obj": "pt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "省略"
+          ],
+          "do": "set",
+          "obj": "e",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "比零大的数叫正数，像五、正二点五、四分之三。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "正数前面的正号通常省略，正二点五就写二点五。"
+        ]
+      ]
+    },
+    {
+      "id": "03_neg",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 420,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [],
+          "jumps": [],
+          "hn": 0
+        },
+        {
+          "id": "nt",
+          "type": "text",
+          "text": "小于 0 的数叫负数",
+          "x": 540,
+          "y": 600,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "−1、−3.6、−{1/2}、−20……"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "负号“−”不能省略",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "比零小"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "hn",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "叫负数"
+          ],
+          "do": "show",
+          "obj": "nt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不能省"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "比零小的数叫负数，像负一、负三点六、负二分之一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "负数的负号可不能省，省了就变成正数啦！",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 420,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [
+            {
+              "v": 0,
+              "label": "0",
+              "color": "#7048e8"
+            }
+          ],
+          "jumps": [],
+          "hn": 1,
+          "hp": 1
+        },
+        {
+          "id": "ng",
+          "type": "text",
+          "text": "负数",
+          "x": 290,
+          "y": 560,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "ps",
+          "type": "text",
+          "text": "正数",
+          "x": 790,
+          "y": 560,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "z1",
+          "type": "text",
+          "text": "0 既不是正数，也不是负数",
+          "x": 540,
+          "y": 780,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "text": "0 是正数和负数的界限",
+          "x": 540,
+          "y": 940,
+          "size": 56,
+          "color": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "既不是正数"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "既不是正数"
+          ],
+          "do": "show",
+          "obj": "z1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "界限"
+          ],
+          "do": "show",
+          "obj": "z2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那零呢？它站在正中间。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "零既不是正数，也不是负数，它是正数和负数的界限。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 450,
+          "lines": [
+            "0 前面没有 “−”",
+            "所以 0 是正数？"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "0 不是正数，也不是负数",
+          "x": 540,
+          "y": 800,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "没有负号"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "零是正数"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "比零大"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不是正数"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "零前面没有负号，所以零是正数！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，正数要比零大，零自己可不是正数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_sort",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "hp",
+          "type": "text",
+          "text": "正数",
+          "x": 300,
+          "y": 560,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131"
+        },
+        {
+          "id": "hz",
+          "type": "text",
+          "text": "零",
+          "x": 540,
+          "y": 560,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "hn",
+          "type": "text",
+          "text": "负数",
+          "x": 780,
+          "y": 560,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "c0",
+          "type": "text",
+          "text": "+7",
+          "x": 140,
+          "y": 380,
+          "size": 60,
+          "color": "#4a3222",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "c1",
+          "type": "text",
+          "text": "−0.5",
+          "x": 300,
+          "y": 380,
+          "size": 60,
+          "color": "#4a3222",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "0",
+          "x": 460,
+          "y": 380,
+          "size": 60,
+          "color": "#4a3222",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "text": "3/5",
+          "x": 620,
+          "y": 380,
+          "size": 60,
+          "color": "#4a3222",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "text": "−8",
+          "x": 780,
+          "y": 380,
+          "size": 60,
+          "color": "#4a3222",
+          "bg": "#fff3bf"
+        },
+        {
+          "id": "c5",
+          "type": "text",
+          "text": "2.1",
+          "x": 940,
+          "y": 380,
+          "size": 60,
+          "color": "#4a3222",
+          "bg": "#fff3bf"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "正七"
+          ],
+          "do": "move",
+          "obj": "c0",
+          "x": 300,
+          "y": 670,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "五分之三"
+          ],
+          "do": "move",
+          "obj": "c3",
+          "x": 300,
+          "y": 780,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "二点一"
+          ],
+          "do": "move",
+          "obj": "c5",
+          "x": 300,
+          "y": 890,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "负零点五"
+          ],
+          "do": "move",
+          "obj": "c1",
+          "x": 780,
+          "y": 670,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "负八"
+          ],
+          "do": "move",
+          "obj": "c4",
+          "x": 780,
+          "y": 780,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "零单独"
+          ],
+          "do": "move",
+          "obj": "c2",
+          "x": 540,
+          "y": 670,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "我们来分一分：正七、五分之三、二点一是正数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "负零点五和负八是负数！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "零单独站一边，哪边都不归。"
+        ]
+      ]
+    },
+    {
+      "id": "07_think",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "一个数不是正数，",
+            "它一定是负数吗？"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 660,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "还可能是 0",
+          "x": 540,
+          "y": 830,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "不是正数 → 负数 或 [r]0[/]"
+          ],
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "不是正数"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一定是"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "也可能是零"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "也可能是零"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一个数不是正数，它一定是负数吗？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "不一定，它也可能是零，别把零忘了。",
+          {
+            "ctx": "提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "大于 0 的数叫正数，正号可省略",
+            "小于 0 的数叫负数",
+            "0 既不是正数，也不是负数",
+            "0 是正数和负数的界限"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "比零大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比零小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "既不是"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "界限"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：比零大的是正数，比零小的是负数；零既不是正数也不是负数，是它们的界限。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "−2.5、0、+6、−{1/3}",
+            "哪个既不是正数也不是负数？"
+          ],
+          "fs": 62,
+          "lh": 170,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "[r]0[/]"
+          ],
+          "fs": 120,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 700,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "是零"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "界限"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这四个数里，哪个既不是正数也不是负数？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "是零！它是正数和负数的界限。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same bright classroom; the red-ribbon basket and the blue-ribbon basket are full of cards, and one single card stands alone on the table between them; the penguin and the bunny girl high-five",
+      "action": "The penguin points at the lone card in the middle and grins; the two friends high-five and smile at the camera.",
+      "lines": [
+        [
+          "柚",
+          "正数、负数分清了，零是它们的界限！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，到数轴上比一比大小！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

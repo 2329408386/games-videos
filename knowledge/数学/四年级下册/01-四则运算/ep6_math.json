@@ -1,0 +1,682 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "四则运算",
+  "ep_title": "租船问题",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 四则运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny park lake with a small wooden dock. Several big rowboats and small rowboats float by the dock. The penguin stands at the edge of the dock pointing excitedly at the boats; the bunny girl holds a small notebook and pencil, thinking",
+      "action": "The penguin points at the big boats and the small boats and talks excitedly. Then the bunny girl taps her pencil on the notebook and asks thoughtfully.",
+      "lines": [
+        [
+          "墨",
+          "我们二十六人去划船，大船坐六人，小船坐四人！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "大船三十元，小船二十四元，怎么租最省钱？",
+          {
+            "ctx": "认真思考"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_price",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 560,
+          "rows": [
+            [
+              "",
+              "限乘",
+              "租金",
+              "每人"
+            ],
+            [
+              "大船",
+              "6 人",
+              "30 元",
+              "5 元"
+            ],
+            [
+              "小船",
+              "4 人",
+              "24 元",
+              "6 元"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            220,
+            200
+          ],
+          "rh": 120,
+          "fs": 60
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "大船每人更便宜",
+          "x": 540,
+          "y": 900,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "大船每人五元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小船每人六元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c2_3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "大船更便宜"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先比一比：大船每人五元，小船每人六元。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "大船更便宜，那就尽量多租大船！",
+          {
+            "ctx": "抢着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_assume",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "先假设：全租大船",
+          "x": 540,
+          "y": 330,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "lines": [
+            "26 ÷ 6 = 4 …… 2",
+            "4 + 1 = 5（条）",
+            "5 × 30 = 150（元）",
+            "空座位：30 − 26 = [r]4[/]（个）"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "四余二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五条大船"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百五十元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "空着四个座位"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先假设全租大船：二十六除以六等于四余二。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "要租五条大船，一百五十元，还空着四个座位。",
+          {
+            "ctx": "有点可惜的语气"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_adjust",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "再调整：大船换小船",
+          "x": 540,
+          "y": 330,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 620,
+          "rows": [
+            [
+              "大船",
+              "小船",
+              "座位",
+              "租金"
+            ],
+            [
+              "5",
+              "0",
+              "30",
+              "150 元"
+            ],
+            [
+              "4",
+              "1",
+              "28",
+              "144 元"
+            ],
+            [
+              "3",
+              "2",
+              "26",
+              "138 元"
+            ]
+          ],
+          "cw": [
+            190,
+            190,
+            190,
+            250
+          ],
+          "rh": 110,
+          "fs": 58,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "不空座位，最省钱",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百四十四元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三大二小"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百三十八元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "没有空座位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再调整：少租一条大船，多租一条小船，一百四十四元。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "再换一条，三大二小正好二十六座，一百三十八元！",
+          {
+            "ctx": "眼睛一亮"
+          }
+        ],
+        [
+          "墨",
+          "没有空座位，最省钱！",
+          {
+            "ctx": "开心地欢呼"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "换成 22 人",
+          "x": 540,
+          "y": 330,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "lines": [
+            "22 ÷ 6 = 3 …… 4",
+            "3 条大船坐 18 人",
+            "剩 4 人：1 条小船",
+            "3 × 30 + 24 = [g]114[/]（元）"
+          ],
+          "fs": 76,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "先假设"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "坐十八人"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一条小船"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百一十四元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "换成二十二人：先假设全租大船，三条坐十八人，",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "柚",
+          "剩下四人正好坐一条小船，一共一百一十四元。",
+          {
+            "ctx": "一步一步算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "先假设：尽量多租每人便宜的船",
+            "再调整：尽量不留空座位",
+            "比一比，找出最省钱的方案"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先假设"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再调整"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "空座位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先假设，尽量多租便宜的船；再调整，尽量不留空座位。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "14 人：大船 6 人 30 元，小船 4 人 24 元",
+          "x": 540,
+          "y": 450,
+          "size": 50
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 490,
+          "y": 780,
+          "lines": [
+            "1 条大船 + 2 条小船",
+            "6 + 4 × 2 = 14（人）",
+            "30 + 24 × 2 = [g]78[/]（元）"
+          ],
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 900,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "两条小船"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七十八元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十四人，还是这两种船，怎么租最省钱？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "一条大船两条小船，正好十四座，七十八元！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny park lake. The penguin and the bunny girl sit together in a small rowboat on the calm water, holding oars and smiling at the camera",
+      "action": "The penguin rows happily and talks; then the bunny girl waves at the camera with a smile.",
+      "lines": [
+        [
+          "墨",
+          "先假设再调整，租船最省钱！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "四则运算这个单元，我们学完啦！",
+          {
+            "ctx": "温柔、满足"
+          }
+        ]
+      ]
+    }
+  ]
+}

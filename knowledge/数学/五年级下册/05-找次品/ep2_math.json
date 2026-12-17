@@ -1,0 +1,1064 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "找次品",
+  "ep_title": "物品数与称的次数",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 找次品",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; a classic two-pan balance scale stands on the wooden table; a big pile of identical small paper bags of candy is heaped beside the scale; the penguin stares at the pile with wide eyes; the bunny girl holds a notebook",
+      "action": "The penguin points at the big pile and asks with surprise, then the bunny girl opens her notebook and answers.",
+      "lines": [
+        [
+          "墨",
+          "如果有二十七包，要称多少次呀？",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "我们来找找物品数和称的次数的规律！",
+          {
+            "ctx": "兴致勃勃"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_tab",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "物品数",
+              "称的次数"
+            ],
+            [
+              "2~3",
+              "1"
+            ],
+            [
+              "4~9",
+              "2"
+            ],
+            [
+              "10~27",
+              "3"
+            ],
+            [
+              "28~81",
+              "4"
+            ],
+            [
+              "82~243",
+              "5"
+            ]
+          ],
+          "cw": [
+            380,
+            320
+          ],
+          "rh": 110,
+          "fs": 54,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.1,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两到三个"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四到九个"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十到二十七个"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "两到三个称一次，四到九个称两次。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "十到二十七个，要称三次。"
+        ]
+      ]
+    },
+    {
+      "id": "03_27",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "text",
+          "text": "27",
+          "x": 140,
+          "y": 420,
+          "size": 76
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 210,
+          "y1": 420,
+          "x2": 330,
+          "y2": 420,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "第1次",
+          "x": 270,
+          "y": 340,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "9",
+          "x": 400,
+          "y": 420,
+          "size": 76,
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 460,
+          "y1": 420,
+          "x2": 600,
+          "y2": 420,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "第2次",
+          "x": 530,
+          "y": 340,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "3",
+          "x": 660,
+          "y": 420,
+          "size": 76,
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "arrow",
+          "x1": 720,
+          "y1": 420,
+          "x2": 860,
+          "y2": 420,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "第3次",
+          "x": 790,
+          "y": 340,
+          "size": 38,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "1",
+          "x": 920,
+          "y": 420,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "27 = 9 + 9 + 9"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "27 个：3 次",
+          "x": 540,
+          "y": 920,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分成三份"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "剩九个"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            0,
+            "剩九个"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            0,
+            "剩九个"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "再称两次"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "再称两次"
+          ],
+          "do": "show",
+          "obj": "l2"
+        },
+        {
+          "at": [
+            1,
+            "再称两次"
+          ],
+          "do": "show",
+          "obj": "c",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "再称两次"
+          ],
+          "do": "show",
+          "obj": "a3",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "再称两次"
+          ],
+          "do": "show",
+          "obj": "l3",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "再称两次"
+          ],
+          "do": "show",
+          "obj": "d",
+          "delay": 0.7
+        },
+        {
+          "at": [
+            1,
+            "一共三次"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十七个分成三份，每份九个，称一次剩九个。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "九个再称两次，一共三次！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_tab2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "物品数",
+              "称的次数"
+            ],
+            [
+              "2~3",
+              "1"
+            ],
+            [
+              "4~9",
+              "2"
+            ],
+            [
+              "10~27",
+              "3"
+            ],
+            [
+              "28~81",
+              "4"
+            ],
+            [
+              "82~243",
+              "5"
+            ]
+          ],
+          "cw": [
+            380,
+            320
+          ],
+          "rh": 110,
+          "fs": 54,
+          "l4": 0,
+          "l5": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十八到八十一"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "八十二"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l5",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "越多"
+          ],
+          "do": "pulse",
+          "obj": "t",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十八到八十一个称四次，八十二到二百四十三个称五次。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "物品越多，称的次数也越多！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_pat",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "3 × 3 = [r]9[/]",
+            "9 × 3 = [r]27[/]",
+            "27 × 3 = [r]81[/]",
+            "81 × 3 = [r]243[/]"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 125
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "每一档的最大数：一直 × 3",
+          "x": 540,
+          "y": 1000,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最大数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "三倍"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二百四十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一直乘三"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我发现每一档的最大数，都是前一个的三倍！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "对，三、九、二十七、八十一、二百四十三，一直乘三。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "rows": [
+            [
+              "物品数",
+              "称的次数"
+            ],
+            [
+              "2~3",
+              "1"
+            ],
+            [
+              "4~9",
+              "2"
+            ],
+            [
+              "10~27",
+              "3"
+            ],
+            [
+              "28~81",
+              "4"
+            ],
+            [
+              "82~243",
+              "5"
+            ]
+          ],
+          "cw": [
+            380,
+            320
+          ],
+          "rh": 90,
+          "fs": 54
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "100 个 → 6 次？"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "x",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 880,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "82 < 100 < 243 → 5 次",
+          "x": 540,
+          "y": 1040,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六次"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "八十二到二百四十三"
+          ],
+          "do": "show",
+          "obj": "x",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "八十二到二百四十三"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h5",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "只要称五次"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一百个物品，要称六次吧？",
+          {
+            "ctx": "犹豫"
+          }
+        ],
+        [
+          "柚",
+          "一百在八十二到二百四十三之间，只要称五次。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "rows": [
+            [
+              "物品数",
+              "称的次数"
+            ],
+            [
+              "2~3",
+              "1"
+            ],
+            [
+              "4~9",
+              "2"
+            ],
+            [
+              "10~27",
+              "3"
+            ],
+            [
+              "28~81",
+              "4"
+            ],
+            [
+              "82~243",
+              "5"
+            ]
+          ],
+          "cw": [
+            380,
+            320
+          ],
+          "rh": 90,
+          "fs": 54
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "30 个：4 次",
+          "x": 540,
+          "y": 880,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "10 个：3 次",
+          "x": 540,
+          "y": 1040,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十八到八十一"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h4",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "称四次"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十到二十七"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h4",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十到二十七"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "称三次"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三十个，在二十八到八十一之间，最少称四次。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "那十个呢？在十到二十七之间，称三次！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "2~3 个：1 次　4~9 个：2 次",
+            "10~27 个：3 次",
+            "28~81 个：4 次",
+            "82~243 个：5 次"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三个称一次"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二十七个三次"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "每次乘三"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：三个称一次，九个两次，二十七个三次，每次乘三。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "50 个零件里有 1 个次品（轻一些）",
+            "最少称几次能保证找出？"
+          ],
+          "fs": 56,
+          "lh": 100,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "28 < 50 < 81",
+            "[r]4 次[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1050,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二十八到八十一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "称四次"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "称四次"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五十个零件里有一个轻一点的次品，最少称几次？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五十在二十八到八十一之间，称四次！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom; a classic two-pan balance scale stands on the wooden table; the penguin and the bunny girl each put one candy bag on the two pans and the scale stays perfectly level; they smile at each other",
+      "action": "The two friends look at the level scale and cheer, the bunny girl speaks first, then the penguin.",
+      "lines": [
+        [
+          "柚",
+          "尽量平均分成三份，称的次数最少！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "找次品，我们也学会啦！",
+          {
+            "ctx": "欢呼"
+          }
+        ]
+      ]
+    }
+  ]
+}

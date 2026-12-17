@@ -1,0 +1,963 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "比例尺的意义和分类",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom; a large colorful wall map of a park with paths, a lake and trees but no words or numbers; the penguin stands on tiptoe tracing a path on the map with his flipper, the bunny girl stands beside him holding a small ruler",
+      "action": "The penguin traces a path on the map and looks amazed at how small it is, then the bunny girl smiles and holds up her ruler.",
+      "lines": [
+        [
+          "墨",
+          "地图这么小，怎么画得下那么大的公园？",
+          {
+            "ctx": "惊奇"
+          }
+        ],
+        [
+          "柚",
+          "靠比例尺，把实际距离按比缩小！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "图上距离 : 实际距离 = 比例尺",
+          "x": 540,
+          "y": 320,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 770,
+          "lines": [
+            "图上 1 cm 表示实际 100 m",
+            "100 m = [o]10000 cm[/]",
+            "1 cm : 10000 cm",
+            "比例尺 = [r]1 : 10000[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一万厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一比一万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一比一万"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一幅图的图上距离和实际距离的比，叫做这幅图的比例尺。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "图上一厘米表示实际一百米，先把一百米化成一万厘米。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以比例尺就是一比一万！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "lines": [
+            "1 cm : 100 m"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 400,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "比例尺是一个比，不带单位",
+          "x": 540,
+          "y": 600,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "统一单位：1 cm : 10000 cm",
+            "[g]1 : 10000[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 935,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一厘米比一百米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不带单位"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不带单位"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "统一单位"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一比一万"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一比一万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我把比例尺写成一厘米比一百米！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "比例尺不带单位，要先统一单位，写成一比一万。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_kind",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "数值比例尺",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "n",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "1 : 10000000"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "线段比例尺",
+          "x": 540,
+          "y": 580,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "km",
+          "type": "text",
+          "text": "千米",
+          "x": 900,
+          "y": 650,
+          "size": 40,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "ls",
+          "type": "rect",
+          "x": 540,
+          "y": 700,
+          "w": 600,
+          "h": 34,
+          "cols": 3,
+          "rows": 1,
+          "hidden": true
+        },
+        {
+          "id": "q0",
+          "type": "text",
+          "text": "0",
+          "x": 240,
+          "y": 770,
+          "size": 44,
+          "hidden": true
+        },
+        {
+          "id": "q1",
+          "type": "text",
+          "text": "50",
+          "x": 440,
+          "y": 770,
+          "size": 44,
+          "hidden": true
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "text": "100",
+          "x": 640,
+          "y": 770,
+          "size": 44,
+          "hidden": true
+        },
+        {
+          "id": "q3",
+          "type": "text",
+          "text": "150",
+          "x": 840,
+          "y": 770,
+          "size": 44,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "1 cm 表示 50 km",
+            "50 km = 5000000 cm",
+            "数值比例尺 [r]1 : 5000000[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 95
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "数值比例尺"
+          ],
+          "do": "show",
+          "obj": "h1"
+        },
+        {
+          "at": [
+            0,
+            "一比一千万"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "线段比例尺"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "画线段"
+          ],
+          "do": "show",
+          "obj": "ls"
+        },
+        {
+          "at": [
+            1,
+            "画线段"
+          ],
+          "do": "shade",
+          "obj": "ls",
+          "parts": [
+            0,
+            2
+          ],
+          "delay": 0.3,
+          "color": "#4a3222"
+        },
+        {
+          "at": [
+            1,
+            "每一厘米"
+          ],
+          "do": "show",
+          "obj": "q0"
+        },
+        {
+          "at": [
+            1,
+            "每一厘米"
+          ],
+          "do": "show",
+          "obj": "q1",
+          "delay": 0.12
+        },
+        {
+          "at": [
+            1,
+            "每一厘米"
+          ],
+          "do": "show",
+          "obj": "q2",
+          "delay": 0.24
+        },
+        {
+          "at": [
+            1,
+            "每一厘米"
+          ],
+          "do": "show",
+          "obj": "q3",
+          "delay": 0.36
+        },
+        {
+          "at": [
+            1,
+            "每一厘米"
+          ],
+          "do": "show",
+          "obj": "km",
+          "delay": 0.48
+        },
+        {
+          "at": [
+            2,
+            "五十千米"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "五百万"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一比五百万"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一比一千万是数值比例尺。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "画线段标出每一厘米代表的实际距离，就是线段比例尺。"
+        ],
+        [
+          "墨",
+          "一厘米代表五十千米，就是五百万厘米，改写成一比五百万！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h1",
+          "type": "text",
+          "text": "缩小比例尺",
+          "x": 280,
+          "y": 320,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "text": "放大比例尺",
+          "x": 800,
+          "y": 320,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 280,
+          "y": 580,
+          "lines": [
+            "1 : 10000",
+            "地图",
+            "前项是 1"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 800,
+          "y": 580,
+          "lines": [
+            "5 : 1",
+            "精密零件图",
+            "后项是 1"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "图上 5 cm 表示实际 1 cm",
+          "x": 760,
+          "y": 830,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "g",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 800,
+          "y": 1020,
+          "size": 150,
+          "color": "#adb5bd",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "缩小比例尺"
+          ],
+          "do": "show",
+          "obj": "h1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "地图"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "地图"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "前项是一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零件"
+          ],
+          "do": "show",
+          "obj": "g"
+        },
+        {
+          "at": [
+            1,
+            "放大比例尺"
+          ],
+          "do": "show",
+          "obj": "h2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五比一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五比一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五比一"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "表示实际一厘米"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "地图把实际距离缩小，比例尺前项是一，叫缩小比例尺。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "精密零件很小，图上五厘米表示实际一厘米，五比一，是放大比例尺。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "图上距离 : 实际距离 = 比例尺",
+            "比例尺不带单位",
+            "数值比例尺、线段比例尺",
+            "缩小比例尺、放大比例尺"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "实际距离"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不带单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "线段比例尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "放大比例尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：图上距离比实际距离就是比例尺，不带单位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ],
+        [
+          "柚",
+          "有数值比例尺和线段比例尺，也分缩小和放大比例尺。"
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "图上 2 cm 表示实际 40 km",
+            "比例尺是多少？"
+          ],
+          "fs": 70,
+          "lh": 120,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "40 km = 4000000 cm",
+            "2 : 4000000 = [r]1 : 2000000[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "四百万厘米"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一比二百万"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一比二百万"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：图上二厘米表示实际四十千米，比例尺是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十千米是四百万厘米，化简得一比二百万！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the colorful park map on the wall; the penguin holds a small paper map he drew himself, the bunny girl looks at it and claps",
+      "action": "The penguin shows his little map proudly, the bunny girl claps and speaks, then the penguin waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "有了比例尺，大公园也能画进小地图！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们用比例尺来算距离！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,988 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "图形的放大与缩小",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny art classroom; on the table a sheet of grid paper with a small simple drawing of a little house, colored pencils scattered around; the penguin holds a pencil above a big blank sheet of grid paper, the bunny girl sits beside him smiling",
+      "action": "The penguin looks from the small drawing to the big blank paper and hesitates, then the bunny girl smiles and points at the grid squares.",
+      "lines": [
+        [
+          "墨",
+          "我想把这幅小画画大一点，怎么画才不变形呢？",
+          {
+            "ctx": "犯愁"
+          }
+        ],
+        [
+          "柚",
+          "数格子，让每条边都按同一个比放大！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_big",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 300,
+          "cols": 12,
+          "rows": 6,
+          "u": 70
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              70,
+              70
+            ],
+            [
+              280,
+              70
+            ],
+            [
+              280,
+              210
+            ],
+            [
+              70,
+              210
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              420,
+              70
+            ],
+            [
+              840,
+              70
+            ],
+            [
+              840,
+              350
+            ],
+            [
+              420,
+              350
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "al",
+          "type": "text",
+          "text": "长 3 格  宽 2 格",
+          "x": 310,
+          "y": 820,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "长 6 格  宽 4 格",
+          "x": 750,
+          "y": 820,
+          "size": 44,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "按 [r]2 : 1[/] 放大：3 × 2 = 6，2 × 2 = 4"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长三格"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "长和宽都乘二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长六格"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长六格"
+          ],
+          "do": "show",
+          "obj": "bl"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这个长方形长三格、宽二格，我们按二比一放大。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "长和宽都乘二，变成长六格、宽四格。"
+        ]
+      ]
+    },
+    {
+      "id": "03_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 300,
+          "cols": 12,
+          "rows": 6,
+          "u": 70
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              70,
+              70
+            ],
+            [
+              280,
+              70
+            ],
+            [
+              280,
+              210
+            ],
+            [
+              70,
+              210
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              420,
+              70
+            ],
+            [
+              840,
+              70
+            ],
+            [
+              840,
+              350
+            ],
+            [
+              420,
+              350
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "长：6 : 3 = [r]2 : 1[/]",
+            "宽：4 : 2 = [r]2 : 1[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 110
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "形状相同，大小不同",
+          "x": 540,
+          "y": 1080,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六比三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四比二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "形状相同"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "对应边的比，六比三、四比二，都是二比一！",
+          {
+            "ctx": "发现"
+          }
+        ],
+        [
+          "柚",
+          "所以放大后的图形和原来形状相同，大小不同。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 300,
+          "cols": 12,
+          "rows": 6,
+          "u": 70
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              70,
+              70
+            ],
+            [
+              280,
+              70
+            ],
+            [
+              280,
+              210
+            ],
+            [
+              70,
+              210
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "w",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              420,
+              70
+            ],
+            [
+              840,
+              70
+            ],
+            [
+              840,
+              210
+            ],
+            [
+              420,
+              210
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 840,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "只放大长，形状变了",
+          "x": 540,
+          "y": 840,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "各边按同一个比放大",
+          "x": 540,
+          "y": 1040,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长乘二"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "变扁"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "变扁"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "同一个比"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我只把长乘二，宽不变，也算放大吧？",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "那就变扁了！各边都要按同一个比放大。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_small",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 300,
+          "cols": 12,
+          "rows": 6,
+          "u": 70
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              70,
+              70
+            ],
+            [
+              70,
+              350
+            ],
+            [
+              490,
+              350
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6",
+          "right": [
+            1
+          ]
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 120,
+          "y": 300,
+          "pts": [
+            [
+              560,
+              210
+            ],
+            [
+              560,
+              350
+            ],
+            [
+              770,
+              350
+            ]
+          ],
+          "fill": "#d3f9d8",
+          "color": "#2f9e44",
+          "hidden": true,
+          "right": [
+            1
+          ]
+        },
+        {
+          "id": "al",
+          "type": "text",
+          "text": "底 6 格  高 4 格",
+          "x": 330,
+          "y": 820,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "底 3 格  高 2 格",
+          "x": 800,
+          "y": 820,
+          "size": 44,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "按 [g]1 : 2[/] 缩小：6 ÷ 2 = 3，4 ÷ 2 = 2"
+          ],
+          "fs": 56,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底六格"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "都除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "底三格"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "底三格"
+          ],
+          "do": "show",
+          "obj": "bl"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "缩小也一样：这个直角三角形底六格、高四格，按一比二缩小。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "底和高都除以二，变成底三格、高二格！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 120,
+          "y": 280,
+          "cols": 12,
+          "rows": 7,
+          "u": 70
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 120,
+          "y": 280,
+          "pts": [
+            [
+              70,
+              210
+            ],
+            [
+              210,
+              210
+            ],
+            [
+              210,
+              350
+            ],
+            [
+              70,
+              350
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 120,
+          "y": 280,
+          "pts": [
+            [
+              350,
+              0
+            ],
+            [
+              770,
+              0
+            ],
+            [
+              770,
+              420
+            ],
+            [
+              350,
+              420
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "边长 2 格 → 按 [r]3 : 1[/] 放大 → 6 格",
+            "边长 6 格 → 按 [g]1 : 3[/] 缩小 → 2 格"
+          ],
+          "fs": 52,
+          "build": true,
+          "lh": 110
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三比一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘三"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一比三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以三"
+          ],
+          "do": "pulse",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "正方形边长两格，按三比一放大，每条边都乘三，是六格。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "反过来，按一比三缩小，每条边除以三，又变回两格。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "放大、缩小：各边按同一个比变化",
+            "形状相同，大小不同",
+            "放大 2 : 1 → 各边 × 2",
+            "缩小 1 : 2 → 各边 ÷ 2"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "同一个比"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "形状相同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "大小不同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：按一定的比放大或缩小，各边按同一个比变化，形状相同，大小不同。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "长 4 cm、宽 2 cm 的长方形",
+            "按 1 : 2 缩小，长和宽各是多少？"
+          ],
+          "fs": 60,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "长：4 ÷ 2 = [r]2 cm[/]",
+            "宽：2 ÷ 2 = [r]1 cm[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "长两厘米"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "宽一厘米"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "宽一厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：长四厘米、宽二厘米的长方形，按一比二缩小，长和宽各是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "都除以二，长两厘米，宽一厘米！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny art classroom; the penguin proudly holds up a big drawing of the little house on grid paper next to the small original drawing, the bunny girl claps",
+      "action": "The penguin shows the big drawing and the small one side by side, the bunny girl claps and speaks, then the penguin waves.",
+      "lines": [
+        [
+          "柚",
+          "各边同一个比，放大缩小都不变形！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们用比例解决问题！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

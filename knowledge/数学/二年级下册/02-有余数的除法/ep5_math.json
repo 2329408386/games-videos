@@ -1,0 +1,829 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "有余数的除法",
+  "ep_title": "用有余数的除法解决问题",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 有余数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny park lake with several small colorful rowboats tied at a wooden dock. The penguin stands on the dock pointing at the boats excitedly; the bunny girl stands beside him holding a small notebook and pencil",
+      "action": "The penguin points at the rowboats and talks excitedly. Then the bunny girl taps her notebook with the pencil and answers.",
+      "lines": [
+        [
+          "墨",
+          "二十二个小朋友去划船，每条船坐四人。",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "要租几条船才够呢？我们来算一算！",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_boat",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "top",
+          "type": "text",
+          "text": "22 人，每船坐 4 人",
+          "x": 540,
+          "y": 290,
+          "size": 60
+        },
+        {
+          "id": "k20",
+          "type": "items",
+          "kind": "bunny",
+          "n": 20,
+          "cols": 8,
+          "gap": 105,
+          "size": 30,
+          "group": 4,
+          "x": 540,
+          "y": 500
+        },
+        {
+          "id": "k2",
+          "type": "items",
+          "kind": "bunny",
+          "n": 2,
+          "cols": 2,
+          "gap": 105,
+          "size": 30,
+          "group": 2,
+          "x": 645.0,
+          "y": 605
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "22 ÷ 4 = 5（条）……2（人）",
+            "5 + 1 = 6（条）"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "5 条？",
+          "x": 780,
+          "y": 1060,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 1060,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "要 6 条船",
+          "x": 380,
+          "y": 1060,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五余二"
+          ],
+          "do": "set",
+          "obj": "k20",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五余二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "五余二"
+          ],
+          "do": "pulse",
+          "obj": "k2",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "五条船"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            2,
+            "没坐上"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "再加一条"
+          ],
+          "do": "set",
+          "obj": "k2",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "五加一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "六条船"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十二除以四等于五余二，",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "那就租五条船！",
+          {
+            "ctx": "很快地说"
+          }
+        ],
+        [
+          "柚",
+          "还有两人没坐上，要再加一条，",
+          {
+            "ctx": "提醒"
+          }
+        ],
+        [
+          "柚",
+          "五加一，一共要六条船。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_apple",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "top",
+          "type": "text",
+          "text": "17 个苹果，每 3 个装一盒",
+          "x": 540,
+          "y": 290,
+          "size": 60
+        },
+        {
+          "id": "a15",
+          "type": "items",
+          "kind": "apple",
+          "n": 15,
+          "cols": 9,
+          "gap": 100,
+          "size": 32,
+          "group": 3,
+          "x": 540,
+          "y": 500
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "apple",
+          "n": 2,
+          "cols": 2,
+          "gap": 100,
+          "size": 32,
+          "x": 790.0,
+          "y": 550.0
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "装不满",
+          "x": 790.0,
+          "y": 680,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "17 ÷ 3 = 5（盒）……2（个）"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "能装满 5 盒",
+          "x": 540,
+          "y": 1060,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "五余二"
+          ],
+          "do": "set",
+          "obj": "a15",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五余二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "剩下两个"
+          ],
+          "do": "pulse",
+          "obj": "a2",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "装不满"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "五盒"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十七个苹果，每三个装一盒，能装满几盒？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "十七除以三等于五余二，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "剩下两个装不满一盒，所以是五盒。",
+          {
+            "ctx": "清楚地解释"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 480,
+          "y": 600,
+          "lines": [
+            "5 + 1 = 6（盒）",
+            "装满 [o]5[/] 盒"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 510,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 690,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "剩 2 个，不够一盒",
+          "x": 540,
+          "y": 1000,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "装不满"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "五盒"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "五盒"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "苹果也加一，装满六盒！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，剩两个装不满，只能装满五盒。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "先算：有余数的除法",
+            "再想：余数怎么办？",
+            "人都要坐上船 → 商 + 1",
+            "装不满一盒 → 只要商"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再看余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "去掉"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先算有余数的除法，再看余数：人都要坐上船就加一，装不满就去掉。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "top",
+          "type": "text",
+          "text": "30 元，每本 7 元，最多买几本？",
+          "x": 540,
+          "y": 300,
+          "size": 56
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "30 ÷ 7 = 4（本）……2（元）"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "l",
+          "type": "text",
+          "text": "2 元不够买一本",
+          "x": 540,
+          "y": 760,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "最多买 4 本",
+          "x": 540,
+          "y": 980,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "四余二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不够买"
+          ],
+          "do": "show",
+          "obj": "l",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "四本"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三十元，每本本子七元，最多买几本？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "三十除以七等于四余二，剩二元不够买，",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "最多买四本。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "26 人，每桌坐 6 人",
+          "x": 540,
+          "y": 420,
+          "size": 64
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "text": "要几张桌子？",
+          "x": 540,
+          "y": 540,
+          "size": 64
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "26 ÷ 6 = 4（张）……2（人）",
+            "4 + 1 = 5（张）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 115
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "要 5 张",
+          "x": 540,
+          "y": 1080,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 810,
+          "y": 1080,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "四余二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "也要坐"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五张"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "五张"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十六人，每桌坐六人，要几张桌子？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四余二，剩两人也要坐，要五张！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The sunny park lake. The penguin and the bunny girl sit together in a small colorful rowboat on the calm water, waving, with other little boats nearby",
+      "action": "The two friends row the boat gently and wave happily to the camera while talking.",
+      "lines": [
+        [
+          "柚",
+          "余数怎么处理，要看实际情况哦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "我们划船去啦，拜拜！",
+          {
+            "ctx": "开心挥手"
+          }
+        ]
+      ]
+    }
+  ]
+}

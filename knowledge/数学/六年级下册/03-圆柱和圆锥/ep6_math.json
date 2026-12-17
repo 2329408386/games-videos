@@ -1,0 +1,905 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "圆柱和圆锥",
+  "ep_title": "圆柱的体积",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 圆柱和圆锥",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bakery table with a round cylinder-shaped cake on a plate and a cake knife; the penguin stares at the cake with big eyes, the bunny girl holds the cake knife",
+      "action": "The penguin walks around the cake measuring it with his flippers; the bunny girl cuts the cake into many thin wedge slices from the center.",
+      "lines": [
+        [
+          "墨",
+          "这个圆柱形大蛋糕，体积有多大呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "把它切开拼一拼，变成长方体就会算！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_def",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "圆柱的体积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 680,
+          "size": 320,
+          "hr": 1.0,
+          "color": "#ffc078"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "圆柱所占空间的大小",
+          "x": 540,
+          "y": 1080,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "空间"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "空间"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "体积"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "长方体"
+          ],
+          "do": "pulse",
+          "obj": "c"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "圆柱所占空间的大小，叫做圆柱的体积。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "可它弯弯的，怎么变成长方体呢？",
+          {
+            "ctx": "疑惑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_cut",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "切开，拼一拼",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "circcut",
+          "x": 540,
+          "y": 560,
+          "r": 170,
+          "n": 16,
+          "cut": 0,
+          "k": 0
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "底面：圆 → 近似长方形",
+          "x": 540,
+          "y": 860,
+          "size": 48,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cuboid",
+          "x": 540,
+          "y": 1070,
+          "size": 130,
+          "color": "#ffc078",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "近似长方体",
+          "x": 820,
+          "y": 1070,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "cut",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "拼起来"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "k",
+          "v": 1,
+          "dur": 2.2,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "拼起来"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "delay": 1.5
+        },
+        {
+          "at": [
+            1,
+            "长方体"
+          ],
+          "do": "show",
+          "obj": "cb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长方体"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把底面平均分成很多份，沿着高切开，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "再拼起来，就成了一个近似的长方体。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "体积公式",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 300,
+          "y": 560,
+          "size": 220,
+          "hr": 1.0,
+          "color": "#ffc078"
+        },
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cuboid",
+          "x": 760,
+          "y": 570,
+          "size": 200,
+          "color": "#ffc078"
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "=",
+          "x": 540,
+          "y": 560,
+          "size": 80,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "长方体底面积 = 圆柱底面积 S",
+            "长方体的高 = 圆柱的高 h",
+            "V = [r]Sh[/] = [r]πr²h[/]"
+          ],
+          "fs": 52,
+          "build": true,
+          "lh": 100
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底面积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高也不变"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘高"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "长方体的底面积就是圆柱的底面积，高也不变，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以圆柱的体积，等于底面积乘高！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：r = 3cm，h = 5cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 560,
+          "size": 300,
+          "hr": 0.8333333333333334,
+          "color": "#b2f2bb"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 980,
+          "lines": [
+            "V = 3.14 × 3² × 5",
+            "= 3.14 × 9 × 5",
+            "= [r]141.3[/]（cm³）"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "体积"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "乘九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百四十一点三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "底面半径三厘米，高五厘米，体积是多少？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "三点一四乘九乘五，一百四十一点三立方厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "d = 4cm，h = 10cm",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 640,
+          "size": 180,
+          "hr": 2.5,
+          "color": "#d0bfff"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 970,
+          "lines": [
+            "3.14 × 4² × 10 = 502.4"
+          ],
+          "fs": 54,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 970,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "r = 2：3.14 × 2² × 10 = [r]125.6[/]（cm³）"
+          ],
+          "fs": 52,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "再乘十"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "半径"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一百二十五点六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "直径是四，三点一四乘十六再乘十！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "公式里是半径二，应该是一百二十五点六立方厘米。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_cup",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：杯子的容积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 290,
+          "y": 640,
+          "w": 256,
+          "h": 320,
+          "lv": 0,
+          "color": "#74c0fc"
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "内直径 8cm",
+          "x": 290,
+          "y": 440,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "高 10cm",
+          "x": 290,
+          "y": 860,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 740,
+          "y": 640,
+          "lines": [
+            "3.14 × 4² × 10",
+            "= 502.4（cm³）",
+            "= [r]502.4[/] mL"
+          ],
+          "fs": 50,
+          "build": true,
+          "lh": 90
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "1 mL = 1 cm³     1 L = 1 dm³",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "装"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 1,
+          "dur": 1.6
+        },
+        {
+          "at": [
+            1,
+            "立方厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "立方厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "毫升"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一毫升"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "杯子内直径八厘米、高十厘米，能装多少毫升？",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "五百零二点四立方厘米，五百零二点四毫升！",
+          {
+            "ctx": "思考后回答"
+          }
+        ],
+        [
+          "柚",
+          "对，因为一毫升等于一立方厘米，一升等于一立方分米。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "圆柱切拼成近似长方体",
+            "V = Sh = πr²h",
+            "1 mL = 1 cm³    1 L = 1 dm³"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方体"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘高"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "毫升"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：圆柱切拼成近似长方体，体积等于底面积乘高；一毫升是一立方厘米。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：底面积十五平方厘米、高四厘米的圆柱，体积多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "十五乘四，六十立方厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "solid",
+          "kind": "cylinder",
+          "x": 540,
+          "y": 680,
+          "size": 260,
+          "hr": 0.9,
+          "color": "#ffc078"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "S = 15cm²   h = 4cm",
+          "x": 540,
+          "y": 450,
+          "size": 48,
+          "color": "#4a3222"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "V = 15 × 4 = 60（cm³）",
+          "x": 480,
+          "y": 1100,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 916,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same bakery table; the round cake has been cut into thin wedge slices and rearranged side by side into a long box-like shape on a tray, the penguin and the bunny girl look at it",
+      "action": "The penguin happily takes a slice of cake; the bunny girl laughs, and both wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "圆柱的体积，就是底面积乘高！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，认识尖尖的圆锥！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

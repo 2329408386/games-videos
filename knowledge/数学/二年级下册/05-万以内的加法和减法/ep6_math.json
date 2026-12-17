@@ -1,0 +1,739 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内的加法和减法",
+  "ep_title": "估算和精算解决问题",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内的加法和减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cheerful small stationery shop with shelves of colorful schoolbags and pencil boxes; the penguin holds a bright blue schoolbag and a pencil box, the bunny girl holds a small coin purse",
+      "action": "The penguin hugs the schoolbag excitedly and looks at the bunny girl; she opens her coin purse and thinks with a finger on her chin.",
+      "lines": [
+        [
+          "墨",
+          "我想买书包和文具盒，要带多少钱呀？",
+          {
+            "ctx": "期待"
+          }
+        ],
+        [
+          "柚",
+          "先估一估，往高处估才够用！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_est",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p1",
+          "type": "text",
+          "text": "书包 189 元",
+          "x": 290,
+          "y": 380,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "text": "文具盒 46 元",
+          "x": 790,
+          "y": 380,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "看成 200",
+          "x": 290,
+          "y": 540,
+          "size": 60,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "看成 50",
+          "x": 790,
+          "y": 540,
+          "size": 60,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "200 + 50 = [r]250[/]（元）"
+          ],
+          "fs": 90,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "带 250 元就够了",
+          "x": 540,
+          "y": 990,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "看成二百元"
+          ],
+          "do": "show",
+          "obj": "e1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "看成五十元"
+          ],
+          "do": "show",
+          "obj": "e2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二百加五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "就够了"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "书包一百八十九元，看成二百元，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "文具盒四十六元，看成五十元。"
+        ],
+        [
+          "墨",
+          "二百加五十，带二百五十元就够了！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_high",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 490,
+          "y": 400,
+          "lines": [
+            "180 + 40 = 220（元）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 960,
+          "y": 400,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "x",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "实际：189 + 46 = [r]235[/]（元）"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "220 元不够买！",
+          "x": 540,
+          "y": 780,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "准备钱：往高处估",
+          "x": 540,
+          "y": 980,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百八十和四十"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "实际要"
+          ],
+          "do": "set",
+          "obj": "x",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不够"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            1,
+            "不够"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "往高处估"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那看成一百八十和四十，带二百二十元行吗？",
+          {
+            "ctx": "试探"
+          }
+        ],
+        [
+          "柚",
+          "实际要二百三十五元，二百二十元不够！准备钱要往高处估。",
+          {
+            "ctx": "认真提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_exact",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "营业员收钱：精确计算",
+          "x": 540,
+          "y": 320,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 640,
+          "a": "189",
+          "b": "46",
+          "res": "235",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.25
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一百八十九加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.65
+        },
+        {
+          "at": [
+            1,
+            "四十六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "二百三十五元"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "可是营业员收钱，一定要精确计算。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "一百八十九加四十六，正好二百三十五元！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p1",
+          "type": "text",
+          "text": "球拍 128 元",
+          "x": 290,
+          "y": 360,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "text": "足球 67 元",
+          "x": 790,
+          "y": 360,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "带 200 元够吗？",
+          "x": 540,
+          "y": 500,
+          "size": 56,
+          "color": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "130 + 70 = [r]200[/]（元）"
+          ],
+          "fs": 86,
+          "build": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "往高处估都不超过 200，够！",
+          "x": 540,
+          "y": 930,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一百三十加七十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "够啦"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "够啦"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "球拍一百二十八元，足球六十七元，带二百元够吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "往高处估：一百三十加七十是二百，够啦！",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "求需要准备多少钱：",
+            "估算就可以，要往高处估；",
+            "营业员收钱：",
+            "一定要精确计算。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "准备多少钱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "往高处估"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "营业员收钱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "精确计算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求要准备多少钱，估算就行，要往高处估；营业员收钱，一定要精确计算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 780,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "玩具 298 元，书 35 元",
+            "带 350 元够吗？"
+          ],
+          "fs": 66,
+          "lh": 100,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "300 + 40 = [r]340[/]（元）"
+          ],
+          "fs": 80,
+          "build": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "不超过 350，够！",
+          "x": 540,
+          "y": 960,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "三百加四十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "够"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：玩具二百九十八元，书三十五元，带三百五十元够吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "往高处估，三百加四十是三百四十，够！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cheerful stationery shop; the penguin wears the new blue schoolbag on his back, the bunny girl holds the new pencil box; both stand at the shop door smiling",
+      "action": "The penguin spins around to show off his new schoolbag, the bunny girl laughs and they wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "准备钱往高处估，收钱要精确算！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "万以内的加减法，我们都学会啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

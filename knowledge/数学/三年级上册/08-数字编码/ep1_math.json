@@ -1,0 +1,1017 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "数字编码",
+  "ep_title": "身份证号码",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 数字编码",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy living room. The penguin sits on a sofa holding up a plain light-blue plastic card with no readable writing on it, looking at it curiously with a magnifying glass. The bunny girl sits beside him leaning in to look",
+      "action": "The penguin peers at the plain card through the magnifying glass and asks. Then the bunny girl smiles, shakes her head and points at the card as she answers.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，身份证上这串长长的数字，是乱写的吗？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "才不是，每一位都有含义，我们来拆开看看！",
+          {
+            "ctx": "亲切、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_addr",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "这是一个示例号码，一共有十八位。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "前六位是地址码，表示省、市、县。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "告诉我们是哪里人！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "示例号码",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "440524188001010014",
+          "cw": 50,
+          "fs": 38,
+          "x": 540,
+          "y": 620,
+          "hidden": true,
+          "groups": [
+            [
+              0,
+              5,
+              "地址码",
+              "#e8590c"
+            ],
+            [
+              6,
+              13,
+              "出生日期码",
+              "#1c7ed6"
+            ],
+            [
+              14,
+              16,
+              "顺序码",
+              "#2f9e44"
+            ],
+            [
+              17,
+              17,
+              "校验码",
+              "#7048e8"
+            ]
+          ],
+          "lfs": 44
+        },
+        {
+          "id": "n",
+          "type": "text",
+          "text": "18 位",
+          "x": 540,
+          "y": 820,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 62,
+          "lines": [
+            "[o]地址码[/]：省、市、县（区）"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "示例号码"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十八位"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "前六位"
+          ],
+          "do": "hide",
+          "obj": "n"
+        },
+        {
+          "at": [
+            1,
+            "地址码"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "省"
+          ],
+          "do": "show",
+          "obj": "m"
+        }
+      ]
+    },
+    {
+      "id": "03_date",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "接着八位是出生日期码，年、月、日。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "这个示例是一八八零年一月一日出生。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "哇，好久好久以前呀！",
+          {
+            "ctx": "惊讶又好笑"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "示例号码",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "440524188001010014",
+          "cw": 50,
+          "fs": 38,
+          "x": 540,
+          "y": 620,
+          "groups": [
+            [
+              0,
+              5,
+              "地址码",
+              "#e8590c"
+            ],
+            [
+              6,
+              13,
+              "出生日期码",
+              "#1c7ed6"
+            ],
+            [
+              14,
+              16,
+              "顺序码",
+              "#2f9e44"
+            ],
+            [
+              17,
+              17,
+              "校验码",
+              "#7048e8"
+            ]
+          ],
+          "lfs": 44
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "fs": 66,
+          "lines": [
+            "[b]1880[/] 年 [b]01[/] 月 [b]01[/] 日"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "出生日期码"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一八八零年"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d6",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一八八零年"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d7",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一八八零年"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d8",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一八八零年"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d9",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一月"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d10",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一月"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d11",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一日"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d12",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一日"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d13",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一八八零年"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_order",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "再后三位是顺序码，最后一位是校验码。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "顺序码的最后一位，单数是男性，双数是女性。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "示例号码",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "440524188001010014",
+          "cw": 50,
+          "fs": 38,
+          "x": 540,
+          "y": 560,
+          "groups": [
+            [
+              0,
+              5,
+              "地址码",
+              "#e8590c"
+            ],
+            [
+              6,
+              13,
+              "出生日期码",
+              "#1c7ed6"
+            ],
+            [
+              14,
+              16,
+              "顺序码",
+              "#2f9e44"
+            ],
+            [
+              17,
+              17,
+              "校验码",
+              "#7048e8"
+            ]
+          ],
+          "lfs": 44
+        },
+        {
+          "id": "zb",
+          "type": "boxes",
+          "text": "0014",
+          "cw": 120,
+          "x": 540,
+          "y": 790,
+          "groups": [
+            [
+              0,
+              2,
+              "顺序码",
+              "#2f9e44"
+            ],
+            [
+              3,
+              3,
+              "校验码",
+              "#7048e8"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "fs": 62,
+          "lines": [
+            "顺序码末位：[g]单数[/] 男性",
+            "[r]双数[/] 女性"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "顺序码"
+          ],
+          "do": "show",
+          "obj": "zb"
+        },
+        {
+          "at": [
+            0,
+            "顺序码"
+          ],
+          "do": "set",
+          "obj": "zb",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "顺序码"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "校验码"
+          ],
+          "do": "set",
+          "obj": "zb",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "校验码"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "最后一位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d16",
+          "v": 1,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "单数"
+          ],
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "最后一位"
+          ],
+          "do": "set",
+          "obj": "zb",
+          "prop": "d2",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "最后一位是四，双数，所以是女性！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对，要看倒数第二位，它是一，单数，是男性。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "440524188001010014",
+          "cw": 50,
+          "fs": 38,
+          "x": 540,
+          "y": 560,
+          "groups": [
+            [
+              0,
+              5,
+              "地址码",
+              "#e8590c"
+            ],
+            [
+              6,
+              13,
+              "出生日期码",
+              "#1c7ed6"
+            ],
+            [
+              14,
+              16,
+              "顺序码",
+              "#2f9e44"
+            ],
+            [
+              17,
+              17,
+              "校验码",
+              "#7048e8"
+            ]
+          ],
+          "lfs": 44
+        },
+        {
+          "id": "zb",
+          "type": "boxes",
+          "text": "0014",
+          "cw": 120,
+          "x": 540,
+          "y": 790,
+          "groups": [
+            [
+              0,
+              2,
+              "顺序码",
+              "#2f9e44"
+            ],
+            [
+              3,
+              3,
+              "校验码",
+              "#7048e8"
+            ]
+          ]
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "4 → 女性？",
+          "x": 540,
+          "y": 1030,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 1030,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "1 是单数 → 男性",
+          "x": 540,
+          "y": 1160,
+          "size": 64,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "zb",
+          "prop": "g0",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "zb",
+          "prop": "g1",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g2",
+          "v": 1
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g3",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "四"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d17",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "女性"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "倒数第二位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d17",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "倒数第二位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d16",
+          "v": 1,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "男性"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "四"
+          ],
+          "do": "set",
+          "obj": "zb",
+          "prop": "d3",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "倒数第二位"
+          ],
+          "do": "set",
+          "obj": "zb",
+          "prop": "d3",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "倒数第二位"
+          ],
+          "do": "set",
+          "obj": "zb",
+          "prop": "d2",
+          "v": 1
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：地址码六位，出生日期码八位，顺序码三位，校验码一位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "身份证号码 18 位",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "地址码：6 位",
+            "出生日期码：8 位",
+            "顺序码：3 位（末位单男双女）",
+            "校验码：1 位"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "地址码"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "出生日期码"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "顺序码"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "校验码"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1060,
+      "lines": [
+        [
+          "柚",
+          "考考你：顺序码是零零二，是男性还是女性？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "最后一位是二，双数，是女性！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "002",
+          "cw": 130,
+          "x": 540,
+          "y": 620,
+          "groups": [
+            [
+              0,
+              2,
+              "顺序码",
+              "#2f9e44"
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "双数 → 女性",
+          "x": 540,
+          "y": 1060,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": 0.2,
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "最后一位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "女性"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "女性"
+          ],
+          "delay": 0.3,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy living room. The bunny girl and the penguin sit side by side on the sofa, the penguin holding the plain light-blue card and the magnifying glass, both smiling at the camera",
+      "action": "The bunny girl talks happily with a little nod, then the penguin waves the magnifying glass and cheers.",
+      "lines": [
+        [
+          "柚",
+          "身份证号码，藏着地址和生日呢！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们来认识邮政编码！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

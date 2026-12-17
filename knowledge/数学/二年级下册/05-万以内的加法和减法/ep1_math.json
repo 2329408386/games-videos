@@ -1,0 +1,1013 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内的加法和减法",
+  "ep_title": "万以内的加法",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内的加法和减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy school library corner with tall wooden bookshelves; a big stack of books on the floor and a cardboard box of new books; the penguin carries a pile of new books, the bunny girl stands by the shelf",
+      "action": "The penguin puts the new books down next to the old stack and looks at the bunny girl; she smiles and takes out a little notebook.",
+      "lines": [
+        [
+          "墨",
+          "图书角有三百五十六本书，又买来二百七十八本。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "一共多少本？我们列竖式算一算！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_align",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "356 + 278 = ？",
+          "x": 540,
+          "y": 330,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 660,
+          "a": "356",
+          "b": "278",
+          "res": "634",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.25
+        },
+        {
+          "id": "hint",
+          "type": "text",
+          "text": "相同数位对齐",
+          "x": 540,
+          "y": 1060,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同数位"
+          ],
+          "do": "show",
+          "obj": "hint",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "个位对个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "个位对个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "六加八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六加八"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "满十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "满十"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            2,
+            "五加七加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "五加七加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            3,
+            "三加二加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "五加七加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "五加七加一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "六百三十四"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "相同数位要对齐，个位对个位。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "从个位加起：六加八得十四，满十向十位进一。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "十位五加七加一，等于十三，又进一！",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "百位三加二加一得六，一共六百三十四本。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_nocarry",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "1203 + 3452 = ？",
+          "x": 540,
+          "y": 330,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 660,
+          "a": "1203",
+          "b": "3452",
+          "res": "4655",
+          "op": "+",
+          "carries": {},
+          "line": 0,
+          "s": 1.25
+        },
+        {
+          "id": "hint",
+          "type": "text",
+          "text": "算到哪一位，就写在哪一位下面",
+          "x": 540,
+          "y": 1060,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四位数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "从个位加起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "从个位加起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.55
+        },
+        {
+          "at": [
+            1,
+            "从个位加起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.1
+        },
+        {
+          "at": [
+            1,
+            "从个位加起"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.65
+        },
+        {
+          "at": [
+            2,
+            "写在哪一位下面"
+          ],
+          "do": "show",
+          "obj": "hint",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四千六百五十五"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四位数怎么加？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "也是相同数位对齐，从个位加起。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "算到哪一位，就写在哪一位下面，得四千六百五十五。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "vadd",
+          "x": 290,
+          "y": 560,
+          "a": "467",
+          "b": "285",
+          "res": "642",
+          "op": "+",
+          "carries": {},
+          "line": 1,
+          "s": 1.0
+        },
+        {
+          "id": "r",
+          "type": "vadd",
+          "x": 790,
+          "y": 560,
+          "a": "467",
+          "b": "285",
+          "res": "752",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.0
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "别忘了加进位的 1",
+          "x": 540,
+          "y": 1060,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四百六十七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            0,
+            "四百六十七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "四百六十七"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "进位"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "进位"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "进位"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.55
+        },
+        {
+          "at": [
+            1,
+            "正确"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "七百五十二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四百六十七加二百八十五，等于六百四十二！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "进位的一没加！正确是七百五十二。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "1586 + 2347 = ？",
+          "x": 540,
+          "y": 330,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 660,
+          "a": "1586",
+          "b": "2347",
+          "res": "3933",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.25
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "三千九百三十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三千九百三十三"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一千五百八十六加二千三百四十七呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "个位、十位都满十进一，等于三千九百三十三。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "相同数位对齐，从个位加起；",
+            "哪一位满十，就向前一位进 1；",
+            "别忘了加进位的 1。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相同数位对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "满十"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "别忘了"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：相同数位对齐，从个位加起；哪一位满十，就向前一位进一，别忘了加进位的一。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 804,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 600,
+          "a": "548",
+          "b": "376",
+          "res": "924",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.25
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "九百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "九百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "九百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "九百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "九百二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五百四十八加三百七十六等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "两次进一，等于九百二十四！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy school library corner; all the books are now neatly lined up on the wooden shelves; the bunny girl and the penguin stand in front of the full shelves proudly",
+      "action": "The penguin pats the neat row of books, the bunny girl gives a thumbs up and they both wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "相同数位对齐，满十进一，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学怎样验算加法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

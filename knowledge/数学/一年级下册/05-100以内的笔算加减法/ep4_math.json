@@ -1,0 +1,902 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100 以内的笔算加减法",
+  "ep_title": "退位减法竖式",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100 以内的笔算加减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A big leafy tree in a sunny park with many little birds sitting on its branches; the bunny girl and the penguin sit on a bench under the tree looking up; some birds are flying away into the blue sky",
+      "action": "Several birds flap their wings and fly away from the tree; the penguin points up at them, the bunny girl watches and thinks.",
+      "lines": [
+        [
+          "墨",
+          "树上有三十二只小鸟，",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "飞走了十三只，还剩几只？",
+          {
+            "ctx": "好奇"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_borrow",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "32 − 13 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "32",
+          "b": "13",
+          "res": "19",
+          "op": "-",
+          "carries": {
+            "1": "·"
+          },
+          "line": 1,
+          "s": 1.4
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "个位不够减，从十位退 1 当 10",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二减三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二减三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "不够减"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "退位点"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            2,
+            "十二减三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "十二减三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "得九"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "剩二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "得一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "得一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            4,
+            "十九"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            4,
+            "十九"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            4,
+            "十九"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "个位二减三，不够减。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "从十位退一，点个退位点。"
+        ],
+        [
+          "柚",
+          "十二减三，得九。"
+        ],
+        [
+          "墨",
+          "十位三退了一剩二，二减一得一！",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "还剩十九只。",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "52 − 27 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "vadd",
+          "x": 290,
+          "y": 640,
+          "a": "52",
+          "b": "27",
+          "res": "35",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.15
+        },
+        {
+          "id": "r",
+          "type": "vadd",
+          "x": 790,
+          "y": 640,
+          "a": "52",
+          "b": "27",
+          "res": "25",
+          "op": "-",
+          "carries": {
+            "1": "·"
+          },
+          "line": 1,
+          "s": 1.15
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "2 − 7 不够减，要退位",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五十二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三十五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "不够减"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "要退位"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "要退位"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "得二"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            3,
+            "二十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五十二减二十七，等于三十五！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "二减七不够减，要退位。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "十二减七得五，"
+        ],
+        [
+          "柚",
+          "十位四减二得二，是二十五。"
+        ]
+      ]
+    },
+    {
+      "id": "04_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "70 − 36 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "70",
+          "b": "36",
+          "res": "34",
+          "op": "-",
+          "carries": {
+            "1": "·"
+          },
+          "line": 1,
+          "s": 1.4
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零减六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "零减六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            2,
+            "三十四"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七十减三十六，零减六怎么办？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "从十位退一，十减六得四。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "十位六减三得三，是三十四。"
+        ]
+      ]
+    },
+    {
+      "id": "04b_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "63 − 28 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 700,
+          "a": "63",
+          "b": "28",
+          "res": "35",
+          "op": "-",
+          "carries": {
+            "1": "·"
+          },
+          "line": 1,
+          "s": 1.4
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "得五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三十五"
+          ],
+          "do": "pulse",
+          "obj": "v",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六十三减二十八，退一，十三减八得五，",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "五减二得三，三十五！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "退位的一没忘，真棒！",
+          {
+            "ctx": "夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 60,
+          "lines": [
+            "相同数位对齐，从个位减起",
+            "个位不够减，从十位退 1 当 10",
+            "十位要减去退位的 1"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从个位减起"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：从个位减起，",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "柚",
+          "个位不够减，从十位退一当十，十位要先减去一。"
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 892,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 620,
+          "a": "81",
+          "b": "45",
+          "res": "36",
+          "op": "-",
+          "carries": {
+            "1": "·"
+          },
+          "line": 1,
+          "s": 1.3
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 892,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "退一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三十六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八十一减四十五等于几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "退一，十一减五得六，七减四得三，三十六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same sunny park; a few birds are sitting on the branches of the big tree and a few are flying in the sky; the bunny girl and the penguin stand under the tree waving",
+      "action": "The birds chirp and flutter, the two friends wave goodbye to the birds and then to the camera.",
+      "lines": [
+        [
+          "柚",
+          "不够减，就从十位退一！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "笔算加减法，我们都会啦！",
+          {
+            "ctx": "自豪"
+          }
+        ]
+      ]
+    }
+  ]
+}

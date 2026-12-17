@@ -1,0 +1,1207 @@
+{
+  "volume": "二年级下册",
+  "lesson_title": "万以内的加法和减法",
+  "ep_title": "减法的验算",
+  "title_tag": "二年级下册 · 数学",
+  "header": "二下数学 · 万以内的加法和减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright classroom with a small green chalkboard on an easel showing nothing written; the penguin holds a piece of chalk and stands proudly, the bunny girl holds a big red pencil like a teacher",
+      "action": "The penguin puffs his chest proudly; the bunny girl raises her red pencil playfully as if ready to check his work.",
+      "lines": [
+        [
+          "墨",
+          "七百三十一减二百五十六，我算出四百七十五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "我们用验算来检查一下吧！",
+          {
+            "ctx": "俏皮"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_add",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "原来",
+          "x": 290,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "差 + 减数",
+          "x": 790,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "vadd",
+          "x": 290,
+          "y": 580,
+          "a": "731",
+          "b": "256",
+          "res": "475",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 1,
+          "s": 1.0,
+          "c1": 1,
+          "c2": 1,
+          "r0": 1,
+          "r1": 1,
+          "r2": 1
+        },
+        {
+          "id": "b",
+          "type": "vadd",
+          "x": 790,
+          "y": 580,
+          "a": "475",
+          "b": "256",
+          "res": "731",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.0,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "和被减数一样，计算正确",
+          "x": 540,
+          "y": 1000,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "差加减数"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "差加减数"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "四百七十五加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四百七十五加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "四百七十五加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.75
+        },
+        {
+          "at": [
+            1,
+            "四百七十五加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.1
+        },
+        {
+          "at": [
+            1,
+            "四百七十五加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.25
+        },
+        {
+          "at": [
+            1,
+            "四百七十五加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.6
+        },
+        {
+          "at": [
+            2,
+            "被减数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "被减数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "被减数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "ha2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "计算正确"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "方法一：用差加减数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "四百七十五加二百五十六，等于七百三十一，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "和被减数一样，计算正确！",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_sub",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "原来",
+          "x": 290,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "被减数 − 差",
+          "x": 790,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "vadd",
+          "x": 290,
+          "y": 580,
+          "a": "731",
+          "b": "256",
+          "res": "475",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 1,
+          "s": 1.0,
+          "c1": 1,
+          "c2": 1,
+          "r0": 1,
+          "r1": 1,
+          "r2": 1
+        },
+        {
+          "id": "b",
+          "type": "vadd",
+          "x": 790,
+          "y": 580,
+          "a": "731",
+          "b": "475",
+          "res": "256",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·"
+          },
+          "line": 0,
+          "s": 1.0,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "正好是减数，也对",
+          "x": 540,
+          "y": 1000,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "被减数减去差"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "被减数减去差"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "七百三十一减"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "七百三十一减"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "七百三十一减"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.75
+        },
+        {
+          "at": [
+            1,
+            "七百三十一减"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.1
+        },
+        {
+          "at": [
+            1,
+            "七百三十一减"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.25
+        },
+        {
+          "at": [
+            1,
+            "七百三十一减"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.6
+        },
+        {
+          "at": [
+            2,
+            "减数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hb0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "减数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hb1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "减数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "hb2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "也对啦"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "方法二：用被减数减去差。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "七百三十一减四百七十五，等于二百五十六，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "正好是减数，也对啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "墨点儿算的",
+          "x": 290,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "验算",
+          "x": 790,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "vadd",
+          "x": 290,
+          "y": 580,
+          "a": "900",
+          "b": "345",
+          "res": "655",
+          "op": "-",
+          "carries": {},
+          "line": 1,
+          "s": 1.0,
+          "r0": 1,
+          "r1": 1,
+          "r2": 1
+        },
+        {
+          "id": "c",
+          "type": "vadd",
+          "x": 790,
+          "y": 580,
+          "a": "655",
+          "b": "345",
+          "res": "1000",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1",
+            "3": "1"
+          },
+          "line": 0,
+          "s": 1.0,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 290,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "1000 ≠ 900，算错了！正确：555",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "验算"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "验算"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.35
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.7
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "c3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.85
+        },
+        {
+          "at": [
+            1,
+            "三百四十五"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 1.05
+        },
+        {
+          "at": [
+            2,
+            "算错了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "五百五十五"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九百减三百四十五，我得六百五十五。",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "验算：六百五十五加三百四十五，等于一千，",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "不等于九百，算错了！应该是五百五十五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "原来",
+          "x": 290,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "验算",
+          "x": 790,
+          "y": 330,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "vadd",
+          "x": 290,
+          "y": 580,
+          "a": "1205",
+          "b": "487",
+          "res": "718",
+          "op": "-",
+          "carries": {
+            "1": "·",
+            "2": "·",
+            "3": "·"
+          },
+          "line": 1,
+          "s": 0.95,
+          "r0": 1,
+          "r1": 1,
+          "r2": 1,
+          "c1": 1,
+          "c2": 1,
+          "c3": 1
+        },
+        {
+          "id": "b",
+          "type": "vadd",
+          "x": 790,
+          "y": 580,
+          "a": "718",
+          "b": "487",
+          "res": "1205",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1",
+            "3": "1"
+          },
+          "line": 0,
+          "s": 0.95,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "七百一十八加"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七百一十八加"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "七百一十八加"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.45
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "c3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.75
+        },
+        {
+          "at": [
+            1,
+            "得一千二百零五"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.9
+        },
+        {
+          "at": [
+            1,
+            "对了"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一千二百零五减四百八十七，等于七百一十八。",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "柚",
+          "七百一十八加四百八十七，得一千二百零五，对了！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "减法的验算：",
+            "① 差 + 减数 = 被减数；",
+            "② 被减数 − 差 = 减数。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "减法的验算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "差加减数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "被减数减差"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：减法的验算，可以用差加减数，看是不是等于被减数；也可以用被减数减差。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 918,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "463 − 178 = 285，用加法怎样验算？"
+          ],
+          "fs": 50,
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vadd",
+          "x": 540,
+          "y": 730,
+          "a": "285",
+          "b": "178",
+          "res": "463",
+          "op": "+",
+          "carries": {
+            "1": "1",
+            "2": "1"
+          },
+          "line": 0,
+          "s": 1.15,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "二百八十五加"
+          ],
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "二百八十五加"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "line",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四百六十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick"
+        },
+        {
+          "at": [
+            1,
+            "四百六十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.15
+        },
+        {
+          "at": [
+            1,
+            "四百六十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            1,
+            "四百六十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "c2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四百六十三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "tick",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四百六十三减一百七十八等于二百八十五，用加法怎样验算？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "二百八十五加一百七十八，得四百六十三，对了！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the small green chalkboard on an easel; the bunny girl and the penguin stand side by side, the penguin holding a paper with a big red check mark",
+      "action": "The penguin waves the paper happily, the bunny girl high-fives him and they wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "减完验一验，又快又放心！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，找找加减法各部分间的关系！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

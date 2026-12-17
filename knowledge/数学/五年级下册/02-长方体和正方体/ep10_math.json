@@ -1,0 +1,1644 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "长方体和正方体",
+  "ep_title": "容积和容积单位",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 长方体和正方体",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright kitchen counter with a big plain plastic bottle of cooking oil without any label, a glass measuring jug and a small ink bottle. The penguin holds the oil bottle with both flippers, the bunny girl holds the measuring jug",
+      "action": "The penguin lifts the heavy oil bottle and wobbles a little, the bunny girl raises the glass jug and smiles.",
+      "lines": [
+        [
+          "墨",
+          "这桶油能装多少，也用立方分米算吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "液体常用升和毫升，今天学容积！",
+          {
+            "ctx": "神秘地笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_unit",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "升（L）和毫升（mL）",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "tank",
+          "x": 330,
+          "y": 700,
+          "w": 300,
+          "h": 400,
+          "lv": 0,
+          "unit": 5,
+          "marks": [
+            "200",
+            "400",
+            "600",
+            "800",
+            "1000"
+          ]
+        },
+        {
+          "id": "tu",
+          "type": "text",
+          "text": "mL",
+          "x": 200,
+          "y": 460,
+          "size": 40,
+          "color": "#4a3222"
+        },
+        {
+          "id": "i1",
+          "type": "text",
+          "text": "墨水 约 50mL",
+          "x": 770,
+          "y": 620,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "i2",
+          "type": "text",
+          "text": "色拉油 5L",
+          "x": 770,
+          "y": 800,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "液体"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "lv",
+          "v": 0.6,
+          "dur": 1.5
+        },
+        {
+          "at": [
+            1,
+            "五十毫升"
+          ],
+          "do": "show",
+          "obj": "i1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "五升"
+          ],
+          "do": "show",
+          "obj": "i2",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "计量水、油这些液体的体积，常用升和毫升。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一瓶墨水约五十毫升，一桶色拉油五升！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_conv",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "容积单位和体积单位",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "axEF",
+          "type": "poly",
+          "x": 330,
+          "y": 620,
+          "pts": [
+            [
+              -92.5,
+              101.8
+            ],
+            [
+              207.5,
+              101.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "axAE",
+          "type": "poly",
+          "x": 330,
+          "y": 620,
+          "pts": [
+            [
+              -207.5,
+              198.2
+            ],
+            [
+              -92.5,
+              101.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "axEH",
+          "type": "poly",
+          "x": 330,
+          "y": 620,
+          "pts": [
+            [
+              -92.5,
+              101.8
+            ],
+            [
+              -92.5,
+              -198.2
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "aft",
+          "type": "poly",
+          "x": 330,
+          "y": 620,
+          "pts": [
+            [
+              -207.5,
+              198.2
+            ],
+            [
+              92.5,
+              198.2
+            ],
+            [
+              92.5,
+              -101.8
+            ],
+            [
+              -207.5,
+              -101.8
+            ]
+          ],
+          "fill": "#74c0fc",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "atp",
+          "type": "poly",
+          "x": 330,
+          "y": 620,
+          "pts": [
+            [
+              -207.5,
+              -101.8
+            ],
+            [
+              92.5,
+              -101.8
+            ],
+            [
+              207.5,
+              -198.2
+            ],
+            [
+              -92.5,
+              -198.2
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "art",
+          "type": "poly",
+          "x": 330,
+          "y": 620,
+          "pts": [
+            [
+              92.5,
+              198.2
+            ],
+            [
+              207.5,
+              101.8
+            ],
+            [
+              207.5,
+              -198.2
+            ],
+            [
+              92.5,
+              -101.8
+            ]
+          ],
+          "fill": "#4dabf7",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "cxEF",
+          "type": "poly",
+          "x": 800,
+          "y": 700,
+          "pts": [
+            [
+              -18.5,
+              20.4
+            ],
+            [
+              41.5,
+              20.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "cxAE",
+          "type": "poly",
+          "x": 800,
+          "y": 700,
+          "pts": [
+            [
+              -41.5,
+              39.6
+            ],
+            [
+              -18.5,
+              20.4
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "cxEH",
+          "type": "poly",
+          "x": 800,
+          "y": 700,
+          "pts": [
+            [
+              -18.5,
+              20.4
+            ],
+            [
+              -18.5,
+              -39.6
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "cft",
+          "type": "poly",
+          "x": 800,
+          "y": 700,
+          "pts": [
+            [
+              -41.5,
+              39.6
+            ],
+            [
+              18.5,
+              39.6
+            ],
+            [
+              18.5,
+              -20.4
+            ],
+            [
+              -41.5,
+              -20.4
+            ]
+          ],
+          "fill": "#74c0fc",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "ctp",
+          "type": "poly",
+          "x": 800,
+          "y": 700,
+          "pts": [
+            [
+              -41.5,
+              -20.4
+            ],
+            [
+              18.5,
+              -20.4
+            ],
+            [
+              41.5,
+              -39.6
+            ],
+            [
+              -18.5,
+              -39.6
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "crt",
+          "type": "poly",
+          "x": 800,
+          "y": 700,
+          "pts": [
+            [
+              18.5,
+              39.6
+            ],
+            [
+              41.5,
+              20.4
+            ],
+            [
+              41.5,
+              -39.6
+            ],
+            [
+              18.5,
+              -20.4
+            ]
+          ],
+          "fill": "#4dabf7",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "1dm",
+          "x": 272.5,
+          "y": 863.2,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "1cm",
+          "x": 800,
+          "y": 779.6,
+          "size": 40,
+          "color": "#e03131"
+        },
+        {
+          "id": "ea",
+          "type": "text",
+          "text": "1dm³ = 1L",
+          "x": 330,
+          "y": 880,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ec",
+          "type": "text",
+          "text": "1cm³ = 1mL",
+          "x": 800,
+          "y": 880,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "1L = 1000mL",
+            "1m³ = 1000L"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 90
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一立方分米"
+          ],
+          "do": "show",
+          "obj": "ea",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一立方厘米"
+          ],
+          "do": "show",
+          "obj": "ec",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千毫升"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千升"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一升等于一立方分米，一毫升等于一立方厘米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "那一升等于一千毫升，一立方米等于一千升！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_inside",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "容积：从里面量",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "out",
+          "type": "poly",
+          "x": 540.0,
+          "y": 660.0,
+          "pts": [
+            [
+              -340.0,
+              -240.0
+            ],
+            [
+              340.0,
+              -240.0
+            ],
+            [
+              340.0,
+              240.0
+            ],
+            [
+              -340.0,
+              240.0
+            ]
+          ],
+          "fill": "#c8a27a",
+          "color": "#4a3222"
+        },
+        {
+          "id": "in",
+          "type": "poly",
+          "x": 540.0,
+          "y": 640.0,
+          "pts": [
+            [
+              -300.0,
+              -220.0
+            ],
+            [
+              300.0,
+              -220.0
+            ],
+            [
+              300.0,
+              220.0
+            ],
+            [
+              -300.0,
+              220.0
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 250,
+          "y1": 640,
+          "x2": 830,
+          "y2": 640,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "al",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "x1": 830,
+          "y1": 640,
+          "x2": 250,
+          "y2": 640,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "从里面量",
+          "x": 540,
+          "y": 590,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "箱壁有厚度",
+          "x": 540,
+          "y": 960,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#a0703c",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "容积和体积算法相同",
+          "x": 540,
+          "y": 1090,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "里面"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "里面"
+          ],
+          "do": "show",
+          "obj": "al"
+        },
+        {
+          "at": [
+            0,
+            "里面"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            0,
+            "一样"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "厚度"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "厚度"
+          ],
+          "do": "pulse",
+          "obj": "out"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "算容积和算体积方法一样，但要从里面量长、宽、高。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "箱子有厚度，里面才装东西！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：鱼缸的容积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -145.5,
+              91.1
+            ],
+            [
+              214.5,
+              91.1
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -214.5,
+              148.9
+            ],
+            [
+              -145.5,
+              91.1
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -145.5,
+              91.1
+            ],
+            [
+              -145.5,
+              -148.9
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -214.5,
+              148.9
+            ],
+            [
+              145.5,
+              148.9
+            ],
+            [
+              145.5,
+              -91.1
+            ],
+            [
+              -214.5,
+              -91.1
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              -214.5,
+              -91.1
+            ],
+            [
+              145.5,
+              -91.1
+            ],
+            [
+              214.5,
+              -148.9
+            ],
+            [
+              -145.5,
+              -148.9
+            ]
+          ],
+          "fill": "#d0ebff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 560,
+          "pts": [
+            [
+              145.5,
+              148.9
+            ],
+            [
+              214.5,
+              91.1
+            ],
+            [
+              214.5,
+              -148.9
+            ],
+            [
+              145.5,
+              -91.1
+            ]
+          ],
+          "fill": "#74c0fc",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "dL",
+          "type": "text",
+          "text": "6dm",
+          "x": 505.5,
+          "y": 752.6,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "3dm",
+          "x": 777.5,
+          "y": 705.3,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "dH",
+          "type": "text",
+          "text": "4dm",
+          "x": 265.7,
+          "y": 588.9,
+          "size": 46,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "in",
+          "type": "text",
+          "text": "（从里面量）",
+          "x": 540,
+          "y": 380,
+          "size": 44,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "6 × 3 × 4 = 72（dm³）",
+            "72dm³ = 72L"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "七十二立方分米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七十二升"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "鱼缸从里面量，长六分米、宽三分米、高四分米。",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "墨",
+          "六乘三乘四，七十二立方分米，就是七十二升！",
+          {
+            "ctx": "认真算完"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_oops",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "游泳池的容积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 600,
+          "pts": [
+            [
+              -262.5,
+              21.8
+            ],
+            [
+              377.5,
+              21.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 600,
+          "pts": [
+            [
+              -377.5,
+              118.2
+            ],
+            [
+              -262.5,
+              21.8
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 600,
+          "pts": [
+            [
+              -262.5,
+              21.8
+            ],
+            [
+              -262.5,
+              -118.2
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 600,
+          "pts": [
+            [
+              -377.5,
+              118.2
+            ],
+            [
+              262.5,
+              118.2
+            ],
+            [
+              262.5,
+              -21.8
+            ],
+            [
+              -377.5,
+              -21.8
+            ]
+          ],
+          "fill": "#99e9f2",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 600,
+          "pts": [
+            [
+              -377.5,
+              -21.8
+            ],
+            [
+              262.5,
+              -21.8
+            ],
+            [
+              377.5,
+              -118.2
+            ],
+            [
+              -262.5,
+              -118.2
+            ]
+          ],
+          "fill": "#ffffff",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 600,
+          "pts": [
+            [
+              262.5,
+              118.2
+            ],
+            [
+              377.5,
+              21.8
+            ],
+            [
+              377.5,
+              -118.2
+            ],
+            [
+              262.5,
+              -21.8
+            ]
+          ],
+          "fill": "#66d9e8",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "1200 升",
+          "x": 400,
+          "y": 860,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 610,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "lines": [
+            "1200L = 1200dm³ = 1.2m³",
+            "[g]应该是 1200m³[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 96
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一千二百升"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "太小"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一点二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "是立方米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这个游泳池的容积是一千二百升！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "一千二百升才一点二立方米，太小了，是立方米！",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_fridge",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "冰箱：体积和容积",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "bxEF",
+          "type": "poly",
+          "x": 540,
+          "y": 610,
+          "pts": [
+            [
+              -91.7,
+              177.9
+            ],
+            [
+              168.3,
+              177.9
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxAE",
+          "type": "poly",
+          "x": 540,
+          "y": 610,
+          "pts": [
+            [
+              -168.3,
+              242.1
+            ],
+            [
+              -91.7,
+              177.9
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bxEH",
+          "type": "poly",
+          "x": 540,
+          "y": 610,
+          "pts": [
+            [
+              -91.7,
+              177.9
+            ],
+            [
+              -91.7,
+              -242.1
+            ]
+          ],
+          "fill": "none",
+          "color": "#adb5bd",
+          "hidden": false
+        },
+        {
+          "id": "bft",
+          "type": "poly",
+          "x": 540,
+          "y": 610,
+          "pts": [
+            [
+              -168.3,
+              242.1
+            ],
+            [
+              91.7,
+              242.1
+            ],
+            [
+              91.7,
+              -177.9
+            ],
+            [
+              -168.3,
+              -177.9
+            ]
+          ],
+          "fill": "#e9ecef",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "btp",
+          "type": "poly",
+          "x": 540,
+          "y": 610,
+          "pts": [
+            [
+              -168.3,
+              -177.9
+            ],
+            [
+              91.7,
+              -177.9
+            ],
+            [
+              168.3,
+              -242.1
+            ],
+            [
+              -91.7,
+              -242.1
+            ]
+          ],
+          "fill": "#f8f9fa",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "brt",
+          "type": "poly",
+          "x": 540,
+          "y": 610,
+          "pts": [
+            [
+              91.7,
+              242.1
+            ],
+            [
+              168.3,
+              177.9
+            ],
+            [
+              168.3,
+              -242.1
+            ],
+            [
+              91.7,
+              -177.9
+            ]
+          ],
+          "fill": "#dee2e6",
+          "color": "#4a3222",
+          "hidden": false
+        },
+        {
+          "id": "v",
+          "type": "text",
+          "text": "体积约 1.5m³",
+          "x": 540,
+          "y": 900,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "容积约 260L",
+          "x": 540,
+          "y": 1010,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "冰箱、微波炉、烤箱的容积常用“升”",
+          "x": 540,
+          "y": 1120,
+          "size": 42,
+          "color": "#4a3222",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "体积"
+          ],
+          "do": "show",
+          "obj": "v",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "容积"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "烤箱"
+          ],
+          "do": "show",
+          "obj": "u",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一台冰箱，体积大约一点五立方米，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "容积大约二百六十升，冰箱、烤箱的容积常用升作单位。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "1L = 1dm³　1mL = 1cm³",
+            "1L = 1000mL　1m³ = 1000L",
+            "容积：从里面量长、宽、高"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一立方分米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一立方厘米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "里面量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一升等于一立方分米，一毫升等于一立方厘米，容积要从里面量。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：二点五升等于多少毫升？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "一升一千毫升，二千五百毫升！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "math",
+          "x": 540,
+          "y": 650,
+          "lines": [
+            "2.5L = ? mL"
+          ],
+          "fs": 84
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "2.5L = 2500mL",
+          "x": 480,
+          "y": 1100,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 822,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "99_outro",
+      "type": "3d",
+      "scene": "The same bright kitchen counter; the glass measuring jug is now full of orange juice and two small cups stand beside it",
+      "action": "The bunny girl pours juice into the two cups, they each pick up a cup, clink them together cheerfully and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "液体用升和毫升，容积要从里面量！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次量一量，不规则石头的体积！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

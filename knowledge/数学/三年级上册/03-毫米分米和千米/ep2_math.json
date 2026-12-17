@@ -1,0 +1,630 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "毫米、分米和千米",
+  "ep_title": "用直尺量长度",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 毫米、分米和千米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright art classroom table covered with paper. The penguin holds a plain wooden ruler next to one long blue crayon, but the crayon sits in the middle of the ruler, clearly not lined up with the ruler's end. The bunny girl stands beside him and points at the left end of the crayon",
+      "action": "The penguin proudly points at the right end of the crayon and talks. Then the bunny girl shakes her head gently and points at the left end of the crayon.",
+      "lines": [
+        [
+          "墨",
+          "我量这支蜡笔，右边对着八，它有八厘米长！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "等等，蜡笔的左边没有对准零呀！",
+          {
+            "ctx": "着急地提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_align",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 120,
+          "y": 760,
+          "cm": 8,
+          "u": 100,
+          "obj": {
+            "len": 5.6,
+            "color": "#4dabf7",
+            "label": "蜡笔",
+            "off": 2.4
+          },
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "对着八"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 8
+        },
+        {
+          "at": [
+            0,
+            "不能"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": -1
+        },
+        {
+          "at": [
+            1,
+            "零刻度"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "edge",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "off",
+          "v": 0,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "左端在二多一点，右端对着八，不能直接读。",
+          {
+            "ctx": "指着尺子，认真地说"
+          }
+        ],
+        [
+          "柚",
+          "要先把尺子的零刻度和蜡笔左端对齐。",
+          {
+            "ctx": "耐心讲解，在“对齐”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_read",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 120,
+          "y": 950,
+          "cm": 8,
+          "u": 100,
+          "hmAt": 5,
+          "zoomLabel": "多出6小格",
+          "obj": {
+            "len": 5.6,
+            "color": "#4dabf7",
+            "label": "蜡笔"
+          },
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "5厘米",
+          "x": 260,
+          "y": 480,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "5厘米6毫米",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "右端"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 5.6
+        },
+        {
+          "at": [
+            0,
+            "五厘米多"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个小格"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "zoom",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "六个小格"
+          ],
+          "delay": 0.4,
+          "do": "set",
+          "obj": "r",
+          "prop": "mmi",
+          "v": 5,
+          "dur": 1.6
+        },
+        {
+          "at": [
+            2,
+            "五厘米六毫米"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看右端，先读整厘米数，是五厘米多。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "五后面还有六个小格，就是六毫米。",
+          {
+            "ctx": "一格一格数，清楚地说"
+          }
+        ],
+        [
+          "墨",
+          "所以蜡笔长五厘米六毫米！",
+          {
+            "ctx": "恍然大悟，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 120,
+          "y": 760,
+          "cm": 8,
+          "u": 100,
+          "obj": {
+            "len": 4.3,
+            "color": "#69db7c",
+            "label": "吸管",
+            "off": 1
+          },
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "4厘米3毫米",
+          "x": 540,
+          "y": 1050,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "右端"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 5.3
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "edge",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": -1
+        },
+        {
+          "at": [
+            1,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "off",
+          "v": 0,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 4.3
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "四厘米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "吸管右端对着五厘米三毫米，它就这么长！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，左端没对零。对齐以后，是四厘米三毫米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 0刻度对准左端",
+            "② 先读整厘米数",
+            "③ 再数几个小格（毫米）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零刻度"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "整厘米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：零刻度对准左端，先读整厘米数，再数有几个小格。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1020,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 700,
+          "cm": 5,
+          "u": 160,
+          "obj": {
+            "len": 3.8,
+            "color": "#ffd43b",
+            "label": "粉笔"
+          },
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "3厘米8毫米",
+          "x": 480,
+          "y": 1020,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 1020,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "三厘米"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 3.8
+        },
+        {
+          "at": [
+            1,
+            "三厘米八毫米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "三厘米八毫米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这支粉笔有多长？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "先读三厘米，再数八小格，三厘米八毫米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright art classroom table. The blue crayon now lies neatly right next to the plain wooden ruler, its left end lined up exactly with the ruler's left end. The bunny girl and the penguin stand behind the table, smiling and clapping",
+      "action": "The bunny girl points at the neatly lined-up crayon and talks happily, then the penguin nods and cheers.",
+      "lines": [
+        [
+          "柚",
+          "对准零刻度，先读厘米再数毫米！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来认识分米！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

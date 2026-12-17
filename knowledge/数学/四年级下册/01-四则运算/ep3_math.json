@@ -1,0 +1,909 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "四则运算",
+  "ep_title": "没有括号的混合运算顺序",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 四则运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom corner with a small easel holding a completely blank green chalkboard (nothing written on it). The penguin holds four colorful paper cards fanned out in his flipper and looks puzzled; the bunny girl stands beside him with a piece of chalk, smiling",
+      "action": "The penguin waves the paper cards and asks with a puzzled face. Then the bunny girl smiles and answers, pointing at the cards.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，四则运算是哪四种运算呀？",
+          {
+            "ctx": "好奇、挠头"
+          }
+        ],
+        [
+          "柚",
+          "加减乘除统称四则运算，混在一起怎么算呢？",
+          {
+            "ctx": "亲切、引出问题"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_names",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "加法",
+          "x": 180,
+          "y": 450,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "减法",
+          "x": 420,
+          "y": 450,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "乘法",
+          "x": 660,
+          "y": 450,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "text": "除法",
+          "x": 900,
+          "y": 450,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "big",
+          "type": "text",
+          "text": "四则运算",
+          "x": 540,
+          "y": 720,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "混在一起，先算哪个？",
+          "x": 540,
+          "y": 980,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#495057",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "加法"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "减法"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "乘法"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除法"
+          ],
+          "do": "show",
+          "obj": "n3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四则运算"
+          ],
+          "do": "show",
+          "obj": "big",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "先算哪个"
+          ],
+          "do": "show",
+          "obj": "qq"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "加法、减法、乘法、除法，统称为四则运算。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "那它们混在一个算式里，先算哪个？",
+          {
+            "ctx": "好奇地追问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "只有加减 / 只有乘除：从左往右",
+          "x": 540,
+          "y": 380,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 270,
+          "y": 760,
+          "lines": [
+            "85 − 26 + 14",
+            "= 59 + 14",
+            "= [g]73[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 810,
+          "y": 760,
+          "lines": [
+            "72 ÷ 8 × 3",
+            "= 9 × 3",
+            "= [g]27[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "hidden": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 140,
+          "y1": 560,
+          "x2": 440,
+          "y2": 560,
+          "hidden": true,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 650,
+          "y1": 560,
+          "x2": 930,
+          "y2": 560,
+          "hidden": true,
+          "color": "#1c7ed6"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "ar1"
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "ar2"
+        },
+        {
+          "at": [
+            1,
+            "八十五"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "八十五"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "加十四"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得七十三"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "七十二"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "七十二"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "乘三"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "得二十七"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "只有加减，或者只有乘除，都要从左往右算。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "八十五减二十六加十四，得七十三；",
+          {
+            "ctx": "一步一步算"
+          }
+        ],
+        [
+          "柚",
+          "七十二除以八乘三，得二十七。",
+          {
+            "ctx": "一步一步算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_mixed",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "先乘除，后加减",
+          "x": 540,
+          "y": 420,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "48 + [r]32 × 5[/]",
+            "= 48 + 160",
+            "= [g]208[/]"
+          ],
+          "fs": 110,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "先算乘除"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十八加"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "先算乘法"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二百零八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "既有乘除又有加减，要先算乘除，后算加减。",
+          {
+            "ctx": "认真讲解，在“先算乘除”上加重"
+          }
+        ],
+        [
+          "柚",
+          "四十八加三十二乘五，先算乘法，得二百零八。",
+          {
+            "ctx": "一步一步算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 275,
+          "y": 680,
+          "lines": [
+            "[r]100 − 25[/] × 3",
+            "= 75 × 3",
+            "= 225"
+          ],
+          "fs": 70,
+          "build": true,
+          "color": "#868e96"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 275,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 805,
+          "y": 680,
+          "lines": [
+            "100 − [r]25 × 3[/]",
+            "= 100 − 75",
+            "= [g]25[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 805,
+          "y": 1000,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二百二十五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二百二十五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二十五乘三"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一百减七十五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得二十五"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得二十五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一百减二十五乘三，我算是二百二十五！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，先算二十五乘三，一百减七十五得二十五。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 740,
+          "lines": [
+            "90 − [r]48 ÷ 6 × 5[/]",
+            "= 90 − 8 × 5",
+            "= 90 − 40",
+            "= [g]50[/]"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "先除"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "后乘得四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于五十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再难一点：九十减四十八除以六乘五。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "柚",
+          "先除后乘得四十，九十减四十等于五十。",
+          {
+            "ctx": "一步一步算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "只有加、减法，或只有乘、除法",
+            "→ 从左往右计算",
+            "既有乘、除法，又有加、减法",
+            "→ 先乘除，后加减"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "只有加减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "既有乘除"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先乘除后加减"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：只有加减或只有乘除，从左往右；既有乘除又有加减，先乘除后加减。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "56 ÷ 7 + 13 × 2",
+            "= 8 + 26",
+            "= [g]34[/]"
+          ],
+          "fs": 96,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 850,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "得二十六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三十四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：五十六除以七加十三乘二，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五十六除以七得八，十三乘二得二十六，一共三十四！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 850
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom corner with the small easel and its completely blank green chalkboard. The penguin jumps happily with both flippers up; the bunny girl claps and smiles",
+      "action": "The penguin jumps with joy and talks; then the bunny girl claps and smiles at the camera while talking.",
+      "lines": [
+        [
+          "墨",
+          "先乘除后加减，我记住啦！",
+          {
+            "ctx": "开心、有成就感"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们看看带括号的算式。",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

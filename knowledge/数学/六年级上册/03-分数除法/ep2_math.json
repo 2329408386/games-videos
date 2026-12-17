@@ -1,0 +1,768 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数除法",
+  "ep_title": "分数除以整数",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen corner; a big glass bottle of orange juice on a wooden table with two empty glasses; the penguin holds the bottle with both flippers, the bunny girl stands beside the glasses",
+      "action": "The penguin lifts the juice bottle and looks at the two glasses unsure, then the bunny girl smiles and points at the two glasses.",
+      "lines": [
+        [
+          "墨",
+          "五分之四升果汁，平均分给两个人，每人多少升？",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "就是五分之四除以二，我们画图看看！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_pic",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "u",
+          "type": "text",
+          "text": "1 升",
+          "x": 540,
+          "y": 330,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 900,
+          "h": 200,
+          "cols": 5,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "{4/5} ÷ 2 = [r]{2/5}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "涂出五分之四"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "每人两份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1
+          ],
+          "color": "#e03131"
+        },
+        {
+          "at": [
+            1,
+            "每人两份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            2,
+            3
+          ],
+          "delay": 0.5,
+          "sfx": "pop",
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            1,
+            "五分之二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把一升看成长条，涂出五分之四，就是四份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "平均分给两人，每人两份，就是五分之二升。"
+        ]
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 400,
+          "w": 900,
+          "h": 160,
+          "cols": 5,
+          "rows": 1
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "每人得四份里的一半",
+          "x": 540,
+          "y": 560,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "{4/5} ÷ 2",
+            "= {4/5} × [r]{1/2}[/]",
+            "= {2/5}"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1
+          ],
+          "dur": 0.01,
+          "color": "#e03131"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            2,
+            3
+          ],
+          "dur": 0.01,
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            0,
+            "平均分成两份"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二分之一"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            1,
+            "乘二分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "倒数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "平均分成两份，就是求它的二分之一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以除以二，等于乘二分之一，也就是乘二的倒数！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 480,
+          "w": 880,
+          "h": 300,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "{3/4} ÷ 2 = {3/4} × {1/2} = [r]{3/8}[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "横着再切一刀"
+          ],
+          "do": "split",
+          "obj": "r",
+          "rows": 2,
+          "cols": 4
+        },
+        {
+          "at": [
+            1,
+            "横着再切一刀"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6
+          ],
+          "dur": 0.01,
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "八份里的三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0,
+            1,
+            2
+          ],
+          "sfx": "pop",
+          "color": "#e03131"
+        },
+        {
+          "at": [
+            2,
+            "八分之三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四分之三除以二呢？三份不好平均分呀。",
+          {
+            "ctx": "犹豫"
+          }
+        ],
+        [
+          "柚",
+          "横着再切一刀，每人得八份里的三份。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "四分之三乘二分之一，等于八分之三。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 440,
+          "lines": [
+            "{3/4} ÷ 2 = {3/4} × 2"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 440,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "{3/4} ÷ 2 = {3/4} × [g]{1/2}[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 800,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "除以整数，要乘它的倒数",
+          "x": 540,
+          "y": 1040,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘二"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "二分之一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "二分之一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "除号变乘号，四分之三除以二，就是乘二！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，要乘二的倒数，二分之一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "{6/7} ÷ 3",
+            "= {6/7} × {1/3}",
+            "= [r]{2/7}[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "乘三分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七分之二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七分之六除以三，就乘三分之一。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "六和三先约分，结果是七分之二。",
+          {
+            "ctx": "提示"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "分数除以整数（0除外）",
+            "等于乘这个整数的倒数",
+            "能约分的先约分"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分数除以整数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "倒数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "先约分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数除以整数，等于乘这个整数的倒数，能约分的先约分。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "{8/9} ÷ 4 = ?"
+          ],
+          "fs": 100,
+          "lh": 210,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{8/9} × {1/4} = [r]{2/9}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "乘四分之一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "九分之二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九分之八除以四，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "乘四分之一，等于九分之二！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen corner; two glasses now equally filled with orange juice on the table, the penguin and the bunny girl each hold one glass and clink them happily",
+      "action": "The two friends clink their glasses, the bunny girl speaks, then the penguin raises his glass and cheers.",
+      "lines": [
+        [
+          "柚",
+          "除以整数，就乘它的倒数！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学一个数除以分数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

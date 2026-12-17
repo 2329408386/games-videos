@@ -1,0 +1,864 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "百分数",
+  "ep_title": "百分数的意义",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 百分数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy kitchen table; a carton of fruit juice and a glass of orange juice; the penguin holds the juice carton close to his eyes, squinting at the side of the box; the bunny girl sits beside him sipping juice",
+      "action": "The penguin turns the juice carton around curiously and asks, then the bunny girl puts down her glass and smiles.",
+      "lines": [
+        [
+          "墨",
+          "果汁盒上写着百分之三十，这是什么意思呀？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "它是说果汁占整盒饮料的百分之三十！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_grid",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 240,
+          "y": 270,
+          "cols": 10,
+          "rows": 10,
+          "u": 60,
+          "cells": [
+            [
+              0,
+              0,
+              "#ff922b"
+            ],
+            [
+              1,
+              0,
+              "#ff922b"
+            ],
+            [
+              2,
+              0,
+              "#ff922b"
+            ],
+            [
+              3,
+              0,
+              "#ff922b"
+            ],
+            [
+              4,
+              0,
+              "#ff922b"
+            ],
+            [
+              5,
+              0,
+              "#ff922b"
+            ],
+            [
+              6,
+              0,
+              "#ff922b"
+            ],
+            [
+              7,
+              0,
+              "#ff922b"
+            ],
+            [
+              8,
+              0,
+              "#ff922b"
+            ],
+            [
+              9,
+              0,
+              "#ff922b"
+            ],
+            [
+              0,
+              1,
+              "#ff922b"
+            ],
+            [
+              1,
+              1,
+              "#ff922b"
+            ],
+            [
+              2,
+              1,
+              "#ff922b"
+            ],
+            [
+              3,
+              1,
+              "#ff922b"
+            ],
+            [
+              4,
+              1,
+              "#ff922b"
+            ],
+            [
+              5,
+              1,
+              "#ff922b"
+            ],
+            [
+              6,
+              1,
+              "#ff922b"
+            ],
+            [
+              7,
+              1,
+              "#ff922b"
+            ],
+            [
+              8,
+              1,
+              "#ff922b"
+            ],
+            [
+              9,
+              1,
+              "#ff922b"
+            ],
+            [
+              0,
+              2,
+              "#ff922b"
+            ],
+            [
+              1,
+              2,
+              "#ff922b"
+            ],
+            [
+              2,
+              2,
+              "#ff922b"
+            ],
+            [
+              3,
+              2,
+              "#ff922b"
+            ],
+            [
+              4,
+              2,
+              "#ff922b"
+            ],
+            [
+              5,
+              2,
+              "#ff922b"
+            ],
+            [
+              6,
+              2,
+              "#ff922b"
+            ],
+            [
+              7,
+              2,
+              "#ff922b"
+            ],
+            [
+              8,
+              2,
+              "#ff922b"
+            ],
+            [
+              9,
+              2,
+              "#ff922b"
+            ]
+          ],
+          "ck": 0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "lines": [
+            "果汁占 {30/100} = [r]30%[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百份"
+          ],
+          "do": "pulse",
+          "obj": "g",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "果汁占三十份"
+          ],
+          "do": "set",
+          "obj": "g",
+          "prop": "ck",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之三十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把整盒饮料看成一百份，果汁占三十份。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "就是一百分之三十，写成百分之三十。"
+        ]
+      ]
+    },
+    {
+      "id": "03_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "百分数表示一个数是",
+          "x": 540,
+          "y": 380,
+          "size": 62,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "另一个数的百分之几",
+          "x": 540,
+          "y": 480,
+          "size": 62,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "百分率",
+          "x": 340,
+          "y": 700,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "百分比",
+          "x": 740,
+          "y": 700,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "出勤率　合格率　发芽率",
+          "x": 540,
+          "y": 920,
+          "size": 58,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "表示"
+          ],
+          "do": "show",
+          "obj": "d1"
+        },
+        {
+          "at": [
+            0,
+            "另一个数"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分率"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分比"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "出勤率"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "百分数表示一个数是另一个数的百分之多少。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "它也叫百分率或百分比，像出勤率、合格率！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "一根绳子长 {73/100} 米"
+          ],
+          "fs": 62,
+          "lh": 140
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "73% 米"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{73/100} 米"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 190,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 860,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "百分数后面不能带单位",
+          "x": 540,
+          "y": 1080,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之七十三米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不行"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不能带单位"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百分之七十三米"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "一百分之七十三米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "绳子长一百分之七十三米，写成百分之七十三米！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不行！百分数表示两个数的关系，不能带单位。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "这里只能写一百分之七十三米。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "男生人数是全班的 {48/100}"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "a2",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "→ [g]48%[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "今年产量是去年的 {120/100}"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "b2",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "→ [g]120%[/]"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "表示两个数的关系，可以用百分数",
+          "x": 540,
+          "y": 1100,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "全班"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "百分之四十八"
+          ],
+          "do": "set",
+          "obj": "a2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "去年"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "百分之一百二十"
+          ],
+          "do": "set",
+          "obj": "b2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "男生人数是全班的一百分之四十八，就是百分之四十八。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "今年产量是去年的一百分之一百二十，是百分之一百二十！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "百分数表示一个数是",
+            "另一个数的百分之几",
+            "也叫百分率、百分比",
+            "后面不能带单位"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "另一个数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分率"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：百分数表示一个数是另一个数的百分之几，也叫百分率、百分比，不能带单位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "一桶油重 {45/100} 吨，",
+            "能写成 45% 吨吗？"
+          ],
+          "fs": 70,
+          "lh": 160,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "[r]不能[/]：表示具体的量，带单位"
+          ],
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "不能"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "带着单位"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一桶油重一百分之四十五吨，能写成百分数吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "不能！它是一个具体的量，还带着单位呢。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table; the penguin and the bunny girl each hold a glass of orange juice and clink them together happily",
+      "action": "The two friends clink their glasses, the bunny girl speaks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "百分数，说的是两个数的关系！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学百分数怎么读、怎么写！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -62,6 +62,11 @@ busy() {
   return 1
 }
 
+# <课>/.cache/.hold*（24 小时内建的）= 排队等重做，暂不推走（2026-12-04：拉回后还在排队的课又被推走）
+held() {
+  [ -n "$(find "$1" -maxdepth 1 -name '.hold*' -mmin -1440 2>/dev/null | head -1)" ]
+}
+
 # 推一组文件（$1 组名，$2 NUL 分隔的文件列表，路径相对 .cache）；成功后把它们记进 manifest 并删除
 push_group() {
   local cache="$1" rel="$2" group="$3" list="$4" stamp="$5"
@@ -95,6 +100,11 @@ push_group() {
     return 1
   fi
   # 记 manifest；打包后又被改过的文件不删、不记（下次再推）
+  # 上传可能要一两个小时，期间这课可能被重新合成：删前再查一次（2026-12-04 景阳冈合成中途 tts 被删）
+  if busy "$rel" || held "$cache"; then
+    log "  $rel $group 已推到 NAS，但这课正在处理/被保留，本地不删"
+    return 0
+  fi
   [ "$KEEP" = 0 ] && date '+%F %T' > "$cache/.nas/offloaded"   # 先打标记再删
   # 当前状态与打包前清单一致的才记录、删除
   (cd "$cache" && xargs -0 -r stat -L -c $'%n\t%s\t%Y' -- < "$list" 2>/dev/null) > "$TMP/now"
@@ -128,6 +138,7 @@ process_lesson() {
   [ "$maxc" -ge "$pe" ] && return 0                                     # 成片推送后又有改动（在重做）
   [ $((now - maxc)) -lt $((MIN_AGE_MIN * 60)) ] && return 0
   busy "$rel" && return 0                                               # 有进程在处理这课
+  held "$cache" && return 0                                             # 排队等重做
 
   local mf="$cache/.nas/manifest.tsv"
   if [ "$DRY" = 1 ]; then [ -f "$mf" ] || mf=/dev/null

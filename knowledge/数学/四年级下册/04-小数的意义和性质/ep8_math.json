@@ -1,0 +1,715 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "单位换算：不同单位数据的改写",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A warm cozy kitchen. On the counter stands a simple round kitchen scale with a blank dial (no numbers), holding a small paper bag of red apples. The penguin stands on a little stool peering at the scale; the bunny girl stands beside him wearing an apron, holding a notebook and pencil",
+      "action": "The penguin points at the bag of apples on the scale and asks. Then the bunny girl writes in her notebook and explains.",
+      "lines": [
+        [
+          "墨",
+          "这袋苹果三百五十克，用千克作单位怎么写？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "克变千克，是低级单位变高级单位，用除法！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_kg",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "text",
+          "text": "1 kg = 1000 g  进率 1000",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "350 ÷ 1000 = [r]0.35[/]",
+            "350 g = [r]0.35[/] kg"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "小数点向左移三位",
+          "x": 540,
+          "y": 1020,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "进率"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以一千"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "左移三位"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "零点三五千克"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "千克和克之间的进率是一千。"
+        ],
+        [
+          "柚",
+          "三百五十除以一千，小数点左移三位，是零点三五千克。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_m",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "text",
+          "text": "1 m = 100 cm  进率 100",
+          "x": 540,
+          "y": 330,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "45 ÷ 100 = [r]0.45[/]",
+            "45 cm = [r]0.45[/] m"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "小数点向左移两位",
+          "x": 540,
+          "y": 1020,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "进率"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "左移两位"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "零点四五米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十五厘米是多少米？米和厘米的进率是一百。",
+          {
+            "ctx": "试着自己想"
+          }
+        ],
+        [
+          "柚",
+          "四十五除以一百，左移两位，是零点四五米。"
+        ]
+      ]
+    },
+    {
+      "id": "04_mix",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "3 m 5 cm = ？m"
+          ],
+          "fs": 90
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "5 cm = 5 ÷ 100 m = [r]0.05[/] m",
+            "3 m 5 cm = [r]3.05[/] m"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点零五米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三点零五米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三米五厘米呢？五厘米是零点零五米。"
+        ],
+        [
+          "墨",
+          "三米加上它，合起来就是三点零五米！",
+          {
+            "ctx": "抢着说，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 540,
+          "y": 470,
+          "lines": [
+            "1 元 = 10 角",
+            "6 角 = 6 ÷ 10 元 = [r]0.6[/] 元"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "1 km = 1000 m",
+            "1250 ÷ 1000 = [r]1.25[/]",
+            "1250 m = [r]1.25[/] km"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 120
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六角"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零点六元"
+          ],
+          "do": "set",
+          "obj": "m1",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一千二百五十米"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "除以一千"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一点二五千米"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "钱也能这样换吗？六角是多少元？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "元和角的进率是十，六除以十，是零点六元。"
+        ],
+        [
+          "柚",
+          "一千二百五十米，除以一千，是一点二五千米。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 470,
+          "y": 420,
+          "lines": [
+            "8 dm = 0.08 m ？"
+          ],
+          "fs": 88,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 420,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "1 m = 10 dm  进率 10",
+          "x": 540,
+          "y": 640,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "ok1",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "8 ÷ 10 = [g]0.8[/]",
+            "8 dm = [g]0.8[/] m"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零点零八米"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "进率是十"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八除以十"
+          ],
+          "do": "set",
+          "obj": "ok1",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "零点八米"
+          ],
+          "do": "set",
+          "obj": "ok1",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八分米，就是零点零八米！",
+          {
+            "ctx": "随口就说"
+          }
+        ],
+        [
+          "柚",
+          "不对，米和分米的进率是十，八除以十，是零点八米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "低级单位数 ÷ 进率 = 高级单位数",
+            "进率是10、100、1000……",
+            "直接移动小数点来换算"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以进率"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一千时"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "移动小数点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：低级单位数除以进率等于高级单位数，进率是十、一百、一千时，移动小数点。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "720 g = ？kg"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 480,
+          "y": 900,
+          "lines": [
+            "720 g = [r]0.72[/] kg"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "零点七二千克"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "零点七二千克"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七百二十克是多少千克？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "七百二十除以一千，是零点七二千克！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same warm cozy kitchen. The bunny girl holds up the small paper bag of red apples and the penguin hugs a big red apple, both smiling at the camera",
+      "action": "The penguin hugs the apple and talks happily, then the bunny girl nods and waves.",
+      "lines": [
+        [
+          "墨",
+          "除以进率，挪挪小数点，换算真简单！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们来学求小数的近似数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

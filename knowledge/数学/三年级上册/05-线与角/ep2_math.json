@@ -1,0 +1,713 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "线与角",
+  "ep_title": "比较两条线段",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 线与角",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom craft corner. The penguin and the bunny girl each hold one long straight ribbon stretched between their two hands, an orange ribbon for the penguin and a blue ribbon for the bunny girl, a low wooden table beside them",
+      "action": "The penguin lifts his orange ribbon high and boasts. Then the bunny girl smiles, shakes her head gently and holds up her blue ribbon.",
+      "lines": [
+        [
+          "墨",
+          "我的彩带肯定比你的长！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "光看可不准，我们来比一比吧。",
+          {
+            "ctx": "温柔又认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_look",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把两条彩带看成两条线段，一上一下错开放着。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "上面那条伸得更远，肯定更长！",
+          {
+            "ctx": "抢着说，很自信"
+          }
+        ],
+        [
+          "柚",
+          "这样看不准，要用重叠法。",
+          {
+            "ctx": "轻轻摇头，认真地说"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "segment",
+          "x": 600,
+          "y": 480,
+          "x1": -200,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "segment",
+          "x": 500,
+          "y": 760,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "谁更长？",
+          "x": 540,
+          "y": 1000,
+          "size": 70,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "重叠法",
+          "x": 540,
+          "y": 1000,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "错开"
+          ],
+          "do": "show",
+          "obj": "q",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "重叠法"
+          ],
+          "do": "hide",
+          "obj": "q"
+        },
+        {
+          "at": [
+            2,
+            "重叠法"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_overlap",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先把两条线段的一个端点重合。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "再比另一个端点，伸得远的更长。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "蓝色的伸出来一截，更长！",
+          {
+            "ctx": "惊讶又开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "gd",
+          "type": "rect",
+          "x": 400,
+          "y": 540,
+          "w": 4,
+          "h": 220,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "segment",
+          "x": 600,
+          "y": 480,
+          "x1": -200,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "color": "#e8590c"
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "segment",
+          "x": 500,
+          "y": 760,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "端点重合",
+          "x": 400,
+          "y": 340,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 840,
+          "y1": 800,
+          "x2": 840,
+          "y2": 640,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "长出一截",
+          "x": 840,
+          "y": 860,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "fs": 66,
+          "lines": [
+            "[b]蓝线段[/] 比 [o]橙线段[/] 长"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个端点"
+          ],
+          "do": "move",
+          "obj": "b",
+          "x": 640,
+          "y": 600,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "重合"
+          ],
+          "do": "show",
+          "obj": "gd"
+        },
+        {
+          "at": [
+            0,
+            "重合"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "另一个端点"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            2,
+            "伸出来"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            2,
+            "更长"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "我把两条线段的中间对齐，也能比！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，重叠法要让一个端点重合，不是中间。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "a",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 520,
+          "x1": -200,
+          "y1": 0,
+          "x2": 200,
+          "y2": 0,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 680,
+          "x1": -230,
+          "y1": 0,
+          "x2": 230,
+          "y2": 0,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "mid",
+          "type": "rect",
+          "x": 540,
+          "y": 600,
+          "w": 4,
+          "h": 260,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 330,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "gd",
+          "type": "rect",
+          "x": 340,
+          "y": 600,
+          "w": 4,
+          "h": 260,
+          "hidden": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "端点重合",
+          "x": 540,
+          "y": 960,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            0,
+            "中间对齐"
+          ],
+          "do": "show",
+          "obj": "mid"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "do": "hide",
+          "obj": "mid"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "do": "move",
+          "obj": "b",
+          "x": 570,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "一个端点"
+          ],
+          "delay": 0.6,
+          "do": "show",
+          "obj": "gd"
+        },
+        {
+          "at": [
+            1,
+            "重合"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：比较线段用重叠法，一个端点重合，再看另一个端点。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "比较线段用重叠法",
+            "① 一个端点重合",
+            "② 看另一个端点的位置"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "重叠法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "重合"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "另一个端点"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1060,
+      "lines": [
+        [
+          "柚",
+          "考考你：端点已经重合了，哪条线段更长？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "第一条的另一端伸得更远，它更长！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你：哪条更长？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "gd",
+          "type": "rect",
+          "x": 280,
+          "y": 640,
+          "w": 4,
+          "h": 420,
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "①",
+          "x": 160,
+          "y": 520,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "g1",
+          "type": "geo",
+          "kind": "segment",
+          "x": 550,
+          "y": 520,
+          "x1": -270,
+          "y1": 0,
+          "x2": 270,
+          "y2": 0,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "②",
+          "x": 160,
+          "y": 760,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "g2",
+          "type": "geo",
+          "kind": "segment",
+          "x": 520,
+          "y": 760,
+          "x1": -240,
+          "y1": 0,
+          "x2": 240,
+          "y2": 0,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "① 更长",
+          "x": 540,
+          "y": 1060,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 780,
+          "y": 1060,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "gd"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "n1"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "g1"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "n2"
+        },
+        {
+          "at": 0.5,
+          "do": "show",
+          "obj": "g2"
+        },
+        {
+          "at": [
+            1,
+            "第一条"
+          ],
+          "do": "text",
+          "obj": "n1",
+          "text": "①",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "更远"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "更长"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright classroom craft corner. On the low wooden table an orange ribbon and a blue ribbon lie straight side by side with their left ends lined up together, the blue ribbon clearly longer. The penguin and the bunny girl stand behind the table smiling",
+      "action": "The bunny girl points at the lined-up left ends of the ribbons and talks happily, then the penguin nods and gives a thumbs up with his flipper.",
+      "lines": [
+        [
+          "柚",
+          "比线段，先让一个端点重合！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们一起来认识角！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

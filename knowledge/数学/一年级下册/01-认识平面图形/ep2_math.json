@@ -1,0 +1,1061 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "认识平面图形",
+  "ep_title": "长方形和正方形的区别",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 认识平面图形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy classroom desk with two sheets of colored paper lying flat: one long pink paper and one blue paper with equal sides; the penguin holds up the pink paper, the bunny girl leans in to look",
+      "action": "The penguin looks back and forth between the two papers and scratches his head; the bunny girl smiles and points at the edges of the papers.",
+      "lines": [
+        [
+          "墨",
+          "这两张纸，哪张是正方形？",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "数一数边有多长，就知道啦！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_rect",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 90,
+          "y": 330,
+          "cols": 10,
+          "rows": 6,
+          "u": 90,
+          "cells": []
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540.0,
+          "y": 600.0,
+          "pts": [
+            [
+              -270.0,
+              -135.0
+            ],
+            [
+              270.0,
+              -135.0
+            ],
+            [
+              270.0,
+              135.0
+            ],
+            [
+              -270.0,
+              135.0
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "Lt",
+          "type": "text",
+          "text": "6格",
+          "x": 540.0,
+          "y": 425.0,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "Lb",
+          "type": "text",
+          "text": "6格",
+          "x": 540.0,
+          "y": 775.0,
+          "size": 56,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "Ll",
+          "type": "text",
+          "text": "3格",
+          "x": 208,
+          "y": 600.0,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "Lr",
+          "type": "text",
+          "text": "3格",
+          "x": 872,
+          "y": 600.0,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "pulse",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "长边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "长边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "六格"
+          ],
+          "do": "show",
+          "obj": "Lt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六格"
+          ],
+          "do": "show",
+          "obj": "Lb"
+        },
+        {
+          "at": [
+            2,
+            "短边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "短边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "短边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "短边"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "Ll",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "Lr"
+        },
+        {
+          "at": [
+            3,
+            "相对"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            3,
+            "相对"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            3,
+            "相等"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看这个长方形，数一数格子。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "上下两条长边，都是六格。"
+        ],
+        [
+          "墨",
+          "左右两条短边，都是三格！",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "相对的边，长度相等。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_sq",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 90,
+          "y": 330,
+          "cols": 10,
+          "rows": 6,
+          "u": 90,
+          "cells": []
+        },
+        {
+          "id": "q",
+          "type": "poly",
+          "x": 540.0,
+          "y": 600.0,
+          "pts": [
+            [
+              -180.0,
+              -180.0
+            ],
+            [
+              180.0,
+              -180.0
+            ],
+            [
+              180.0,
+              180.0
+            ],
+            [
+              -180.0,
+              180.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "Lt",
+          "type": "text",
+          "text": "4格",
+          "x": 540.0,
+          "y": 380,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "Lb",
+          "type": "text",
+          "text": "4格",
+          "x": 540.0,
+          "y": 820,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "Ll",
+          "type": "text",
+          "text": "4格",
+          "x": 298,
+          "y": 600.0,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "Lr",
+          "type": "text",
+          "text": "4格",
+          "x": 782,
+          "y": 600.0,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "pulse",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一"
+          ],
+          "do": "show",
+          "obj": "Lt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二"
+          ],
+          "do": "show",
+          "obj": "Lr",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "三"
+          ],
+          "do": "show",
+          "obj": "Lb",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四"
+          ],
+          "do": "show",
+          "obj": "Ll",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "都相等"
+          ],
+          "do": "pulse",
+          "obj": "q",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看正方形，四条边数一数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一、二、三、四条，都是四格！",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "正方形，四条边都相等。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "poly",
+          "x": 540,
+          "y": 640,
+          "pts": [
+            [
+              -150.0,
+              -150.0
+            ],
+            [
+              150.0,
+              -150.0
+            ],
+            [
+              150.0,
+              150.0
+            ],
+            [
+              -150.0,
+              150.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "正方形",
+          "x": 540,
+          "y": 960,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 960,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "斜着放"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "spin",
+          "v": 45,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "还是正方形"
+          ],
+          "do": "show",
+          "obj": "nm",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还是正方形"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e1",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e2",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四条边"
+          ],
+          "do": "set",
+          "obj": "q",
+          "prop": "e3",
+          "v": 1,
+          "dur": 0.25,
+          "delay": 0.6000000000000001
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "正方形斜着放，就不是正方形了吧？",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "还是正方形，四条边还是一样长。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 100,
+          "y": 360,
+          "cols": 11,
+          "rows": 6,
+          "u": 80,
+          "cells": []
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 340.0,
+          "y": 600.0,
+          "pts": [
+            [
+              -200.0,
+              -80.0
+            ],
+            [
+              200.0,
+              -80.0
+            ],
+            [
+              200.0,
+              80.0
+            ],
+            [
+              -200.0,
+              80.0
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 780.0,
+          "y": 600.0,
+          "pts": [
+            [
+              -120.0,
+              -120.0
+            ],
+            [
+              120.0,
+              -120.0
+            ],
+            [
+              120.0,
+              120.0
+            ],
+            [
+              -120.0,
+              120.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "At",
+          "type": "text",
+          "text": "5格",
+          "x": 340.0,
+          "y": 480,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "Al",
+          "type": "text",
+          "text": "2格",
+          "x": 78.0,
+          "y": 600.0,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "Bt",
+          "type": "text",
+          "text": "3格",
+          "x": 780.0,
+          "y": 440.0,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "Br",
+          "type": "text",
+          "text": "3格",
+          "x": 962,
+          "y": 600.0,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "na",
+          "type": "text",
+          "text": "长方形",
+          "x": 340,
+          "y": 910,
+          "size": 64,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "nb",
+          "type": "text",
+          "text": "正方形",
+          "x": 780.0,
+          "y": 910,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "两个"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "五格"
+          ],
+          "do": "show",
+          "obj": "At",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两格"
+          ],
+          "do": "show",
+          "obj": "Al",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "show",
+          "obj": "na",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "Bt",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三格"
+          ],
+          "do": "show",
+          "obj": "Br",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            2,
+            "正方形"
+          ],
+          "do": "show",
+          "obj": "nb",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这两个，哪个是正方形？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "左边长边五格，短边两格，是长方形。",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "右边四条边都是三格，是正方形。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "长方形：相对的两条长边相等，",
+            "相对的两条短边也相等。",
+            "正方形：四条边都相等。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "短边"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正方形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：长方形相对的长边、短边分别相等；正方形四条边都相等。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1020,
+      "objs": [
+        {
+          "id": "g",
+          "type": "grid",
+          "x": 180,
+          "y": 400,
+          "cols": 9,
+          "rows": 5,
+          "u": 80,
+          "cells": []
+        },
+        {
+          "id": "r",
+          "type": "poly",
+          "x": 540.0,
+          "y": 560.0,
+          "pts": [
+            [
+              -160.0,
+              -80.0
+            ],
+            [
+              160.0,
+              -80.0
+            ],
+            [
+              160.0,
+              80.0
+            ],
+            [
+              -160.0,
+              80.0
+            ]
+          ],
+          "fill": "#ffc9c9",
+          "color": "#e03131"
+        },
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "Lt",
+          "type": "text",
+          "text": "4格",
+          "x": 540.0,
+          "y": 440,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "Ll",
+          "type": "text",
+          "text": "2格",
+          "x": 318.0,
+          "y": 560.0,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "不是，是长方形",
+          "x": 540,
+          "y": 1020,
+          "size": 84,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "长方形"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这个图形是正方形吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "不是！四格和两格不一样长，是长方形！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same classroom desk; the bunny girl and the penguin each hold up one sheet of paper, pink long paper and blue square paper",
+      "action": "The two friends hold the papers side by side and laugh, then give a thumbs up to the camera.",
+      "lines": [
+        [
+          "柚",
+          "长方形对边相等，正方形四边相等！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，去立体图形上找平面图形！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

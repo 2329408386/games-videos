@@ -1,0 +1,1141 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "负数",
+  "ep_title": "在数轴上比较大小",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 负数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A snowy mountain village in winter; the penguin and the bunny girl stand on a wooden balcony wrapped in scarves, two small weather cards without writing hang on a string, one with a light blue snowflake and one with a dark blue snowflake",
+      "action": "The penguin points from one card to the other with a puzzled face; the bunny girl draws a long straight line in the snow on the railing with her paw and smiles.",
+      "lines": [
+        [
+          "墨",
+          "周一零下二度，周二零下五度，哪天更冷？",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "把它们放到数轴上，一比就知道！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_axis",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 520,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 0,
+          "pts": [],
+          "jumps": []
+        },
+        {
+          "id": "o",
+          "type": "text",
+          "text": "原点",
+          "x": 540,
+          "y": 380,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "dir",
+          "type": "arrow",
+          "x1": 820,
+          "y1": 400,
+          "x2": 1000,
+          "y2": 400,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dt",
+          "type": "text",
+          "text": "正方向",
+          "x": 900,
+          "y": 340,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ut",
+          "type": "text",
+          "text": "单位长度",
+          "x": 581,
+          "y": 680,
+          "size": 44,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "neg",
+          "type": "text",
+          "text": "负数在 0 的左侧",
+          "x": 300,
+          "y": 860,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "pos",
+          "type": "text",
+          "text": "正数在 0 的右侧",
+          "x": 780,
+          "y": 860,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "画一条直线"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            0,
+            "原点零"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "原点零"
+          ],
+          "do": "show",
+          "obj": "o"
+        },
+        {
+          "at": [
+            0,
+            "正方向"
+          ],
+          "do": "show",
+          "obj": "dir",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "正方向"
+          ],
+          "do": "show",
+          "obj": "dt"
+        },
+        {
+          "at": [
+            0,
+            "单位长度"
+          ],
+          "do": "show",
+          "obj": "ut",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "左侧"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "hn",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "左侧"
+          ],
+          "do": "show",
+          "obj": "neg",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "右侧"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "hp",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "右侧"
+          ],
+          "do": "show",
+          "obj": "pos",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "画一条直线，定好原点零、正方向和单位长度，就是数轴。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "负数都在零的左侧，正数都在零的右侧。"
+        ]
+      ]
+    },
+    {
+      "id": "03_pts",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 520,
+          "from": -3,
+          "to": 3,
+          "u": 130,
+          "k": 1,
+          "pts": [
+            {
+              "v": -2,
+              "label": "−2",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 1.5,
+              "label": "1.5",
+              "color": "#e03131"
+            },
+            {
+              "v": -0.5,
+              "label": "−0.5",
+              "color": "#1c7ed6"
+            }
+          ],
+          "jumps": [],
+          "hn": 1,
+          "hp": 1,
+          "fs": 50
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "−2：从 0 向左数 2 格",
+          "x": 540,
+          "y": 760,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "1.5：从 0 向右走一格半",
+          "x": 540,
+          "y": 880,
+          "size": 52,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "−0.5：在 0 和 −1 的正中间",
+          "x": 540,
+          "y": 1000,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "负二"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负二"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "一点五"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一点五"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "负零点五"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "正中间"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "负二从零往左数两格，一点五往右走一格半。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "负零点五，就在零和负一的正中间！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_cmp",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 520,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [
+            {
+              "v": -5,
+              "label": "−5",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": -2,
+              "label": "−2",
+              "color": "#e03131"
+            }
+          ],
+          "jumps": [],
+          "hn": 1,
+          "hp": 1
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 240,
+          "y1": 700,
+          "x2": 840,
+          "y2": 700,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "big",
+          "type": "text",
+          "text": "越往右，数越大",
+          "x": 540,
+          "y": 780,
+          "size": 54,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "−5 < −2"
+          ],
+          "fs": 90,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "越往右"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "越往右"
+          ],
+          "do": "show",
+          "obj": "big"
+        },
+        {
+          "at": [
+            0,
+            "负二"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负五"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负二大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "暖和"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "数轴上越往右越大，负二在负五右边，负二大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "所以零下二度更暖和，周二更冷！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 480,
+          "from": -5,
+          "to": 5,
+          "u": 82,
+          "k": 1,
+          "pts": [
+            {
+              "v": -5,
+              "label": "−5",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": -2,
+              "label": "−2",
+              "color": "#e03131"
+            }
+          ],
+          "jumps": [
+            {
+              "a": 0,
+              "b": -2,
+              "label": "2 格",
+              "color": "#e03131"
+            },
+            {
+              "a": 0,
+              "b": -5,
+              "label": "5 格",
+              "color": "#1c7ed6"
+            }
+          ],
+          "hn": 1,
+          "hp": 1
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "−5 > −2"
+          ],
+          "fs": 76,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 780,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "负数离 0 越远，就越小",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1100,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "负五比负二大"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "离零越远"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j1",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "离零越远"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "j0",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "越小"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "越小"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "负五比负二大，因为五比二大！",
+          {
+            "ctx": "不假思索"
+          }
+        ],
+        [
+          "柚",
+          "不对，负数离零越远越小，负五更小。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_all",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "[b]负数[/] < [r]0[/] < [g]正数[/]",
+            "−100 < 0.1"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "正数大于一切负数",
+          "x": 540,
+          "y": 820,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "负数都小于零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "负一百"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一切负数"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "负数都小于零，正数都大于零。",
+          {
+            "ctx": "认真强调"
+          }
+        ],
+        [
+          "墨",
+          "那负一百，也比零点一小吗？",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "对！正数大于一切负数。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_order",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "−3、2、0、−1.5、1 从小到大排",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "n",
+          "type": "numline",
+          "x": 540,
+          "y": 520,
+          "from": -4,
+          "to": 3,
+          "u": 110,
+          "k": 1,
+          "pts": [
+            {
+              "v": -3,
+              "label": "−3",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": -1.5,
+              "label": "−1.5",
+              "color": "#1c7ed6"
+            },
+            {
+              "v": 0,
+              "label": "0",
+              "color": "#7048e8"
+            },
+            {
+              "v": 1,
+              "label": "1",
+              "color": "#e03131"
+            },
+            {
+              "v": 2,
+              "label": "2",
+              "color": "#e03131"
+            }
+          ],
+          "jumps": [],
+          "hn": 1,
+          "hp": 1,
+          "fs": 50
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "−3 < −1.5 < 0 < 1 < 2"
+          ],
+          "fs": 72,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "描在数轴上"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "描在数轴上"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "描在数轴上"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "描在数轴上"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p3",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.75
+        },
+        {
+          "at": [
+            0,
+            "描在数轴上"
+          ],
+          "do": "set",
+          "obj": "n",
+          "prop": "p4",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            1,
+            "负三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "几个数比大小，先把它们描在数轴上。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "从左往右读：负三、负一点五、零、一、二！",
+          {
+            "ctx": "认真地读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "数轴上，负数在 0 左侧，正数在右侧",
+            "越往右越大",
+            "负数 < 0 < 正数",
+            "正数大于一切负数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "负数在零左侧"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "越往右"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "负数小于零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一切负数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：负数在零左侧，正数在右侧，越往右越大；负数小于零小于正数，正数大于一切负数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "−4 和 −7，哪个大？",
+          "x": 540,
+          "y": 560,
+          "size": 74,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "[r]−4[/] > −7"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 860,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "负四大"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "离零更近"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：负四和负七，哪个大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "负四大！它在右边，离零更近。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same snowy mountain village balcony; the penguin and the bunny girl sip warm cocoa from big mugs, steam rising, snow gently falling",
+      "action": "They clink their mugs together; the penguin sighs happily and the bunny girl smiles at the camera.",
+      "lines": [
+        [
+          "墨",
+          "越往右越大，负数离零越远越小！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "负数这一单元，我们全学完啦！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

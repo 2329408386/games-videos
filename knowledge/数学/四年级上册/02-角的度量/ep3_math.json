@@ -1,0 +1,865 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "角的度量",
+  "ep_title": "锐角、直角、钝角",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 角的度量",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom table by a sunny window. A hardcover picture book stands on the table, opened partly like a tent. The penguin opens the book cover a little, then wider; the bunny girl watches with interest",
+      "action": "The penguin slowly opens the book cover from a small gap to wide open, amazed. Then the bunny girl nods and explains with a smile.",
+      "lines": [
+        [
+          "墨",
+          "书本张开得有大有小，角也能分类吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "能！按度数来分，先认识锐角、直角和钝角。",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_right",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "先看直角，直角等于九十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "量一量，另一条边正好对着九十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "直角",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 420,
+          "right": true
+        },
+        {
+          "id": "p",
+          "type": "protractor",
+          "x": 540,
+          "y": 880,
+          "R": 330,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "直角 = 90°",
+          "x": 540,
+          "y": 1110,
+          "size": 84,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直角"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "九十度"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "量一量"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "九十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hl",
+          "v": 90
+        },
+        {
+          "at": [
+            1,
+            "九十"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "hk",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "03_acute",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "比直角小的角，叫做锐角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "锐角大于零度，小于九十度。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "锐角",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 360,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 420,
+          "right": true,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 360,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 480,
+          "color": "#1c7ed6",
+          "fill": 1
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "0° < 锐角 < 90°",
+          "x": 540,
+          "y": 1110,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "锐角"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 45,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "大于零度"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "小于九十度"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 70,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "id": "04_obtuse",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "比直角大的角，叫做钝角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "钝角大于九十度，小于一百八十度。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "钝角",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 420,
+          "right": true,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 400,
+          "color": "#e8590c",
+          "fill": 1
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "90° < 钝角 < 180°",
+          "x": 540,
+          "y": 1110,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "钝角"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 130,
+          "sfx": "whoosh",
+          "dur": 1.2
+        },
+        {
+          "at": [
+            1,
+            "大于九十度"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一百八十度"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 155,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "这个角张得好大，八十五度是钝角！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "八十五度比九十度小，它还是锐角哦。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "85° 是什么角？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r",
+          "type": "angle",
+          "x": 360,
+          "y": 880,
+          "rot": 0,
+          "deg": 90,
+          "len": 420,
+          "right": true,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 360,
+          "y": 880,
+          "rot": 0,
+          "deg": 85,
+          "len": 480,
+          "fill": 1
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "钝角？",
+          "x": 760,
+          "y": 1000,
+          "size": 76,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 920,
+          "y": 1000,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "85° < 90° 锐角",
+          "x": 540,
+          "y": 1110,
+          "size": 76,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "钝角"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "比九十度小"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "锐角"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_ex1",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "角从小慢慢张大，先是锐角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "张到九十度是直角，再张大就是钝角。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一：角在变",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 540,
+          "y": 880,
+          "rot": 0,
+          "deg": 25,
+          "len": 420,
+          "fill": 1,
+          "autoRight": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "锐角",
+          "x": 540,
+          "y": 1110,
+          "size": 90,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "锐角"
+          ],
+          "do": "show",
+          "obj": "k"
+        },
+        {
+          "at": [
+            0,
+            "张大"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 60,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "九十度"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 90,
+          "sfx": "pop",
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "直角"
+          ],
+          "do": "text",
+          "obj": "k",
+          "text": "直角"
+        },
+        {
+          "at": [
+            1,
+            "钝角"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "deg",
+          "v": 140,
+          "sfx": "whoosh",
+          "dur": 1.0
+        },
+        {
+          "at": [
+            1,
+            "钝角"
+          ],
+          "do": "text",
+          "obj": "k",
+          "text": "钝角",
+          "delay": 0.5
+        }
+      ]
+    },
+    {
+      "id": "07_ex2",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "分一分：三十度、九十度、一百二十度。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "八十九度是锐角，一百七十九度是钝角！",
+          {
+            "ctx": "认真地分类"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：分一分",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 700,
+          "rows": [
+            [
+              "锐角",
+              "直角",
+              "钝角"
+            ],
+            [
+              "30°",
+              "90°",
+              "120°"
+            ],
+            [
+              "89°",
+              "",
+              "179°"
+            ]
+          ],
+          "cw": 270,
+          "rh": 130,
+          "fs": 64,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "tb",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "三十度"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "八十九度"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "一百七十九度"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c2_2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：锐角小于九十度，直角等于九十度，钝角大于九十度小于一百八十度。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "锐角：大于0°，小于90°",
+            "直角：等于90°",
+            "钝角：大于90°，小于180°"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "锐角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "直角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "钝角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：一百度的角是什么角？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "比九十度大，比一百八十度小，是钝角！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "100° 是什么角？",
+          "x": 540,
+          "y": 520,
+          "size": 84,
+          "color": "#4a3222"
+        },
+        {
+          "id": "a",
+          "type": "angle",
+          "x": 420,
+          "y": 900,
+          "rot": 0,
+          "deg": 100,
+          "len": 280,
+          "hidden": true,
+          "fill": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "钝角",
+          "x": 540,
+          "y": 1110,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 1110,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "A bright classroom table by a sunny window. The book now lies wide open flat on the table. The bunny girl and the penguin hold their arms up making a big V shape, laughing",
+      "action": "The two friends make angle shapes with their arms, small then wide, laughing together, then wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "锐角、直角、钝角，比比九十度就分清！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，还有更大的角等着我们！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

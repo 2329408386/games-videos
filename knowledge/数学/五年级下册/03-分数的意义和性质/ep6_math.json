@@ -1,0 +1,807 @@
+{
+  "volume": "五年级下册",
+  "lesson_title": "分数的意义和性质",
+  "ep_title": "求最大公因数的方法",
+  "title_tag": "五年级下册 · 数学",
+  "header": "五下数学 · 分数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cozy study corner with a small blackboard on an easel covered by a blank sheet and a pile of crumpled scratch papers on the desk; the penguin slumps tiredly over the papers, the bunny girl stands beside him holding a little magnifying glass",
+      "action": "The penguin sighs and pushes the scratch papers away, then the bunny girl raises her magnifying glass and smiles encouragingly.",
+      "lines": [
+        [
+          "墨",
+          "每次都要把因数全列出来，太慢啦！",
+          {
+            "ctx": "苦恼地叹气"
+          }
+        ],
+        [
+          "柚",
+          "别急，先看两个数是什么关系，就有捷径。",
+          {
+            "ctx": "鼓励地笑"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_mult",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "倍数关系",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 590,
+          "lines": [
+            "4 和 12",
+            "12 ÷ 4 = 3",
+            "12 是 4 的倍数"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "最大公因数 = 较小数 [r]4[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "十二是四的倍数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十二是四的倍数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "较小数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四和十二：十二是四的倍数。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "两数是倍数关系，最大公因数就是较小数四。",
+          {
+            "ctx": "强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_cop",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "互质关系",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "5 的因数：1、5",
+            "7 的因数：1、7"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "公因数只有 1",
+            "最大公因数 = [r]1[/]"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五和七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "五和七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "只有一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "就是一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五和七，公因数只有一，是互质关系。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "互质关系，最大公因数就是一。"
+        ]
+      ]
+    },
+    {
+      "id": "04_gen",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "一般关系：18 和 30",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "从大到小看 18 的因数",
+          "x": 540,
+          "y": 420,
+          "size": 50,
+          "color": "#7048e8"
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 580,
+          "rows": [
+            [
+              "18",
+              "9",
+              "6",
+              "3",
+              "2",
+              "1"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "cw": 140,
+          "rh": 110,
+          "fs": 60,
+          "color": [
+            [
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff",
+              "#ffffff"
+            ],
+            [
+              "#f1f3f5",
+              "#f1f3f5",
+              "#f1f3f5",
+              "#f1f3f5",
+              "#f1f3f5",
+              "#f1f3f5"
+            ]
+          ]
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "lines": [
+            "30 ÷ 6 = 5，最大公因数是 [r]6[/]"
+          ],
+          "fs": 70,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十八不是"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_0",
+          "v": "不是",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "九也不是"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "不是",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六是"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_2",
+          "v": "是",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "六是"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c0_2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "最大公因数是六"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一般关系，比如十八和三十，从大到小看十八的因数。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "十八不是三十的因数，九也不是，六是！",
+          {
+            "ctx": "认真地试"
+          }
+        ],
+        [
+          "柚",
+          "所以最大公因数是六。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "7 和 21 → [r]7[/]　（倍数关系）",
+            "9 和 10 → [r]1[/]　（互质关系）",
+            "12 和 20 → [r]4[/]　（一般关系）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "倍数关系"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "只有一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四可以"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七和二十一，倍数关系，最大公因数是七。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "九和十，公因数只有一，就是一！"
+        ],
+        [
+          "柚",
+          "十二和二十，看十二的因数：十二、六都不行，四可以，是四。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 430,
+          "lines": [
+            "6 和 9 的最大公因数是 6"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 430,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "9 不是 6 的倍数",
+            "6 和 9 的最大公因数是 [g]3[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 970,
+          "y": 835,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "较小数"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "九不是六的倍数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "应该是三"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "应该是三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "六和九的最大公因数是六，取较小数嘛！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，九不是六的倍数，不能直接取较小数，应该是三。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 52,
+          "lines": [
+            "倍数关系：最大公因数就是较小数",
+            "互质关系：最大公因数就是1",
+            "一般关系：从大到小依次看较小数的",
+            "因数是否是较大数的因数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "倍数关系"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "互质关系"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一般关系"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "较大数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：倍数关系取较小数，互质关系是一，一般关系从大到小看较小数的因数，是不是较大数的因数。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "16 和 48 的最大公因数是？"
+          ],
+          "fs": 74,
+          "lh": 160,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "48 ÷ 16 = 3，是 [r]16[/]"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 180
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1070,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "倍数"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "就是十六"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：十六和四十八的最大公因数是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十八是十六的倍数，就是十六！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cozy study corner; the scratch papers are now neatly stacked, the penguin holds the magnifying glass proudly and the bunny girl claps",
+      "action": "The bunny girl claps and speaks, then the penguin raises the magnifying glass and cheers.",
+      "lines": [
+        [
+          "柚",
+          "先看关系，再求最大公因数，又快又准！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，认识互质数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

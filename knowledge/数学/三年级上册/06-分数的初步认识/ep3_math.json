@@ -1,0 +1,760 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "分数的初步认识",
+  "ep_title": "同分母分数比大小",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 分数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy living room with a low wooden table. On the table lies one chocolate bar made of equal square pieces on its open wrapper, with some pieces already broken off. The penguin holds several chocolate squares in his flipper proudly, the bunny girl holds a few chocolate squares in her paw",
+      "action": "The penguin shows his chocolate squares and talks cheerfully. Then the bunny girl points at the chocolate bar on the table and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "巧克力我吃了五块，你吃了三块。",
+          {
+            "ctx": "开心、有点得意"
+          }
+        ],
+        [
+          "柚",
+          "一整板有八块，我们用分数来比一比！",
+          {
+            "ctx": "亲切又认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_some",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "一板巧克力平均分成八块，我吃了三块。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三块就是它的八分之三。",
+          {
+            "ctx": "耐心讲解，在“八分之三”上加重"
+          }
+        ],
+        [
+          "墨",
+          "我吃了五块，是八分之五！",
+          {
+            "ctx": "抢着说，很兴奋"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 580,
+          "w": 760,
+          "h": 380,
+          "rows": 2,
+          "cols": 4,
+          "hidden": true
+        },
+        {
+          "id": "f3",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 330,
+          "y": 1030,
+          "size": 140,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f5",
+          "type": "frac",
+          "num": 5,
+          "den": 8,
+          "x": 750,
+          "y": 1030,
+          "size": 140,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": [
+            0,
+            "八块"
+          ],
+          "do": "pulse",
+          "obj": "bar",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hold": 0.8
+        },
+        {
+          "at": [
+            0,
+            "吃了三块"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            1,
+            "八分之三"
+          ],
+          "do": "show",
+          "obj": "f3",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "五块"
+          ],
+          "do": "unshade",
+          "obj": "bar",
+          "parts": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "at": [
+            2,
+            "五块"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            2,
+            "八分之五"
+          ],
+          "do": "show",
+          "obj": "f5",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_cmp",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "分母相同，就看分子，分子越大，分数越大。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "五比三大，所以八分之五大于八分之三！",
+          {
+            "ctx": "恍然大悟，很开心"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "b3",
+          "type": "rect",
+          "x": 540,
+          "y": 420,
+          "w": 720,
+          "h": 150,
+          "cols": 8,
+          "shaded": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "b5",
+          "type": "rect",
+          "x": 540,
+          "y": 640,
+          "w": 720,
+          "h": 150,
+          "cols": 8,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "f5",
+          "type": "frac",
+          "num": 5,
+          "den": 8,
+          "x": 330,
+          "y": 980,
+          "size": 150,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "gt",
+          "type": "text",
+          "text": ">",
+          "x": 540,
+          "y": 980,
+          "size": 120,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f3",
+          "type": "frac",
+          "num": 3,
+          "den": 8,
+          "x": 750,
+          "y": 980,
+          "size": 150,
+          "color": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b5",
+          "prop": "c0",
+          "v": "#4dabf7"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b5",
+          "prop": "c1",
+          "v": "#4dabf7"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b5",
+          "prop": "c2",
+          "v": "#4dabf7"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b5",
+          "prop": "c3",
+          "v": "#4dabf7"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b5",
+          "prop": "c4",
+          "v": "#4dabf7"
+        },
+        {
+          "at": [
+            0,
+            "分母相同"
+          ],
+          "do": "set",
+          "obj": "f5",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "分母相同"
+          ],
+          "do": "set",
+          "obj": "f3",
+          "prop": "hl_den",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "就看分子"
+          ],
+          "do": "set",
+          "obj": "f5",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "就看分子"
+          ],
+          "do": "set",
+          "obj": "f3",
+          "prop": "hl_den",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "就看分子"
+          ],
+          "do": "set",
+          "obj": "f5",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            0,
+            "就看分子"
+          ],
+          "do": "set",
+          "obj": "f3",
+          "prop": "hl_num",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "五比三大"
+          ],
+          "do": "pulse",
+          "obj": "b5",
+          "parts": [
+            3,
+            4
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "大于"
+          ],
+          "do": "show",
+          "obj": "gt",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "四分之三比四分之一小，分子大的反而小！",
+          {
+            "ctx": "很自信，以为自己记得很牢"
+          }
+        ],
+        [
+          "柚",
+          "不对，那是分子相同时。分母相同，分子大的才大。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "f3",
+          "type": "frac",
+          "num": 3,
+          "den": 4,
+          "x": 330,
+          "y": 520,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "<",
+          "x": 540,
+          "y": 520,
+          "size": 130,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f1",
+          "type": "frac",
+          "num": 1,
+          "den": 4,
+          "x": 750,
+          "y": 520,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 330,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "b3",
+          "type": "rect",
+          "x": 330,
+          "y": 930,
+          "w": 340,
+          "h": 120,
+          "cols": 4,
+          "shaded": [
+            0,
+            1,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "b1",
+          "type": "rect",
+          "x": 750,
+          "y": 930,
+          "w": 340,
+          "h": 120,
+          "cols": 4,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "f3"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "f1"
+        },
+        {
+          "at": [
+            0,
+            "小"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "分母相同"
+          ],
+          "do": "show",
+          "obj": "b3"
+        },
+        {
+          "at": [
+            1,
+            "分母相同"
+          ],
+          "do": "show",
+          "obj": "b1"
+        },
+        {
+          "at": [
+            1,
+            "才大"
+          ],
+          "do": "text",
+          "obj": "s",
+          "text": ">",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：分母相同，分子越大，这个分数就越大。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "同分母分数比大小",
+          "build": true,
+          "lines": [
+            "分母相同，看分子",
+            "分子越大，分数越大"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分母相同"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分子越大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 600,
+      "lines": [
+        [
+          "柚",
+          "考考你：七分之二和七分之五，哪个大？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "分母相同，分子五大，七分之五大！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "f2",
+          "type": "frac",
+          "num": 2,
+          "den": 7,
+          "x": 300,
+          "y": 600,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "f5",
+          "type": "frac",
+          "num": 5,
+          "den": 7,
+          "x": 780,
+          "y": 600,
+          "size": 170,
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "text",
+          "text": "<",
+          "x": 540,
+          "y": 600,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b2",
+          "type": "rect",
+          "x": 540,
+          "y": 900,
+          "w": 700,
+          "h": 110,
+          "cols": 7,
+          "shaded": [
+            0,
+            1
+          ],
+          "hidden": true
+        },
+        {
+          "id": "b5",
+          "type": "rect",
+          "x": 540,
+          "y": 1060,
+          "w": 700,
+          "h": 110,
+          "cols": 7,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 760,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "f2"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "f5"
+        },
+        {
+          "at": [
+            1,
+            "分子五大"
+          ],
+          "do": "show",
+          "obj": "b2"
+        },
+        {
+          "at": [
+            1,
+            "分子五大"
+          ],
+          "do": "show",
+          "obj": "b5"
+        },
+        {
+          "at": [
+            1,
+            "七分之五大"
+          ],
+          "do": "show",
+          "obj": "s"
+        },
+        {
+          "at": [
+            1,
+            "七分之五大"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same cozy living room with a low wooden table and the chocolate bar on its open wrapper. The bunny girl and the penguin sit side by side on the floor cushions, each holding chocolate squares, both smiling",
+      "action": "The bunny girl raises a paw and talks happily, then the penguin nods, pats his tummy and laughs.",
+      "lines": [
+        [
+          "柚",
+          "同分母比大小，就看分子！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下次我们学分数加法！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

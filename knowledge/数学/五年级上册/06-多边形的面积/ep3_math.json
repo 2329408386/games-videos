@@ -1,0 +1,1070 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "多边形的面积",
+  "ep_title": "三角形的面积",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 多边形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny classroom table with two identical triangle-shaped pieces of colored cardboard and a pair of child-safe scissors. The penguin holds one triangle, the bunny girl holds the other one",
+      "action": "The bunny girl turns her triangle around and puts it next to the penguin's triangle, the penguin's eyes go wide in surprise.",
+      "lines": [
+        [
+          "墨",
+          "三角形的面积，可以拼成学过的图形吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "可以！用两个一样的三角形试试！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_join",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "两个完全一样的三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t1",
+          "type": "poly",
+          "x": 420.0,
+          "y": 710.0,
+          "pts": [
+            [
+              -280.0,
+              140.0
+            ],
+            [
+              140.0,
+              140.0
+            ],
+            [
+              -140.0,
+              -140.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t2",
+          "type": "poly",
+          "x": 840.0,
+          "y": 710.0,
+          "pts": [
+            [
+              -280.0,
+              140.0
+            ],
+            [
+              140.0,
+              140.0
+            ],
+            [
+              -140.0,
+              -140.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "spin": 0,
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "text": "拼成平行四边形",
+          "x": 540,
+          "y": 1080,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "旋转过来"
+          ],
+          "do": "move",
+          "obj": "t2",
+          "x": 420.0,
+          "dur": 1.0,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "旋转过来"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "spin",
+          "v": 180,
+          "dur": 1.3,
+          "delay": 1.0
+        },
+        {
+          "at": [
+            2,
+            "平行四边形"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "拿两个完全一样的三角形，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "把其中一个旋转过来，和它拼在一起。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "哇，拼成了一个平行四边形！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_formula",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "三角形面积 = 平行四边形的一半",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t1",
+          "type": "poly",
+          "x": 420.0,
+          "y": 710.0,
+          "pts": [
+            [
+              -280.0,
+              140.0
+            ],
+            [
+              140.0,
+              140.0
+            ],
+            [
+              -140.0,
+              -140.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t2",
+          "type": "poly",
+          "x": 420.0,
+          "y": 710.0,
+          "pts": [
+            [
+              -280.0,
+              140.0
+            ],
+            [
+              140.0,
+              140.0
+            ],
+            [
+              -140.0,
+              -140.0
+            ]
+          ],
+          "fill": "#ffc078",
+          "color": "#e8590c",
+          "spin": 180
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              280,
+              570
+            ],
+            [
+              280,
+              850
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "高",
+          "x": 320,
+          "y": 720,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "底",
+          "x": 350.0,
+          "y": 900,
+          "size": 48,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "平行四边形面积 = 底 × 高",
+            "三角形面积 = [r]底 × 高 ÷ 2[/]",
+            "[o]S = ah ÷ 2[/]"
+          ],
+          "fs": 52,
+          "build": true,
+          "lh": 76
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底"
+          ],
+          "do": "show",
+          "obj": "bl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "高"
+          ],
+          "do": "show",
+          "obj": "hl"
+        },
+        {
+          "at": [
+            0,
+            "三角形的底"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一半"
+          ],
+          "do": "pulse",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "平行四边形的底和高，就是三角形的底和高。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "三角形是它的一半，所以面积是底乘高除以二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ex1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例一",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 420.0,
+          "y": 670.0,
+          "pts": [
+            [
+              -240.0,
+              150.0
+            ],
+            [
+              240.0,
+              150.0
+            ],
+            [
+              60.0,
+              -150.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              480,
+              520
+            ],
+            [
+              480,
+              820
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "5cm",
+          "x": 420,
+          "y": 700,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "8cm",
+          "x": 420.0,
+          "y": 870,
+          "size": 48,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1060,
+          "lines": [
+            "8 × 5 ÷ 2 = 20（cm²）"
+          ],
+          "fs": 68,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "底八厘米"
+          ],
+          "do": "show",
+          "obj": "bl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高五厘米"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "高五厘米"
+          ],
+          "do": "show",
+          "obj": "hl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这个三角形，底八厘米，高五厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "八乘五除以二，等于二十平方厘米！",
+          {
+            "ctx": "认真算完，很开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "别忘了除以2",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ghost",
+          "type": "poly",
+          "x": 530.0,
+          "y": 690.0,
+          "pts": [
+            [
+              -280.0,
+              140.0
+            ],
+            [
+              140.0,
+              140.0
+            ],
+            [
+              280.0,
+              -140.0
+            ],
+            [
+              -140.0,
+              -140.0
+            ]
+          ],
+          "fill": "#f1f3f5",
+          "color": "#ced4da",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 460.0,
+          "y": 690.0,
+          "pts": [
+            [
+              -210.0,
+              140.0
+            ],
+            [
+              210.0,
+              140.0
+            ],
+            [
+              -70.0,
+              -140.0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              390,
+              550
+            ],
+            [
+              390,
+              830
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 1
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "4cm",
+          "x": 445,
+          "y": 700,
+          "size": 44,
+          "color": "#e03131"
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "6cm",
+          "x": 460.0,
+          "y": 880,
+          "size": 46,
+          "color": "#e8590c"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 990,
+          "lines": [
+            "6 × 4 = 24"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 790,
+          "y": 990,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "lines": [
+            "[g]6 × 4 ÷ 2 = 12（cm²）[/]"
+          ],
+          "fs": 62,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "忘了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "平行四边形"
+          ],
+          "do": "show",
+          "obj": "ghost"
+        },
+        {
+          "at": [
+            2,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "底六厘米，高四厘米，六乘四等于二十四！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "忘了除以二！二十四是平行四边形的面积。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ],
+        [
+          "柚",
+          "六乘四除以二，等于十二平方厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例二：直角三角形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 450.0,
+          "y": 660.0,
+          "pts": [
+            [
+              -150.0,
+              200.0
+            ],
+            [
+              -150.0,
+              -200.0
+            ],
+            [
+              150.0,
+              200.0
+            ]
+          ],
+          "fill": "#d0bfff",
+          "color": "#7048e8",
+          "right": [
+            0
+          ]
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "8cm",
+          "x": 240,
+          "y": 660,
+          "size": 46,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "6cm",
+          "x": 450,
+          "y": 910,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1070,
+          "lines": [
+            "6 × 8 ÷ 2 = 24（cm²）"
+          ],
+          "fs": 68,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两条直角边"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两条直角边"
+          ],
+          "do": "show",
+          "obj": "b",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "直角三角形，两条直角边就是底和高。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "六乘八除以二，面积是二十四平方厘米！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "三角形面积 = 底 × 高 ÷ 2",
+            "S = ah ÷ 2",
+            "两个完全一样的三角形拼成平行四边形"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除以二"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "平行四边形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：三角形面积等于底乘高除以二，因为两个一样的三角形能拼成平行四边形。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：底十厘米，高六厘米的三角形，面积是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "十乘六除以二，三十平方厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "poly",
+          "x": 530.0,
+          "y": 680.0,
+          "pts": [
+            [
+              -300.0,
+              180.0
+            ],
+            [
+              300.0,
+              180.0
+            ],
+            [
+              -100.0,
+              -180.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              430,
+              500
+            ],
+            [
+              430,
+              860
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131"
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "6cm",
+          "x": 485,
+          "y": 700,
+          "size": 46,
+          "color": "#e03131"
+        },
+        {
+          "id": "bl",
+          "type": "text",
+          "text": "10cm",
+          "x": 530,
+          "y": 910,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "10 × 6 ÷ 2 = 30（cm²）",
+          "x": 480,
+          "y": 1100,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 958,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny classroom table; the two cardboard triangles are now joined into a parallelogram on the table. The penguin and the bunny girl lean over it happily",
+      "action": "The penguin traces the shape with his flipper and laughs, the bunny girl claps and waves at the camera.",
+      "lines": [
+        [
+          "柚",
+          "两个三角形拼一拼，面积就算出来啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，梯形也来拼一拼！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

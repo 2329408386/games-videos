@@ -1,0 +1,678 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "百分数",
+  "ep_title": "分数和百分数互化",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 百分数",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A classroom reading corner; a small bookshelf with colorful books; the penguin holds a book and scratches his head, the bunny girl sits on a beanbag next to him with a notebook",
+      "action": "The penguin looks at the book and asks with a puzzled face, then the bunny girl opens her notebook and smiles.",
+      "lines": [
+        [
+          "墨",
+          "五分之二是百分之几？我只会小数的！",
+          {
+            "ctx": "疑惑"
+          }
+        ],
+        [
+          "柚",
+          "分数化百分数也有好办法，一起试试！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_m1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "{2/5} = {2×20/5×20} = {40/100} = [r]40%[/]"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "化成分母是 100 的分数",
+          "x": 540,
+          "y": 800,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "百分之四十"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "分母五乘二十变成一百，分子也乘二十。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "一百分之四十，就是百分之四十。"
+        ]
+      ]
+    },
+    {
+      "id": "03_m2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "{3/8} = 3 ÷ 8",
+            "= 0.375",
+            "= [r]37.5%[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "先化成小数，再化成百分数",
+          "x": 540,
+          "y": 950,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三除以八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之三十七点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之三十七点五"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八分之三，分母变不成一百呀。",
+          {
+            "ctx": "犹豫"
+          }
+        ],
+        [
+          "柚",
+          "那就先除：三除以八得零点三七五，是百分之三十七点五。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_p2f",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "35% = {35/100} = [r]{7/20}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "写成分母是 100 的分数，再约分",
+          "x": 540,
+          "y": 820,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百分之三十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "约分"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "二十分之七"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "百分之三十五，先写成一百分之三十五。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "分子分母同时除以五，约分得二十分之七。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 480,
+          "y": 430,
+          "lines": [
+            "25% = {25/100}"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "text": "就完了？",
+          "x": 920,
+          "y": 430,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 600,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "lines": [
+            "25% = {25/100} = [r]{1/4}[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百分之二十五"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "就完了"
+          ],
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "还能约分"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四分之一"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "百分之二十五，等于一百分之二十五，就完了！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "还能约分，要约成最简分数，四分之一。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "12.5% = {12.5/100} = {125/1000} = [r]{1/8}[/]"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "分子是小数，先化成整数再约分",
+          "x": 540,
+          "y": 820,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一百分之十二点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "化成整数"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "八分之一"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "百分之十二点五呢？是一百分之十二点五。",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "分子分母乘十化成整数，再约分，是八分之一。",
+          {
+            "ctx": "提示"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "title": "记一记",
+          "build": true,
+          "fs": 50,
+          "lines": [
+            "分数 → 百分数：",
+            "化成分母是100的分数，或先化成小数",
+            "百分数 → 分数：",
+            "写成分母是100的分数，再约成最简"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分数化百分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "小数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分数化分数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "约成最简"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：分数化百分数，化成分母一百的分数或小数；百分数化分数，写成分母一百的分数，再约成最简。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "{7/25} = ?%"
+          ],
+          "fs": 110,
+          "lh": 220,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "{7/25} = {28/100} = [r]28%[/]"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 200
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "一百分之二十八"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "百分之二十八"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十五分之七，是百分之几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "分子分母乘四，一百分之二十八，是百分之二十八！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom reading corner; the penguin and the bunny girl sit together on the beanbag, both smiling and giving a thumbs up",
+      "action": "The bunny girl gives a thumbs up and speaks, then the penguin cheers happily.",
+      "lines": [
+        [
+          "柚",
+          "分数、小数、百分数，现在都能互相变啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学出勤率、发芽率这些百分率！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

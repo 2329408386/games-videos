@@ -1,0 +1,1387 @@
+{
+  "volume": "一年级上册",
+  "lesson_title": "认识立体图形",
+  "ep_title": "长方体和正方体",
+  "title_tag": "一年级上册 · 数学",
+  "header": "一上数学 · 认识立体图形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A bright playroom; on a low wooden table there is a long rectangular cardboard tissue box and a square wooden toy block; the penguin holds the square block, the bunny girl holds the long box",
+      "action": "The penguin turns the square block around, curious; the bunny girl runs her paw over the flat sides of the long box and smiles.",
+      "lines": [
+        [
+          "墨",
+          "这个长盒子和这个方块，有什么不一样？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "我们摸一摸，看一看它们的面！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_cuboid",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cuboid",
+          "size": 230,
+          "color": "#ffa94d",
+          "x": 540,
+          "y": 560
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "长长方方",
+          "x": 540,
+          "y": 270,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "6个平平的面",
+          "x": 540,
+          "y": 870,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长长方方"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平平"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "平平"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "平平"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_side",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            2,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "六个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_front",
+          "v": 0,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "六个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_top",
+          "v": 0,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "六个面"
+          ],
+          "do": "set",
+          "obj": "cb",
+          "prop": "hf_side",
+          "v": 0,
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这是长方体，长长方方的。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "它的面，摸起来平平的！",
+          {
+            "ctx": "发现了"
+          }
+        ],
+        [
+          "柚",
+          "长方体一共有六个面。"
+        ]
+      ]
+    },
+    {
+      "id": "03_faces",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "f0",
+          "type": "poly",
+          "x": 210,
+          "y": 430,
+          "pts": [
+            [
+              -120.0,
+              -80.0
+            ],
+            [
+              120.0,
+              -80.0
+            ],
+            [
+              120.0,
+              80.0
+            ],
+            [
+              -120.0,
+              80.0
+            ]
+          ],
+          "fill": "#ffa94d",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "l0",
+          "type": "text",
+          "text": "前面",
+          "x": 210,
+          "y": 552.0,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "f1",
+          "type": "poly",
+          "x": 540,
+          "y": 430,
+          "pts": [
+            [
+              -120.0,
+              -50.0
+            ],
+            [
+              120.0,
+              -50.0
+            ],
+            [
+              120.0,
+              50.0
+            ],
+            [
+              -120.0,
+              50.0
+            ]
+          ],
+          "fill": "#74c0fc",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "上面",
+          "x": 540,
+          "y": 522.0,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "f2",
+          "type": "poly",
+          "x": 840,
+          "y": 430,
+          "pts": [
+            [
+              -50.0,
+              -80.0
+            ],
+            [
+              50.0,
+              -80.0
+            ],
+            [
+              50.0,
+              80.0
+            ],
+            [
+              -50.0,
+              80.0
+            ]
+          ],
+          "fill": "#8ce99a",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "右面",
+          "x": 840,
+          "y": 552.0,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "f3",
+          "type": "poly",
+          "x": 210,
+          "y": 760,
+          "pts": [
+            [
+              -120.0,
+              -80.0
+            ],
+            [
+              120.0,
+              -80.0
+            ],
+            [
+              120.0,
+              80.0
+            ],
+            [
+              -120.0,
+              80.0
+            ]
+          ],
+          "fill": "#ffa94d",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "后面",
+          "x": 210,
+          "y": 882.0,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "f4",
+          "type": "poly",
+          "x": 540,
+          "y": 760,
+          "pts": [
+            [
+              -120.0,
+              -50.0
+            ],
+            [
+              120.0,
+              -50.0
+            ],
+            [
+              120.0,
+              50.0
+            ],
+            [
+              -120.0,
+              50.0
+            ]
+          ],
+          "fill": "#74c0fc",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "l4",
+          "type": "text",
+          "text": "下面",
+          "x": 540,
+          "y": 852.0,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "f5",
+          "type": "poly",
+          "x": 840,
+          "y": 760,
+          "pts": [
+            [
+              -50.0,
+              -80.0
+            ],
+            [
+              50.0,
+              -80.0
+            ],
+            [
+              50.0,
+              80.0
+            ],
+            [
+              -50.0,
+              80.0
+            ]
+          ],
+          "fill": "#8ce99a",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "l5",
+          "type": "text",
+          "text": "左面",
+          "x": 840,
+          "y": 882.0,
+          "size": 44,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "面有大有小",
+          "x": 540,
+          "y": 1010,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "f0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "l0"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "f1",
+          "delay": 0.25,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "delay": 0.25
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "f2",
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "f3",
+          "delay": 0.75,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "l3",
+          "delay": 0.75
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "f4",
+          "delay": 1.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "l4",
+          "delay": 1.0
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "f5",
+          "delay": 1.25,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "l5",
+          "delay": 1.25
+        },
+        {
+          "at": [
+            1,
+            "有的大"
+          ],
+          "do": "pulse",
+          "obj": "f0"
+        },
+        {
+          "at": [
+            1,
+            "有的大"
+          ],
+          "do": "pulse",
+          "obj": "f3"
+        },
+        {
+          "at": [
+            1,
+            "有的小"
+          ],
+          "do": "pulse",
+          "obj": "f2"
+        },
+        {
+          "at": [
+            1,
+            "有的小"
+          ],
+          "do": "pulse",
+          "obj": "f5"
+        },
+        {
+          "at": [
+            2,
+            "有大有小"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把六个面拿出来看看。",
+          {
+            "ctx": "神秘"
+          }
+        ],
+        [
+          "墨",
+          "有的大，有的小！",
+          {
+            "ctx": "惊讶"
+          }
+        ],
+        [
+          "柚",
+          "长方体的面，有大有小。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_cube",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cu",
+          "type": "solid",
+          "kind": "cube",
+          "size": 180,
+          "color": "#748ffc",
+          "x": 540,
+          "y": 480
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "四四方方",
+          "x": 540,
+          "y": 260,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q0",
+          "type": "poly",
+          "x": 165.0,
+          "y": 800,
+          "pts": [
+            [
+              -60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              60.0
+            ],
+            [
+              -60.0,
+              60.0
+            ]
+          ],
+          "fill": "#bac8ff",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "q1",
+          "type": "poly",
+          "x": 315.0,
+          "y": 800,
+          "pts": [
+            [
+              -60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              60.0
+            ],
+            [
+              -60.0,
+              60.0
+            ]
+          ],
+          "fill": "#bac8ff",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "q2",
+          "type": "poly",
+          "x": 465.0,
+          "y": 800,
+          "pts": [
+            [
+              -60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              60.0
+            ],
+            [
+              -60.0,
+              60.0
+            ]
+          ],
+          "fill": "#bac8ff",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "q3",
+          "type": "poly",
+          "x": 615.0,
+          "y": 800,
+          "pts": [
+            [
+              -60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              60.0
+            ],
+            [
+              -60.0,
+              60.0
+            ]
+          ],
+          "fill": "#bac8ff",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "q4",
+          "type": "poly",
+          "x": 765.0,
+          "y": 800,
+          "pts": [
+            [
+              -60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              60.0
+            ],
+            [
+              -60.0,
+              60.0
+            ]
+          ],
+          "fill": "#bac8ff",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "q5",
+          "type": "poly",
+          "x": 915.0,
+          "y": 800,
+          "pts": [
+            [
+              -60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              -60.0
+            ],
+            [
+              60.0,
+              60.0
+            ],
+            [
+              -60.0,
+              60.0
+            ]
+          ],
+          "fill": "#bac8ff",
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "6个面，大小一样",
+          "x": 540,
+          "y": 1010,
+          "size": 68,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四四方方"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "q0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "q1",
+          "delay": 0.2,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "q2",
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "q3",
+          "delay": 0.6000000000000001,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "q4",
+          "delay": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "q5",
+          "delay": 1.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "都一样"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这是正方体，四四方方的。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "它的六个面，大小都一样。"
+        ]
+      ]
+    },
+    {
+      "id": "05_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cuboid",
+          "size": 160,
+          "color": "#ffa94d",
+          "x": 290,
+          "y": 520
+        },
+        {
+          "id": "cu",
+          "type": "solid",
+          "kind": "cube",
+          "size": 180,
+          "color": "#748ffc",
+          "x": 790,
+          "y": 520
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "长方体",
+          "x": 290,
+          "y": 720,
+          "size": 56,
+          "color": "#e8590c"
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "正方体",
+          "x": 790,
+          "y": 720,
+          "size": 56,
+          "color": "#7048e8"
+        },
+        {
+          "id": "all",
+          "type": "text",
+          "text": "都有6个平平的面",
+          "x": 540,
+          "y": 320,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "d1",
+          "type": "text",
+          "text": "面有大有小",
+          "x": 290,
+          "y": 850,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "text": "面大小一样",
+          "x": 790,
+          "y": 850,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六个"
+          ],
+          "do": "show",
+          "obj": "all",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "有大有小"
+          ],
+          "do": "show",
+          "obj": "d1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "有大有小"
+          ],
+          "do": "pulse",
+          "obj": "cb"
+        },
+        {
+          "at": [
+            2,
+            "都一样"
+          ],
+          "do": "show",
+          "obj": "d2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "都一样"
+          ],
+          "do": "pulse",
+          "obj": "cu"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "它们都有六个平平的面！",
+          {
+            "ctx": "发现了"
+          }
+        ],
+        [
+          "柚",
+          "长方体的面，有大有小。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "正方体的面，大小都一样。"
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "cu",
+          "type": "solid",
+          "kind": "cube",
+          "size": 230,
+          "color": "#748ffc",
+          "x": 540,
+          "y": 480
+        },
+        {
+          "id": "nm",
+          "type": "text",
+          "text": "长方体？",
+          "x": 540,
+          "y": 790,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 790,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 790,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "6个面一样大",
+          "x": 540,
+          "y": 980,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方体"
+          ],
+          "do": "show",
+          "obj": "nm"
+        },
+        {
+          "at": [
+            1,
+            "六个面"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一样大"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "是正方体"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "是正方体"
+          ],
+          "do": "text",
+          "obj": "nm",
+          "text": "正方体"
+        },
+        {
+          "at": [
+            1,
+            "是正方体"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这个方块是长方体！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "六个面一样大，是正方体哦。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 62,
+          "lines": [
+            "长方体：长长方方，",
+            "6个面有大有小。",
+            "正方体：四四方方，",
+            "6个面大小一样。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "长方体"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "有大有小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "正方体"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一样大"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：长方体面有大有小，正方体面都一样大。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "cb",
+          "type": "solid",
+          "kind": "cuboid",
+          "size": 150,
+          "color": "#ffa94d",
+          "x": 300,
+          "y": 540
+        },
+        {
+          "id": "cu",
+          "type": "solid",
+          "kind": "cube",
+          "size": 170,
+          "color": "#748ffc",
+          "x": 790,
+          "y": 540
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "正方体",
+          "x": 540,
+          "y": 900,
+          "size": 100,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "正方体"
+          ],
+          "do": "set",
+          "obj": "cu",
+          "prop": "hf_front",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正方体"
+          ],
+          "do": "set",
+          "obj": "cu",
+          "prop": "hf_top",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正方体"
+          ],
+          "do": "set",
+          "obj": "cu",
+          "prop": "hf_side",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "正方体"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "正方体"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：哪个的六个面一样大？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "正方体！六个面一样大。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright playroom; the bunny girl and the penguin have stacked the long box and the square block into a little tower on the table",
+      "action": "The penguin carefully puts the square block on top of the long box; the bunny girl claps and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "长方体、正方体，都有六个面！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，认识圆柱和球！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

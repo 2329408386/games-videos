@@ -1,0 +1,949 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "条形统计图",
+  "ep_title": "条形统计图和统计表",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school playground with a basketball hoop, a small soccer goal and jump ropes on the ground. The penguin holds a clipboard covered with messy pencil tally marks, looking a bit confused; the bunny girl stands beside him looking at the clipboard",
+      "action": "The penguin shows the messy clipboard and talks with a confused face. The bunny girl smiles and points at the clipboard, explaining.",
+      "lines": [
+        [
+          "墨",
+          "我调查了小组同学最喜欢的运动，记得乱七八糟！",
+          {
+            "ctx": "苦恼地说"
+          }
+        ],
+        [
+          "柚",
+          "整理成统计表和统计图，就一目了然啦。",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_table",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "rows": [
+            [
+              "项目",
+              "人数（人）"
+            ],
+            [
+              "篮球",
+              "20"
+            ],
+            [
+              "足球",
+              "15"
+            ],
+            [
+              "跳绳",
+              "25"
+            ],
+            [
+              "游泳",
+              "10"
+            ]
+          ],
+          "cw": [
+            320,
+            320
+          ],
+          "rh": 120,
+          "fs": 64,
+          "build": true
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "统计表",
+          "x": 540,
+          "y": 330,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tt"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "篮球"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "足球"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "跳绳"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "游泳"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先把调查的数据整理成统计表。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "篮球二十人，足球十五人，跳绳二十五人，游泳十人。",
+          {
+            "ctx": "认真地念"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_bars",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "title": "小组最喜欢的运动项目统计图",
+          "build": true,
+          "fs": 44
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "一根直条"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "一根直条"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一根直条"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            0,
+            "一根直条"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.6,
+          "delay": 0.8999999999999999
+        },
+        {
+          "at": [
+            1,
+            "越高"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "越多"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再画成条形统计图，一个项目一根直条。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "直条越高，表示的数量越多。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_compare",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 230,
+          "y": 760,
+          "rows": [
+            [
+              "项目",
+              "人数"
+            ],
+            [
+              "篮球",
+              "20"
+            ],
+            [
+              "足球",
+              "15"
+            ],
+            [
+              "跳绳",
+              "25"
+            ],
+            [
+              "游泳",
+              "10"
+            ]
+          ],
+          "cw": [
+            150,
+            130
+          ],
+          "rh": 86,
+          "fs": 40
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 470,
+          "y": 990,
+          "w": 480,
+          "h": 400,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数",
+          "fs": 32,
+          "v": 1
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "text": "直观，便于比较",
+          "x": 710,
+          "y": 1130,
+          "size": 48,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "text": "看清多少，便于分析",
+          "x": 240,
+          "y": 1130,
+          "size": 42,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直观"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "便于比较"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "多少"
+          ],
+          "do": "pulse",
+          "obj": "t",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "便于分析"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "条形统计图清楚、直观，便于比较数据的大小。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "柚",
+          "统计表能清楚地看出各种数据的多少，便于分析。",
+          {
+            "ctx": "认真讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "fs": 44
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "足球 = 3 人？",
+          "x": 640,
+          "y": 380,
+          "size": 60,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 870,
+          "y": 380,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "1 格 = 5 人　3 × 5 = 15（人）",
+          "x": 540,
+          "y": 1185,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "三格"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "parts": [
+            1
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            0,
+            "三格"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三人"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一格代表五人"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五人"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "足球的直条有三格高，喜欢足球的有三人！",
+          {
+            "ctx": "得意地抢答"
+          }
+        ],
+        [
+          "柚",
+          "不对，一格代表五人，三格是十五人。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "故事书",
+            "科技书",
+            "连环画",
+            "字典"
+          ],
+          "series": [
+            {
+              "name": "本数",
+              "color": "#74c0fc",
+              "vals": [
+                30,
+                20,
+                25,
+                5
+              ]
+            }
+          ],
+          "max": 30,
+          "step": 5,
+          "unit": "数量（本）",
+          "title": "图书角图书统计图",
+          "build": true,
+          "fs": 44
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "故事书"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "字典"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "字典"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看图书角的统计图：哪种书最多？",
+          {
+            "ctx": "俏皮地提问"
+          }
+        ],
+        [
+          "墨",
+          "故事书的直条最高，有三十本！",
+          {
+            "ctx": "抢着回答"
+          }
+        ],
+        [
+          "柚",
+          "字典最矮，只有五本，一眼就看出来了。",
+          {
+            "ctx": "开心地夸奖"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 48,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "条形统计图：清楚、直观，便于比较",
+            "统计表：清楚看出数据的多少，便于分析"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "条形统计图"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "统计表"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：条形统计图直观，便于比较；统计表看得清多少，便于分析。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 980,
+          "w": 720,
+          "h": 500,
+          "cats": [
+            "苹果",
+            "香蕉",
+            "橙子",
+            "葡萄"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ffa94d",
+              "vals": [
+                12,
+                8,
+                16,
+                10
+              ]
+            }
+          ],
+          "max": 16,
+          "step": 2,
+          "unit": "人数（人）",
+          "fs": 44
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "橙子",
+          "x": 540,
+          "y": 1130,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 1130,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "橙子"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十六人"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十六人"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十六人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：哪种水果最受大家欢迎？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "橙子的直条最高，有十六人喜欢！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1130
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground. The bunny girl and the penguin stand side by side, the penguin proudly holding up a neat clipboard, both smiling at the camera",
+      "action": "The penguin holds up the clipboard proudly and talks, then the bunny girl gives a thumbs-up.",
+      "lines": [
+        [
+          "墨",
+          "数据一整理，谁多谁少全清楚！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们认识单式和复式条形统计图。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

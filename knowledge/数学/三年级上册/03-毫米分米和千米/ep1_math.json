@@ -1,0 +1,729 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "毫米、分米和千米",
+  "ep_title": "认识毫米",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 毫米、分米和千米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy classroom desk by the window. On the desk lie a small pink rectangular eraser and a plain wooden ruler. The penguin leans over the desk holding the ruler next to the eraser and squints at it closely; the bunny girl stands beside him, looking curious",
+      "action": "The penguin squints at the eraser and the ruler, then scratches his head and talks. The bunny girl leans in, smiles and raises one finger as if she has a good idea.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，这块橡皮比三厘米长一点点，到底多长呀？",
+          {
+            "ctx": "皱着眉头，有点苦恼"
+          }
+        ],
+        [
+          "柚",
+          "厘米量不准了，我们需要一个更小的单位！",
+          {
+            "ctx": "眼睛一亮，神秘地说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_ruler",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 150,
+          "y": 760,
+          "cm": 5,
+          "u": 150,
+          "obj": {
+            "len": 3.4,
+            "color": "#f783ac",
+            "label": "橡皮"
+          },
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "3厘米多一点",
+          "x": 540,
+          "y": 1050,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "右端"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 3.4
+        },
+        {
+          "at": [
+            1,
+            "多一点"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "你看，橡皮右端在三和四中间，说三厘米不准确。",
+          {
+            "ctx": "指着尺子，认真地说"
+          }
+        ],
+        [
+          "墨",
+          "比三厘米多一点，这一点该怎么说？",
+          {
+            "ctx": "挠头，疑惑地问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_zoom",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 150,
+          "y": 1000,
+          "cm": 5,
+          "u": 150,
+          "hmAt": 3,
+          "obj": {
+            "len": 3.4,
+            "color": "#f783ac",
+            "label": "橡皮"
+          },
+          "hidden": true,
+          "zoomLabel": "1小格=1毫米"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "放大"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "zoom",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "十个小格"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "mmi",
+          "v": 9,
+          "dur": 2.2
+        },
+        {
+          "at": [
+            1,
+            "一小格"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "mmi",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "一小格"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "hm",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "一毫米"
+          ],
+          "do": "pulse",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把这一厘米放大，里面有十个小格。",
+          {
+            "ctx": "像小老师一样耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "每一小格的长度，就是一毫米。",
+          {
+            "ctx": "在“一毫米”上加重"
+          }
+        ],
+        [
+          "墨",
+          "哇，毫米比厘米还要小呀！",
+          {
+            "ctx": "惊讶又兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 200,
+          "y": 420,
+          "cm": 1,
+          "u": 600,
+          "hmAt": 0,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "fs": 88,
+          "lh": 150,
+          "lines": [
+            "1厘米 = [r]10[/]毫米",
+            "1cm = 10mm"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "十个"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "hm",
+          "v": 1,
+          "dur": 0.2
+        },
+        {
+          "at": [
+            0,
+            "十个"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "hmAt",
+          "v": 0.9,
+          "dur": 2.0
+        },
+        {
+          "at": [
+            1,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一厘米里，有十个一毫米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以一厘米等于十毫米。",
+          {
+            "ctx": "清楚地强调"
+          }
+        ],
+        [
+          "墨",
+          "毫米还能用字母写，像这样！",
+          {
+            "ctx": "得意地补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_use",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "card",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 540,
+          "h": 330,
+          "hidden": true
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "银行卡",
+          "x": 540,
+          "y": 520,
+          "size": 64,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "side",
+          "type": "rect",
+          "x": 540,
+          "y": 850,
+          "w": 540,
+          "h": 12,
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 880,
+          "y1": 960,
+          "x2": 880,
+          "y2": 870,
+          "hidden": true
+        },
+        {
+          "id": "tt",
+          "type": "text",
+          "text": "厚约 1毫米",
+          "x": 540,
+          "y": 1060,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "card"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "cl"
+        },
+        {
+          "at": [
+            1,
+            "厚度"
+          ],
+          "do": "show",
+          "obj": "side",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "厚度"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "一毫米"
+          ],
+          "do": "show",
+          "obj": "tt",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "量比较短的东西，或者要量得很精确，就用毫米。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "墨",
+          "像银行卡的厚度，大约就是一毫米！",
+          {
+            "ctx": "抢着举例，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "fs": 100,
+          "lines": [
+            "1厘米 = 100毫米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 880,
+          "size": 130,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 880,
+          "size": 130,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十小格"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "1厘米 = [g]10[/]毫米"
+        },
+        {
+          "at": [
+            1,
+            "十小格"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "十毫米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我知道！一厘米等于一百毫米！",
+          {
+            "ctx": "理直气壮、很得意"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，一厘米里只有十小格，是十毫米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "1小格 = 1毫米",
+            "1厘米 = 10毫米",
+            "量短的、要精确用毫米"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一小格"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "量短的"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一小格是一毫米，一厘米等于十毫米，量短的要精确的用毫米。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 160,
+          "y": 700,
+          "cm": 2,
+          "u": 380,
+          "obj": {
+            "len": 0.7,
+            "color": "#e03131"
+          },
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "7毫米",
+          "x": 500,
+          "y": 1000,
+          "size": 90,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 760,
+          "y": 1000,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "数一数"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "ptr",
+          "v": 0.7
+        },
+        {
+          "at": [
+            1,
+            "七毫米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "七毫米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这根红色小棒有多长？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "不到一厘米，数一数有七小格，是七毫米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same bright classroom desk by the window, a small pink eraser and a plain wooden ruler lying on the desk. The bunny girl and the penguin stand behind the desk side by side, smiling and giving each other a high five",
+      "action": "The bunny girl talks happily and points at the ruler, then the penguin cheers and flaps his flippers.",
+      "lines": [
+        [
+          "柚",
+          "有了毫米，量东西就更精确啦！",
+          {
+            "ctx": "开心满足"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学用直尺量长度！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

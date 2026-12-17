@@ -1,0 +1,790 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "欢乐购物街",
+  "ep_title": "元、角、分的关系",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 欢乐购物街",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A small pretend bank counter at the school shopping street with a little wooden tray of shiny coins; the penguin holds up one big shiny coin, the bunny girl sits behind the counter like a bank clerk",
+      "action": "The penguin puts his coin on the counter; the bunny girl smiles and starts counting small coins from the tray onto the counter.",
+      "lines": [
+        [
+          "墨",
+          "我想把一元换成一角的硬币。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "猜猜能换几个一角？",
+          {
+            "ctx": "俏皮"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_yuan",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "y",
+          "type": "items",
+          "kind": "coin",
+          "n": 1,
+          "cols": 1,
+          "size": 90,
+          "gap": 171.0,
+          "x": 540,
+          "y": 430,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "=",
+          "x": 540,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "j",
+          "type": "items",
+          "kind": "coin",
+          "n": 10,
+          "cols": 5,
+          "size": 60,
+          "gap": 135,
+          "x": 540,
+          "y": 740,
+          "hidden": true,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "1 元 = [r]10[/] 角"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十个一角"
+          ],
+          "do": "show",
+          "obj": "eq"
+        },
+        {
+          "at": [
+            0,
+            "十个一角"
+          ],
+          "do": "show",
+          "obj": "j",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "数一数"
+          ],
+          "do": "pulse",
+          "obj": "j"
+        },
+        {
+          "at": [
+            2,
+            "一元等于十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一元可以换十个一角。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "数一数，正好十个！",
+          {
+            "ctx": "认真数"
+          }
+        ],
+        [
+          "柚",
+          "所以，一元等于十角。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_jiao",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "y",
+          "type": "items",
+          "kind": "coin",
+          "n": 1,
+          "cols": 1,
+          "size": 90,
+          "gap": 171.0,
+          "x": 540,
+          "y": 430,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "=",
+          "x": 540,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "j",
+          "type": "items",
+          "kind": "coin",
+          "n": 10,
+          "cols": 5,
+          "size": 60,
+          "gap": 135,
+          "x": 540,
+          "y": 740,
+          "hidden": true,
+          "label": "1分",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "1 角 = [r]10[/] 分"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十个一分"
+          ],
+          "do": "show",
+          "obj": "eq"
+        },
+        {
+          "at": [
+            0,
+            "十个一分"
+          ],
+          "do": "show",
+          "obj": "j",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一角等于十分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一角又能换十个一分。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一角等于十分！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_hundred",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "1 元 = 10 角",
+            "1 角 = 10 分",
+            "10 个 10 分 = 100 分",
+            "1 元 = [r]100[/] 分"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "一百分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "一元是十角，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "每一角是十分，"
+        ],
+        [
+          "墨",
+          "十个十分，是一百分！",
+          {
+            "ctx": "惊喜"
+          }
+        ],
+        [
+          "柚",
+          "所以一元等于一百分。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 440,
+          "y": 520,
+          "lines": [
+            "1 元 = 10 分"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 820,
+          "lines": [
+            "1 元 = 10 [b]角[/]",
+            "1 元 = 100 [r]分[/]"
+          ],
+          "fs": 100,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 820,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "看清单位：元、角、分",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百分"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "一百分"
+          ],
+          "do": "show",
+          "obj": "h"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一元等于十分吧？",
+          {
+            "ctx": "不确定"
+          }
+        ],
+        [
+          "柚",
+          "不对，一元等于十角，",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "等于一百分。"
+        ]
+      ]
+    },
+    {
+      "id": "06_back",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "j",
+          "type": "items",
+          "kind": "coin",
+          "n": 10,
+          "cols": 5,
+          "size": 55,
+          "gap": 125,
+          "x": 540,
+          "y": 470,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "=",
+          "x": 540,
+          "y": 640,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "y",
+          "type": "items",
+          "kind": "coin",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 152.0,
+          "x": 540,
+          "y": 760,
+          "hidden": true,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1000,
+          "lines": [
+            "10 角 = 1 元",
+            "10 分 = 1 角"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "一元"
+          ],
+          "do": "show",
+          "obj": "eq"
+        },
+        {
+          "at": [
+            1,
+            "一元"
+          ],
+          "do": "show",
+          "obj": "y",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "反过来，十个一角呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "十角就是一元，",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "柚",
+          "十分就是一角。"
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 76,
+          "lines": [
+            "1 元 = 10 角",
+            "1 角 = 10 分",
+            "1 元 = 100 分"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "十分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一百分"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：一元等于十角，一角等于十分，",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "一元等于一百分！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "20 分 = ？角"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "2 角",
+          "x": 540,
+          "y": 840,
+          "size": 140,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 800,
+          "y": 840,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "二角"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二角"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：二十分是几角？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "两个十分，就是二角！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same pretend bank counter; ten small shiny coins are lined up neatly on the counter; the penguin happily scoops them into a little coin purse while the bunny girl claps",
+      "action": "The penguin shakes the coin purse, it jingles, and they both wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "一元十角，一角十分，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学几元几角怎么换！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

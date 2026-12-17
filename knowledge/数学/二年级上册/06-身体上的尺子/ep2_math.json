@@ -1,0 +1,1133 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "身体上的尺子",
+  "ep_title": "量身体和常用的尺子",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 身体上的尺子",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright cozy classroom. The penguin holds a plain stiff wooden ruler against his round tummy, trying to bend it around his waist; the bunny girl stands beside him holding a soft yellow cloth tape measure, giggling",
+      "action": "The penguin presses the stiff ruler against his round tummy and looks confused. Then the bunny girl giggles and holds up the soft tape measure.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，我想量量腰围，用直尺行吗？",
+          {
+            "ctx": "认真又疑惑"
+          }
+        ],
+        [
+          "柚",
+          "腰是圆圆的，直尺可弯不了哦！",
+          {
+            "ctx": "忍不住笑"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_body",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "hd",
+          "type": "pie",
+          "x": 330,
+          "y": 430,
+          "r": 75,
+          "hidden": true
+        },
+        {
+          "id": "bd",
+          "type": "rect",
+          "x": 330,
+          "y": 700,
+          "w": 200,
+          "h": 360,
+          "shaded": [
+            0
+          ],
+          "hidden": true
+        },
+        {
+          "id": "sh",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 175,
+          "y1": 340,
+          "x2": 175,
+          "y2": 880,
+          "k": 0,
+          "color": "#e03131"
+        },
+        {
+          "id": "sw",
+          "type": "geo",
+          "kind": "segment",
+          "x": 0,
+          "y": 0,
+          "x1": 230,
+          "y1": 560,
+          "x2": 430,
+          "y2": 560,
+          "k": 0,
+          "color": "#7048e8"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "身高",
+          "x": 760,
+          "y": 380,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "肩宽",
+          "x": 760,
+          "y": 530,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "text": "腰围",
+          "x": 760,
+          "y": 680,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t4",
+          "type": "text",
+          "text": "头围",
+          "x": 760,
+          "y": 830,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "t5",
+          "type": "text",
+          "text": "颈围",
+          "x": 760,
+          "y": 980,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "hd"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bd"
+        },
+        {
+          "at": [
+            0,
+            "身高"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "身高"
+          ],
+          "do": "set",
+          "obj": "sh",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "肩宽"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "肩宽"
+          ],
+          "do": "set",
+          "obj": "sw",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "腰围"
+          ],
+          "do": "show",
+          "obj": "t3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "头围"
+          ],
+          "do": "show",
+          "obj": "t4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "颈围"
+          ],
+          "do": "show",
+          "obj": "t5",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "围字"
+          ],
+          "do": "pulse",
+          "obj": "t3",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "围字"
+          ],
+          "do": "pulse",
+          "obj": "t4",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "围字"
+          ],
+          "do": "pulse",
+          "obj": "t5",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "我们身上有好多长度，比如身高、肩宽。",
+          {
+            "ctx": "耐心介绍"
+          }
+        ],
+        [
+          "柚",
+          "还有腰围、头围和颈围。"
+        ],
+        [
+          "墨",
+          "围一圈量的，名字里都有个围字！",
+          {
+            "ctx": "发现秘密，很得意"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_straight",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "ruler",
+          "x": 140,
+          "y": 700,
+          "cm": 10,
+          "u": 80,
+          "obj": {
+            "len": 7,
+            "color": "#fab005",
+            "label": "铅笔"
+          },
+          "objk": 0,
+          "hidden": true
+        },
+        {
+          "id": "ic",
+          "type": "text",
+          "text": "📏",
+          "x": 540,
+          "y": 420,
+          "size": 150,
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "直尺：短的、直的",
+          "x": 540,
+          "y": 980,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ic"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            0,
+            "直直的"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            0,
+            "铅笔"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "objk",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "课本"
+          ],
+          "do": "pulse",
+          "obj": "tg",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "直尺适合量短短的、直直的东西，比如铅笔。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "量课本的长，也用直尺！",
+          {
+            "ctx": "抢着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_soft",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "ring",
+          "type": "pie",
+          "x": 540,
+          "y": 620,
+          "r": 230,
+          "hidden": true
+        },
+        {
+          "id": "in",
+          "type": "pie",
+          "x": 540,
+          "y": 620,
+          "r": 200,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "腰",
+          "x": 540,
+          "y": 620,
+          "size": 110,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "软尺：能弯，量弯弯的",
+          "x": 540,
+          "y": 1000,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "ring"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "in"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            0,
+            "能弯"
+          ],
+          "do": "shade",
+          "obj": "ring",
+          "parts": [
+            0
+          ],
+          "color": "#fab005",
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "腰围"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "软尺"
+          ],
+          "do": "pulse",
+          "obj": "ring",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "软尺软软的，能弯，适合量腰围、头围。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "怪不得量衣服尺寸，都用软尺！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_roll",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "room",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 860,
+          "h": 400,
+          "hidden": true
+        },
+        {
+          "id": "rm",
+          "type": "text",
+          "text": "教室",
+          "x": 400,
+          "y": 560,
+          "size": 64,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "ah",
+          "type": "arrow",
+          "x1": 140,
+          "y1": 880,
+          "x2": 940,
+          "y2": 880,
+          "color": "#1c7ed6",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "lh",
+          "type": "text",
+          "text": "横着量",
+          "x": 540,
+          "y": 950,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "av",
+          "type": "arrow",
+          "x1": 860,
+          "y1": 800,
+          "x2": 860,
+          "y2": 440,
+          "color": "#e8590c",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "lv",
+          "type": "text",
+          "text": "竖着量",
+          "x": 740,
+          "y": 620,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "卷尺：长的、多角度",
+          "x": 540,
+          "y": 1100,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "room"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "rm"
+        },
+        {
+          "at": [
+            0,
+            "拉得很长"
+          ],
+          "do": "show",
+          "obj": "ah"
+        },
+        {
+          "at": [
+            0,
+            "拉得很长"
+          ],
+          "do": "set",
+          "obj": "ah",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.0
+        },
+        {
+          "at": [
+            0,
+            "拉得很长"
+          ],
+          "do": "show",
+          "obj": "lh"
+        },
+        {
+          "at": [
+            0,
+            "长的距离"
+          ],
+          "do": "show",
+          "obj": "tg",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "横着量"
+          ],
+          "do": "pulse",
+          "obj": "lh",
+          "hold": 0.6
+        },
+        {
+          "at": [
+            1,
+            "竖着量"
+          ],
+          "do": "show",
+          "obj": "av"
+        },
+        {
+          "at": [
+            1,
+            "竖着量"
+          ],
+          "do": "set",
+          "obj": "av",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "竖着量"
+          ],
+          "do": "show",
+          "obj": "lv",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "身高"
+          ],
+          "do": "pulse",
+          "obj": "lv",
+          "hold": 0.8
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "卷尺能拉得很长，适合量教室、跑道这样长的距离。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "横着量、竖着量都可以。"
+        ],
+        [
+          "墨",
+          "那量身高，也能用卷尺！",
+          {
+            "ctx": "开心地比划"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 600,
+          "rows": [
+            [
+              "量什么",
+              "用什么尺"
+            ],
+            [
+              "头围",
+              "直尺"
+            ]
+          ],
+          "cw": [
+            340,
+            380
+          ],
+          "rh": 140,
+          "fs": 70,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 900,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 900,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "软尺"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "软尺"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_1",
+          "v": "软尺"
+        },
+        {
+          "at": [
+            1,
+            "软尺"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "软尺"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我用直尺来量头围！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，头是圆的，直尺弯不过来，要用软尺。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_match",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 680,
+          "rows": [
+            [
+              "量什么",
+              "用什么尺"
+            ],
+            [
+              "橡皮的长",
+              ""
+            ],
+            [
+              "腰围",
+              ""
+            ],
+            [
+              "教室的长",
+              ""
+            ]
+          ],
+          "cw": [
+            380,
+            340
+          ],
+          "rh": 130,
+          "fs": 64,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "用直尺"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t1_1",
+          "v": "直尺",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用软尺"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t2_1",
+          "v": "软尺",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "卷尺"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t3_1",
+          "v": "卷尺",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "卷尺"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c3_1",
+          "v": 1,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "连一连：量橡皮的长用直尺，量腰围用软尺。",
+          {
+            "ctx": "俏皮地带着做"
+          }
+        ],
+        [
+          "墨",
+          "量教室的长，就用卷尺！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "直尺：短距离、直线",
+            "软尺：柔软、弯曲的物体",
+            "卷尺：长距离、多角度"
+          ],
+          "fs": 58,
+          "lh": 100
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "直尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "软尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "卷尺"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：直尺量短的直的，软尺量弯的，卷尺量长的。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 960,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 70,
+          "lines": [
+            "量脖子的颈围，",
+            "用哪种尺子？"
+          ],
+          "lh": 100,
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "text": "直尺",
+          "x": 270,
+          "y": 720,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "软尺",
+          "x": 540,
+          "y": 720,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "text": "卷尺",
+          "x": 810,
+          "y": 720,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "用 软尺",
+          "x": 480,
+          "y": 960,
+          "size": 86,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 750,
+          "y": 960,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": 0.4,
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": 0.6,
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": 0.8,
+          "do": "show",
+          "obj": "a3"
+        },
+        {
+          "at": [
+            1,
+            "用软尺"
+          ],
+          "do": "pulse",
+          "obj": "a2",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "用软尺"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "用软尺"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：量脖子的颈围，用哪种尺子？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "脖子是圆的，用软尺！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. The bunny girl wraps a soft yellow cloth tape measure loosely around the penguin's round waist; the penguin holds his flippers up and laughs, ticklish",
+      "action": "The bunny girl gently wraps the soft tape around the penguin's waist; the penguin giggles, then both wave at the camera.",
+      "lines": [
+        [
+          "墨",
+          "哈哈，软尺量腰围，一点都不难！",
+          {
+            "ctx": "怕痒地笑"
+          }
+        ],
+        [
+          "柚",
+          "选对尺子，量得又快又准！",
+          {
+            "ctx": "开心满足"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1162 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "0不能做除数、商中间有0的除法",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school canteen table with a basket of eight red apples in the middle and no plates on the table at all. The penguin holds the apple basket with a puzzled face, looking around the empty table; the bunny girl stands beside him laughing gently",
+      "action": "The penguin looks around the empty table for plates and asks a question; the bunny girl shrugs with open paws and answers with a smile.",
+      "lines": [
+        [
+          "墨",
+          "八个苹果，平均放进零个盘子，每盘放几个？",
+          {
+            "ctx": "认真又疑惑"
+          }
+        ],
+        [
+          "柚",
+          "一个盘子都没有，根本没法分呀！",
+          {
+            "ctx": "笑着摊手"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_zero",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 460,
+          "fs": 96,
+          "lines": [
+            "0 ÷ 5 = [o]0[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 900,
+          "y": 460,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 96,
+          "lines": [
+            "8 ÷ [r]0[/] = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 900,
+          "y": 760,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "0 不能做除数",
+          "x": 540,
+          "y": 1040,
+          "size": 72,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "还是零"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "八除以零"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "没法分"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "零不能做除数"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "零除以五，一个也没有，分完还是零。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "可是八除以零没法分，所以零不能做除数。",
+          {
+            "ctx": "在“不能”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_hund",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 88,
+          "cw": 80,
+          "a": "618",
+          "b": "3",
+          "q": "206",
+          "rows": [
+            {
+              "t": "6",
+              "col": 2,
+              "line": true
+            },
+            {
+              "t": "18",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "18",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "六除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha2",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "写在百位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "二乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "二乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "六百一十八除以三：六除以三商二，写在百位；二乘三得六，减完是零。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_mid0",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 88,
+          "cw": 80,
+          "a": "618",
+          "b": "3",
+          "q": "206",
+          "rows": [
+            {
+              "t": "6",
+              "col": 2,
+              "line": true
+            },
+            {
+              "t": "18",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "18",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "q2": 1,
+          "r0": 1,
+          "L0": 1
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1120,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "res",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "fs": 84,
+          "lines": [
+            "618 ÷ 3 = 2[r]0[/]6"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "落下一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha2",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "落下一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "一比三小"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "一比三小"
+          ],
+          "do": "text",
+          "obj": "c",
+          "text": "1 < 3，十位商 0"
+        },
+        {
+          "at": [
+            0,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "八落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "八落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "八落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "十八除以三"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "十八除以三"
+          ],
+          "do": "text",
+          "obj": "c",
+          "text": "18 ÷ 3 = 6"
+        },
+        {
+          "at": [
+            1,
+            "写在个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写在个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "写在个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "写在个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "hide",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2,
+            "二百零六"
+          ],
+          "do": "show",
+          "obj": "res",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "落下一，一比三小，不够商一，十位上商零占位。",
+          {
+            "ctx": "在“商零占位”上加重"
+          }
+        ],
+        [
+          "柚",
+          "再把八落下来，十八除以三商六，写在个位。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "结果是二百零六！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 520,
+          "y": 520,
+          "fs": 92,
+          "lines": [
+            "618 ÷ 3 = [r]26[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 520,
+          "y": 820,
+          "fs": 92,
+          "lines": [
+            "618 ÷ 3 = 2[g]0[/]6"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 820,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "哪一位不够商 1，就商 0 占位",
+          "x": 540,
+          "y": 1050,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不够商一"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "写零占位"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "写零占位"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tip"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我算出来是二十六，零不写也行吧？",
+          {
+            "ctx": "满不在乎"
+          }
+        ],
+        [
+          "柚",
+          "不行！十位上不够商一，要写零占位，不然数位就错了。",
+          {
+            "ctx": "认真地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 88,
+          "cw": 80,
+          "a": "824",
+          "b": "4",
+          "q": "206",
+          "rows": [
+            {
+              "t": "8",
+              "col": 2,
+              "line": true
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "24",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "hidden": true
+        },
+        {
+          "id": "res",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "fs": 84,
+          "lines": [
+            "824 ÷ 4 = 2[r]0[/]6"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二比四小"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            2,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "商六"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            2,
+            "二百零六"
+          ],
+          "do": "show",
+          "obj": "res",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我来算八百二十四除以四！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "墨",
+          "八除以四商二，二比四小，十位商零。",
+          {
+            "ctx": "认真地边算边说"
+          }
+        ],
+        [
+          "墨",
+          "二十四除以四商六，是二百零六！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 0 不能做除数",
+            "② 哪一位不够商 1，就商 0 占位",
+            "③ 商的数位要对齐，别写错"
+          ],
+          "fs": 56,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "零不能做除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "商零占位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "对齐"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：零不能做除数；哪一位不够商一，就商零占位，商的数位要对齐。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 210,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 560,
+          "y": 420,
+          "fs": 84,
+          "cw": 76,
+          "a": "912",
+          "b": "3",
+          "q": "304",
+          "rows": [
+            {
+              "t": "9",
+              "col": 2,
+              "line": true
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 1100,
+          "fs": 84,
+          "lines": [
+            "912 ÷ 3 = 3[r]0[/]4"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 1100,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "商三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "商零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "三百零四"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "三百零四"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：九百一十二除以三，等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "九除以三商三，一不够商零，十二除以三商四，三百零四！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same school canteen table, now with four plates, each holding two red apples. The bunny girl and the penguin sit at the table, each biting into an apple happily",
+      "action": "The two friends munch their apples; the bunny girl talks to the camera, then the penguin raises his apple and cheers.",
+      "lines": [
+        [
+          "柚",
+          "零不能做除数，不够商一就商零！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，商的末尾有零又怎么办？",
+          {
+            "ctx": "好奇地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

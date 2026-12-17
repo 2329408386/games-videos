@@ -1,0 +1,1187 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "多边形的面积",
+  "ep_title": "长方形框架拉成平行四边形",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 多边形的面积",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A classroom desk with a rectangle frame made of four wooden sticks joined by small round pins at the corners. The penguin holds two corners of the frame, the bunny girl watches closely",
+      "action": "The penguin gently pushes the top of the wooden frame sideways so it leans into a slanted shape, the bunny girl looks surprised and curious.",
+      "lines": [
+        [
+          "墨",
+          "我把长方形框架一推，它就歪了！",
+          {
+            "ctx": "好玩"
+          }
+        ],
+        [
+          "柚",
+          "那它的周长和面积，变没变呢？",
+          {
+            "ctx": "好奇地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_pull",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "拉一拉",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "poly",
+          "x": 430.0,
+          "y": 700.0,
+          "pts": [
+            [
+              -240.0,
+              160.0
+            ],
+            [
+              240.0,
+              160.0
+            ],
+            [
+              240.0,
+              -160.0
+            ],
+            [
+              -240.0,
+              -160.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#ced4da"
+        },
+        {
+          "id": "f",
+          "type": "poly",
+          "x": 430.0,
+          "y": 700.0,
+          "pts": [
+            [
+              -240.0,
+              160.0
+            ],
+            [
+              240.0,
+              160.0
+            ],
+            [
+              240.0,
+              -160.0
+            ],
+            [
+              -240.0,
+              -160.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6",
+          "pts2": [
+            [
+              -240.0,
+              160.0
+            ],
+            [
+              240.0,
+              160.0
+            ],
+            [
+              451.7,
+              -80.0
+            ],
+            [
+              -28.3,
+              -80.0
+            ]
+          ]
+        },
+        {
+          "id": "s4",
+          "type": "text",
+          "text": "4cm",
+          "x": 130,
+          "y": 700,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b6",
+          "type": "text",
+          "text": "6cm",
+          "x": 430,
+          "y": 910,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "周长：(6 + 4) × 2 = 20（cm）",
+            "[g]周长不变[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 86
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "b6"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "s4"
+        },
+        {
+          "at": [
+            0,
+            "拉一拉"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "长度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "周长不变"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把长方形框架拉一拉，变成平行四边形。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "四条边的长度都没变，所以周长不变。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_area",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "面积呢？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "poly",
+          "x": 430.0,
+          "y": 700.0,
+          "pts": [
+            [
+              -240.0,
+              160.0
+            ],
+            [
+              240.0,
+              160.0
+            ],
+            [
+              240.0,
+              -160.0
+            ],
+            [
+              -240.0,
+              -160.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#ced4da"
+        },
+        {
+          "id": "f",
+          "type": "poly",
+          "x": 535.8,
+          "y": 740.0,
+          "pts": [
+            [
+              -345.8,
+              120.0
+            ],
+            [
+              134.2,
+              120.0
+            ],
+            [
+              345.8,
+              -120.0
+            ],
+            [
+              -134.2,
+              -120.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              401.7,
+              620
+            ],
+            [
+              401.7,
+              860
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "3cm",
+          "x": 456.7,
+          "y": 740,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ol",
+          "type": "text",
+          "text": "原来高4cm",
+          "x": 180,
+          "y": 500,
+          "size": 40,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "b6",
+          "type": "text",
+          "text": "6cm",
+          "x": 430,
+          "y": 910,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "长方形：6 × 4 = 24（cm²）",
+            "平行四边形：6 × 3 = [r]18[/]（cm²）"
+          ],
+          "fs": 54,
+          "build": true,
+          "lh": 86
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "高变短"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "三厘米"
+          ],
+          "do": "show",
+          "obj": "hl",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四厘米"
+          ],
+          "do": "show",
+          "obj": "ol"
+        },
+        {
+          "at": [
+            1,
+            "二十四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "可是高变短了，从四厘米变成了三厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "面积从二十四平方厘米，变成了十八平方厘米！",
+          {
+            "ctx": "惊讶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "越拉越扁",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "g",
+          "type": "poly",
+          "x": 430.0,
+          "y": 700.0,
+          "pts": [
+            [
+              -240.0,
+              160.0
+            ],
+            [
+              240.0,
+              160.0
+            ],
+            [
+              240.0,
+              -160.0
+            ],
+            [
+              -240.0,
+              -160.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#ced4da"
+        },
+        {
+          "id": "f",
+          "type": "poly",
+          "x": 535.8,
+          "y": 740.0,
+          "pts": [
+            [
+              -345.8,
+              120.0
+            ],
+            [
+              134.2,
+              120.0
+            ],
+            [
+              345.8,
+              -120.0
+            ],
+            [
+              -134.2,
+              -120.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6",
+          "pts2": [
+            [
+              -345.8,
+              120.0
+            ],
+            [
+              134.2,
+              120.0
+            ],
+            [
+              411.3,
+              -40.0
+            ],
+            [
+              -68.7,
+              -40.0
+            ]
+          ]
+        },
+        {
+          "id": "h",
+          "type": "poly",
+          "x": 0,
+          "y": 0,
+          "pts": [
+            [
+              467.1,
+              700
+            ],
+            [
+              467.1,
+              860
+            ]
+          ],
+          "fill": "none",
+          "color": "#e03131",
+          "k": 0
+        },
+        {
+          "id": "hl",
+          "type": "text",
+          "text": "2cm",
+          "x": 522.1,
+          "y": 780,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "6 × 2 = [r]12[/]（cm²）",
+            "高越短，面积越小"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 86
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "再拉"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.4,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "两厘米"
+          ],
+          "do": "set",
+          "obj": "h",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "两厘米"
+          ],
+          "do": "show",
+          "obj": "hl"
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "面积越小"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再拉扁一点，高只有两厘米，面积只有十二了。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "原来越拉越扁，高越短，面积越小！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "周长不变，面积呢？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "poly",
+          "x": 290.0,
+          "y": 680.0,
+          "pts": [
+            [
+              -150.0,
+              100.0
+            ],
+            [
+              150.0,
+              100.0
+            ],
+            [
+              150.0,
+              -100.0
+            ],
+            [
+              -150.0,
+              -100.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "poly",
+          "x": 776.1,
+          "y": 705.0,
+          "pts": [
+            [
+              -216.1,
+              75.0
+            ],
+            [
+              83.9,
+              75.0
+            ],
+            [
+              216.1,
+              -75.0
+            ],
+            [
+              -83.9,
+              -75.0
+            ]
+          ],
+          "fill": "#ffd8a8",
+          "color": "#e8590c"
+        },
+        {
+          "id": "pa",
+          "type": "text",
+          "text": "周长 20cm",
+          "x": 290,
+          "y": 840,
+          "size": 42,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pb",
+          "type": "text",
+          "text": "周长 20cm",
+          "x": 780,
+          "y": 840,
+          "size": 42,
+          "color": "#e8590c"
+        },
+        {
+          "id": "aa",
+          "type": "text",
+          "text": "24cm²",
+          "x": 290,
+          "y": 680,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ab",
+          "type": "text",
+          "text": "18cm²",
+          "x": 780,
+          "y": 705,
+          "size": 42,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 470,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "周长相等，面积不一定相等",
+          "x": 540,
+          "y": 1080,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "aa"
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "ab"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "t2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "周长没变，那面积肯定也没变吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，周长相等，面积不一定相等。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_back",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "反过来拉",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "f",
+          "type": "poly",
+          "x": 515.0,
+          "y": 720.0,
+          "pts": [
+            [
+              -315.0,
+              140.0
+            ],
+            [
+              105.0,
+              140.0
+            ],
+            [
+              315.0,
+              -140.0
+            ],
+            [
+              -105.0,
+              -140.0
+            ]
+          ],
+          "fill": "#b2f2bb",
+          "color": "#2f9e44",
+          "pts2": [
+            [
+              -315.0,
+              140.0
+            ],
+            [
+              105.0,
+              140.0
+            ],
+            [
+              105.0,
+              -210.0
+            ],
+            [
+              -315.0,
+              -210.0
+            ]
+          ]
+        },
+        {
+          "id": "s5",
+          "type": "text",
+          "text": "5cm",
+          "x": 140,
+          "y": 690,
+          "size": 44,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "b6",
+          "type": "text",
+          "text": "6cm",
+          "x": 410,
+          "y": 910,
+          "size": 46,
+          "color": "#2f9e44"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "平行四边形：6 × 4 = 24（cm²）",
+            "长方形：6 × 5 = [r]30[/]（cm²）"
+          ],
+          "fs": 54,
+          "build": true,
+          "lh": 86
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "高是四厘米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "拉成长方形"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "mt",
+          "v": 1,
+          "dur": 1.5,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "三十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "反过来，这个平行四边形框架，高是四厘米。",
+          {
+            "ctx": "引导"
+          }
+        ],
+        [
+          "柚",
+          "把它拉成长方形，高变成五厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "周长没变，面积变大，是三十平方厘米！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "长方形框架拉成平行四边形",
+            "周长不变",
+            "高变短，面积变小"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平行四边形"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "周长不变"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "面积变小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：长方形框架拉成平行四边形，周长不变，面积变小。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：长八厘米、宽五厘米的长方形框架，拉成平行四边形，周长是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "周长不变，还是二十六厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "poly",
+          "x": 562.5,
+          "y": 735.0,
+          "pts": [
+            [
+              -402.5,
+              125.0
+            ],
+            [
+              157.5,
+              125.0
+            ],
+            [
+              402.5,
+              -125.0
+            ],
+            [
+              -157.5,
+              -125.0
+            ]
+          ],
+          "fill": "#a5d8ff",
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "g",
+          "type": "poly",
+          "x": 440.0,
+          "y": 685.0,
+          "pts": [
+            [
+              -280.0,
+              175.0
+            ],
+            [
+              280.0,
+              175.0
+            ],
+            [
+              280.0,
+              -175.0
+            ],
+            [
+              -280.0,
+              -175.0
+            ]
+          ],
+          "fill": "none",
+          "color": "#ced4da"
+        },
+        {
+          "id": "b8",
+          "type": "text",
+          "text": "8cm",
+          "x": 440,
+          "y": 910,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "s5",
+          "type": "text",
+          "text": "5cm",
+          "x": 110,
+          "y": 690,
+          "size": 44,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "(8 + 5) × 2 = 26（cm）",
+          "x": 480,
+          "y": 1100,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 1100,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1100
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom desk with the wooden stick frame; the bunny girl holds the frame as a neat rectangle again, the penguin holds a second frame leaning as a parallelogram",
+      "action": "The two friends hold up their frames side by side and compare them, then smile and wave at the camera.",
+      "lines": [
+        [
+          "柚",
+          "周长一样，面积可不一定一样！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们来算三角形的面积！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

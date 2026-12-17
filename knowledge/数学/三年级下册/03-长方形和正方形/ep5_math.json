@@ -1,0 +1,1253 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "长方形和正方形",
+  "ep_title": "用小正方形拼图形的周长",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 长方形和正方形",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. On a wooden desk lie eight identical small square paper cards. The penguin has placed four cards in one long straight row; the bunny girl has put her four cards together into one bigger square",
+      "action": "The penguin points proudly at his long row of cards, then the bunny girl points at her big square of cards and asks a question.",
+      "lines": [
+        [
+          "墨",
+          "我们都用四张一样的正方形卡片拼图形。",
+          {
+            "ctx": "开心地介绍"
+          }
+        ],
+        [
+          "柚",
+          "拼出来的图形，周长一样吗？",
+          {
+            "ctx": "好奇地提问"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_four",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "卡片一样多，拼出的周长肯定一样！",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "排成一长条：长四厘米，宽一厘米，周长十厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "拼成正方形：边长二厘米，周长只有八厘米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "真的不一样！是我想错了。",
+          {
+            "ctx": "不好意思地挠头"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tg",
+          "type": "text",
+          "text": "每个小正方形边长1厘米",
+          "x": 540,
+          "y": 300,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "r1",
+          "type": "rect",
+          "x": 540,
+          "y": 430,
+          "w": 440,
+          "h": 110,
+          "cols": 4,
+          "shaded": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "x": 540,
+          "y": 550,
+          "fs": 54,
+          "lines": [
+            "(4+1)×2=10（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "r2",
+          "type": "rect",
+          "x": 540,
+          "y": 760,
+          "w": 220,
+          "h": 220,
+          "rows": 2,
+          "cols": 2,
+          "shaded": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 940,
+          "fs": 54,
+          "lines": [
+            "2×4=8（厘米）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 1080,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r2",
+          "parts": [
+            3
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r2",
+          "parts": [
+            2
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r2",
+          "parts": [
+            1
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r2",
+          "parts": [
+            0
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r1",
+          "parts": [
+            3
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r1",
+          "parts": [
+            2
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r1",
+          "parts": [
+            1
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "r1",
+          "parts": [
+            0
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": [
+            0,
+            "肯定一样"
+          ],
+          "do": "pulse",
+          "obj": "r1",
+          "hold": 0.5
+        },
+        {
+          "at": [
+            0,
+            "肯定一样"
+          ],
+          "do": "pulse",
+          "obj": "r2",
+          "hold": 0.5,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一长条"
+          ],
+          "do": "pulse",
+          "obj": "r1",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "十厘米"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "正方形"
+          ],
+          "do": "pulse",
+          "obj": "r2",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            2,
+            "八厘米"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "不一样"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "03_why",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "两个小正方形拼在一起，中间两条边藏进了里面，",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "所以周长比八厘米少了二厘米，是六厘米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "为什么会变短？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 360,
+          "y": 620,
+          "w": 160,
+          "h": 160,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 720,
+          "y": 620,
+          "w": 160,
+          "h": 160,
+          "shaded": [
+            0
+          ]
+        },
+        {
+          "id": "mid",
+          "type": "geo",
+          "kind": "segment",
+          "x": 540,
+          "y": 620,
+          "x1": 0,
+          "y1": -80.0,
+          "x2": 0,
+          "y2": 80.0,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "t0",
+          "type": "text",
+          "text": "4+4=8（厘米）",
+          "x": 540,
+          "y": 860,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "8-2=6（厘米）",
+          "x": 540,
+          "y": 980,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "拼在一起"
+          ],
+          "do": "move",
+          "obj": "a",
+          "x": 460.0,
+          "dur": 0.9,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "拼在一起"
+          ],
+          "do": "move",
+          "obj": "b",
+          "x": 620.0,
+          "dur": 0.9
+        },
+        {
+          "at": [
+            0,
+            "中间两条边"
+          ],
+          "do": "show",
+          "obj": "mid",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "藏进"
+          ],
+          "do": "pulse",
+          "obj": "mid",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "六厘米"
+          ],
+          "do": "show",
+          "obj": "t1",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_twelve",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "用十二个小正方形拼长方形，有三种拼法。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "周长分别是二十六、十六和十四厘米。",
+          {
+            "ctx": "认真地算"
+          }
+        ],
+        [
+          "柚",
+          "长和宽越接近，周长就越短！",
+          {
+            "ctx": "加重“越接近”“越短”"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "例：12个小正方形",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "b1",
+          "type": "rect",
+          "x": 540,
+          "y": 410,
+          "w": 720,
+          "h": 60,
+          "rows": 1,
+          "cols": 12,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "长12 宽1：周长26厘米",
+          "x": 540,
+          "y": 485,
+          "size": 46,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b2",
+          "type": "rect",
+          "x": 540,
+          "y": 610,
+          "w": 360,
+          "h": 120,
+          "rows": 2,
+          "cols": 6,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "长6 宽2：周长16厘米",
+          "x": 540,
+          "y": 715,
+          "size": 46,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "b3",
+          "type": "rect",
+          "x": 540,
+          "y": 870,
+          "w": 240,
+          "h": 180,
+          "rows": 3,
+          "cols": 4,
+          "shaded": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "长4 宽3：周长14厘米",
+          "x": 540,
+          "y": 1000,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "越接近，越短",
+          "x": 540,
+          "y": 1110,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            11
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            10
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            9
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            8
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            7
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            6
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            5
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            4
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            3
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            2
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            1
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b3",
+          "parts": [
+            0
+          ],
+          "color": "#ffc078",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            11
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            10
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            9
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            8
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            7
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            6
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            5
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            4
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            3
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            2
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            1
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b2",
+          "parts": [
+            0
+          ],
+          "color": "#b2f2bb",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            11
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            10
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            9
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            8
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            7
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            6
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            5
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            4
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            3
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            2
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            1
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "b1",
+          "parts": [
+            0
+          ],
+          "color": "#a5d8ff",
+          "dur": 0.01
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            0,
+            "三种"
+          ],
+          "do": "show",
+          "obj": "b1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三种"
+          ],
+          "do": "show",
+          "obj": "b2",
+          "delay": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "三种"
+          ],
+          "do": "show",
+          "obj": "b3",
+          "delay": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十六"
+          ],
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            1,
+            "十六"
+          ],
+          "do": "show",
+          "obj": "l2"
+        },
+        {
+          "at": [
+            1,
+            "十四"
+          ],
+          "do": "show",
+          "obj": "l3"
+        },
+        {
+          "at": [
+            2,
+            "越接近"
+          ],
+          "do": "pulse",
+          "obj": "b3",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            2,
+            "越短"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记住：同样多的小正方形，拼成的周长不一定相等；长和宽越接近，周长越短。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "fs": 60,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "同样多的小正方形",
+            "拼成的周长不一定相等",
+            "长和宽越接近，周长越短"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "同样多"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不一定相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "越接近"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1010,
+      "lines": [
+        [
+          "柚",
+          "考考你：六个小正方形，哪种拼法周长更短？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "长三宽二的更接近，周长只有十厘米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "拼法一",
+          "x": 540,
+          "y": 400,
+          "size": 50,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "p1",
+          "type": "rect",
+          "x": 540,
+          "y": 490,
+          "w": 480,
+          "h": 80,
+          "cols": 6
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "拼法二",
+          "x": 540,
+          "y": 620,
+          "size": 50,
+          "color": "#e8590c"
+        },
+        {
+          "id": "p2",
+          "type": "rect",
+          "x": 540,
+          "y": 760,
+          "w": 240,
+          "h": 160,
+          "rows": 2,
+          "cols": 3
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "拼法二：周长10厘米",
+          "x": 520,
+          "y": 1010,
+          "size": 62,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 1010,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "长三宽二"
+          ],
+          "do": "pulse",
+          "obj": "p2",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "十厘米"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "十厘米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. On the wooden desk, small square paper cards are arranged into a neat compact rectangle. The bunny girl and the penguin sit behind the desk, smiling and giving high fives",
+      "action": "The penguin pushes the last card into place to make the compact rectangle, then the two friends give each other a high five.",
+      "lines": [
+        [
+          "墨",
+          "拼得越方正，周长就越短，我记住啦！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "你也用小方块拼一拼，算一算吧！",
+          {
+            "ctx": "温柔地鼓励"
+          }
+        ]
+      ]
+    }
+  ]
+}

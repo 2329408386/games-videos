@@ -1,0 +1,1164 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "四则运算",
+  "ep_title": "乘、除法的意义和各部分间的关系",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 四则运算",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A warm little bakery. On the wooden counter there are four open paper boxes, each holding cupcakes in neat rows. The penguin stands on tiptoe pointing at the boxes; the bunny girl wears a small apron and holds an empty box",
+      "action": "The penguin points at the boxes one by one and asks curiously. Then the bunny girl smiles and answers, tapping the boxes.",
+      "lines": [
+        [
+          "墨",
+          "一盒六个蛋糕，四盒一共多少个？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "六加六加六加六，用乘法更简便！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_mul",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "add",
+          "type": "math",
+          "x": 540,
+          "y": 320,
+          "lines": [
+            "6 + 6 + 6 + 6 = 24"
+          ],
+          "fs": 80,
+          "color": "#868e96"
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 930,
+          "n": 24,
+          "cols": 6,
+          "kind": "ball",
+          "size": 34,
+          "gap": 100,
+          "group": 6,
+          "hidden": true
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "6",
+          "x": 270,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "×",
+          "x": 410,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "4",
+          "x": 540,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 670,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "24",
+          "x": 820,
+          "y": 500,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "因数",
+          "x": 270,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "因数",
+          "x": 540,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "积",
+          "x": 820,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            0,
+            "相同加数"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "简便运算"
+          ],
+          "do": "pulse",
+          "obj": "add"
+        },
+        {
+          "at": [
+            0,
+            "叫做乘法"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            0,
+            "叫做乘法"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            0,
+            "叫做乘法"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            0,
+            "叫做乘法"
+          ],
+          "do": "show",
+          "obj": "e3"
+        },
+        {
+          "at": [
+            0,
+            "叫做乘法"
+          ],
+          "do": "show",
+          "obj": "e4"
+        },
+        {
+          "at": [
+            1,
+            "是因数"
+          ],
+          "do": "show",
+          "obj": "la",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "是因数"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "叫做积"
+          ],
+          "do": "show",
+          "obj": "lc",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "求几个相同加数的和的简便运算，叫做乘法。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "六和四是因数，乘得的二十四叫做积。",
+          {
+            "ctx": "一个一个指着说"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_div",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 930,
+          "n": 24,
+          "cols": 6,
+          "kind": "ball",
+          "size": 34,
+          "gap": 100,
+          "group": 6,
+          "gk": 0
+        },
+        {
+          "id": "e0",
+          "type": "text",
+          "text": "24",
+          "x": 270,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "text": "÷",
+          "x": 410,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "text": "4",
+          "x": 540,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "text": "=",
+          "x": 670,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "text": "6",
+          "x": 820,
+          "y": 480,
+          "size": 110,
+          "hidden": true
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "被除数",
+          "x": 270,
+          "y": 620,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "除数",
+          "x": 540,
+          "y": 620,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "商",
+          "x": 820,
+          "y": 620,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "inv",
+          "type": "text",
+          "text": "除法是乘法的逆运算",
+          "x": 540,
+          "y": 340,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均装四盒"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "另一个因数"
+          ],
+          "do": "pulse",
+          "obj": "it",
+          "hold": 1.0
+        },
+        {
+          "at": [
+            2,
+            "二十四除以四"
+          ],
+          "do": "show",
+          "obj": "e0"
+        },
+        {
+          "at": [
+            2,
+            "二十四除以四"
+          ],
+          "do": "show",
+          "obj": "e1"
+        },
+        {
+          "at": [
+            2,
+            "二十四除以四"
+          ],
+          "do": "show",
+          "obj": "e2"
+        },
+        {
+          "at": [
+            2,
+            "二十四除以四"
+          ],
+          "do": "show",
+          "obj": "e3"
+        },
+        {
+          "at": [
+            2,
+            "等于六"
+          ],
+          "do": "show",
+          "obj": "e4",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于六"
+          ],
+          "do": "show",
+          "obj": "la",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "等于六"
+          ],
+          "do": "show",
+          "obj": "lb",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            2,
+            "等于六"
+          ],
+          "do": "show",
+          "obj": "lc",
+          "delay": 0.7
+        },
+        {
+          "at": [
+            2,
+            "逆运算"
+          ],
+          "do": "show",
+          "obj": "inv",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十四个蛋糕平均装四盒，每盒几个？",
+          {
+            "ctx": "好奇地追问"
+          }
+        ],
+        [
+          "柚",
+          "已知积和一个因数，求另一个因数，用除法。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十四除以四等于六，除法是乘法的逆运算。",
+          {
+            "ctx": "清楚、肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_rel",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "各部分间的关系",
+          "build": true,
+          "lines": [
+            "积 = 因数 × 因数",
+            "因数 = 积 ÷ 另一个因数",
+            "商 = 被除数 ÷ 除数",
+            "除数 = 被除数 ÷ 商",
+            "被除数 = 商 × 除数"
+          ],
+          "lh": 100
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "乘法里"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "因数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除法里"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除数等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "等于商乘除数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "乘法里，因数等于积除以另一个因数。",
+          {
+            "ctx": "一条一条讲"
+          }
+        ],
+        [
+          "柚",
+          "除法里，除数等于被除数除以商，",
+          {
+            "ctx": "一条一条讲"
+          }
+        ],
+        [
+          "墨",
+          "被除数等于商乘除数！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rem",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "26 ÷ 4 = 6 …… 2",
+          "x": 540,
+          "y": 320,
+          "size": 96
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 600,
+          "n": 24,
+          "cols": 8,
+          "kind": "ball",
+          "size": 30,
+          "gap": 92,
+          "group": 4
+        },
+        {
+          "id": "rest",
+          "type": "items",
+          "x": 540,
+          "y": 860,
+          "n": 2,
+          "cols": 2,
+          "kind": "ball",
+          "size": 30,
+          "gap": 92,
+          "hidden": true,
+          "shaded": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "rl",
+          "type": "text",
+          "text": "剩 2 个",
+          "x": 780,
+          "y": 860,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "被除数 = 商 × 除数 + 余数",
+          "x": 540,
+          "y": 1000,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "chk",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "lines": [
+            "6 × 4 + 2 = [g]26[/]"
+          ],
+          "fs": 76,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "装四个"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "还剩两个"
+          ],
+          "do": "show",
+          "obj": "rest",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "还剩两个"
+          ],
+          "do": "show",
+          "obj": "rl"
+        },
+        {
+          "at": [
+            2,
+            "被除数等于"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "六乘四加二"
+          ],
+          "do": "show",
+          "obj": "chk",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "要是二十六个，每盒装四个呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "装六盒还剩两个，二十六除以四等于六余二。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "被除数等于商乘除数加余数，六乘四加二正好二十六。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "□ ÷ 6 = 9 …… 3",
+          "x": 540,
+          "y": 420,
+          "size": 100
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 500,
+          "y": 640,
+          "lines": [
+            "□ = 9 × 6 = 54"
+          ],
+          "fs": 84,
+          "hidden": true,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 640,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 500,
+          "y": 900,
+          "lines": [
+            "□ = 9 × 6 + 3 = [g]57[/]"
+          ],
+          "fs": 84,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "别忘了加余数",
+          "x": 540,
+          "y": 1100,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "五十四"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "加余数"
+          ],
+          "do": "show",
+          "obj": "tip",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九乘六加三"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "五十七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "方框除以六等于九余三，方框是五十四！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "不对，别忘了加余数，九乘六加三，是五十七。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "72 ÷ □ = 8",
+          "x": 540,
+          "y": 420,
+          "size": 110
+        },
+        {
+          "id": "rule",
+          "type": "text",
+          "text": "除数 = 被除数 ÷ 商",
+          "x": 540,
+          "y": 640,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "□ = 72 ÷ 8 = [g]9[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "chk",
+          "type": "text",
+          "text": "验算：72 ÷ 9 = 8",
+          "x": 540,
+          "y": 1060,
+          "size": 60,
+          "color": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "方框是除数"
+          ],
+          "do": "show",
+          "obj": "rule",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七十二除以八"
+          ],
+          "do": "show",
+          "obj": "r"
+        },
+        {
+          "at": [
+            1,
+            "得九"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "得九"
+          ],
+          "do": "show",
+          "obj": "chk",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看：七十二除以方框等于八。",
+          {
+            "ctx": "轻快地出题"
+          }
+        ],
+        [
+          "墨",
+          "方框是除数，等于被除数除以商，七十二除以八得九！",
+          {
+            "ctx": "认真思考后回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 46,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "乘法：求几个相同加数的和的简便运算",
+            "除法：已知积和一个因数，求另一个因数",
+            "除法是乘法的逆运算",
+            "被除数 = 商 × 除数 + 余数"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "简便运算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "除法是"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "逆运算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "逆运算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：乘法是求相同加数和的简便运算，除法是乘法的逆运算。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "text",
+          "text": "□ × 9 = 63",
+          "x": 540,
+          "y": 520,
+          "size": 110
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "□ = 63 ÷ 9 = [g]7[/]"
+          ],
+          "fs": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 880,
+          "y": 950,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "等于七"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：方框乘九等于六十三，方框是几？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "因数等于积除以另一个因数，六十三除以九等于七！",
+          {
+            "ctx": "自信、大声"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 800
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same warm little bakery. The four paper boxes are now closed and tied with ribbons on the counter. The penguin hugs one box happily; the bunny girl smiles at the camera",
+      "action": "The penguin hugs the cupcake box and talks happily; then the bunny girl waves at the camera.",
+      "lines": [
+        [
+          "墨",
+          "乘除也是一对好朋友，余数可别忘了！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学混合运算的顺序。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

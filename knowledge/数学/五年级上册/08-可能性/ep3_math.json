@@ -1,0 +1,1272 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "可能性",
+  "ep_title": "游戏规则的公平性",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 可能性",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny playground bench; the penguin holds a shiny coin between his flippers, ready to toss it; the bunny girl sits beside him on the bench with a thoughtful smile",
+      "action": "The penguin flips the coin up into the air excitedly, the bunny girl watches it and tilts her head thinking.",
+      "lines": [
+        [
+          "墨",
+          "抛硬币，正面我赢，反面你赢，公平吗？",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "看看双方赢的可能性，相等不相等！",
+          {
+            "ctx": "认真想一想"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_coin",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c1",
+          "type": "pie",
+          "x": 330,
+          "y": 560,
+          "r": 170
+        },
+        {
+          "id": "c2",
+          "type": "pie",
+          "x": 750,
+          "y": 560,
+          "r": 170
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "正面",
+          "x": 330,
+          "y": 560,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "反面",
+          "x": 750,
+          "y": 560,
+          "size": 64,
+          "color": "#4a3222"
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "text": "墨点儿赢",
+          "x": 330,
+          "y": 800,
+          "size": 52,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "text": "柚柚赢",
+          "x": 750,
+          "y": 800,
+          "size": 52,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "eq",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "可能性 [g]相等[/]"
+          ],
+          "fs": 66,
+          "build": true
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "公平",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "c1",
+          "parts": [
+            0
+          ],
+          "color": "#ffe066"
+        },
+        {
+          "at": 0,
+          "do": "shade",
+          "obj": "c2",
+          "parts": [
+            0
+          ],
+          "color": "#ffe066"
+        },
+        {
+          "at": [
+            0,
+            "正反两面"
+          ],
+          "do": "show",
+          "obj": "w1"
+        },
+        {
+          "at": [
+            0,
+            "正反两面"
+          ],
+          "do": "show",
+          "obj": "w2",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            0,
+            "可能性相等"
+          ],
+          "do": "set",
+          "obj": "eq",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "游戏公平"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "硬币只有正反两面，朝上的可能性相等。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "双方赢的可能性相等，游戏公平。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_unfair",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 500,
+          "pts": [
+            [
+              -500.0,
+              -110.0
+            ],
+            [
+              500.0,
+              -110.0
+            ],
+            [
+              500.0,
+              110.0
+            ],
+            [
+              -500.0,
+              110.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "b0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#e03131",
+          "x": 155.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#e03131",
+          "x": 265.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#e03131",
+          "x": 375.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#e03131",
+          "x": 485.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#e03131",
+          "x": 595.0,
+          "y": 500.0
+        },
+        {
+          "id": "b1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#fcc419",
+          "x": 705.0,
+          "y": 500.0
+        },
+        {
+          "id": "b1_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#fcc419",
+          "x": 815.0,
+          "y": 500.0
+        },
+        {
+          "id": "b1_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 44,
+          "color": "#fcc419",
+          "x": 925.0,
+          "y": 500.0
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "红球 5 个：柚柚赢",
+            "黄球 3 个：墨点儿赢"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "不公平",
+          "x": 540,
+          "y": 1060,
+          "size": 80,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "摸红球你赢"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "摸红球你赢"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不公平"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "红球多"
+          ],
+          "do": "pulse",
+          "obj": "bx",
+          "hold": 1.0
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "五红三黄，摸红球你赢，不公平！",
+          {
+            "ctx": "不服气"
+          }
+        ],
+        [
+          "柚",
+          "对，红球多，可能性不相等，游戏就不公平。",
+          {
+            "ctx": "点头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_fix",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 500,
+          "pts": [
+            [
+              -500.0,
+              -110.0
+            ],
+            [
+              500.0,
+              -110.0
+            ],
+            [
+              500.0,
+              110.0
+            ],
+            [
+              -500.0,
+              110.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "b0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#e03131",
+          "x": 126.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#e03131",
+          "x": 218.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#e03131",
+          "x": 310.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#e03131",
+          "x": 402.0,
+          "y": 500.0
+        },
+        {
+          "id": "b0_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#e03131",
+          "x": 494.0,
+          "y": 500.0
+        },
+        {
+          "id": "b1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#fcc419",
+          "x": 586.0,
+          "y": 500.0
+        },
+        {
+          "id": "b1_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#fcc419",
+          "x": 678.0,
+          "y": 500.0
+        },
+        {
+          "id": "b1_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#fcc419",
+          "x": 770.0,
+          "y": 500.0
+        },
+        {
+          "id": "b2_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#fcc419",
+          "x": 862.0,
+          "y": 500.0,
+          "hidden": true
+        },
+        {
+          "id": "b2_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 38,
+          "color": "#fcc419",
+          "x": 954.0,
+          "y": 500.0,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "5 红 + 5 黄 → [g]公平[/]",
+            "或：拿走 2 个红球 → 3 红 3 黄"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "两个黄球"
+          ],
+          "do": "show",
+          "obj": "b2_0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "两个黄球"
+          ],
+          "do": "show",
+          "obj": "b2_1",
+          "delay": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "公平了"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "公平了"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            2,
+            "拿走两个红球"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "怎样变公平？再放两个黄球。",
+          {
+            "ctx": "启发"
+          }
+        ],
+        [
+          "墨",
+          "红球黄球都是五个，公平了！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "拿走两个红球也行，都是三个。",
+          {
+            "ctx": "补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_dice",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "掷骰子：大于3墨点儿赢，小于3柚柚赢",
+          "x": 540,
+          "y": 300,
+          "size": 46,
+          "color": "#4a3222"
+        },
+        {
+          "id": "dc",
+          "type": "boxes",
+          "x": 540,
+          "y": 620,
+          "text": "123456",
+          "cw": 130,
+          "fs": 84,
+          "groups": [
+            [
+              3,
+              5,
+              "大于3：3个",
+              "#1c7ed6"
+            ],
+            [
+              0,
+              1,
+              "小于3：2个",
+              "#e8590c"
+            ]
+          ],
+          "lfs": 44
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "3 ≠ 2，不公平",
+          "x": 540,
+          "y": 960,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "大于三有三个数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小于三只有两个数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不公平"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "boing"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "掷骰子，大于三我赢，小于三你赢，公平吧？",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "大于三有三个数，小于三只有两个数，不公平！",
+          {
+            "ctx": "摇头"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_fix2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "text",
+          "text": "改一改规则",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#4a3222"
+        },
+        {
+          "id": "dc",
+          "type": "boxes",
+          "x": 540,
+          "y": 560,
+          "text": "123456",
+          "cw": 130,
+          "fs": 84
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "lines": [
+            "单数 1、3、5：柚柚赢",
+            "双数 2、4、6：墨点儿赢"
+          ],
+          "fs": 60,
+          "build": true,
+          "lh": 120
+        },
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "3 = 3，公平",
+          "x": 540,
+          "y": 1080,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            0,
+            "单数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "单数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "单数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "单数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d0",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d4",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "dc",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "双数"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "公平"
+          ],
+          "do": "show",
+          "obj": "tag",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "改成单数你赢，双数我赢。",
+          {
+            "ctx": "提议"
+          }
+        ],
+        [
+          "墨",
+          "单数双数各三个，可能性相等，公平！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "各方可能性相等 → 公平",
+            "可能性不相等 → 不公平",
+            "调整数量，可以变公平"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相等就公平"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不相等"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "调整数量"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：可能性相等就公平，不相等就不公平，可以调整数量变公平。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 910,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "poly",
+          "x": 540,
+          "y": 520,
+          "pts": [
+            [
+              -500.0,
+              -100.0
+            ],
+            [
+              500.0,
+              -100.0
+            ],
+            [
+              500.0,
+              100.0
+            ],
+            [
+              -500.0,
+              100.0
+            ]
+          ],
+          "fill": "#f3d9a4",
+          "color": "#8d5a3b"
+        },
+        {
+          "id": "b0_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#e03131",
+          "x": 135.0,
+          "y": 520.0
+        },
+        {
+          "id": "b0_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#e03131",
+          "x": 225.0,
+          "y": 520.0
+        },
+        {
+          "id": "b0_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#e03131",
+          "x": 315.0,
+          "y": 520.0
+        },
+        {
+          "id": "b0_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#e03131",
+          "x": 405.0,
+          "y": 520.0
+        },
+        {
+          "id": "b1_0",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 495.0,
+          "y": 520.0
+        },
+        {
+          "id": "b1_1",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 585.0,
+          "y": 520.0
+        },
+        {
+          "id": "b1_2",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 675.0,
+          "y": 520.0
+        },
+        {
+          "id": "b1_3",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 765.0,
+          "y": 520.0
+        },
+        {
+          "id": "b1_4",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 855.0,
+          "y": 520.0
+        },
+        {
+          "id": "b1_5",
+          "type": "items",
+          "kind": "ball",
+          "n": 1,
+          "cols": 1,
+          "size": 36,
+          "color": "#fcc419",
+          "x": 945.0,
+          "y": 520.0
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "摸红球柚柚赢，摸黄球墨点儿赢"
+          ],
+          "fs": 48,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "不公平",
+          "x": 540,
+          "y": 910,
+          "size": 84,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1080,
+          "lines": [
+            "再放 2 个红球 → 6 红 6 黄"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "不公平"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "再放两个红球"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四个红球、六个黄球，摸红球我赢，公平吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "不公平！再放两个红球就公平了。",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny playground bench; the bunny girl and the penguin shake hands happily, a shiny coin rests on the bench between them",
+      "action": "They shake hands and laugh; the bunny girl speaks first, then the penguin gives a big thumbs up.",
+      "lines": [
+        [
+          "柚",
+          "可能性相等，游戏才公平！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "以后定规则，我也要先想一想！",
+          {
+            "ctx": "认真又开心"
+          }
+        ]
+      ]
+    }
+  ]
+}

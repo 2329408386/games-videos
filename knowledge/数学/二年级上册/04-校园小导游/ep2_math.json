@@ -1,0 +1,1082 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "校园小导游",
+  "ep_title": "指南针和地图上的方向",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 校园小导游",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school courtyard with trees and a flower bed. The penguin holds a small round toy compass in his flippers and stares at its needle; the bunny girl stands beside him holding a folded paper map with simple colored blocks and no writing on it",
+      "action": "The penguin turns around with the compass, watching the needle, and talks in surprise; then the bunny girl unfolds the map and smiles.",
+      "lines": [
+        [
+          "墨",
+          "咦，我怎么转，这根针都指着一边！",
+          {
+            "ctx": "惊奇"
+          }
+        ],
+        [
+          "柚",
+          "这是指南针，还有地图，都能帮我们认方向！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_needle",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 700,
+          "r": 210,
+          "l0": 1,
+          "l1": 1,
+          "l2": 1,
+          "l3": 1,
+          "nk": 1,
+          "needle": -70
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "指南针",
+          "x": 540,
+          "y": 320,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "晃来晃去"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "needle",
+          "v": 40,
+          "dur": 0.7
+        },
+        {
+          "at": [
+            0,
+            "晃来晃去"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "needle",
+          "v": -20,
+          "dur": 0.6,
+          "delay": 0.7
+        },
+        {
+          "at": [
+            1,
+            "停下来"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "needle",
+          "v": 0,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "一头指北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一头指南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "这个指南针的针，晃来晃去的。",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "等它停下来，一头指北，一头指南。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_opposite",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 540,
+          "y": 680,
+          "r": 210,
+          "l0": 1,
+          "l1": 1,
+          "l2": 1,
+          "l3": 1
+        },
+        {
+          "id": "ew",
+          "type": "text",
+          "text": "东 ↔ 西  相对",
+          "x": 540,
+          "y": 1080,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "ns",
+          "type": "text",
+          "text": "南 ↔ 北  相对",
+          "x": 540,
+          "y": 1080,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "东和西"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "东和西"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "相对"
+          ],
+          "do": "show",
+          "obj": "ew"
+        },
+        {
+          "at": [
+            1,
+            "南和北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h1",
+          "v": 0,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "南和北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h3",
+          "v": 0,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "南和北"
+          ],
+          "do": "hide",
+          "obj": "ew",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "南和北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "南和北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "相对"
+          ],
+          "do": "show",
+          "obj": "ns"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "东和西相对，",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "柚",
+          "南和北相对。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "像面对面站着的好朋友！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_order",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "compass",
+          "x": 290,
+          "y": 560,
+          "r": 130,
+          "l0": 1,
+          "l1": 1,
+          "l2": 1,
+          "l3": 1
+        },
+        {
+          "id": "c2",
+          "type": "compass",
+          "x": 790,
+          "y": 560,
+          "r": 130,
+          "labels": [
+            "西",
+            "北",
+            "东",
+            "南"
+          ],
+          "l0": 1,
+          "l1": 1,
+          "l2": 1,
+          "l3": 1,
+          "hidden": true
+        },
+        {
+          "id": "ck",
+          "type": "clock",
+          "x": 540,
+          "y": 1010,
+          "r": 120,
+          "h": 12,
+          "m": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "北"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "东"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "南"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "西"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "h3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "时钟"
+          ],
+          "do": "set",
+          "obj": "ck",
+          "prop": "m",
+          "v": 60,
+          "dur": 2.5
+        },
+        {
+          "at": [
+            1,
+            "时钟"
+          ],
+          "do": "pulse",
+          "obj": "ck"
+        },
+        {
+          "at": [
+            2,
+            "怎么转"
+          ],
+          "do": "show",
+          "obj": "c2",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            2,
+            "都不变"
+          ],
+          "do": "pulse",
+          "obj": "c2"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "按北、东、南、西读一圈，",
+          {
+            "ctx": "一边指一边读"
+          }
+        ],
+        [
+          "柚",
+          "和时钟转动的方向一样。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "方向牌怎么转，顺序都不变！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_map",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "map",
+          "type": "rect",
+          "x": 540,
+          "y": 720,
+          "w": 720,
+          "h": 720
+        },
+        {
+          "id": "jx",
+          "type": "text",
+          "text": "教学楼",
+          "x": 540,
+          "y": 720,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#495057"
+        },
+        {
+          "id": "cc",
+          "type": "text",
+          "text": "操场",
+          "x": 540,
+          "y": 510,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "dm",
+          "type": "text",
+          "text": "大门",
+          "x": 540,
+          "y": 930,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "st",
+          "type": "text",
+          "text": "食堂",
+          "x": 295,
+          "y": 720,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ts",
+          "type": "text",
+          "text": "图书馆",
+          "x": 785,
+          "y": 720,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "dN",
+          "type": "text",
+          "text": "北",
+          "x": 540,
+          "y": 305.0,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dS",
+          "type": "text",
+          "text": "南",
+          "x": 540,
+          "y": 1135.0,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "西",
+          "x": 125.0,
+          "y": 720,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dE",
+          "type": "text",
+          "text": "东",
+          "x": 955.0,
+          "y": 720,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "上北"
+          ],
+          "do": "show",
+          "obj": "dN",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "下南"
+          ],
+          "do": "show",
+          "obj": "dS",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "左西"
+          ],
+          "do": "show",
+          "obj": "dW",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "右东"
+          ],
+          "do": "show",
+          "obj": "dE",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "操场"
+          ],
+          "do": "pulse",
+          "obj": "cc",
+          "hold": 1.5
+        },
+        {
+          "at": [
+            1,
+            "北面"
+          ],
+          "do": "pulse",
+          "obj": "dN"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "地图是按上北、下南、左西、右东来画的。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "操场在上面，就在教学楼的北面！",
+          {
+            "ctx": "抢着说"
+          }
+        ],
+        [
+          "柚",
+          "对啦！",
+          {
+            "ctx": "表扬"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "map",
+          "type": "rect",
+          "x": 540,
+          "y": 720,
+          "w": 720,
+          "h": 720
+        },
+        {
+          "id": "jx",
+          "type": "text",
+          "text": "教学楼",
+          "x": 540,
+          "y": 720,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#495057"
+        },
+        {
+          "id": "cc",
+          "type": "text",
+          "text": "操场",
+          "x": 540,
+          "y": 510,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "dm",
+          "type": "text",
+          "text": "大门",
+          "x": 540,
+          "y": 930,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "st",
+          "type": "text",
+          "text": "食堂",
+          "x": 295,
+          "y": 720,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ts",
+          "type": "text",
+          "text": "图书馆",
+          "x": 785,
+          "y": 720,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "dN",
+          "type": "text",
+          "text": "北",
+          "x": 540,
+          "y": 305.0,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dS",
+          "type": "text",
+          "text": "南",
+          "x": 540,
+          "y": 1135.0,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dW",
+          "type": "text",
+          "text": "西",
+          "x": 125.0,
+          "y": 720,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "dE",
+          "type": "text",
+          "text": "东",
+          "x": 955.0,
+          "y": 720,
+          "size": 70,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 940,
+          "y": 420,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 420,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "dN"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "dS"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "dW"
+        },
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "dE"
+        },
+        {
+          "at": [
+            0,
+            "图书馆"
+          ],
+          "do": "pulse",
+          "obj": "ts",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            0,
+            "西面"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "右边是东"
+          ],
+          "do": "pulse",
+          "obj": "dE",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "东面"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "东面"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "图书馆在右边，是西面！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "地图上右边是东，图书馆在教学楼的东面。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 980,
+          "title": "记一记",
+          "lines": [
+            "东和西相对，南和北相对",
+            "北→东→南→西，和时钟同向",
+            "地图：上北下南，左西右东"
+          ],
+          "fs": 58,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相对"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "时钟"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "上北下南"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：东和西相对，南和北相对；地图上北下南，左西右东。",
+          {
+            "ctx": "认真总结"
+          }
+        ],
+        [
+          "柚",
+          "北东南西，和时钟转的方向一样。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1110,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "map",
+          "type": "rect",
+          "x": 540,
+          "y": 680,
+          "w": 640,
+          "h": 640
+        },
+        {
+          "id": "jx",
+          "type": "text",
+          "text": "教学楼",
+          "x": 540,
+          "y": 680,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#495057"
+        },
+        {
+          "id": "cc",
+          "type": "text",
+          "text": "操场",
+          "x": 540,
+          "y": 500,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#2f9e44"
+        },
+        {
+          "id": "st",
+          "type": "text",
+          "text": "食堂",
+          "x": 320,
+          "y": 680,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "ts",
+          "type": "text",
+          "text": "图书馆",
+          "x": 755,
+          "y": 680,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "dm",
+          "type": "text",
+          "text": "大门",
+          "x": 540,
+          "y": 870,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#868e96"
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "食堂在西面",
+          "x": 540,
+          "y": 1110,
+          "size": 76,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 850,
+          "y": 1110,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": [
+            1,
+            "左西"
+          ],
+          "do": "pulse",
+          "obj": "st",
+          "hold": 1.2
+        },
+        {
+          "at": [
+            1,
+            "在西面"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "在西面"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：地图上，食堂在教学楼的哪一面？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "左西右东，食堂在西面！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny school courtyard. The bunny girl holds the open paper map with simple colored blocks and no writing; the penguin holds the small round toy compass next to it, both smiling",
+      "action": "The two friends walk forward together like little tour guides, the bunny girl talking to the camera, then the penguin waves the compass happily.",
+      "lines": [
+        [
+          "柚",
+          "有了指南针和地图，我们都是校园小导游！",
+          {
+            "ctx": "开心自豪"
+          }
+        ],
+        [
+          "墨",
+          "跟我们一起去逛校园吧！",
+          {
+            "ctx": "热情邀请"
+          }
+        ]
+      ]
+    }
+  ]
+}

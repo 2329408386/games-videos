@@ -1,0 +1,650 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "几十几除以一位数的口算",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom desk covered with colorful star stickers: six neat strips of stickers and a few loose single stickers. The penguin holds up a sticker strip proudly; the bunny girl sits beside him with three small envelopes in front of her",
+      "action": "The penguin waves the sticker strip and asks a question; the bunny girl lines up the three envelopes and answers with a bright smile.",
+      "lines": [
+        [
+          "墨",
+          "我有六十九张贴纸，平均分给三个好朋友。",
+          {
+            "ctx": "大方、开心"
+          }
+        ],
+        [
+          "柚",
+          "每人几张呢？把六十九拆开来算就简单了！",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_split",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "69 ÷ 3 = ?",
+          "x": 540,
+          "y": 320,
+          "size": 84
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "60",
+          "x": 330,
+          "y": 520,
+          "size": 96,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "9",
+          "x": 750,
+          "y": 520,
+          "size": 96,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ar1",
+          "type": "arrow",
+          "x1": 480,
+          "y1": 380,
+          "x2": 360,
+          "y2": 460,
+          "color": "#868e96",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "ar2",
+          "type": "arrow",
+          "x1": 600,
+          "y1": 380,
+          "x2": 720,
+          "y2": 460,
+          "color": "#868e96",
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 84,
+          "lines": [
+            "[b]60 ÷ 3 = 20[/]",
+            "[o]9 ÷ 3 = 3[/]",
+            "20 + 3 = [g]23[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "show",
+          "obj": "ar1"
+        },
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "show",
+          "obj": "ar2"
+        },
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "ar1",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "分成"
+          ],
+          "do": "set",
+          "obj": "ar2",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "六十和"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "和九"
+          ],
+          "do": "show",
+          "obj": "b",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二十三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "二十三"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "69 ÷ 3 = 23"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把六十九分成六十和九。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "六十除以三得二十，九除以三得三。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "两次的商加起来，二十加三得二十三。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "每人二十三张！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "84 ÷ 4 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 84
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "fs": 84,
+          "lines": [
+            "[b]80 ÷ 4 = 20[/]",
+            "[o]4 ÷ 4 = 1[/]",
+            "20 + 1 = [g]21[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            1,
+            "二十，"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "得一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二十一"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "84 ÷ 4 = 21"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八十四除以四，也能拆开吗？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "能！八十除以四得二十，四除以四得一，合起来二十一。",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "88 ÷ 4 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 84
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 80,
+          "lines": [
+            "80 ÷ 4 = 20",
+            "88 ÷ 4 = [r]20[/]"
+          ],
+          "hidden": true,
+          "lh": 140
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 965,
+          "y": 670,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 950,
+          "fs": 80,
+          "lines": [
+            "[o]8 ÷ 4 = 2[/]",
+            "20 + 2 = [g]22[/]"
+          ],
+          "hidden": true,
+          "lh": 140
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 1020,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            0,
+            "二十"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "没算"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "八除以四"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "二十二"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "八十八除以四，八十除以四得二十，就是二十！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "还有八除以四得二没算呢，二十加二是二十二。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 把几十几分成几十和几",
+            "② 分别除以一位数",
+            "③ 把两次的商加起来"
+          ],
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "分成几十和几"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分别除以"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "加起来"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：把几十几分成几十和几，分别除以一位数，再把两次的商加起来。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 90,
+          "lines": [
+            "39 ÷ 3 = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "fs": 76,
+          "lines": [
+            "30 ÷ 3 = 10",
+            "9 ÷ 3 = 3",
+            "39 ÷ 3 = [o]13[/]"
+          ],
+          "hidden": true,
+          "lh": 120
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 1020,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三十九除以三等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三十除以三得十，九除以三得三，是十三！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_outro",
+      "type": "3d",
+      "scene": "The same bright classroom. Three small envelopes stuffed with colorful star stickers lie on the desk. The bunny girl and the penguin each stick a shiny star sticker on their own cheek and laugh",
+      "action": "The two friends point at the stickers on each other's cheeks and laugh; the bunny girl talks to the camera, then the penguin waves.",
+      "lines": [
+        [
+          "柚",
+          "拆成几十和几，分别去除，再加起来！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学几百几十除以一位数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

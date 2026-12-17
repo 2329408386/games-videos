@@ -1,0 +1,849 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的意义和性质",
+  "ep_title": "小数的数位和计数单位",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的意义和性质",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy sunny study room with a wooden desk by the window. An open notebook lies on the desk (the pages are blank). The penguin leans over the notebook peering through a big round magnifying glass; the bunny girl stands beside him, pointing at the notebook with a pencil",
+      "action": "The penguin looks through the magnifying glass and asks curiously. Then the bunny girl smiles and taps the notebook with her pencil while explaining.",
+      "lines": [
+        [
+          "墨",
+          "二十点三七五，小数点后面这几位都叫什么？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "小数的每一位都有名字，还有自己的计数单位哦！",
+          {
+            "ctx": "亲切、有点神秘"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_parts",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "20.375",
+          "cw": 120,
+          "fs": 90,
+          "x": 540,
+          "y": 600,
+          "groups": [
+            [
+              0,
+              1,
+              "整数部分",
+              "#1c7ed6"
+            ],
+            [
+              3,
+              5,
+              "小数部分",
+              "#e8590c"
+            ]
+          ],
+          "lfs": 52,
+          "hidden": true
+        },
+        {
+          "id": "dt",
+          "type": "text",
+          "text": "小数点",
+          "x": 540,
+          "y": 960,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 900,
+          "x2": 540,
+          "y2": 720,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "小数部分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "小圆点"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "小数点"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            2,
+            "小数点"
+          ],
+          "do": "show",
+          "obj": "dt",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小数点前面的数，叫小数的整数部分。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "小数点后面的数，叫小数的小数部分。"
+        ],
+        [
+          "墨",
+          "中间这个小圆点，就是小数点！",
+          {
+            "ctx": "开心地指着"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_table",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 640,
+          "rh": 140,
+          "fs": 50,
+          "cw": [
+            170,
+            105,
+            105,
+            40,
+            170,
+            170,
+            170
+          ],
+          "rows": [
+            [
+              "数位",
+              "十位",
+              "个位",
+              "",
+              "十分位",
+              "百分位",
+              "千分位"
+            ],
+            [
+              "数字",
+              "2",
+              "0",
+              "．",
+              "3",
+              "7",
+              "5"
+            ],
+            [
+              "计数单位",
+              "十",
+              "一",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tb"
+        },
+        {
+          "at": [
+            0,
+            "十分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十分之一"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t2_4",
+          "v": "十分之一\n(0.1)",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_4",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_4",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百分之一"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t2_5",
+          "v": "百分之一\n(0.01)",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "千分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_5",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "千分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_5",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "千分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "千分位"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_6",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "千分之一"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "t2_6",
+          "v": "千分之一\n(0.001)",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "小数点后面第一位是十分位，计数单位是十分之一。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "第二位是百分位，计数单位是百分之一。"
+        ],
+        [
+          "柚",
+          "第三位是千分位，计数单位是千分之一。"
+        ]
+      ]
+    },
+    {
+      "id": "04_mean",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "20.375",
+          "cw": 110,
+          "fs": 84,
+          "x": 540,
+          "y": 360
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "十分位上的 [r]3[/] → 3个0.1",
+            "百分位上的 [r]7[/] → 7个0.01",
+            "千分位上的 [r]5[/] → 5个0.001"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "三，"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七，"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d4",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "七个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五，"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d5",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "五个"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十点三七五，十分位上的三，表示三个十分之一。"
+        ],
+        [
+          "墨",
+          "百分位上的七，表示七个百分之一。",
+          {
+            "ctx": "跟着说，越来越有把握"
+          }
+        ],
+        [
+          "墨",
+          "千分位上的五，表示五个千分之一！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "4.62",
+          "cw": 130,
+          "fs": 96,
+          "x": 540,
+          "y": 380,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 480,
+          "y": 620,
+          "lines": [
+            "6 在十位上？"
+          ],
+          "fs": 72,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 800,
+          "y": 620,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "[g]6[/] 在十分位 → 6个0.1",
+            "[g]2[/] 在百分位 → 2个0.01"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 140
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "六"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "十分位"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "两个"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "两个"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四点六二里的六，是在十位上吧？",
+          {
+            "ctx": "随口一说，挺自信"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，十位在整数部分，六在十分位上。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "六表示六个十分之一，二表示两个百分之一。",
+          {
+            "ctx": "认真讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 58,
+          "lines": [
+            "十分位：计数单位 0.1",
+            "百分位：计数单位 0.01",
+            "千分位：计数单位 0.001"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "千分位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：十分位、百分位、千分位，计数单位是零点一、零点零一、零点零零一。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 900,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "8.06",
+          "cw": 130,
+          "fs": 96,
+          "x": 540,
+          "y": 580,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "百分位：6个0.01",
+          "x": 540,
+          "y": 900,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1080,
+          "size": 110,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": 0.6,
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "六个"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：八点零六里的六，在什么位上？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "在百分位上，表示六个百分之一！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy sunny study room. The bunny girl and the penguin sit side by side at the wooden desk, the penguin waving the magnifying glass, both smiling at the camera",
+      "action": "The penguin waves the magnifying glass happily and talks, then the bunny girl nods and gives a thumbs up.",
+      "lines": [
+        [
+          "墨",
+          "十分位、百分位、千分位，我都分清啦！",
+          {
+            "ctx": "开心得意"
+          }
+        ],
+        [
+          "柚",
+          "下一集，看看计数单位之间的进率！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

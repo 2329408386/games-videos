@@ -1,0 +1,1605 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "两位数除以一位数的笔算",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny fruit stand at a farmers market. A big pile of orange tangerines sits on the wooden counter next to three empty woven baskets. The penguin holds two tangerines in his flippers; the bunny girl stands next to the baskets with a small notebook",
+      "action": "The penguin juggles two tangerines clumsily and asks a question; the bunny girl opens her notebook and answers with a confident smile.",
+      "lines": [
+        [
+          "墨",
+          "四十二个橘子平均装三篮，每篮几个？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "口算有点难，我们用竖式一步一步除！",
+          {
+            "ctx": "轻快、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_setup",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 90,
+          "cw": 80,
+          "a": "42",
+          "b": "3",
+          "q": "14",
+          "rows": [
+            {
+              "t": "3",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "hidden": true
+        },
+        {
+          "id": "sp",
+          "type": "math",
+          "x": 850,
+          "y": 640,
+          "fs": 64,
+          "lines": [
+            "一商",
+            "二乘",
+            "三减",
+            "四落"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0,
+          "lh": 118,
+          "color": "#e8590c"
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            0,
+            "被除数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "被除数"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "除数写左边"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "除数写左边"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "除数写左边"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "一商"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "hb",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            1,
+            "一商"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二乘"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三减"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四落"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "被除数写在里面，除数写左边。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "竖式除法四步走：一商、二乘、三减、四落。",
+          {
+            "ctx": "节奏清楚，一字一顿"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_tens",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 90,
+          "cw": 80,
+          "a": "42",
+          "b": "3",
+          "q": "14",
+          "rows": [
+            {
+              "t": "3",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ]
+        },
+        {
+          "id": "sp",
+          "type": "math",
+          "x": 850,
+          "y": 640,
+          "fs": 64,
+          "lines": [
+            "一商",
+            "二乘",
+            "三减",
+            "四落"
+          ],
+          "lh": 118,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1120,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四除以三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "[o]一商[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "二乘",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "三减",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "四落",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "写在十位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "一商",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "一乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "[o]二乘[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "一乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "三减",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "一乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "四落",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "写在四下面"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "写在四下面"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "四减三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "一商",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四减三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "二乘",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四减三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "[o]三减[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四减三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "四落",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "余一"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "余一"
+          ],
+          "do": "text",
+          "obj": "c",
+          "text": "4 − 3 = 1"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先除十位：四除以三，商一，写在十位上。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "一乘三得三，写在四下面；四减三余一。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_ones",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 90,
+          "cw": 80,
+          "a": "42",
+          "b": "3",
+          "q": "14",
+          "rows": [
+            {
+              "t": "3",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "0",
+              "col": 0
+            }
+          ],
+          "q1": 1,
+          "r0": 1,
+          "L0": 1
+        },
+        {
+          "id": "sp",
+          "type": "math",
+          "x": 850,
+          "y": 640,
+          "fs": 64,
+          "lines": [
+            "一商",
+            "二乘",
+            "三减",
+            "四落"
+          ],
+          "lh": 118,
+          "color": "#adb5bd"
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": " ",
+          "x": 540,
+          "y": 1120,
+          "size": 62,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "res",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "fs": 84,
+          "lines": [
+            "42 ÷ 3 = [o]14[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "一商",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "二乘",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "三减",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "[o]四落[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha1",
+          "v": 0,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 1,
+          "dur": 0.25
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            0,
+            "落下来"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            0,
+            "十二"
+          ],
+          "do": "text",
+          "obj": "c",
+          "text": "1 和 2 合成 12"
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "[o]一商[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "二乘",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "三减",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "商四"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "四落",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "写在个位"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "一商",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "[o]二乘[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "三减",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "四落",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "四乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "正好是零"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t0",
+          "v": "一商",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "正好是零"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t1",
+          "v": "二乘",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "正好是零"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t2",
+          "v": "[o]三减[/]",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "正好是零"
+          ],
+          "do": "set",
+          "obj": "sp",
+          "prop": "t3",
+          "v": "四落",
+          "dur": 0
+        },
+        {
+          "at": [
+            1,
+            "正好是零"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "hide",
+          "obj": "c"
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "show",
+          "obj": "res",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "ha0",
+          "v": 0,
+          "dur": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把个位的二落下来，和一合成十二。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "十二除以三商四，写在个位；四乘三得十二，减完正好是零。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "每篮十四个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_rem",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 400,
+          "y": 420,
+          "fs": 90,
+          "cw": 80,
+          "a": "47",
+          "b": "3",
+          "q": "15",
+          "rem": "2",
+          "rows": [
+            {
+              "t": "3",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "17",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "15",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "2",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "hidden": true
+        },
+        {
+          "id": "res",
+          "type": "math",
+          "x": 540,
+          "y": 1120,
+          "fs": 84,
+          "lines": [
+            "47 ÷ 3 = 15……[r]2[/]"
+          ],
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "余一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "余一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "落下七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "落下七"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "商五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "五乘三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "余二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "余数是二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3
+          ],
+          "do": "show",
+          "obj": "res"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "要是四十七个橘子呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "四除以三商一余一，落下七，十七除以三商五。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "五乘三得十五，十七减十五余二，余数是二。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "每篮十五个，还剩两个！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 520,
+          "y": 520,
+          "fs": 90,
+          "lines": [
+            "17 ÷ 3 = 4……[r]5[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 950,
+          "y": 520,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "余数 5 > 除数 3",
+          "x": 540,
+          "y": 700,
+          "size": 58,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 520,
+          "y": 900,
+          "fs": 90,
+          "lines": [
+            "17 ÷ 3 = 5……[g]2[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 950,
+          "y": 900,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip2",
+          "type": "text",
+          "text": "余数一定要比除数小",
+          "x": 540,
+          "y": 1100,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "还大"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "还大"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "商五余二"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "商五余二"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "tip2"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十七除以三，我商四，余五！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "余五比除数三还大，说明商小了，要商五余二。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 740,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 从高位除起",
+            "② 哪一位有余数，就和",
+            "     下一位合起来继续除",
+            "③ 余数要比除数小"
+          ],
+          "fs": 58,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "l3": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从高位除起"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "哪一位有余数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "合起来"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比除数小"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：从高位除起，哪一位有余数，就和下一位合起来继续除，余数要比除数小。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1090,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 210,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "v",
+          "type": "vdiv",
+          "x": 560,
+          "y": 470,
+          "fs": 84,
+          "cw": 76,
+          "a": "75",
+          "b": "6",
+          "q": "12",
+          "rem": "3",
+          "rows": [
+            {
+              "t": "6",
+              "col": 1,
+              "line": true
+            },
+            {
+              "t": "15",
+              "col": 0,
+              "down": 0
+            },
+            {
+              "t": "12",
+              "col": 0,
+              "line": true
+            },
+            {
+              "t": "3",
+              "col": 0,
+              "color": "#e03131"
+            }
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 1090,
+          "fs": 84,
+          "lines": [
+            "75 ÷ 6 = [o]12[/]……[r]3[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 960,
+          "y": 1090,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "v"
+        },
+        {
+          "at": [
+            1,
+            "商一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "余一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "余一"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L0",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "d1",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "十五"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "商二"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "q0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "余三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r2",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "余三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "L2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "余三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "r3",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二余三"
+          ],
+          "do": "set",
+          "obj": "v",
+          "prop": "qr",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二余三"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "十二余三"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：七十五除以六，用竖式算一算！",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "七除以六商一余一，十五除以六商二余三，十二余三！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same fruit stand. Three woven baskets are now each filled with tangerines, and two tangerines are left on the counter. The bunny girl and the penguin each peel one leftover tangerine and smile",
+      "action": "The two friends peel their tangerines; the bunny girl talks happily to the camera, then the penguin pops a tangerine piece in his mouth and cheers.",
+      "lines": [
+        [
+          "柚",
+          "一商二乘三减四落，余数要比除数小！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们挑战三位数除以一位数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

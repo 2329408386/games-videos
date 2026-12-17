@@ -1,0 +1,860 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "100以内数的认识",
+  "ep_title": "数位表和读数写数",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 100以内数的认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A classroom desk with a wooden bead counting frame toy with vertical rods and colorful beads; the penguin moves a bead with his flipper, the bunny girl sits next to him",
+      "action": "The penguin slides beads up and down curiously and looks at the bunny girl; she smiles and points at the rods one by one.",
+      "lines": [
+        [
+          "墨",
+          "计数器上的数，该怎么读？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "先认识数位，再来读和写！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_pos",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 640,
+          "cols": 3,
+          "vals": [
+            0,
+            0,
+            0
+          ],
+          "u": 220,
+          "bh": 30,
+          "fs": 52
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "从右边起 ←",
+          "x": 540,
+          "y": 300,
+          "size": 66,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "text": "第一位",
+          "x": 760,
+          "y": 1020,
+          "size": 50,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "text": "第二位",
+          "x": 540,
+          "y": 1020,
+          "size": 50,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "text": "第三位",
+          "x": 320,
+          "y": 1020,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从右边起"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "第一位"
+          ],
+          "do": "show",
+          "obj": "n0",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "十位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "第二位"
+          ],
+          "do": "show",
+          "obj": "n1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "第三位"
+          ],
+          "do": "show",
+          "obj": "n2",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "从右边起，第一位是个位，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "第二位是十位，第三位是百位。"
+        ]
+      ]
+    },
+    {
+      "id": "03_42",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 600,
+          "cols": 2,
+          "vals": [
+            0,
+            0
+          ],
+          "u": 220,
+          "bh": 30,
+          "fs": 52,
+          "v0": 0,
+          "v1": 0
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "写作：42",
+          "x": 540,
+          "y": 980,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "读作：四十二",
+          "x": 540,
+          "y": 1100,
+          "size": 76,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十位上是四"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v0",
+          "v": 4,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            0,
+            "个位上是二"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v1",
+          "v": 2,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "高位"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "写作"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "读作"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十位上是四，个位上是二。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "从高位起，写作四十二，",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "墨",
+          "读作四十二！",
+          {
+            "ctx": "跟着读"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_40",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 600,
+          "cols": 2,
+          "vals": [
+            4,
+            0
+          ],
+          "u": 220,
+          "bh": 30,
+          "fs": 52
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "写作：40",
+          "x": 540,
+          "y": 980,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "读作：四十",
+          "x": 540,
+          "y": 1100,
+          "size": 76,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "z",
+          "type": "text",
+          "text": "0 占位",
+          "x": 650,
+          "y": 330,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一个也没有"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "零占位"
+          ],
+          "do": "show",
+          "obj": "z",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "写作"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "不读"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "这回个位上一个也没有，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "就写零占位，写作四十。"
+        ],
+        [
+          "墨",
+          "读的时候，个位的零不读！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            4,
+            0
+          ],
+          "u": 220,
+          "bh": 30,
+          "fs": 52
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "4",
+          "x": 380,
+          "y": 1000,
+          "size": 140,
+          "color": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 480,
+          "y": 1000,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "ok_t",
+          "type": "text",
+          "text": "40",
+          "x": 700,
+          "y": 1000,
+          "size": 140,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 1000,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "写成四"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "零占位"
+          ],
+          "do": "show",
+          "obj": "ok_t",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "零占位"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "四十，我写成四！",
+          {
+            "ctx": "很有把握"
+          }
+        ],
+        [
+          "柚",
+          "不对哦，个位要写零占位。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 600,
+          "cols": 3,
+          "vals": [
+            0,
+            10,
+            0
+          ],
+          "u": 220,
+          "bh": 30,
+          "fs": 52,
+          "v0": 0,
+          "v1": 10
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "写作：100",
+          "x": 540,
+          "y": 980,
+          "size": 76,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "读作：一百",
+          "x": 540,
+          "y": 1100,
+          "size": 76,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十位满"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v1",
+          "v": 0,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "v0",
+          "v": 1,
+          "dur": 0.3,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "一百"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "hc0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "百位写一"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一百"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "十位满十个，就是一百，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "百位写一，十位和个位写零。"
+        ],
+        [
+          "墨",
+          "写作一百，读作一百！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "从右边起：个位、十位、百位。",
+            "读数、写数都从高位起。",
+            "个位上的 0 不读；",
+            "哪一位一个也没有，写 0 占位。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "个位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "高位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "不读"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "占位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：从右边起是个位、十位、百位；读写都从高位起；个位的零不读，没有就写零占位。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "counter",
+          "x": 540,
+          "y": 560,
+          "cols": 2,
+          "vals": [
+            7,
+            0
+          ],
+          "u": 220,
+          "bh": 30,
+          "fs": 52
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "写作 70，读作七十",
+          "x": 540,
+          "y": 1000,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "七十"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：计数器上是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十位写七，个位写零，读作七十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same classroom desk with the bead counting frame toy; the bunny girl and the penguin sit together and smile",
+      "action": "The penguin pushes beads onto a rod happily, the bunny girl waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "从高位读，从高位写，记住啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，找最大最小的数！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

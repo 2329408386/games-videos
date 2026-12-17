@@ -1,0 +1,840 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "欢乐购物街",
+  "ep_title": "人民币加法",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 欢乐购物街",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A stationery stall at the school shopping street with pencils, erasers and notebooks neatly displayed; the penguin holds a pencil in one flipper and an eraser in the other, the bunny girl stands beside him",
+      "action": "The penguin shows the pencil and the eraser to the bunny girl; she counts on her fingers, thinking.",
+      "lines": [
+        [
+          "墨",
+          "铅笔五角，橡皮八角，",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "一共多少钱呢？",
+          {
+            "ctx": "思考"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_jiao",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "5 角 + 8 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "coin",
+          "n": 5,
+          "cols": 3,
+          "size": 50,
+          "gap": 110,
+          "x": 290,
+          "y": 520,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "coin",
+          "n": 8,
+          "cols": 4,
+          "size": 50,
+          "gap": 110,
+          "x": 770,
+          "y": 520,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "c",
+          "type": "items",
+          "kind": "coin",
+          "n": 10,
+          "cols": 5,
+          "size": 50,
+          "gap": 110,
+          "x": 330,
+          "y": 520,
+          "hidden": true,
+          "label": "1角",
+          "color": "#e9ecef",
+          "group": 10
+        },
+        {
+          "id": "d",
+          "type": "items",
+          "kind": "coin",
+          "n": 3,
+          "cols": 3,
+          "size": 50,
+          "gap": 110,
+          "x": 820,
+          "y": 520,
+          "hidden": true,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "5 角 + 8 角 = 13 角",
+            "13 角 = [r]1 元 3 角[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 140
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "满 10 角，换成 1 元",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十三角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "满十角"
+          ],
+          "do": "hide",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "满十角"
+          ],
+          "do": "hide",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "满十角"
+          ],
+          "do": "show",
+          "obj": "c",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            1,
+            "满十角"
+          ],
+          "do": "show",
+          "obj": "d",
+          "delay": 0.3
+        },
+        {
+          "at": [
+            2,
+            "圈起来"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.5,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "换成一元"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            3,
+            "一元三角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "角加角，五角加八角是十三角。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "满十角，换成一元！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "十个一角圈起来是一元，还剩三角，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "就是一元三角。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_yuan",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "3 元 + 5 元 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "coin",
+          "n": 3,
+          "cols": 3,
+          "size": 72,
+          "gap": 140,
+          "x": 300,
+          "y": 540,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "+",
+          "x": 570,
+          "y": 540,
+          "size": 90
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "note",
+          "n": 1,
+          "cols": 1,
+          "size": 75,
+          "gap": 247.5,
+          "x": 800,
+          "y": 540,
+          "label": "5元",
+          "color": "#d0bfff"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 820,
+          "lines": [
+            "3 元 + 5 元 = [r]8[/] 元"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "元加元"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "元加元"
+          ],
+          "do": "pulse",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "八元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三元加五元呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "元加元，等于八元。",
+          {
+            "ctx": "耐心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_full",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "1 元 2 角 + 8 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 680,
+          "lines": [
+            "2 角 + 8 角 = 10 角",
+            "10 角 = 1 元",
+            "1 元 + 1 元 = [r]2 元[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十角换一元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一元二角加八角呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "角加角，二角加八角得十角，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "十角换一元，一共二元。"
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "2 元 7 角 + 8 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 420,
+          "y": 500,
+          "lines": [
+            "= 2 元 15 角"
+          ],
+          "fs": 96,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 500,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "15 角 = 1 元 5 角",
+            "2 元 + 1 元 5 角 = [r]3 元 5 角[/]"
+          ],
+          "fs": 78,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "满 10 角要换成 1 元",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十五角"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "满十了"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "满十了"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            2,
+            "一元五角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三元五角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三元五角"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二元七角加八角，等于二元十五角！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "十五角满十了，要换！",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "换成一元五角，一共三元五角。"
+        ]
+      ]
+    },
+    {
+      "id": "05b_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "3 元 6 角 + 2 元 3 角 = ？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "3 元 + 2 元 = 5 元",
+            "6 角 + 3 角 = 9 角",
+            "合起来：[r]5 元 9 角[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "五元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "九角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五元九角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再来一题：三元六角加二元三角。",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "元加元得五元，角加角得九角，",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "墨",
+          "一共五元九角！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 76,
+          "lines": [
+            "元加元，角加角",
+            "满 10 角，换成 1 元"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "元加元"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "满十角"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：元加元，角加角，满十角换成一元。",
+          {
+            "ctx": "认真地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "4 角 + 6 角 = ？"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "10 角 = 1 元",
+          "x": 540,
+          "y": 840,
+          "size": 110,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "一元"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "一元"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四角加六角是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十角，就是一元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same stationery stall; the penguin happily puts a new pencil and eraser into his small backpack, the bunny girl holds a new notebook",
+      "action": "They show their new stationery to the camera, smile and wave.",
+      "lines": [
+        [
+          "柚",
+          "满十角，换成一元！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学人民币减法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

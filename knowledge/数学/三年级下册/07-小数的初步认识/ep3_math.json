@@ -1,0 +1,845 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "小数的初步认识",
+  "ep_title": "用小数表示长度：米、分米、厘米",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 小数的初步认识",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom craft corner. A long red ribbon is stretched across a wooden table next to a yellow measuring tape. The penguin holds one end of the ribbon and scratches his head; the bunny girl holds the other end and smiles",
+      "action": "The penguin holds up the ribbon end and asks, puzzled. Then the bunny girl nods and smiles confidently.",
+      "lines": [
+        [
+          "墨",
+          "绳子长一米二分米五厘米，用米作单位怎么写？",
+          {
+            "ctx": "苦恼地问"
+          }
+        ],
+        [
+          "柚",
+          "可以写成小数，我们一起来看看！",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_dm",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "把一米平均分成十份，每份是一分米，就是零点一米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三分米就是三份，写成零点三米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "1 米",
+          "x": 540,
+          "y": 380,
+          "size": 60
+        },
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 900,
+          "h": 100
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "1 分米 = 0.1 米",
+          "x": 540,
+          "y": 760,
+          "size": 72,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "3 分米 = 0.3 米",
+          "x": 540,
+          "y": 920,
+          "size": 72,
+          "color": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十份"
+          ],
+          "do": "split",
+          "obj": "r",
+          "cols": 10,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            0,
+            "一分米"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            0,
+            "零点一米"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三份"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            1,
+            2
+          ],
+          "color": "#74c0fc"
+        },
+        {
+          "at": [
+            1,
+            "零点三米"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_map",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "改写成以米为单位的小数：米对应整数部分。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "分米对应小数点后第一位，厘米对应第二位。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "一米二分米五厘米，就是一点二五米！",
+          {
+            "ctx": "开心地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 480,
+          "rows": [
+            [
+              "米",
+              "分米",
+              "厘米"
+            ],
+            [
+              "1",
+              "2",
+              "5"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200
+          ],
+          "rh": 110,
+          "fs": 60
+        },
+        {
+          "id": "a0",
+          "type": "arrow",
+          "x1": 340,
+          "y1": 600,
+          "x2": 330,
+          "y2": 790,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "a1",
+          "type": "arrow",
+          "x1": 540,
+          "y1": 600,
+          "x2": 610,
+          "y2": 790,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "a2",
+          "type": "arrow",
+          "x1": 740,
+          "y1": 600,
+          "x2": 750,
+          "y2": 790,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "boxes",
+          "text": "1.25",
+          "x": 540,
+          "y": 880,
+          "cw": 140,
+          "hidden": true
+        },
+        {
+          "id": "u",
+          "type": "text",
+          "text": "米",
+          "x": 900,
+          "y": 880,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "show",
+          "obj": "bx"
+        },
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "show",
+          "obj": "u"
+        },
+        {
+          "at": [
+            0,
+            "米对应"
+          ],
+          "do": "show",
+          "obj": "a0"
+        },
+        {
+          "at": [
+            0,
+            "米对应"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "整数部分"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "分米"
+          ],
+          "do": "show",
+          "obj": "a1"
+        },
+        {
+          "at": [
+            1,
+            "分米"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "第一位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "厘米"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            1,
+            "厘米"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "第二位"
+          ],
+          "do": "set",
+          "obj": "bx",
+          "prop": "d3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "一点二五米"
+          ],
+          "do": "pulse",
+          "obj": "bx",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_zero",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "哪个单位上一个数也没有，就在那一位上写零。",
+          {
+            "ctx": "加重语气"
+          }
+        ],
+        [
+          "柚",
+          "两米五厘米，没有分米，写成二点零五米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "没有米的，四分米八厘米就是零点四八米！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 430,
+          "rows": [
+            [
+              "米",
+              "分米",
+              "厘米"
+            ],
+            [
+              "2",
+              "",
+              "5"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200
+          ],
+          "rh": 100,
+          "fs": 58
+        },
+        {
+          "id": "m1",
+          "type": "math",
+          "lines": [
+            "2 米 5 厘米 = 2.[r]0[/]5 米"
+          ],
+          "x": 540,
+          "y": 700,
+          "fs": 72,
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "table",
+          "x": 540,
+          "y": 930,
+          "rows": [
+            [
+              "米",
+              "分米",
+              "厘米"
+            ],
+            [
+              "0",
+              "4",
+              "8"
+            ]
+          ],
+          "cw": [
+            200,
+            200,
+            200
+          ],
+          "rh": 100,
+          "fs": 58,
+          "hidden": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "lines": [
+            "4 分米 8 厘米 = [r]0[/].48 米"
+          ],
+          "x": 540,
+          "y": 1150,
+          "fs": 66,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "没有分米"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "t1_1",
+          "v": "0",
+          "dur": 0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "没有分米"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二点零五米"
+          ],
+          "do": "show",
+          "obj": "m1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "没有米"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            2,
+            "没有米"
+          ],
+          "do": "set",
+          "obj": "t2",
+          "prop": "c1_0",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            2,
+            "零点四八米"
+          ],
+          "do": "show",
+          "obj": "m2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "两米五厘米，我写成二点五米！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "那是两米五分米啦！分米这一位要写零，是二点零五米。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "2 米 5 厘米",
+          "x": 540,
+          "y": 380,
+          "size": 72
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "2.5 米",
+          "x": 540,
+          "y": 580,
+          "size": 80,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 780,
+          "y": 580,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "wn",
+          "type": "text",
+          "text": "（是 2 米 5 分米）",
+          "x": 540,
+          "y": 690,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "2.05 米",
+          "x": 540,
+          "y": 900,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 900,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "二点五米"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "两米五分米"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "两米五分米"
+          ],
+          "do": "show",
+          "obj": "wn"
+        },
+        {
+          "at": [
+            1,
+            "二点零五米"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二点零五米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：米对应整数部分，分米对应第一位，厘米对应第二位，哪个单位没有就写零。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 54,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "米 → 整数部分",
+            "分米 → 小数点后第一位",
+            "厘米 → 小数点后第二位",
+            "哪个单位没有，就写 0"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "米对应"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "分米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "厘米"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "写零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000,
+      "lines": [
+        [
+          "柚",
+          "考考你：三米七厘米，用米作单位是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "分米这一位写零，是三点零七米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "3 米 7 厘米 = ？米",
+          "x": 540,
+          "y": 600,
+          "size": 80
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "3.07 米",
+          "x": 540,
+          "y": 1000,
+          "size": 84,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 790,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "三点零七米"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三点零七米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same classroom craft corner. The penguin ties the red ribbon into a big bow around a gift box, the bunny girl claps happily beside him, both smiling",
+      "action": "The penguin shows the gift box with the ribbon bow and talks happily, then the bunny girl claps and waves.",
+      "lines": [
+        [
+          "墨",
+          "一米二分米五厘米，就是一点二五米！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下一集，我们用小数表示钱数。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "volume": "三年级下册",
+  "lesson_title": "除数是一位数的除法",
+  "title_tag": "三年级下册 · 数学",
+  "header": "三下数学 · 除数是一位数的除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "ep_title": "几百几十除以一位数的口算",
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A school playground decorated for sports day. Many bundles of colorful balloons are tied to a long rope, ten balloons in each bundle. The penguin hugs a bundle of balloons and floats slightly on tiptoe; the bunny girl stands beside six small class flags stuck in the grass",
+      "action": "The penguin bounces with the balloons and asks a question; the bunny girl points at the six class flags and answers thoughtfully.",
+      "lines": [
+        [
+          "墨",
+          "运动会有二百四十个气球，平均分给六个班。",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "二百四十除以六，百位上的二不够除，怎么办？",
+          {
+            "ctx": "思考、带点悬念"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_tens",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "n",
+          "type": "text",
+          "text": "240 ÷ 6 = ?",
+          "x": 540,
+          "y": 330,
+          "size": 84
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 80,
+          "lines": [
+            "240 = 24个十",
+            "24个十 ÷ 6 = [o]4个十[/]",
+            "240 ÷ 6 = [g]40[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "n"
+        },
+        {
+          "at": [
+            0,
+            "二十四个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四个十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四十"
+          ],
+          "do": "text",
+          "obj": "n",
+          "text": "240 ÷ 6 = 40"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二百四十里有二十四个十。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "二十四个十除以六，得四个十，就是四十。",
+          {
+            "ctx": "清楚地讲"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_method",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "fs": 96,
+          "lines": [
+            "[o]24[/]0 ÷ 6"
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "fs": 92,
+          "lines": [
+            "24 ÷ 6 = 4",
+            "24[r]0[/] ÷ 6 = 4[r]0[/]"
+          ],
+          "build": true,
+          "l0": 0,
+          "l1": 0,
+          "lh": 200
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "前两位"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "添一个零"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "也可以先用前两位二十四除以六，得四。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "被除数末尾有一个零，商的末尾也添一个零。",
+          {
+            "ctx": "在“一个零”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "fs": 92,
+          "lines": [
+            "350 ÷ 7 = ?"
+          ]
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "text": "35 ÷ 7 = 5",
+          "x": 540,
+          "y": 540,
+          "size": 56,
+          "color": "#868e96",
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "fs": 92,
+          "lines": [
+            "420 ÷ 7 = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "text": "42 ÷ 7 = 6",
+          "x": 540,
+          "y": 940,
+          "size": 56,
+          "color": "#868e96",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "三十五除以七"
+          ],
+          "do": "show",
+          "obj": "a2"
+        },
+        {
+          "at": [
+            0,
+            "零，五十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "t0",
+          "v": "350 ÷ 7 = [o]5[/][r]0[/]",
+          "dur": 0,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "四百二十"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "四十二除以七"
+          ],
+          "do": "show",
+          "obj": "c2"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "t0",
+          "v": "420 ÷ 7 = [o]6[/][r]0[/]",
+          "dur": 0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三百五十除以七：三十五除以七得五，添一个零，五十！",
+          {
+            "ctx": "抢答"
+          }
+        ],
+        [
+          "柚",
+          "四百二十除以七呢？四十二除以七得六，是六十。",
+          {
+            "ctx": "轻快"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 90,
+          "lines": [
+            "360 ÷ 4 = [r]900[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 965,
+          "y": 560,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 90,
+          "lines": [
+            "360 ÷ 4 = [g]90[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "360 末尾只有 1 个 0",
+          "x": 540,
+          "y": 1080,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "只有一个零"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "只有一个零"
+          ],
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "九十"
+          ],
+          "do": "show",
+          "obj": "ok"
+        },
+        {
+          "at": [
+            1,
+            "九十"
+          ],
+          "do": "show",
+          "obj": "ok2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三百六十除以四，三十六除以四得九，添两个零，九百！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "三百六十末尾只有一个零，商也只添一个，是九十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "① 用被除数的前两位除以一位数",
+            "② 被除数末尾有几个 0",
+            "     得数末尾就添几个 0"
+          ],
+          "fs": 56,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "前两位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同样多的零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "同样多的零"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：用前两位除以一位数，再在得数末尾添上同样多的零。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "fs": 90,
+          "lines": [
+            "480 ÷ 8 = ?"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 90,
+          "lines": [
+            "480 ÷ 8 = [o]60[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 965,
+          "y": 860,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "show",
+          "obj": "a",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "六十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：四百八十除以八等于多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "四十八除以八得六，添一个零，是六十！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same playground on sports day. Six small groups of balloons are tied to the six class flags in the grass. The bunny girl and the penguin each hold one balloon and jump happily",
+      "action": "The two friends jump and wave their balloons; the bunny girl talks to the camera, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "前两位先除，末尾再添零，几百几十也不怕！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学用除法来估算！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

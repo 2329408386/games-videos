@@ -1,0 +1,1030 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "比例",
+  "ep_title": "正比例",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 比例",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cheerful small stationery shop with shelves of colorful pencils in cups and notebooks; the penguin stands at the counter holding a bundle of pencils, the bunny girl stands beside him with a little shopping basket",
+      "action": "The penguin adds pencils to the bundle one by one with a big grin, then the bunny girl tilts her head thoughtfully and speaks.",
+      "lines": [
+        [
+          "墨",
+          "铅笔一支两元，买得越多，花的钱也越多！",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "总价和数量一起变化，它们是什么关系呢？",
+          {
+            "ctx": "引导地思考"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_table",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 440,
+          "cw": [
+            200,
+            115,
+            115,
+            115,
+            115,
+            115,
+            115
+          ],
+          "rh": 130,
+          "fs": 46,
+          "rows": [
+            [
+              "数量/支",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            [
+              "总价/元",
+              "2",
+              "4",
+              "6",
+              "8",
+              "10",
+              "12"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "rel",
+          "type": "text",
+          "text": "两种相关联的量",
+          "x": 540,
+          "y": 760,
+          "size": 58,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "数量变化，总价也随着变化"
+          ],
+          "fs": 58,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一支"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "两支"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "三支"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c0_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "二元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "四元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "六元"
+          ],
+          "do": "set",
+          "obj": "tb",
+          "prop": "c1_3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "跟着变"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "相关联"
+          ],
+          "do": "show",
+          "obj": "rel",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "数量是一支、两支、三支，总价是二元、四元、六元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "数量变了，总价也跟着变，这叫两种相关联的量。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ratio",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "{2/1} = {4/2} = {6/3} = {8/4} = … = [r]2[/]"
+          ],
+          "fs": 72,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "总价 ÷ 数量 = 单价（一定）",
+          "x": 540,
+          "y": 620,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "比值（商）一定 → 成正比例的量",
+          "x": 540,
+          "y": 800,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "math",
+          "x": 540,
+          "y": 1030,
+          "lines": [
+            "{y/x} = k（一定）"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "商都是二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "单价"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "成正比例"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            3,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "f",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "总价除以数量：二除以一，四除以二，六除以三，商都是二。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "这个商就是单价，单价一定！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ],
+        [
+          "柚",
+          "两种相关联的量，对应数的比值一定，就叫成正比例的量。",
+          {
+            "ctx": "强调"
+          }
+        ],
+        [
+          "柚",
+          "用字母表示，就是两个量的商等于一个不变的数。"
+        ]
+      ]
+    },
+    {
+      "id": "04_plot",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "p",
+          "type": "plot",
+          "x": 560,
+          "y": 600,
+          "w": 720,
+          "h": 600,
+          "xmax": 7,
+          "ymax": 14,
+          "xstep": 1,
+          "ystep": 2,
+          "fs": 40,
+          "yname": "总价/元",
+          "pts": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "dash": true
+        },
+        {
+          "id": "pxn",
+          "type": "text",
+          "text": "数量/支",
+          "x": 880.0,
+          "y": 992.0,
+          "size": 40
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "一条经过原点的直线",
+          "x": 540,
+          "y": 1110,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "描在图上"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p0",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.0
+        },
+        {
+          "at": [
+            0,
+            "描在图上"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            0,
+            "描在图上"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            0,
+            "描在图上"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p3",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6000000000000001
+        },
+        {
+          "at": [
+            0,
+            "描在图上"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p4",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            0,
+            "描在图上"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "p5",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 1.0,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "连起来"
+          ],
+          "do": "set",
+          "obj": "p",
+          "prop": "k",
+          "v": 1,
+          "dur": 1.2
+        },
+        {
+          "at": [
+            0,
+            "直线"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "把数据描在图上，连起来是一条经过原点的直线。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "数量是五支，在直线上一看，总价就是十元！",
+          {
+            "ctx": "发现"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 420,
+          "cw": [
+            240,
+            150,
+            150,
+            150
+          ],
+          "rh": 110,
+          "fs": 46,
+          "rows": [
+            [
+              "年龄/岁",
+              "1",
+              "6",
+              "12"
+            ],
+            [
+              "身高/cm",
+              "75",
+              "115",
+              "150"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "75 ÷ 1 = 75",
+            "115 ÷ 6 ≈ 19.2",
+            "150 ÷ 12 = 12.5"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 105
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 760,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "比值不一定，不成正比例",
+          "x": 540,
+          "y": 1060,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "身高除以年龄"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "身高除以年龄"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "身高除以年龄"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.8
+        },
+        {
+          "at": [
+            1,
+            "不一定"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不成正比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我年龄增加，身高也增加，所以成正比例！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "身高除以年龄，比值不一定，所以不成正比例。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "tb",
+          "type": "table",
+          "x": 540,
+          "y": 400,
+          "cw": [
+            220,
+            150,
+            150,
+            150
+          ],
+          "rh": 110,
+          "fs": 46,
+          "rows": [
+            [
+              "时间/时",
+              "1",
+              "2",
+              "3"
+            ],
+            [
+              "路程/km",
+              "60",
+              "120",
+              "180"
+            ]
+          ],
+          "color": [
+            [
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3",
+              "#ffe8a3"
+            ],
+            [
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff",
+              "#e7f5ff"
+            ]
+          ]
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "{60/1} = {120/2} = {180/3} = [r]60[/]",
+            "路程 ÷ 时间 = 速度（一定）"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "路程和时间成正比例",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "速度"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "速度一定"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成正比例"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "汽车每小时行六十千米，时间和路程呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "路程除以时间等于速度，速度一定，路程和时间成正比例。",
+          {
+            "ctx": "讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "两种相关联的量",
+            "对应数的比值（商）一定",
+            "成正比例的量",
+            "y / x = k（一定）",
+            "图像：过原点的直线"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "相关联"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "比值"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "成正比例"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "直线"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l4",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：两种相关联的量，比值一定，就成正比例，用字母表示是商一定，图像是经过原点的直线。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "lines": [
+            "圆的周长和直径",
+            "成正比例吗？"
+          ],
+          "fs": 80,
+          "lh": 130,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "周长 ÷ 直径 = [r]π[/]（一定）",
+            "[r]成正比例[/]"
+          ],
+          "fs": 68,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "派"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "成正比例"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "成正比例"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：圆的周长和直径，成正比例吗？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "周长除以直径等于派，商一定，成正比例！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same cheerful stationery shop; the penguin happily hugs a paper bag full of pencils, the bunny girl waves at the shop counter",
+      "action": "The penguin hugs the bag and hops, the bunny girl smiles and speaks, then the penguin waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "商一定，就成正比例！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们看看积一定的反比例！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

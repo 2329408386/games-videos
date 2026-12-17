@@ -1,0 +1,902 @@
+{
+  "volume": "五年级上册",
+  "lesson_title": "小数乘法",
+  "ep_title": "求积的近似数",
+  "title_tag": "五年级上册 · 数学",
+  "header": "五上数学 · 小数乘法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright supermarket fruit section with a digital weighing scale on the counter. The penguin puts a bag of oranges on the scale, the bunny girl holds a small shopping basket",
+      "action": "The penguin looks at the scale in confusion and talks; the bunny girl smiles and points to her notebook.",
+      "lines": [
+        [
+          "墨",
+          "算出来的钱有三位小数，可是没有比分更小的钱呀！",
+          {
+            "ctx": "困惑"
+          }
+        ],
+        [
+          "柚",
+          "那就要求积的近似数。",
+          {
+            "ctx": "胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_round",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "橘子 4.65 元/千克，买 1.3 千克",
+          "x": 540,
+          "y": 300,
+          "size": 54,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "4.65 × 1.3 = 6.04[r]5[/]",
+            "≈ [g]6.05[/]（元）"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "text": "钱数保留两位小数，精确到分",
+          "x": 540,
+          "y": 900,
+          "size": 54,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "第三位是 5 → 四舍五入，进 1",
+          "x": 540,
+          "y": 1060,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "六点零四五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "两位小数"
+          ],
+          "do": "show",
+          "obj": "t1"
+        },
+        {
+          "at": [
+            1,
+            "四舍五入"
+          ],
+          "do": "show",
+          "obj": "t2"
+        },
+        {
+          "at": [
+            1,
+            "六点零五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "四点六五乘一点三得六点零四五元，钱数保留两位小数，精确到分。",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "看第三位是五，四舍五入，约六点零五元！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_up",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "it",
+          "type": "rect",
+          "x": 540,
+          "y": 660,
+          "w": 720,
+          "h": 90,
+          "cols": 5,
+          "hidden": true
+        },
+        {
+          "id": "il",
+          "type": "text",
+          "text": "买 5 米",
+          "x": 540,
+          "y": 760,
+          "size": 54,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "text",
+          "text": "做 3 块桌布：1.6 × 3 = 4.8（米）",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "need",
+          "type": "rect",
+          "x": 525.5999999999999,
+          "y": 440,
+          "w": 691.1999999999999,
+          "h": 70,
+          "shaded": [
+            0
+          ],
+          "parts": [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "tl",
+          "type": "text",
+          "text": "需要 4.8 米",
+          "x": 540,
+          "y": 530,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "4.8 米 → 买 5 米（进一法）",
+          "x": 540,
+          "y": 900,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "买 4 米不够用！",
+          "x": 540,
+          "y": 1060,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四点八米"
+          ],
+          "do": "show",
+          "obj": "need"
+        },
+        {
+          "at": [
+            0,
+            "四点八米"
+          ],
+          "do": "show",
+          "obj": "tl"
+        },
+        {
+          "at": [
+            1,
+            "不够"
+          ],
+          "do": "show",
+          "obj": "w",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "五米"
+          ],
+          "do": "show",
+          "obj": "it"
+        },
+        {
+          "at": [
+            1,
+            "五米"
+          ],
+          "do": "show",
+          "obj": "il"
+        },
+        {
+          "at": [
+            1,
+            "进一法"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "做三块桌布，每块一点六米，一共要四点八米，布按整米卖。",
+          {
+            "ctx": "讲情境"
+          }
+        ],
+        [
+          "墨",
+          "买四米不够，得买五米，这叫进一法！",
+          {
+            "ctx": "恍然大悟"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_down",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "text",
+          "text": "3 根丝带：2.5 × 3 = 7.5（米）",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "rb",
+          "type": "rect",
+          "x": 540,
+          "y": 450,
+          "w": 840.0,
+          "h": 80,
+          "parts": [
+            [
+              0.0,
+              0,
+              0.13333333333333333,
+              1
+            ],
+            [
+              0.13333333333333333,
+              0,
+              0.26666666666666666,
+              1
+            ],
+            [
+              0.26666666666666666,
+              0,
+              0.4,
+              1
+            ],
+            [
+              0.4,
+              0,
+              0.5333333333333333,
+              1
+            ],
+            [
+              0.5333333333333333,
+              0,
+              0.6666666666666666,
+              1
+            ],
+            [
+              0.6666666666666666,
+              0,
+              0.8,
+              1
+            ],
+            [
+              0.8,
+              0,
+              0.9333333333333333,
+              1
+            ],
+            [
+              0.9333333333333333,
+              0,
+              1,
+              1
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "tl",
+          "type": "text",
+          "text": "每朵花 1 米",
+          "x": 540,
+          "y": 580,
+          "size": 54,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "7.5 米 → 最多 7 朵（去尾法）",
+          "x": 540,
+          "y": 900,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "剩下 0.5 米不够做一朵",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "rb"
+        },
+        {
+          "at": [
+            0,
+            "一米"
+          ],
+          "do": "show",
+          "obj": "tl"
+        },
+        {
+          "at": [
+            1,
+            "七朵"
+          ],
+          "do": "shade",
+          "obj": "rb",
+          "parts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "color": "#f783ac",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不够"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "去尾法"
+          ],
+          "do": "show",
+          "obj": "t",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "三根丝带一共七点五米，每朵花要用一米丝带。",
+          {
+            "ctx": "讲情境"
+          }
+        ],
+        [
+          "墨",
+          "剩下零点五米不够做一朵，最多做七朵，这叫去尾法。",
+          {
+            "ctx": "认真"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "7.5 ≈ 8 朵",
+          "x": 540,
+          "y": 460,
+          "size": 90,
+          "color": "#e03131"
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 460,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "最多 7 朵",
+          "x": 540,
+          "y": 680,
+          "size": 90,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 830,
+          "y": 680,
+          "size": 80,
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "四舍五入多用于直接写得数",
+          "x": 540,
+          "y": 900,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "text": "进一法、去尾法多用于解决问题",
+          "x": 540,
+          "y": 1060,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "七朵"
+          ],
+          "do": "show",
+          "obj": "c"
+        },
+        {
+          "at": [
+            1,
+            "七朵"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.3,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "直接写得数"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            2,
+            "解决问题"
+          ],
+          "do": "show",
+          "obj": "t2"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "七点五四舍五入是八，能做八朵花！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，第八朵丝带不够，只能做七朵。",
+          {
+            "ctx": "温和纠正"
+          }
+        ],
+        [
+          "柚",
+          "四舍五入多用于直接写得数；解决问题要看实际，用进一法或去尾法。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "2.36 × 1.8 保留一位小数",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "lines": [
+            "2.36 × 1.8 = 4.2[r]4[/]8",
+            "≈ [g]4.2[/]"
+          ],
+          "fs": 84,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "看百分位：4 < 5，舍去",
+          "x": 540,
+          "y": 950,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四点二四八"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "百分位"
+          ],
+          "do": "show",
+          "obj": "t"
+        },
+        {
+          "at": [
+            1,
+            "四点二"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二点三六乘一点八得四点二四八，保留一位小数呢？",
+          {
+            "ctx": "出题"
+          }
+        ],
+        [
+          "墨",
+          "看百分位是四，舍去，约等于四点二！",
+          {
+            "ctx": "抢答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 48,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 四舍五入法：多用于直接写得数",
+            "② 进一法：不够也要多算一个",
+            "③ 去尾法：不够的部分舍去",
+            "④ 钱数一般保留两位小数（精确到分）"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "四舍五入"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "进一法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "去尾法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "sfx": "pop",
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "钱数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "sfx": "ding",
+          "dur": 0.4
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：四舍五入法、进一法、去尾法；钱数一般保留两位小数，精确到分。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "3.98 元/千克 × 2.6 千克",
+          "x": 540,
+          "y": 460,
+          "size": 64,
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "text": "= 10.348（元）",
+          "x": 540,
+          "y": 600,
+          "size": 72,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "≈ 10.35 元",
+          "x": 540,
+          "y": 820,
+          "size": 96,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 820,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            0,
+            "十点三四八"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "十点三五"
+          ],
+          "do": "show",
+          "obj": "ans"
+        },
+        {
+          "at": [
+            1,
+            "十点三五"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：香蕉三点九八元一千克，买二点六千克，算出十点三四八元，要付多少钱？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "墨",
+          "第三位是八，进一，约十点三五元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 820
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same supermarket. The penguin happily hands coins to the bunny girl at the checkout counter, a bag of oranges in his other flipper, both smiling at the camera",
+      "action": "The penguin hands over the coins and talks happily, then the bunny girl nods and smiles.",
+      "lines": [
+        [
+          "墨",
+          "钱数算到分，用四舍五入就行啦！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学小数的混合运算和简便计算。",
+          {
+            "ctx": "温柔预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

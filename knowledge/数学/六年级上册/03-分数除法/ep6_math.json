@@ -1,0 +1,766 @@
+{
+  "volume": "六年级上册",
+  "lesson_title": "分数除法",
+  "ep_title": "工程问题",
+  "title_tag": "六年级上册 · 数学",
+  "header": "六上数学 · 分数除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A sunny backyard with a long plain white wooden fence; two paint buckets and two brushes on the grass; the penguin holds a paint brush, the bunny girl holds another paint brush",
+      "action": "The penguin dips his brush and looks at the long fence with a tired face, then the bunny girl raises her brush and smiles encouragingly.",
+      "lines": [
+        [
+          "墨",
+          "这面墙，我一个人刷要十天，柚柚要十五天。",
+          {
+            "ctx": "发愁"
+          }
+        ],
+        [
+          "柚",
+          "两人合作几天刷完？把整面墙看成一！",
+          {
+            "ctx": "有把握"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_eff",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "u",
+          "type": "text",
+          "text": "整面墙：单位“1”",
+          "x": 540,
+          "y": 290,
+          "size": 52,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "墨点儿 10 天",
+          "x": 540,
+          "y": 400,
+          "size": 48,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "a",
+          "type": "rect",
+          "x": 540,
+          "y": 480,
+          "w": 900,
+          "h": 90,
+          "cols": 10,
+          "rows": 1
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "柚柚 15 天",
+          "x": 540,
+          "y": 640,
+          "size": 48,
+          "color": "#e8590c"
+        },
+        {
+          "id": "b",
+          "type": "rect",
+          "x": 540,
+          "y": 720,
+          "w": 900,
+          "h": 90,
+          "cols": 15,
+          "rows": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 960,
+          "lines": [
+            "墨点儿每天 {1/10}　柚柚每天 {1/15}"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分之一"
+          ],
+          "do": "shade",
+          "obj": "a",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#4dabf7"
+        },
+        {
+          "at": [
+            1,
+            "十五分之一"
+          ],
+          "do": "shade",
+          "obj": "b",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#ff8a3d"
+        },
+        {
+          "at": [
+            1,
+            "工作效率"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "整面墙看成单位一，墨点儿每天刷十分之一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "我每天刷十五分之一，这叫工作效率。"
+        ]
+      ]
+    },
+    {
+      "id": "03_sum",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "{1/10} + {1/15}",
+            "= {3/30} + {2/30}",
+            "= [r]{1/6}[/]"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 190
+        },
+        {
+          "id": "t",
+          "type": "math",
+          "x": 540,
+          "y": 1050,
+          "lines": [
+            "1 ÷ {1/6} = 6（天）"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 180
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十分之一加十五分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "通分"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "六分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "六天"
+          ],
+          "do": "set",
+          "obj": "t",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两人一天合刷十分之一加十五分之一，通分是六分之一！",
+          {
+            "ctx": "认真算"
+          }
+        ],
+        [
+          "柚",
+          "工作总量一，除以效率和，等于六天。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_days",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r",
+          "type": "rect",
+          "x": 540,
+          "y": 520,
+          "w": 900,
+          "h": 160,
+          "cols": 6,
+          "rows": 1
+        },
+        {
+          "id": "h",
+          "type": "math",
+          "x": 540,
+          "y": 330,
+          "lines": [
+            "每天合刷 {1/6}，6 天刷完"
+          ],
+          "fs": 64,
+          "lh": 140
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "text": "合作时间 = 工作总量 ÷ 工作效率之和",
+          "x": 540,
+          "y": 850,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "一天"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#51cf66"
+        },
+        {
+          "at": [
+            0,
+            "两天"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            1
+          ],
+          "sfx": "pop",
+          "color": "#51cf66"
+        },
+        {
+          "at": [
+            0,
+            "三天"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            2
+          ],
+          "sfx": "pop",
+          "color": "#51cf66"
+        },
+        {
+          "at": [
+            0,
+            "六天"
+          ],
+          "do": "shade",
+          "obj": "r",
+          "parts": [
+            3,
+            4,
+            5
+          ],
+          "sfx": "ding",
+          "color": "#51cf66"
+        },
+        {
+          "at": [
+            1,
+            "合作时间"
+          ],
+          "do": "show",
+          "obj": "c",
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "一天、两天、三天……六天正好刷完！",
+          {
+            "ctx": "开心地数"
+          }
+        ],
+        [
+          "柚",
+          "合作时间等于工作总量除以工作效率之和。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 420,
+          "lines": [
+            "(10 + 15) ÷ 2 = 12.5（天）"
+          ],
+          "fs": 74,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 560,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "text",
+          "text": "合作比一个人干还快：少于 10 天",
+          "x": 540,
+          "y": 760,
+          "size": 54,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "s",
+          "type": "math",
+          "x": 540,
+          "y": 1020,
+          "lines": [
+            "设墙 30 平方米：",
+            "30 ÷ (3 + 2) = [r]6[/]（天）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 130
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十二点五天"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "更快"
+          ],
+          "do": "show",
+          "obj": "r",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三十平方米"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "还是六天"
+          ],
+          "do": "set",
+          "obj": "s",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "十加十五除以二，要十二点五天！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，两人一起干，应该比一个人更快。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "把墙设成三十平方米，每天三加二，还是六天。"
+        ]
+      ]
+    },
+    {
+      "id": "06_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "t",
+          "type": "text",
+          "text": "修一条路：甲队 20 天，乙队 30 天",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "1 ÷ ({1/20} + {1/30})",
+            "= 1 ÷ {1/12}",
+            "= [r]12[/]（天）"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 190
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "合修"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十二分之一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二天"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "甲队修完要二十天，乙队要三十天，合修几天？",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "效率和是十二分之一，合修十二天。",
+          {
+            "ctx": "提示"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 56,
+          "lines": [
+            "工作总量看作单位“1”",
+            "工作效率 = 1 ÷ 工作时间",
+            "合作时间 = 1 ÷ 工作效率之和"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "单位一"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "效率是"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "效率之和"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：工作总量看作单位一，效率是一除以时间，合作时间等于一除以效率之和。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "math",
+          "x": 540,
+          "y": 520,
+          "lines": [
+            "水池：甲管 4 小时注满，",
+            "乙管 12 小时注满，同时开几小时？"
+          ],
+          "fs": 58,
+          "lh": 110,
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "1 ÷ ({1/4} + {1/12}) = 3（小时）"
+          ],
+          "fs": 74,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1050,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "三分之一"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "三小时"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：甲管四小时注满水池，乙管十二小时，同时开几小时？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "效率和三分之一，三小时注满！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny backyard; the whole wooden fence is now freshly painted light blue; the penguin and the bunny girl stand in front of it holding their brushes and give a high five",
+      "action": "The two friends give a high five in front of the painted fence, the bunny girl speaks, then the penguin cheers.",
+      "lines": [
+        [
+          "柚",
+          "合作问题，记住效率之和！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学分数乘除混合运算！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

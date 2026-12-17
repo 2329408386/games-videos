@@ -1,0 +1,726 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "条形统计图",
+  "ep_title": "读图比较数据",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A bright classroom. A large blank poster board stands on an easel with a simple bar chart drawing of four plain red bars of different heights, no text and no numbers. The penguin stands in front of it scratching his head; the bunny girl stands beside it holding a pointer stick",
+      "action": "The penguin looks at the bar chart and asks a question. The bunny girl points the stick at the tallest bar and smiles.",
+      "lines": [
+        [
+          "墨",
+          "统计图画好了，可是怎么看出有用的信息呢？",
+          {
+            "ctx": "疑惑地问"
+          }
+        ],
+        [
+          "柚",
+          "我们来读一读，比一比！",
+          {
+            "ctx": "轻快、亲切"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_most",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1050,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "xname": "项目",
+          "title": "小组最喜欢的运动项目统计图",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "text": "最多：跳绳 25 人",
+          "x": 300,
+          "y": 1185,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "text": "最少：游泳 10 人",
+          "x": 780,
+          "y": 1185,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            0,
+            "最多"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "最矮"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "最矮"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl3",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "最少"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "看统计图：直条最高的是跳绳，有二十五人，最多。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "直条最矮的是游泳，只有十人，最少。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_diff",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 900,
+          "w": 720,
+          "h": 440,
+          "cats": [
+            "篮球",
+            "足球",
+            "跳绳",
+            "游泳"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ff8787",
+              "vals": [
+                20,
+                15,
+                25,
+                10
+              ]
+            }
+          ],
+          "max": 25,
+          "step": 5,
+          "unit": "人数（人）",
+          "fs": 44,
+          "v": 1,
+          "hl2": 1,
+          "hl3": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 1110,
+          "fs": 80,
+          "lines": [
+            "25 − 10 = [r]15[/]（人）"
+          ],
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "多多少"
+          ],
+          "do": "pulse",
+          "obj": "b",
+          "parts": [
+            2,
+            3
+          ],
+          "hold": 1.0
+        },
+        {
+          "at": [
+            1,
+            "减法"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "十五人"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "最多的比最少的多多少人呢？",
+          {
+            "ctx": "好奇地问"
+          }
+        ],
+        [
+          "柚",
+          "用减法：二十五减十，等于十五人。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "fs": 86,
+          "lines": [
+            "25 + 10 = 35（人）",
+            "25 − 10 = [g]15[/]（人）"
+          ],
+          "build": true,
+          "lh": 220
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 955,
+          "y": 530,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 955,
+          "y": 750,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "相差多少，用减法",
+          "x": 540,
+          "y": 1000,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "减法"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "减法"
+          ],
+          "do": "show",
+          "obj": "k"
+        },
+        {
+          "at": [
+            1,
+            "十五人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "跳绳比游泳多，二十五加十，三十五人！",
+          {
+            "ctx": "理直气壮"
+          }
+        ],
+        [
+          "柚",
+          "不对，求相差多少要用减法，是十五人。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1000,
+          "w": 720,
+          "h": 520,
+          "cats": [
+            "故事书",
+            "科技书",
+            "连环画",
+            "字典"
+          ],
+          "series": [
+            {
+              "name": "本数",
+              "color": "#74c0fc",
+              "vals": [
+                30,
+                20,
+                25,
+                5
+              ]
+            }
+          ],
+          "max": 30,
+          "step": 5,
+          "unit": "数量（本）",
+          "title": "图书角图书统计图",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "30 − 5 = 25（本）",
+          "x": 540,
+          "y": 1160,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "故事书"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl0",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "连环画"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "科技书"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "字典"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl3",
+          "v": 1,
+          "dur": 0.3,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 0,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "二十五本"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "再看图书角：从多到少是故事书、连环画、科技书、字典。",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "墨",
+          "最多和最少相差三十减五，二十五本！",
+          {
+            "ctx": "抢着回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 58,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 直条最高的最多，最矮的最少",
+            "② 相差多少：用减法"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "最高"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "减法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：直条最高的最多，最矮的最少；求相差多少，用减法。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 980,
+          "w": 720,
+          "h": 500,
+          "cats": [
+            "苹果",
+            "香蕉",
+            "橙子",
+            "葡萄"
+          ],
+          "series": [
+            {
+              "name": "人数",
+              "color": "#ffa94d",
+              "vals": [
+                12,
+                8,
+                16,
+                10
+              ]
+            }
+          ],
+          "max": 16,
+          "step": 2,
+          "unit": "人数（人）",
+          "fs": 44,
+          "v": 1
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "16 − 8 = 8（人）",
+          "x": 540,
+          "y": 1135,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 870,
+          "y": 1135,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "b",
+          "prop": "hl1",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": 0.3,
+          "do": "set",
+          "obj": "b",
+          "prop": "hl2",
+          "v": 1,
+          "dur": 0.3
+        },
+        {
+          "at": [
+            1,
+            "多八人"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "多八人"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：喜欢橙子的比喜欢香蕉的多几人？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "十六减八，多八人！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1135
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same bright classroom with the simple bar chart poster on the easel. The bunny girl and the penguin stand in front of it giving each other a high five, smiling at the camera",
+      "action": "The two friends high-five, then the penguin talks happily and the bunny girl nods.",
+      "lines": [
+        [
+          "墨",
+          "看图一比，谁多谁少、差多少都知道了！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们用统计图算总数和平均数。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

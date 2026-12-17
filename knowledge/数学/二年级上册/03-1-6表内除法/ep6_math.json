@@ -1,0 +1,651 @@
+{
+  "volume": "二年级上册",
+  "lesson_title": "1–6 表内除法",
+  "ep_title": "乘除两步计算解决问题",
+  "title_tag": "二年级上册 · 数学",
+  "header": "二上数学 · 1–6 表内除法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy kitchen table with three small white plates, each holding four colorful wrapped candies. The penguin and the bunny girl sit side by side behind the plates, looking hungry and happy",
+      "action": "The penguin points at the three plates of candies and asks a question; then the bunny girl nods and lifts one finger to explain.",
+      "lines": [
+        [
+          "墨",
+          "三盘糖，每盘四颗，我们俩平均分，每人几颗？",
+          {
+            "ctx": "馋馋的、着急"
+          }
+        ],
+        [
+          "柚",
+          "这要分两步来算哦！",
+          {
+            "ctx": "轻快、有办法"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_step1",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "3盘，每盘4颗",
+          "x": 540,
+          "y": 300,
+          "size": 64
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 560,
+          "n": 12,
+          "cols": 4,
+          "kind": "candy",
+          "size": 38,
+          "gap": 115,
+          "group": 4,
+          "gk": 1
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "fs": 96,
+          "lines": [
+            "3 × 4 = 12（颗）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "求总数，用乘法",
+          "x": 540,
+          "y": 1050,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用乘法"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三乘四"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第一步，先求一共有几颗，求总数用乘法。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "三乘四等于十二，一共十二颗。",
+          {
+            "ctx": "清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_step2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "12颗，平均分给2人",
+          "x": 540,
+          "y": 300,
+          "size": 64
+        },
+        {
+          "id": "it",
+          "type": "items",
+          "x": 540,
+          "y": 560,
+          "n": 12,
+          "cols": 6,
+          "kind": "candy",
+          "size": 38,
+          "gap": 115,
+          "group": 6
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 850,
+          "fs": 96,
+          "lines": [
+            "12 ÷ 2 = 6（颗）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "f",
+          "type": "text",
+          "text": "求每份数，用除法",
+          "x": 540,
+          "y": 1050,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "平均分给两人"
+          ],
+          "do": "set",
+          "obj": "it",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用除法"
+          ],
+          "do": "show",
+          "obj": "f",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二除以二"
+          ],
+          "do": "show",
+          "obj": "m",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第二步，平均分给两人，求每份数用除法。",
+          {
+            "ctx": "一步一步"
+          }
+        ],
+        [
+          "柚",
+          "十二除以二等于六，每人六颗。",
+          {
+            "ctx": "清楚"
+          }
+        ],
+        [
+          "墨",
+          "我能吃六颗！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "x",
+          "type": "math",
+          "x": 540,
+          "y": 400,
+          "fs": 96,
+          "lines": [
+            "[r]4 ÷ 2 = 2[/]"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 860,
+          "y": 400,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "fs": 96,
+          "lines": [
+            "3 × 4 = 12",
+            "12 ÷ 2 = [g]6[/]"
+          ],
+          "lh": 170,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 865,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "x"
+        },
+        {
+          "at": [
+            1,
+            "只分了一盘"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "一共有几颗"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一共有几颗"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "一共有几颗"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 1.0,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我直接算四除以二等于二，每人两颗！",
+          {
+            "ctx": "很得意"
+          }
+        ],
+        [
+          "柚",
+          "那只分了一盘呀，要先算出一共有几颗。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_more",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "text",
+          "text": "2袋苹果，每袋6个，每盘放3个，装几盘？",
+          "x": 540,
+          "y": 290,
+          "size": 50
+        },
+        {
+          "id": "a",
+          "type": "items",
+          "x": 540,
+          "y": 520,
+          "n": 12,
+          "cols": 6,
+          "kind": "apple",
+          "size": 36,
+          "gap": 105,
+          "group": 6,
+          "gk": 1
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "x": 540,
+          "y": 520,
+          "n": 12,
+          "cols": 6,
+          "kind": "apple",
+          "size": 36,
+          "gap": 105,
+          "group": 3,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "fs": 90,
+          "lines": [
+            "2 × 6 = 12（个）",
+            "12 ÷ 3 = 4（盘）"
+          ],
+          "lh": 160,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "二乘六"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十二除以三"
+          ],
+          "do": "hide",
+          "obj": "a",
+          "dur": 0.2
+        },
+        {
+          "at": [
+            1,
+            "十二除以三"
+          ],
+          "do": "show",
+          "obj": "b"
+        },
+        {
+          "at": [
+            1,
+            "十二除以三"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "gk",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "得四"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "两袋苹果，每袋六个，每盘放三个，能装几盘？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "先算二乘六得十二，再算十二除以三得四。",
+          {
+            "ctx": "一步一步"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 700,
+          "w": 940,
+          "title": "记一记",
+          "lines": [
+            "求总数，用乘法；",
+            "求份数或每份数，",
+            "用除法。"
+          ],
+          "fs": 66,
+          "l0": 0,
+          "l1": 0,
+          "l2": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "用乘法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "每份数"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "用除法"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：求总数用乘法，求份数或每份数用除法。",
+          {
+            "ctx": "认真总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qt",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 480,
+          "fs": 58,
+          "lines": [
+            "3排小鱼，每排6条，",
+            "平均放进3个鱼缸，每缸几条？"
+          ],
+          "lh": 100,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 86,
+          "lines": [
+            "3 × 6 = 18（条）",
+            "18 ÷ 3 = [o]6[/]（条）"
+          ],
+          "lh": 150,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 930,
+          "y": 935,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qt"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": [
+            1,
+            "三乘六"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "每缸六条"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：三排小鱼，每排六条，平均放进三个鱼缸，每缸几条？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "三乘六得十八，十八除以三得六，每缸六条！",
+          {
+            "ctx": "自信大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same cozy kitchen table. Two small white plates, each with six colorful wrapped candies. The bunny girl and the penguin each hold up a candy and smile",
+      "action": "The two friends clink their candies together and laugh; the bunny girl talks to the camera, then the penguin waves goodbye.",
+      "lines": [
+        [
+          "柚",
+          "求总数用乘，求每份数用除！",
+          {
+            "ctx": "开心总结"
+          }
+        ],
+        [
+          "墨",
+          "一到六的表内除法，我们学会啦！",
+          {
+            "ctx": "兴奋自豪"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "volume": "四年级上册",
+  "lesson_title": "条形统计图",
+  "ep_title": "画条形统计图",
+  "title_tag": "四年级上册 · 数学",
+  "header": "四上数学 · 条形统计图",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school garden on tree planting day. Rows of freshly planted young saplings with small shovels and a watering can nearby. The penguin holds a blank sheet of paper and a pencil, looking puzzled; the bunny girl stands next to him holding a ruler",
+      "action": "The penguin holds up the blank paper and asks a question. The bunny girl smiles and raises the ruler, ready to draw.",
+      "lines": [
+        [
+          "墨",
+          "四个班植树的棵数，我想画成条形统计图！",
+          {
+            "ctx": "跃跃欲试"
+          }
+        ],
+        [
+          "柚",
+          "好呀，我们按步骤一步一步画。",
+          {
+            "ctx": "温柔、胸有成竹"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_axes",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "一班 40　二班 35　三班 50　四班 45（棵）",
+          "x": 540,
+          "y": 300,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1090,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "一班",
+            "二班",
+            "三班",
+            "四班"
+          ],
+          "series": [
+            {
+              "name": "棵数",
+              "color": "#69db7c",
+              "vals": [
+                40,
+                35,
+                50,
+                45
+              ]
+            }
+          ],
+          "max": 50,
+          "step": 5,
+          "unit": "棵数（棵）",
+          "xname": "班级",
+          "title": "四年级植树情况统计图",
+          "build": true,
+          "fs": 44,
+          "tt": 0
+        },
+        {
+          "id": "k",
+          "type": "text",
+          "text": "最多 50 → 1 格代表 5 棵",
+          "x": 680,
+          "y": 640,
+          "size": 50,
+          "color": "#fff",
+          "bg": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "横轴"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 0.99,
+          "dur": 0.8
+        },
+        {
+          "at": [
+            1,
+            "五十棵"
+          ],
+          "do": "show",
+          "obj": "k",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一格代表五棵"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.1,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第一步：画横轴写班级，画纵轴表示棵数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "第二步：定一格代表多少。最多的是五十棵，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "柚",
+          "一格代表五棵，画十格正好。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_draw",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "一班 40　二班 35　三班 50　四班 45（棵）",
+          "x": 540,
+          "y": 300,
+          "size": 46,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1090,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "一班",
+            "二班",
+            "三班",
+            "四班"
+          ],
+          "series": [
+            {
+              "name": "棵数",
+              "color": "#69db7c",
+              "vals": [
+                40,
+                35,
+                50,
+                45
+              ]
+            }
+          ],
+          "max": 50,
+          "step": 5,
+          "unit": "棵数（棵）",
+          "xname": "班级",
+          "title": "四年级植树情况统计图",
+          "build": true,
+          "fs": 44,
+          "tt": 0
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1
+        },
+        {
+          "at": [
+            1,
+            "一班"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二班"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "三班"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "四班"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.7,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "数据"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            2,
+            "标题"
+          ],
+          "do": "hide",
+          "obj": "d"
+        },
+        {
+          "at": [
+            2,
+            "标题"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "tt",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.2,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "第三步：按数据画直条。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "一班四十，二班三十五，三班五十，四班四十五。",
+          {
+            "ctx": "一边画一边说"
+          }
+        ],
+        [
+          "柚",
+          "最后标上数据和标题，就画好啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "r1",
+          "type": "rect",
+          "x": 330,
+          "y": 680,
+          "w": 150,
+          "h": 760,
+          "rows": 50,
+          "cols": 1
+        },
+        {
+          "id": "r2",
+          "type": "rect",
+          "x": 750,
+          "y": 680,
+          "w": 150,
+          "h": 760,
+          "rows": 10,
+          "cols": 1,
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "1 格 = 1 棵：50 格",
+          "x": 300,
+          "y": 1130,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "1 格 = 5 棵：10 格",
+          "x": 780,
+          "y": 1130,
+          "size": 40,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 330,
+          "y": 680,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 750,
+          "y": 680,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "l1"
+        },
+        {
+          "at": [
+            1,
+            "太多啦"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "大一点"
+          ],
+          "do": "show",
+          "obj": "r2"
+        },
+        {
+          "at": [
+            1,
+            "大一点"
+          ],
+          "do": "show",
+          "obj": "l2"
+        },
+        {
+          "at": [
+            1,
+            "大一点"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我让一格代表一棵，要画五十格呢！",
+          {
+            "ctx": "得意洋洋"
+          }
+        ],
+        [
+          "柚",
+          "太多啦，纸都画不下；数据大，一格就要代表大一点的数。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "d",
+          "type": "text",
+          "text": "小红花：小明 3　小丽 5　小刚 2　小芳 6（朵）",
+          "x": 540,
+          "y": 300,
+          "size": 44,
+          "color": "#fff",
+          "bg": "#1c7ed6"
+        },
+        {
+          "id": "b",
+          "type": "bars",
+          "x": 200,
+          "y": 1090,
+          "w": 720,
+          "h": 560,
+          "cats": [
+            "小明",
+            "小丽",
+            "小刚",
+            "小芳"
+          ],
+          "series": [
+            {
+              "name": "朵数",
+              "color": "#f783ac",
+              "vals": [
+                3,
+                5,
+                2,
+                6
+              ]
+            }
+          ],
+          "max": 6,
+          "step": 1,
+          "unit": "朵数（朵）",
+          "build": true,
+          "fs": 44
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "数据很小"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "ax",
+          "v": 1,
+          "dur": 0.6
+        },
+        {
+          "at": [
+            1,
+            "一朵"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g0",
+          "v": 1,
+          "dur": 0.5
+        },
+        {
+          "at": [
+            1,
+            "一朵"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g1",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.2
+        },
+        {
+          "at": [
+            1,
+            "一朵"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g2",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一朵"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "g3",
+          "v": 1,
+          "dur": 0.5,
+          "delay": 0.6
+        },
+        {
+          "at": [
+            1,
+            "正好"
+          ],
+          "do": "set",
+          "obj": "b",
+          "prop": "v",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "如果数据很小，比如三、五、二、六朵，",
+          {
+            "ctx": "轻快地举例"
+          }
+        ],
+        [
+          "柚",
+          "一格代表一朵就正好。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "fs": 46,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "① 定横轴（类别）、纵轴（数量）",
+            "② 定一格代表多少（1、2、5、10……）",
+            "③ 画直条，标数据、图例、标题"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "横轴"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一格代表多少"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "画直条"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：先定横轴和纵轴，再定一格代表多少，最后画直条，标上数据和标题。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "t",
+          "type": "table",
+          "x": 540,
+          "y": 520,
+          "rows": [
+            [
+              "班级",
+              "一班",
+              "二班",
+              "三班",
+              "四班"
+            ],
+            [
+              "人数",
+              "120",
+              "80",
+              "150",
+              "90"
+            ]
+          ],
+          "cw": [
+            170,
+            170,
+            170,
+            170,
+            170
+          ],
+          "rh": 100,
+          "fs": 50
+        },
+        {
+          "id": "qq",
+          "type": "text",
+          "text": "一格代表 1 还是 10？",
+          "x": 540,
+          "y": 740,
+          "size": 66,
+          "hidden": true
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "一格代表 10",
+          "x": 540,
+          "y": 960,
+          "size": 80,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 840,
+          "y": 960,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.3,
+          "do": "show",
+          "obj": "qq"
+        },
+        {
+          "at": [
+            1,
+            "十更合适"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十更合适"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "delay": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：这组数据画统计图，一格代表一还是十合适？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "数据比较大，一格代表十更合适！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 960
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny school garden with rows of young saplings. The bunny girl and the penguin water the saplings with small watering cans, smiling at the camera",
+      "action": "The penguin waters a sapling and talks cheerfully, then the bunny girl smiles and nods.",
+      "lines": [
+        [
+          "墨",
+          "原来画统计图有三步，我也会画啦！",
+          {
+            "ctx": "开心、得意"
+          }
+        ],
+        [
+          "柚",
+          "下次，我们学怎样看图比较数据。",
+          {
+            "ctx": "温柔地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "欢乐购物街",
+  "ep_title": "人民币比大小",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 欢乐购物街",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A colorful fruit stall at the school shopping street; the penguin and the bunny girl each hold out an open hand with some shiny coins, comparing them over a basket of oranges",
+      "action": "They lean in to look at each other's coins; the penguin looks puzzled and scratches his head, the bunny girl smiles.",
+      "lines": [
+        [
+          "墨",
+          "我有一元五角，你有十三角，",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "谁的钱多呢？",
+          {
+            "ctx": "俏皮"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_same",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "a",
+          "type": "items",
+          "kind": "coin",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 133.0,
+          "x": 220,
+          "y": 450,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "a2",
+          "type": "items",
+          "kind": "coin",
+          "n": 5,
+          "cols": 5,
+          "size": 55,
+          "gap": 110,
+          "x": 640,
+          "y": 450,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "b",
+          "type": "items",
+          "kind": "coin",
+          "n": 13,
+          "cols": 7,
+          "size": 45,
+          "gap": 110,
+          "x": 540,
+          "y": 710,
+          "label": "1角",
+          "color": "#e9ecef"
+        },
+        {
+          "id": "la",
+          "type": "text",
+          "text": "1 元 5 角",
+          "x": 540,
+          "y": 330,
+          "size": 60,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "lb",
+          "type": "text",
+          "text": "13 角",
+          "x": 540,
+          "y": 580,
+          "size": 60,
+          "color": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 920,
+          "lines": [
+            "1 元 5 角 = 15 角",
+            "15 角 [r]>[/] 13 角"
+          ],
+          "fs": 84,
+          "build": true,
+          "lh": 130
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "先把单位变成一样",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "变成一样"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "十五角"
+          ],
+          "do": "pulse",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "十五角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "比十三角多"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "先把单位变成一样。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "一元五角是十五角。"
+        ],
+        [
+          "墨",
+          "十五角比十三角多，我的多！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "对，一元五角比十三角多。",
+          {
+            "ctx": "肯定"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "3 元 ○ 28 角",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "3 元 = 30 角",
+            "30 角 [r]>[/] 28 角",
+            "3 元 [r]>[/] 28 角"
+          ],
+          "fs": 90,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "开口朝大数",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "三十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三十角大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "开口朝大数"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            3,
+            "开口朝大数"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            2,
+            "三元多"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "三元和二十八角呢？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "三元是三十角，",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "墨",
+          "三十角大，三元多！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "大于号开口朝大数，尖尖对小数。",
+          {
+            "ctx": "提醒"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "9 角 ○ 1 元",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 440,
+          "y": 520,
+          "lines": [
+            "9 角 > 1 元"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 830,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 820,
+          "lines": [
+            "1 元 = 10 角",
+            "9 角 [r]<[/] 10 角"
+          ],
+          "fs": 96,
+          "build": true,
+          "lh": 160
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 900,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "单位不一样，不能直接比",
+          "x": 540,
+          "y": 1110,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "九角多"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "不能直接比"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "不能直接比"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一元是十角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "比九角多"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "比九角多"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "九角和一元，九比一大，九角多！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "单位不一样，不能直接比。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ],
+        [
+          "柚",
+          "一元是十角，比九角多。"
+        ]
+      ]
+    },
+    {
+      "id": "05_ex2",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "5 元 2 角 ○ 5 元 8 角",
+          "x": 540,
+          "y": 300,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "5 元 = 5 元",
+            "2 角 < 8 角",
+            "5 元 2 角 [r]<[/] 5 元 8 角"
+          ],
+          "fs": 86,
+          "build": true,
+          "lh": 160
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "元一样"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比角"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五元八角大"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "五元二角和五元八角，",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "元一样，就比角，"
+        ],
+        [
+          "墨",
+          "八角多，五元八角大！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 72,
+          "lines": [
+            "人民币比大小：",
+            "先把单位变成一样，",
+            "再比数字大小。"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "单位"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "变成一样"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "比数字"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：人民币比大小，先把单位变成一样，",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "再比数字大小！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 840,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 540,
+          "lines": [
+            "60 角 ○ 5 元"
+          ],
+          "fs": 110
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "60 角 > 5 元",
+          "x": 540,
+          "y": 840,
+          "size": 110,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 840,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "比五元多"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "比五元多"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：六十角和五元，哪个多？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "六十角是六元，比五元多！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same colorful fruit stall; the bunny girl and the penguin each hold a bright orange they just bought, standing in front of the stall",
+      "action": "They clink their oranges together like a toast, laugh and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "先换成一样的单位再比！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学人民币加法！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

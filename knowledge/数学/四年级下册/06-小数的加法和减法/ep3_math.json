@@ -1,0 +1,915 @@
+{
+  "volume": "四年级下册",
+  "lesson_title": "小数的加法和减法",
+  "ep_title": "小数加减混合运算和验算",
+  "title_tag": "四年级下册 · 数学",
+  "header": "四下数学 · 小数的加法和减法",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A cozy bookstore corner with a shelf of colorful children's books and a pencil display. The penguin holds a picture book and a pencil, the bunny girl holds a small purse",
+      "action": "The penguin shows the book and the pencil and tilts his head thinking; the bunny girl opens her purse and smiles.",
+      "lines": [
+        [
+          "墨",
+          "妈妈给我二十元，买书花八点五元，买笔花三点六元。",
+          {
+            "ctx": "认真地说"
+          }
+        ],
+        [
+          "柚",
+          "还剩多少？用混合运算算一算！",
+          {
+            "ctx": "开心地引出"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_order",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "没有括号，按从左往右的顺序依次计算。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "二十减八点五等于十一点五，再减三点六，等于七点九！",
+          {
+            "ctx": "认真地算"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "没有括号",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "20 − 8.5 − 3.6",
+            "= 11.5 − 3.6",
+            "= 7.9"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 330,
+          "y1": 520,
+          "x2": 750,
+          "y2": 520,
+          "k": 0,
+          "hidden": true
+        },
+        {
+          "id": "w",
+          "type": "text",
+          "text": "还剩 7.9 元",
+          "x": 540,
+          "y": 1060,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "show",
+          "obj": "ar",
+          "dur": 0.1
+        },
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.6,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "十一点五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七点九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "七点九"
+          ],
+          "do": "show",
+          "obj": "w",
+          "delay": 0.5,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "03_paren",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "有小括号，要先算小括号里面的。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "墨",
+          "先算八点五加三点六，得十二点一，结果一样！",
+          {
+            "ctx": "惊喜"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "有小括号",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "20 − [r](8.5 + 3.6)[/]",
+            "= 20 − 12.1",
+            "= 7.9"
+          ],
+          "fs": 80,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "小括号里面"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "十二点一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "结果一样"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "九点六减三点二加一点八，先算加法吧？",
+          {
+            "ctx": "大大咧咧、很自信"
+          }
+        ],
+        [
+          "柚",
+          "不对！同级运算从左往右，先减后加，得八点二。",
+          {
+            "ctx": "温和地纠正，不凶"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "先算哪个？",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "9.6 − 3.2 + 1.8",
+            "[r]9.6 − 5 = 4.6[/]",
+            "= 6.4 + 1.8 = 8.2"
+          ],
+          "fs": 76,
+          "build": true,
+          "lh": 150
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 880,
+          "y": 720,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 920,
+          "y": 870,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "先算加法"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "先减后加"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "八点二"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "05_chk_add",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "加法验算：交换加数的位置，再加一遍。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "或者用和减去一个加数，看是不是另一个加数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "加法的验算",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 520,
+          "y": 720,
+          "lines": [
+            "4.38 + 2.75 = 7.13",
+            "[b]验算①[/] 2.75 + 4.38 = 7.13",
+            "[b]验算②[/] 7.13 − 2.75 = 4.38"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "k1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 985,
+          "y": 720,
+          "size": 50,
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 985,
+          "y": 890,
+          "size": 50,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "交换"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "再加一遍"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "和减去"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "另一个加数"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "06_chk_sub",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "减法验算：用减数加差，看是否等于被减数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "也可以用被减数减去差，看是否等于减数。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "减法的验算",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 520,
+          "y": 720,
+          "lines": [
+            "9.2 − 3.47 = 5.73",
+            "[b]验算①[/] 3.47 + 5.73 = 9.2",
+            "[b]验算②[/] 9.2 − 5.73 = 3.47"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "k1",
+          "type": "mark",
+          "kind": "ok",
+          "x": 985,
+          "y": 720,
+          "size": 50,
+          "hidden": true
+        },
+        {
+          "id": "k2",
+          "type": "mark",
+          "kind": "ok",
+          "x": 985,
+          "y": 890,
+          "size": 50,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            0,
+            "减数加差"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "被减数"
+          ],
+          "do": "show",
+          "obj": "k1",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "减去差"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "等于减数"
+          ],
+          "do": "show",
+          "obj": "k2",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "07_catch",
+      "type": "anim",
+      "lines": [
+        [
+          "墨",
+          "六点五减二点八，我算得四点七。",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "验算一下：二点八加四点七是七点五，不对！",
+          {
+            "ctx": "认真"
+          }
+        ],
+        [
+          "墨",
+          "原来应该是三点七！",
+          {
+            "ctx": "不好意思地笑"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "验算找错",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 720,
+          "lines": [
+            "6.5 − 2.8 = [r]4.7[/]",
+            "验算：2.8 + 4.7 = 7.5 ≠ 6.5",
+            "6.5 − 2.8 = [g]3.7[/]"
+          ],
+          "fs": 62,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 550,
+          "size": 60,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 820,
+          "y": 890,
+          "size": 70,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "验算一下"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            2,
+            "三点七"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "三点七"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "08_rule",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "记一记：没有括号从左往右算，有括号先算括号里的，算完记得验算。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 960,
+          "title": "记一记",
+          "build": true,
+          "fs": 46,
+          "lines": [
+            "没有括号：从左往右依次计算",
+            "有小括号：先算小括号里面的",
+            "加法验算：交换加数，或和减一个加数",
+            "减法验算：减数加差，或被减数减差"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "从左往右"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "括号里的"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "验算"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "end"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "09_quiz",
+      "type": "anim",
+      "lines": [
+        [
+          "柚",
+          "考考你：十点五减去二点五与三点二的和，是多少？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "先算括号里得五点七，十点五减五点七，是四点八！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ],
+      "objs": [
+        {
+          "id": "tag",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "q",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "lines": [
+            "10.5 − (2.5 + 3.2) = ?"
+          ],
+          "fs": 80
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "4.8",
+          "x": 540,
+          "y": 1000,
+          "size": 100,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 710.0,
+          "y": 1000,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tag"
+        },
+        {
+          "at": [
+            1
+          ],
+          "do": "show",
+          "obj": "ans",
+          "delay": 0.5
+        },
+        {
+          "at": [
+            1,
+            "end"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 1000
+    },
+    {
+      "id": "10_outro",
+      "type": "3d",
+      "scene": "The same bookstore corner, the penguin happily holds his new book and pencil, the bunny girl holds the little purse beside him",
+      "action": "The penguin flips open his new book excitedly, the bunny girl laughs and waves to the camera.",
+      "lines": [
+        [
+          "柚",
+          "按顺序算，再验算一下，就不会错啦！",
+          {
+            "ctx": "开心地总结"
+          }
+        ],
+        [
+          "墨",
+          "下一集，学小数的简便运算！",
+          {
+            "ctx": "兴奋地预告"
+          }
+        ]
+      ]
+    }
+  ]
+}

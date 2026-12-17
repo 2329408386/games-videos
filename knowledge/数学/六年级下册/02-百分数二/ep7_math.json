@@ -1,0 +1,794 @@
+{
+  "volume": "六年级下册",
+  "lesson_title": "百分数（二）",
+  "ep_title": "利润和利润率",
+  "title_tag": "六年级下册 · 数学",
+  "header": "六下数学 · 百分数（二）",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A cheerful school charity sale in a sunny playground; the penguin and the bunny girl stand behind a small wooden stall with handmade bookmarks and cute clay figures, a small coin box on the table, no readable writing anywhere",
+      "action": "The penguin counts coins in the box with a happy face and looks up asking; the bunny girl holds up a bookmark and explains with a smile.",
+      "lines": [
+        [
+          "墨",
+          "我们卖书签赚了钱，赚了多少怎么算？",
+          {
+            "ctx": "兴奋"
+          }
+        ],
+        [
+          "柚",
+          "售价减成本，就是利润！",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_profit",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "rect",
+          "x": 460,
+          "y": 400,
+          "w": 640,
+          "h": 100,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "成本 80 元",
+          "x": 460,
+          "y": 310,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "s",
+          "type": "rect",
+          "x": 540,
+          "y": 590,
+          "w": 800,
+          "h": 100,
+          "cols": 5,
+          "rows": 1,
+          "hidden": true
+        },
+        {
+          "id": "sl",
+          "type": "text",
+          "text": "售价 100 元",
+          "x": 540,
+          "y": 500,
+          "size": 46,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "利润 20 元",
+          "x": 860,
+          "y": 680,
+          "size": 44,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 900,
+          "lines": [
+            "利润 = 售出价 − 成本",
+            "100 − 80 = [r]20[/]（元）"
+          ],
+          "fs": 66,
+          "build": true,
+          "lh": 150
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "卖一百元"
+          ],
+          "do": "show",
+          "obj": "s",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "卖一百元"
+          ],
+          "do": "show",
+          "obj": "sl"
+        },
+        {
+          "at": [
+            0,
+            "多出来"
+          ],
+          "do": "shade",
+          "obj": "s",
+          "parts": [
+            4
+          ],
+          "sfx": "pop",
+          "color": "#ffc9c9"
+        },
+        {
+          "at": [
+            0,
+            "多出来"
+          ],
+          "do": "show",
+          "obj": "pl"
+        },
+        {
+          "at": [
+            1,
+            "售出价减成本"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "二十元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "成本八十元的东西卖一百元，多出来的就是利润。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "利润等于售出价减成本，是二十元。"
+        ]
+      ]
+    },
+    {
+      "id": "03_rate",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "c",
+          "type": "rect",
+          "x": 540,
+          "y": 400,
+          "w": 800,
+          "h": 110,
+          "cols": 4,
+          "rows": 1
+        },
+        {
+          "id": "cl",
+          "type": "text",
+          "text": "成本 80 元",
+          "x": 540,
+          "y": 300,
+          "size": 46,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "text": "利润 20 元 = 成本的 1/4",
+          "x": 540,
+          "y": 520,
+          "size": 48,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 780,
+          "lines": [
+            "利润率 = 利润 ÷ 成本 × 100%",
+            "20 ÷ 80 × 100% = [r]25%[/]"
+          ],
+          "fs": 64,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "成本的四分之一"
+          ],
+          "do": "shade",
+          "obj": "c",
+          "parts": [
+            0
+          ],
+          "sfx": "pop",
+          "color": "#ffc9c9"
+        },
+        {
+          "at": [
+            0,
+            "成本的四分之一"
+          ],
+          "do": "show",
+          "obj": "pl"
+        },
+        {
+          "at": [
+            1,
+            "利润除以成本"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之二十五"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "二十元利润，正好是成本的四分之一。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "柚",
+          "利润率等于利润除以成本，乘百分之一百，是百分之二十五。",
+          {
+            "ctx": "认真强调"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "w",
+          "type": "math",
+          "x": 540,
+          "y": 380,
+          "lines": [
+            "20 ÷ 100 = 20%"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 500,
+          "size": 70,
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "text",
+          "text": "要和成本比，不是和售价比",
+          "x": 540,
+          "y": 610,
+          "size": 54,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "r",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "20 ÷ [g]80[/] = [g]25%[/]"
+          ],
+          "fs": 70,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 950,
+          "size": 80,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "百分之二十"
+          ],
+          "do": "set",
+          "obj": "w",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "不对"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "和成本比"
+          ],
+          "do": "show",
+          "obj": "e"
+        },
+        {
+          "at": [
+            1,
+            "除以八十"
+          ],
+          "do": "set",
+          "obj": "r",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "除以八十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding",
+          "delay": 0.5
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "二十除以售价一百，利润率百分之二十！",
+          {
+            "ctx": "得意"
+          }
+        ],
+        [
+          "柚",
+          "不对，利润率要和成本比，二十除以八十。",
+          {
+            "ctx": "温和地纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_ex",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "成本 100 元，售出价 120 元，利润率？",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 580,
+          "lines": [
+            "利润率 = (售出价 ÷ 成本 − 1) × 100%",
+            "(120 ÷ 100 − 1) × 100% = [r]20%[/]"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 170
+        },
+        {
+          "id": "c",
+          "type": "math",
+          "x": 540,
+          "y": 880,
+          "lines": [
+            "也可以：(120 − 100) ÷ 100 = 20%"
+          ],
+          "fs": 54,
+          "build": true,
+          "color": "#2f9e44"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "减一"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "百分之二十"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "先算利润"
+          ],
+          "do": "set",
+          "obj": "c",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "还可以用售出价除以成本再减一，一点二减一，百分之二十。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "先算利润再除以成本，也是百分之二十！",
+          {
+            "ctx": "举一反三"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_change",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "爸爸买了 5000 元理财产品",
+          "x": 540,
+          "y": 300,
+          "size": 52,
+          "color": "#4a3222"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "涨跌金额 = 本金 × 涨跌百分比",
+            "涨了 8%：5000 × 8% = [r]400[/]（元）",
+            "跌了 3%：5000 × 3% = [g]150[/]（元）"
+          ],
+          "fs": 56,
+          "build": true,
+          "lh": 170
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "涨跌金额"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "四百元"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "跌了百分之三"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "涨跌金额等于本金乘涨跌百分比，涨了百分之八，就涨了四百元。",
+          {
+            "ctx": "讲解"
+          }
+        ],
+        [
+          "墨",
+          "要是跌了百分之三，就少了一百五十元！",
+          {
+            "ctx": "认真算"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "利润 = 售出价 − 成本",
+            "利润率 = 利润 ÷ 成本 × 100%",
+            "利润率要和成本比",
+            "涨跌金额 = 本金 × 涨跌百分比"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "利润等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "利润率等于"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "和成本比"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "涨跌金额"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l3",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：利润等于售出价减成本，利润率等于利润除以成本，一定要和成本比；涨跌金额等于本金乘涨跌百分比。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 860,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "成本 50 元，售价 60 元，利润率？",
+          "x": 540,
+          "y": 560,
+          "size": 64,
+          "color": "#4a3222",
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "lines": [
+            "(60 − 50) ÷ 50 = [r]20%[/]"
+          ],
+          "fs": 78,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 1040,
+          "size": 100,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "除以五十"
+          ],
+          "do": "set",
+          "obj": "a",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "百分之二十"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：成本五十元，卖六十元，利润率是多少？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "利润十元，除以五十，百分之二十！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "09_outro",
+      "type": "3d",
+      "scene": "The same sunny charity sale playground; the stall is almost empty, the penguin and the bunny girl put the coin box into a big donation box together, classmates cheering in the background",
+      "action": "They drop the coin box into the donation box together, then high-five and smile at the camera.",
+      "lines": [
+        [
+          "柚",
+          "利润率要和成本比，千万别记错！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "百分数这一单元，我们全学完啦！",
+          {
+            "ctx": "兴奋"
+          }
+        ]
+      ]
+    }
+  ]
+}

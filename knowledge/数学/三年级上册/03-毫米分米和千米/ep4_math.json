@@ -1,0 +1,751 @@
+{
+  "volume": "三年级上册",
+  "lesson_title": "毫米、分米和千米",
+  "ep_title": "认识千米",
+  "title_tag": "三年级上册 · 数学",
+  "header": "三上数学 · 毫米、分米和千米",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "title": true,
+      "scene": "A sunny school playground with a red running track and green field, a long tree-lined road stretching far into the distance beyond the school fence. The penguin stands on the track pointing far away toward the end of the road; the bunny girl stands beside him with her hand shading her eyes, looking into the distance",
+      "action": "The penguin points far into the distance and talks excitedly, waving his flipper. The bunny girl nods and smiles, then spreads her arms wide to show something very long.",
+      "lines": [
+        [
+          "墨",
+          "柚柚，从学校到公园好远呀，用米说，数字太大啦！",
+          {
+            "ctx": "惊叹、有点发愁"
+          }
+        ],
+        [
+          "柚",
+          "比较长的路程，我们用千米来计量。",
+          {
+            "ctx": "轻快地解释"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "02_track",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bar",
+          "type": "rect",
+          "x": 540,
+          "y": 620,
+          "w": 900,
+          "h": 110,
+          "parts": [
+            [
+              0,
+              0,
+              0.4,
+              1
+            ],
+            [
+              0.4,
+              0,
+              0.8,
+              1
+            ],
+            [
+              0.8,
+              0,
+              1,
+              1
+            ]
+          ],
+          "hidden": true
+        },
+        {
+          "id": "l1",
+          "type": "text",
+          "text": "400米",
+          "x": 270,
+          "y": 500,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "text": "400米",
+          "x": 630,
+          "y": 500,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "text": "200米",
+          "x": 900,
+          "y": 500,
+          "size": 56,
+          "color": "#1c7ed6",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 860,
+          "fs": 72,
+          "lh": 130,
+          "lines": [
+            "400 + 400 + 200 = 1000（米）",
+            "[r]1000米 = 1千米[/]"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "bar"
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "一圈"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            0
+          ]
+        },
+        {
+          "at": [
+            0,
+            "四百米"
+          ],
+          "do": "show",
+          "obj": "l1",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "两圈"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            1
+          ],
+          "color": "#ffa94d"
+        },
+        {
+          "at": [
+            1,
+            "八百米"
+          ],
+          "do": "show",
+          "obj": "l2",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "半圈"
+          ],
+          "do": "shade",
+          "obj": "bar",
+          "parts": [
+            2
+          ],
+          "color": "#ffc078"
+        },
+        {
+          "at": [
+            1,
+            "半圈"
+          ],
+          "do": "show",
+          "obj": "l3",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "一千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4
+        },
+        {
+          "at": [
+            1,
+            "一千米"
+          ],
+          "delay": 0.6,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "操场跑道一圈是四百米。",
+          {
+            "ctx": "耐心讲解"
+          }
+        ],
+        [
+          "柚",
+          "跑两圈是八百米，再跑半圈，就是一千米。",
+          {
+            "ctx": "一步一步数，在“一千米”上加重"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_km",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 700,
+          "fs": 92,
+          "lh": 170,
+          "lines": [
+            "1千米 = 1000米",
+            "千米也叫[r]公里[/]",
+            "千米用 [b]km[/] 表示"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 0
+        },
+        {
+          "at": 0,
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 0
+        },
+        {
+          "at": [
+            0,
+            "公里"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一公里"
+          ],
+          "do": "pulse",
+          "obj": "m",
+          "hold": 0.8
+        },
+        {
+          "at": [
+            1,
+            "字母"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "千米也叫公里，一公里就是一千米。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "墨",
+          "千米用字母写，是这两个字母！",
+          {
+            "ctx": "得意地补充"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_use",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "h",
+          "type": "text",
+          "text": "家",
+          "x": 150,
+          "y": 640,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#f08c00",
+          "hidden": true
+        },
+        {
+          "id": "p",
+          "type": "text",
+          "text": "公园",
+          "x": 890,
+          "y": 640,
+          "size": 64,
+          "color": "#fff",
+          "bg": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "ar",
+          "type": "arrow",
+          "x1": 240,
+          "y1": 640,
+          "x2": 770,
+          "y2": 640,
+          "hidden": true
+        },
+        {
+          "id": "d",
+          "type": "text",
+          "text": "约2千米",
+          "x": 510,
+          "y": 540,
+          "size": 64,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "tip",
+          "type": "text",
+          "text": "长路程、远距离 → 千米",
+          "x": 540,
+          "y": 880,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#1c7ed6",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "tip"
+        },
+        {
+          "at": [
+            1,
+            "家"
+          ],
+          "do": "show",
+          "obj": "h"
+        },
+        {
+          "at": [
+            1,
+            "公园"
+          ],
+          "do": "show",
+          "obj": "p"
+        },
+        {
+          "at": [
+            1,
+            "公园"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 0
+        },
+        {
+          "at": [
+            1,
+            "公园"
+          ],
+          "do": "show",
+          "obj": "ar"
+        },
+        {
+          "at": [
+            1,
+            "公园"
+          ],
+          "do": "set",
+          "obj": "ar",
+          "prop": "k",
+          "v": 1,
+          "dur": 0.8,
+          "sfx": "whoosh"
+        },
+        {
+          "at": [
+            1,
+            "两千米"
+          ],
+          "do": "show",
+          "obj": "d",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "计量比较长的路程或距离，通常用千米作单位。",
+          {
+            "ctx": "认真讲解"
+          }
+        ],
+        [
+          "墨",
+          "像从我家到公园，大约两千米！",
+          {
+            "ctx": "抢着举例，很兴奋"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 96,
+          "lines": [
+            "跑道一圈 4千米"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 540,
+          "y": 820,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "太长"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "四百米"
+          ],
+          "do": "hide",
+          "obj": "no"
+        },
+        {
+          "at": [
+            1,
+            "四百米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "跑道一圈 [g]400米[/]"
+        },
+        {
+          "at": [
+            1,
+            "四百米"
+          ],
+          "do": "pulse",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "一千米"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "那操场跑道一圈，有四千米吧？",
+          {
+            "ctx": "自信满满"
+          }
+        ],
+        [
+          "柚",
+          "太长啦！是四百米，跑两圈半才一千米呢。",
+          {
+            "ctx": "笑着纠正"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "lines": [
+            "千米也叫公里（km）",
+            "1千米 = 1000米",
+            "较长的路程用千米"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "也叫公里"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "一公里"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            0,
+            "长路程"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：千米也叫公里，一公里是一千米，长路程用千米。",
+          {
+            "ctx": "认真地总结，节奏清楚"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 300,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 600,
+          "fs": 76,
+          "lines": [
+            "汽车每小时约行驶 80（ ? ）"
+          ],
+          "hidden": true
+        },
+        {
+          "id": "a",
+          "type": "text",
+          "text": "千米",
+          "x": 480,
+          "y": 880,
+          "size": 110,
+          "color": "#e8590c",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 720,
+          "y": 880,
+          "size": 120,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "q"
+        },
+        {
+          "at": 0.2,
+          "do": "show",
+          "obj": "m"
+        },
+        {
+          "at": [
+            1,
+            "用千米"
+          ],
+          "do": "show",
+          "obj": "a"
+        },
+        {
+          "at": [
+            1,
+            "用千米"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "t0",
+          "v": "汽车每小时约行驶 80（[r]千米[/]）"
+        },
+        {
+          "at": [
+            1,
+            "用千米"
+          ],
+          "delay": 0.4,
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：汽车每小时大约行驶八十，填什么单位？",
+          {
+            "ctx": "俏皮地出题，带点悬念"
+          }
+        ],
+        [
+          "墨",
+          "路程比较长，要用千米！",
+          {
+            "ctx": "自信、大声地回答"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same sunny school playground with the red running track. The bunny girl and the penguin jog happily side by side along the track, smiling, the long tree-lined road in the background",
+      "action": "The two friends jog along the track; the bunny girl turns to the camera and talks happily, then the penguin waves and cheers while running.",
+      "lines": [
+        [
+          "柚",
+          "长长的路程，就用千米来量！",
+          {
+            "ctx": "开心、有点喘"
+          }
+        ],
+        [
+          "墨",
+          "下一集，我们学长度单位换算！",
+          {
+            "ctx": "兴奋地预告下一集"
+          }
+        ]
+      ]
+    }
+  ]
+}

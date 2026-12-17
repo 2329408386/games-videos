@@ -1,0 +1,745 @@
+{
+  "volume": "一年级下册",
+  "lesson_title": "欢乐购物街",
+  "ep_title": "购物找钱",
+  "title_tag": "一年级下册 · 数学",
+  "header": "一下数学 · 欢乐购物街",
+  "bgm": "playful",
+  "bgm_volume": 0.12,
+  "beats": [
+    {
+      "id": "01_hook",
+      "type": "3d",
+      "scene": "A stationery shop counter at the school shopping street with a shiny pencil case on the counter; the penguin hands a paper banknote to the bunny girl who stands behind the counter as the shopkeeper",
+      "action": "The bunny girl takes the banknote, opens a little cash box and starts picking out some coins to give back; the penguin waits with an open flipper.",
+      "lines": [
+        [
+          "墨",
+          "文具盒八元，我付了十元，",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "柚",
+          "要找你多少钱呢？",
+          {
+            "ctx": "笑眯眯"
+          }
+        ]
+      ],
+      "title": true
+    },
+    {
+      "id": "02_change",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "item",
+          "type": "text",
+          "text": "文具盒 8 元",
+          "x": 760,
+          "y": 330,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#e8590c"
+        },
+        {
+          "id": "lp",
+          "type": "text",
+          "text": "付了",
+          "x": 230,
+          "y": 330,
+          "size": 56,
+          "color": "#1c7ed6"
+        },
+        {
+          "id": "pay",
+          "type": "items",
+          "kind": "note",
+          "n": 1,
+          "cols": 1,
+          "size": 80,
+          "gap": 264.0,
+          "x": 230,
+          "y": 470,
+          "label": "10元",
+          "color": "#a5d8ff"
+        },
+        {
+          "id": "ch",
+          "type": "items",
+          "kind": "coin",
+          "n": 2,
+          "cols": 2,
+          "size": 75,
+          "gap": 170,
+          "x": 760,
+          "y": 480,
+          "hidden": true,
+          "label": "1元",
+          "color": "#dee2e6"
+        },
+        {
+          "id": "lc",
+          "type": "text",
+          "text": "找回 ? 元",
+          "x": 760,
+          "y": 600,
+          "size": 56,
+          "color": "#2f9e44",
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 760,
+          "lines": [
+            "找回的钱 = 付给的钱 − 物品的钱"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 930,
+          "lines": [
+            "10 − 8 = [r]2[/]（元）"
+          ],
+          "fs": 100,
+          "build": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "多给的钱"
+          ],
+          "do": "pulse",
+          "obj": "pay"
+        },
+        {
+          "at": [
+            0,
+            "找回来"
+          ],
+          "do": "show",
+          "obj": "lc",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "付的钱减东西的钱"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十减八"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二元"
+          ],
+          "do": "show",
+          "obj": "ch",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            2,
+            "二元"
+          ],
+          "do": "text",
+          "obj": "lc",
+          "text": "找回 2 元"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "付的钱比东西贵，多给的钱要找回来。",
+          {
+            "ctx": "清楚地讲解"
+          }
+        ],
+        [
+          "柚",
+          "找回的钱，就是付的钱减东西的钱。"
+        ],
+        [
+          "墨",
+          "十减八，找回二元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "03_item",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "东西多少钱？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 640,
+          "lines": [
+            "物品的钱 = 付给的钱 − 找回的钱"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 840,
+          "lines": [
+            "20 − 5 = [r]15[/]（元）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "付了 20 元，找回 5 元",
+          "x": 540,
+          "y": 450,
+          "size": 62
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "付的钱减找回的钱"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "二十减五"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十五元"
+          ],
+          "do": "pulse",
+          "obj": "m2",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "我付了二十元，找回五元，东西多少钱？",
+          {
+            "ctx": "好奇"
+          }
+        ],
+        [
+          "柚",
+          "付的钱减找回的钱，",
+          {
+            "ctx": "耐心"
+          }
+        ],
+        [
+          "墨",
+          "二十减五，十五元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "04_pay",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "付了多少钱？",
+          "x": 540,
+          "y": 300,
+          "size": 70,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "t",
+          "type": "text",
+          "text": "书包 45 元，找回 5 元",
+          "x": 540,
+          "y": 450,
+          "size": 62
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 540,
+          "y": 620,
+          "lines": [
+            "付给的钱 = 物品的钱 + 找回的钱"
+          ],
+          "fs": 62,
+          "build": true
+        },
+        {
+          "id": "m2",
+          "type": "math",
+          "x": 540,
+          "y": 800,
+          "lines": [
+            "45 + 5 = [r]50[/]（元）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "n",
+          "type": "items",
+          "kind": "note",
+          "n": 1,
+          "cols": 1,
+          "size": 70,
+          "gap": 231.0,
+          "x": 540,
+          "y": 1000,
+          "hidden": true,
+          "label": "50元",
+          "color": "#b2f2bb"
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            1,
+            "东西的钱加找回的钱"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "四十五加五"
+          ],
+          "do": "set",
+          "obj": "m2",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "五十元"
+          ],
+          "do": "show",
+          "obj": "n",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "书包四十五元，找回五元，付了多少？",
+          {
+            "ctx": "俏皮"
+          }
+        ],
+        [
+          "柚",
+          "东西的钱加找回的钱，",
+          {
+            "ctx": "一步一步讲"
+          }
+        ],
+        [
+          "墨",
+          "四十五加五，付了五十元！",
+          {
+            "ctx": "开心"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "05_trap",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "q",
+          "type": "text",
+          "text": "球 9 元，付 10 元，找回几元？",
+          "x": 540,
+          "y": 300,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#7048e8"
+        },
+        {
+          "id": "w",
+          "type": "math",
+          "x": 420,
+          "y": 520,
+          "lines": [
+            "10 + 9 = 19"
+          ],
+          "fs": 100,
+          "hidden": true
+        },
+        {
+          "id": "no",
+          "type": "mark",
+          "kind": "no",
+          "x": 820,
+          "y": 520,
+          "size": 90,
+          "hidden": true
+        },
+        {
+          "id": "m",
+          "type": "math",
+          "x": 440,
+          "y": 820,
+          "lines": [
+            "10 − 9 = [r]1[/]（元）"
+          ],
+          "fs": 100,
+          "build": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 860,
+          "y": 820,
+          "size": 100,
+          "hidden": true
+        },
+        {
+          "id": "h",
+          "type": "text",
+          "text": "找回的钱，不会比付的钱多",
+          "x": 540,
+          "y": 1100,
+          "size": 56,
+          "color": "#fff",
+          "bg": "#e03131",
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "十九元"
+          ],
+          "do": "show",
+          "obj": "w"
+        },
+        {
+          "at": [
+            1,
+            "还多"
+          ],
+          "do": "show",
+          "obj": "no",
+          "sfx": "boing"
+        },
+        {
+          "at": [
+            1,
+            "还多"
+          ],
+          "do": "show",
+          "obj": "h",
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "十减九"
+          ],
+          "do": "set",
+          "obj": "m",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            2,
+            "一元"
+          ],
+          "do": "show",
+          "obj": "ok",
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "墨",
+          "买九元的球，付十元，找回十九元！",
+          {
+            "ctx": "很自信"
+          }
+        ],
+        [
+          "柚",
+          "找回的钱比付的还多？",
+          {
+            "ctx": "好笑地纠正"
+          }
+        ],
+        [
+          "柚",
+          "要用减法，十减九，找回一元。"
+        ]
+      ]
+    },
+    {
+      "id": "06_rule",
+      "type": "anim",
+      "objs": [
+        {
+          "id": "bd",
+          "type": "board",
+          "x": 540,
+          "y": 720,
+          "w": 940,
+          "title": "记一记",
+          "build": true,
+          "fs": 54,
+          "lines": [
+            "找回的钱 = 付给的钱 − 物品的钱",
+            "物品的钱 = 付给的钱 − 找回的钱",
+            "付给的钱 = 物品的钱 + 找回的钱"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "at": [
+            0,
+            "找回的钱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l0",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "东西的钱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l1",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "pop"
+        },
+        {
+          "at": [
+            1,
+            "付的钱"
+          ],
+          "do": "set",
+          "obj": "bd",
+          "prop": "l2",
+          "v": 1,
+          "dur": 0.4,
+          "sfx": "ding"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "记一记：找回的钱，等于付的钱减东西的钱；",
+          {
+            "ctx": "认真地总结"
+          }
+        ],
+        [
+          "墨",
+          "东西的钱和付的钱，也能这样算出来！",
+          {
+            "ctx": "大声"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "07_quiz",
+      "type": "anim",
+      "hold_after": 0,
+      "hold": 3,
+      "count_y": 880,
+      "objs": [
+        {
+          "id": "qz",
+          "type": "text",
+          "text": "考考你",
+          "x": 540,
+          "y": 290,
+          "size": 60,
+          "color": "#fff",
+          "bg": "#7048e8",
+          "hidden": true
+        },
+        {
+          "id": "e",
+          "type": "math",
+          "x": 540,
+          "y": 560,
+          "lines": [
+            "一支笔 3 元，",
+            "付了 5 元，",
+            "找回几元？"
+          ],
+          "fs": 76
+        },
+        {
+          "id": "ans",
+          "type": "text",
+          "text": "5 − 3 = 2（元）",
+          "x": 540,
+          "y": 880,
+          "size": 96,
+          "color": "#e03131",
+          "hidden": true
+        },
+        {
+          "id": "ok",
+          "type": "mark",
+          "kind": "ok",
+          "x": 940,
+          "y": 880,
+          "size": 90,
+          "hidden": true
+        }
+      ],
+      "steps": [
+        {
+          "at": 0,
+          "do": "show",
+          "obj": "qz"
+        },
+        {
+          "at": [
+            1,
+            "二元"
+          ],
+          "do": "show",
+          "obj": "ans",
+          "sfx": "ding"
+        },
+        {
+          "at": [
+            1,
+            "二元"
+          ],
+          "do": "show",
+          "obj": "ok"
+        }
+      ],
+      "lines": [
+        [
+          "柚",
+          "考考你：一支笔三元，付五元，找回几元？",
+          {
+            "ctx": "俏皮地出题"
+          }
+        ],
+        [
+          "墨",
+          "五减三，找回二元！",
+          {
+            "ctx": "自信"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "08_outro",
+      "type": "3d",
+      "scene": "The same stationery shop counter; the penguin holds his new pencil case and a few coins of change, the bunny girl waves from behind the counter, colorful bunting overhead",
+      "action": "The penguin puts the coins into his little wallet, they both smile and wave to the camera.",
+      "lines": [
+        [
+          "柚",
+          "购物找钱，用减法算一算！",
+          {
+            "ctx": "开心"
+          }
+        ],
+        [
+          "墨",
+          "欢乐购物街，我们玩得真开心！",
+          {
+            "ctx": "自豪"
+          }
+        ]
+      ]
+    }
+  ]
+}
